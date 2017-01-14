@@ -32,3 +32,6 @@ Currently "any properties" do not work nicely with:
 * Unwrapped handling (since these overlap in a way)
 * Creator properties: it is not possible to pass any properties via Creators. This should not be fundamentally impossible or difficult, just not implemented
 
+Active issues:
+
+* [#562](https://github.com/FasterXML/jackson-databind/issues/562)
