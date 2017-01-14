@@ -12,6 +12,10 @@ What is needed is a complete rewrite of property detection, so that handling of 
 
 NOTE: this work was planned to be worked on 2.9, but likely to be postponed
 
+Active issues:
+
+* [#754](https://github.com/FasterXML/jackson-databind/issues/754): External type id
+
 ## Unwrapped Properties implementation
 
 Implementation behind `@JsonUnwrapped` annotation does not work very well on deserializer side (typically serialization is easier; issues there, if any, are smaller). The main challenge is that enclosing deserializer (`BeanDeserializer`) does not have enough information to actually handle such embedded properties: it does know there are "unwrapped" entities, but has no means to detect properties they contain, potentially recursively (since multiple levels of unwrapping are actually supported).
@@ -24,6 +28,13 @@ Specific problems include:
     * Detect which properties are unknown, if any, and hence properties within context of some unwrapped properties are always handled using "ignore all unknown" approach
     * Since it is not known _which_ of unwrapped entities handles which properties, calls are made for all; this causes (minor?) performance overhead.
 * Unwrapping not supported for `java.util.Map`s. Note, however, that "any properties" may serve similar purpose; except that they do not mix well with unwrapped POJO values.
+
+Active issues:
+
+* [#171](https://github.com/FasterXML/jackson-databind/issues/171): Won't work with Maps
+* [#383](https://github.com/FasterXML/jackson-databind/issues/383): Recursive unwrapped
+* [#385](https://github.com/FasterXML/jackson-databind/issues/385): Renaming
+* [#650](https://github.com/FasterXML/jackson-databind/issues/650): Unknown properties missed with Unwrapped
 
 ## Any Properties (`@JsonAnyGetter`, `@JsonAnySetter`)
 
