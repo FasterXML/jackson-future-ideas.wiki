@@ -6,7 +6,11 @@ Document last updated: 14-Jan-2017
 
 ## Creator Method handling
 
-NOTE: was planned to be worked on 2.9, but likely to be postponed
+One significant issue with creator (`@JsonCreator` annotated constructor or static method) handling is that so-called creator properties (ones passed as argument for Creator) are not discovered at same time as regular properties. This is problematic with respect to merging of all information, and leads to some issues regarding things like property renaming.
+
+What is needed is a complete rewrite of property detection, so that handling of Creator properties is integral part along with detection of field and method-backed properties.
+
+NOTE: this work was planned to be worked on 2.9, but likely to be postponed
 
 ## Unwrapped Properties implementation
 
@@ -19,9 +23,12 @@ Specific problems include:
 * Since "parent" deserializer literally knows nothing of unwrapped properties (aside from the fact there are some), it can not:
     * Detect which properties are unknown, if any, and hence properties within context of some unwrapped properties are always handled using "ignore all unknown" approach
     * Since it is not known _which_ of unwrapped entities handles which properties, calls are made for all; this causes (minor?) performance overhead.
+* Unwrapping not supported for `java.util.Map`s. Note, however, that "any properties" may serve similar purpose; except that they do not mix well with unwrapped POJO values.
 
 ## Any Properties (`@JsonAnyGetter`, `@JsonAnySetter`)
 
+Currently "any properties" do not work nicely with:
 
-
+* Unwrapped handling (since these overlap in a way)
+* Creator properties: it is not possible to pass any properties via Creators. This should not be fundamentally impossible or difficult, just not implemented
 
