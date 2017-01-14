@@ -15,6 +15,7 @@ NOTE: this work was planned to be worked on 2.9, but likely to be postponed
 Active issues:
 
 * [#754](https://github.com/FasterXML/jackson-databind/issues/754): External type id
+* [#870](https://github.com/FasterXML/jackson-databind/issues/870): Visibility of accessor related to implicitly named creator affects delegating ctor selection
 
 ## Unwrapped Properties implementation
 
@@ -36,6 +37,9 @@ Active issues:
 * [#385](https://github.com/FasterXML/jackson-databind/issues/385): Renaming
 * [#650](https://github.com/FasterXML/jackson-databind/issues/650): Unknown properties missed with Unwrapped
 * [#917](https://github.com/FasterXML/jackson-databind/issues/917): Unable to have two @JsonUnwrapped annotated object of same type within one constructor
+* [#1046](https://github.com/FasterXML/jackson-databind/issues/1046): `@JsonUnwrapped` and `@JsonView` don't work together
+* [#1176](https://github.com/FasterXML/jackson-databind/issues/1176): Incorrect deserialization of inner object when using `@JsonUnwrapped`, with duplicate property
+
 
 ## Any Properties (`@JsonAnyGetter`, `@JsonAnySetter`)
 
@@ -46,5 +50,6 @@ Currently "any properties" do not work nicely with:
 
 Active issues:
 
-* [#562](https://github.com/FasterXML/jackson-databind/issues/562): Any properties not usable via `@JsonCreator`
 * [#518](https://github.com/FasterXML/jackson-databind/issues/518): Sorting not working for "any properties" (NOTE: Serialization issue)
+* [#562](https://github.com/FasterXML/jackson-databind/issues/562): Any properties not usable via `@JsonCreator`
+* [#1142](https://github.com/FasterXML/jackson-databind/issues/1142): Support `@JsonIgnoreProperties` for "any setter"
