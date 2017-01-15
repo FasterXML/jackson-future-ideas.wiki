@@ -16,6 +16,7 @@ Active issues:
 
 * [#754](https://github.com/FasterXML/jackson-databind/issues/754): External type id
 * [#870](https://github.com/FasterXML/jackson-databind/issues/870): Visibility of accessor related to implicitly named creator affects delegating ctor selection
+* [#1118](https://github.com/FasterXML/jackson-databind/issues/1118): Cannot ignore a property that comes in through an `@JsonCreator`
 
 ## Unwrapped Properties implementation
 
