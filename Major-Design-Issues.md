@@ -54,3 +54,20 @@ Active issues:
 * [#518](https://github.com/FasterXML/jackson-databind/issues/518): Sorting not working for "any properties" (NOTE: Serialization issue)
 * [#562](https://github.com/FasterXML/jackson-databind/issues/562): Any properties not usable via `@JsonCreator`
 * [#1142](https://github.com/FasterXML/jackson-databind/issues/1142): Support `@JsonIgnoreProperties` for "any setter"
+
+## Other Significant (if not major) Issues
+
+### Configuring format-specific features via `ObjectReader`, `ObjectWriter`
+
+And especially how to do that efficiently and safely.
+
+### Support for pluggable, format-specific input sources, output targets
+
+Specific use cases: reading from `Properties`, writing as `Properties, by Java Properties format module
+
+
+
+
+
+
+
