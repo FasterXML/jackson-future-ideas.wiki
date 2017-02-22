@@ -13,7 +13,7 @@
 
 ## API Entities to deprecate/remove/embed
 
-* `ContextualSerializer` / `ContextualDeserializer, `ResolvableSerializer` / `ResolvableDeserializer`
+* `ContextualSerializer` / `ContextualDeserializer`, `ResolvableSerializer` / `ResolvableDeserializer`
     * just embed as part of `JsonSerializer` / `JsonDeserializer`, with no-op implementation
 
 ## Major API change areas:
