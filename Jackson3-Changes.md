@@ -24,8 +24,14 @@
 
 (will require wiki sub-page)
 
+* `MapperFeature`
+    * `SORT_PROPERTIES_ALPHABETICALLY`: default to `true` (`false` really doesn't make much sense since it is unstable, and arbitrary based on JVM/JDK)
+    * `USE_STD_BEAN_NAMING`: default to `true` (only `false` due to legacy concerns)
 * `DeserializationFeature`
-    * `FAIL_ON_UNKNOWN_PROPERTIES`: change default to `false`? 
+    * `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`)
+    * `FAIL_ON_UNKNOWN_PROPERTIES`: default to `false`? (TOP REQUEST by users)
+* `SerializationFeature`
+    * `FAIL_ON_EMPTY_BEANS`: default to `false`
 * Other
     * Check defaults of date/time handling
 
