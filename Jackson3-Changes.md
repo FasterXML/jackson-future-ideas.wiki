@@ -1,4 +1,4 @@
-# Proposed Jackson 3.0 API changes
+# Proposed Jackson 3.0 changes
 
 ## JVM/JDK Compatibility
 
