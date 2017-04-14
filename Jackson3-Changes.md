@@ -49,3 +49,8 @@
     * `FAIL_ON_EMPTY_BEANS`: default to `false`
 * Other
     * Check defaults of date/time handling
+
+## Misc Impl Changes
+
+* `JsonStreamContext`: implement "currentValue" access in base class (remove from sub-classes)
+
