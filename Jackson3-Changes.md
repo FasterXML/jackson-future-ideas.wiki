@@ -10,6 +10,7 @@
 * Embed some/all Java8 modules
     * Embed "parameter names", "datatypes" (`Optional`)
     * Need to think of Java 8 date/time module (size)
+* Should we combine `databind` with "base modules" (mr-bean, afterburner, jaxb-annotations) for easier tracking of API change effects?
 
 ## Things to Remove
 
@@ -19,6 +20,9 @@
     * supported by some formats, but complicated to make work at higher level
 2. Old JSON Schema generation that builds `JsonNode` (already deprecated)
     * Not actively maintained since at least 2.4, deprecated by visitor-based approach since then
+    * May want to rewrite visitor-introspection interface as well; too JSON Schema centric
+3. Ability to re-configure `ObjectMapper` with different codec factory (`JsonFactory`)
+    * If codec factory is fixed since construction, allows databind/core to be more optimized, esp. for binary formats where name is not decoded from input but inferred from schema (`protobuf`, `avro`) -- could lead to non-trivial performance improvements
 
 ### Features
 
