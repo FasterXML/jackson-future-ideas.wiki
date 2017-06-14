@@ -23,6 +23,11 @@
     * May want to rewrite visitor-introspection interface as well; too JSON Schema centric
 3. Ability to re-configure `ObjectMapper` with different codec factory (`JsonFactory`)
     * If codec factory is fixed since construction, allows databind/core to be more optimized, esp. for binary formats where name is not decoded from input but inferred from schema (`protobuf`, `avro`) -- could lead to non-trivial performance improvements
+4. Serializability of components (from `ObjectMapper` on)
+    * Original justification was to allow "thaw"/"unthaw" for Android, but it is questionable whether observed improvement was due to use of JDK serialization, or something else (perf problem in setup)
+    * In general, idea of serializing active components is not a good idea: and making it explicit these are not serializable can even help resolve problems on systems like distributed data streaming processors (Spark, Storm etc)
+    * Lots of bits of extra code, removal of which would clean up codebase a bit; but more importantly, less code to maintain, test
+     * May still want to offer some level of explicit support for passing configuration of `ObjectMapper` / `ObjectReader` / `ObjectWriter`? That is, allow some form of externalizing settings, if possible (but may not be... perhaps only for some of settings)
 
 ### Features
 
