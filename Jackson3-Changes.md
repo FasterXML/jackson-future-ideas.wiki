@@ -5,11 +5,16 @@
 * Jackson 3.x will require and be based on Java 8
     * with possible exception of `jackson-core` and `jackson-annotations` (?)
 
-## Module structure
+## Structural
+
+### Maven modules (jars)
 
 * Embed some/all Java8 modules
     * Embed "parameter names", "datatypes" (`Optional`)
     * Need to think of Java 8 date/time module (size)
+
+### Git Repos
+
 * Should we combine `databind` with "base modules" (mr-bean, afterburner, jaxb-annotations) for easier tracking of API change effects?
 
 ## Things to Remove
