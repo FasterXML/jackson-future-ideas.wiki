@@ -56,7 +56,16 @@ Further following features are up for discussion
 
 `DeserializationFeature`:
 
+* Although all features still make sense, would make sense to try to combine some, and/or create new type of configuration to use instead of feature -- for example
+    * `FAIL_xxx` are all kind of similar. `DeserializationFail`, or "check" or... ?
+    * `READ_xxx_as_yyy`, similarly
+    * `ACCEPT_xxx_as_yyy`, similarly
+
 `SerializationFeature`:
+
+* Most if not all features seem to make sense, but there are groups that could use unification of some kind
+    * `FAIL_ON_xxx`
+    * `WRITE_xxx_as_yyy`
 
 ### Entities
 
