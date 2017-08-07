@@ -52,6 +52,11 @@ Further following features are up for discussion
 `MapperFeature`:
 
 * `USE_STD_BEAN_NAMING`: should always be used, no need for old slightly differing algorithm
+* `AUTO_DETECT_xxx`: alias for more generic visibility; should unify into one set (frees up 5 features)
+
+`DeserializationFeature`:
+
+`SerializationFeature`:
 
 ### Entities
 
