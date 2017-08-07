@@ -30,7 +30,7 @@ This includes:
     * Not actively maintained since at least 2.4, deprecated by visitor-based approach since then
     * May want to rewrite visitor-introspection interface as well; too JSON Schema centric
 
-### Major features
+### Major Functionality
 
 Following are things that are thought to be removed as of now:
 
@@ -47,7 +47,7 @@ Further following features are up for discussion
     * Lots of bits of extra code, removal of which would clean up codebase a bit; but more importantly, less code to maintain, test
      * May still want to offer some level of explicit support for passing configuration of `ObjectMapper` / `ObjectReader` / `ObjectWriter`? That is, allow some form of externalizing settings, if possible (but may not be... perhaps only for some of settings)
 
-### Features
+### `XxxFeature`s
 
 `MapperFeature`:
 
