@@ -19,9 +19,11 @@
 
 ## Things to Remove
 
-### 2.9 Deprecated
+### Anything deprecated by 2.9
 
-Plan is to immediately remove all things deprecated (but not yet removed) by version 2.9.
+Plan is to immediately remove all things deprecated (but not yet removed) by version 2.9,
+including things that are part of Public API (which have been retained throughout whole 2.x cycle, unlike internal/package APIs).
+
 This includes:
 
 1. Old JSON Schema generation that builds `JsonNode` (already deprecated)
