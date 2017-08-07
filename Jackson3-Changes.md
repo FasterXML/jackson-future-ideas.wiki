@@ -19,16 +19,27 @@
 
 ## Things to Remove
 
+### 2.9 Deprecated
+
+Plan is to immediately remove all things deprecated (but not yet removed) by version 2.9.
+This includes:
+
+1. Old JSON Schema generation that builds `JsonNode` (already deprecated)
+    * Not actively maintained since at least 2.4, deprecated by visitor-based approach since then
+    * May want to rewrite visitor-introspection interface as well; too JSON Schema centric
+
 ### Major features
+
+Following are things that are thought to be removed as of now:
 
 1. Dataformat auto-detection (most in streaming, some in databind)
     * supported by some formats, but complicated to make work at higher level
-2. Old JSON Schema generation that builds `JsonNode` (already deprecated)
-    * Not actively maintained since at least 2.4, deprecated by visitor-based approach since then
-    * May want to rewrite visitor-introspection interface as well; too JSON Schema centric
-3. Ability to re-configure `ObjectMapper` with different codec factory (`JsonFactory`)
+2. Ability to re-configure `ObjectMapper` with different codec factory (`JsonFactory`)
     * If codec factory is fixed since construction, allows databind/core to be more optimized, esp. for binary formats where name is not decoded from input but inferred from schema (`protobuf`, `avro`) -- could lead to non-trivial performance improvements
-4. Serializability of components (from `ObjectMapper` on)
+
+Further following features are up for discussion
+
+1. Serializability of components (from `ObjectMapper` on)
     * Original justification was to allow "thaw"/"unthaw" for Android, but it is questionable whether observed improvement was due to use of JDK serialization, or something else (perf problem in setup)
     * In general, idea of serializing active components is not a good idea: and making it explicit these are not serializable can even help resolve problems on systems like distributed data streaming processors (Spark, Storm etc)
     * Lots of bits of extra code, removal of which would clean up codebase a bit; but more importantly, less code to maintain, test
@@ -39,7 +50,6 @@
 `MapperFeature`:
 
 * `USE_STD_BEAN_NAMING`: should always be used, no need for old slightly differing algorithm
-
 
 ### Entities
 
