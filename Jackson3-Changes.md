@@ -1,3 +1,7 @@
+NOTE: (20-Aug-2017) -- will be moved to https://github.com/cowtowncoder/jackson3-dev Very Soon Now.
+
+------
+
 # Proposed Jackson 3.0 changes
 
 ## JVM/JDK Compatibility
