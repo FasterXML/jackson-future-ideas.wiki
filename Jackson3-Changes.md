@@ -92,7 +92,9 @@ Further following features are up for discussion
 * `SerializationFeature`
     * `FAIL_ON_EMPTY_BEANS`: default to `false`
 * Other
-    * Check defaults of date/time handling
+    * Date/time
+        * Disable `lenient` setting (that is: default to "strict")
+        * Check defaults of date/time handling
 
 ## Misc Impl Changes
 
