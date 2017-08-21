@@ -76,7 +76,23 @@ Further following features are up for discussion
 * `ContextualSerializer` / `ContextualDeserializer`, `ResolvableSerializer` / `ResolvableDeserializer`
     * just embed as part of `JsonSerializer` / `JsonDeserializer`, with no-op implementation
 
-## Major API change areas:
+## (Re)Naming
+
+### `jackson-core` renamings
+
+In general, we would want to reduce mentions of "json" in cases where API is not JSON-specific.
+This is pretty much of all `jackson-databind`, and most of `jackson-core` too -- after all, other dataformats
+use same abstractions and there should be separate JSON implementation.
+However: some of existing entities with `json` in their name -- say, `JsonProcessingException`, `JsonParser` and `JsonGenerator` -- are so widely used that renaming would cause so much work that it is questionable whether change would be worth the trouble. So, question becomes: what are the places where we could improve naming with limited amount of compatibility breakage (small amount is fine: 3.0 is backwards-incompatible).
+
+* `JsonFactory` -> `StreamFactory`? (alts: "CodecFactory", "StreamingFactory"?)
+    * Unlike `JsonParser` and `JsonGenerator`, factory itself is not exposed in all that many places
+    * Additional change: current `JsonFactory` would be split in two parts: general-purpose abstract `StreamFactory`, and JSON-specific `JsonStreamFactory` -- we do want to get rid of `JsonFactory` to avoid/reduce collision (since the new version is NOT a base class of other factories any more)
+* Possibly rename exceptions, esp. `JsonProcessingException` (`StreamException`?) -- base type not that often used
+    * `JsonParseException` -> `StreamDecodingException`?
+    * `JsonGenerationException` -> `StreamEncodingException`?
+
+## Major API change areas
 
 * `JsonNode` needs major rework; can do binary-incompatible return value changes
 
