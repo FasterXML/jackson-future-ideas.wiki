@@ -1,4 +1,4 @@
-NOTE: (20-Aug-2017) -- will be moved to https://github.com/FasterXML/jackson3-dev Very Soon Now.
+NOTE: contents, discussion be moved to https://github.com/FasterXML/jackson3-dev -- this page NOT actively updated as of 24-Sep-2017.
 
 ------
 
