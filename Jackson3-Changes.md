@@ -43,13 +43,15 @@ Following are things that are thought to be removed as of now:
 2. Ability to re-configure `ObjectMapper` with different codec factory (`JsonFactory`)
     * If codec factory is fixed since construction, allows databind/core to be more optimized, esp. for binary formats where name is not decoded from input but inferred from schema (`protobuf`, `avro`) -- could lead to non-trivial performance improvements
 
-Further following features are up for discussion
+Following are features that were considered for removal but did not get removed
 
-1. Serializability of components (from `ObjectMapper` on)
+* Serializability of components (from `ObjectMapper` on)
     * Original justification was to allow "thaw"/"unthaw" for Android, but it is questionable whether observed improvement was due to use of JDK serialization, or something else (perf problem in setup)
     * In general, idea of serializing active components is not a good idea: and making it explicit these are not serializable can even help resolve problems on systems like distributed data streaming processors (Spark, Storm etc)
     * Lots of bits of extra code, removal of which would clean up codebase a bit; but more importantly, less code to maintain, test
-     * May still want to offer some level of explicit support for passing configuration of `ObjectMapper` / `ObjectReader` / `ObjectWriter`? That is, allow some form of externalizing settings, if possible (but may not be... perhaps only for some of settings)
+    * *22-May-2018*: decided earlier that we can keep JDK Serializability quite easily for `ObjectMapper`, by serializing as separate state object
+        * Many other helper objects NEED NOT be serializable, including (de)serializers; as long as `Module`s are rewritten to not (try to) serialize instances of these helper types.
+
 
 ### `XxxFeature`s
 
