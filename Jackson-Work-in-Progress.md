@@ -2,6 +2,14 @@
 
 This page is a "living document" of on-going work, mostly by @cowtowncoder (Tatu), although other committers are welcome to update it as well.
 
+Contents are divided in 3 sections, of actionable (*) things:
+
+1. Urgent things -- security problems, correctness (corruption), reliability (threading/concurrency)
+2. Simple things -- low(er) hanging fruits that are likely easily fixable but also important (i.e. non-trivial)
+3. Important -- things that important strategically, or highly "voted", but that are more involved to fix/implement.
+
+(*) actionable meaning, in general, that progress is only/mostly limited by time available and not by inherent difficulty, or lack of design or ideas of how to tackle the need.
+
 ## Last update
 
 29-Oct-2018.
