@@ -10,9 +10,9 @@ Contents are divided in 3 sections, of actionable (*) things:
 
 (*) actionable meaning, in general, that progress is only/mostly limited by time available and not by inherent difficulty, or lack of design or ideas of how to tackle the need.
 
-## Last update
+## Last updates
 
-29-Oct-2018.
+29-Oct-2018, tatu: Create the initial version
 
 ## Urgent things
 
@@ -28,6 +28,20 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 
 * On 29-Oct-2018, 3 more gadgets were reported. More information will sent to `jackson-dev-infosec` list; fixes for 2.9.8 and 2.8.11.3
 
+## Simple Things
 
+* Jackson 3.0:
+    * Remove mutability of `JsonGenerator`
+    * https://github.com/FasterXML/jackson-core/issues/492 (backtick in error messages) (ok sort of trivial)
+* Jackson 2.10:
+    * Change `JsonGenerator.Feature.ESCAPE_NON_ASCII` to be based on `JsonWriteFeature.ESCAPE_NON_ASCII`
+        * Maybe implement 
+    * Add `StreamReadFeature` as alias for remaining non-deprecated `JsonParser.Feature`s (for 3.0 forward compat)
+    * Add `StreamWriteFeature` as alias for remaining non-deprecated `JsonGenerator.Feature`s (for 3.0 forward compat)
 
+## Important Things
+
+* Jackson 3.0:
+    * Test failures for `jackson-modules-base`?
+    * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
 
