@@ -28,6 +28,12 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 
 * On 29-Oct-2018, 3 more gadgets were reported. More information will sent to `jackson-dev-infosec` list; fixes for 2.9.8 and 2.8.11.3
 
+### Jackson 3.0: test failures for `jackson-modules-base`?
+
+### Jackson 2.10
+
+* https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
+
 ## Simple Things
 
 * Jackson 3.0:
@@ -42,6 +48,5 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 ## Important Things
 
 * Jackson 3.0:
-    * Test failures for `jackson-modules-base`?
     * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
 
