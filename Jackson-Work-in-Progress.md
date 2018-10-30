@@ -39,6 +39,7 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 * Jackson 3.0:
     * Remove mutability of `JsonGenerator`
     * https://github.com/FasterXML/jackson-core/issues/492 (backtick in error messages) (ok sort of trivial)
+    * Remove `FEAT_MASK_` from parser implementations
 * Jackson 2.10:
     * Change `JsonGenerator.Feature.ESCAPE_NON_ASCII` to be based on `JsonWriteFeature.ESCAPE_NON_ASCII`
         * Maybe implement 
