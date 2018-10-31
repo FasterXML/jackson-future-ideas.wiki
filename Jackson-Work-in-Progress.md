@@ -8,6 +8,8 @@ Contents are divided in 3 sections, of actionable (*) things:
 2. Simple things -- low(er) hanging fruits that are likely easily fixable but also important (i.e. non-trivial)
 3. Important -- things that important strategically, or highly "voted", but that are more involved to fix/implement.
 
+as well as one "Recently Completed" addendum.
+
 (*) actionable meaning, in general, that progress is only/mostly limited by time available and not by inherent difficulty, or lack of design or ideas of how to tackle the need.
 
 ## Last updates
@@ -38,7 +40,6 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 
 * Jackson 3.0:
     * Remove mutability of `JsonGenerator`
-    * https://github.com/FasterXML/jackson-core/issues/492 (backtick in error messages) (ok sort of trivial)
     * Remove `FEAT_MASK_` from parser implementations
 * Jackson 2.10:
     * Change `JsonGenerator.Feature.ESCAPE_NON_ASCII` to be based on `JsonWriteFeature.ESCAPE_NON_ASCII`
@@ -51,3 +52,8 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 * Jackson 3.0:
     * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
 
+## Recently completed
+
+### Jackson 3.0
+
+* Simple: https://github.com/FasterXML/jackson-core/issues/492 (backtick in error messages) (30-Oct-2018)
