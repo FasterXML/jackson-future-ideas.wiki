@@ -36,6 +36,10 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 
 * https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
 
+### Jackson 2.9
+
+* https://github.com/FasterXML/jackson-databind/pull/2181: Don't re-use dynamic serializers for property-updating copy constructors
+
 ## Simple Things
 
 * Jackson 3.0
