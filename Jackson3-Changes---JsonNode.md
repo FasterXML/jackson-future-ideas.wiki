@@ -58,6 +58,36 @@ This exception type should retain and expose information like:
 * If available, target Java type (`java.lang.Integer#type` for `int`, for example)
 * We do not necessarily have information on path, but possibly exception catch/rethrow could re-create this
 
+## Additional traversal, mutation
+
+### Removal
+
+* For `ContainerNode` (`JsonObject`, `JsonArray`):
+    * `removeNullValues()` (or: separate for object ("removeNullProperties()") vs array ("removeNullElements")?)
+    * `clear()` (remove all entries)
+
+### Misc access
+
+* `isEmpty()`
+
+### Traversal
+
+It should be possible to stream through both values (array elements, values of properties), and in case of `JsonObject`, entries (name and value). Not sure what is the best Java 8 pattern to follow, perhaps take consumers?
+
+### Transformation
+
+Maybe allow a way to "map"? Might become problematic for `JsonObject`, if and when modifying while traversing: maybe should just create a new `JsonObject` / `JsonArray` if and when making any change(s)?
+
+Will definitely need help defining good Java 8 API additions here
+
+## Extended set of scalar value accessors
+
+
+
+
+
+
+
 
 
 
