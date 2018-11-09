@@ -118,14 +118,19 @@ In fact, we could consider further `JsonNode` method(s) of:
 * `require()` -- returns `JsonNode` (or subtype, co-variant) unless `MissingNode`; if `MissingNode`, throw exception (unchecked, Jackson-specific)
 * `requireNonNull()` (or `requirePresent()`? -- same as `require()`, but fail both for `MissingNode` and `NullNode`
 
-### Mis coercion, checking?
+although, with exceptions from `intValue()` (etc), are these needed? Not much to add, for sure, but while there are already many, many methods, I like to avoid adding useless methods where we can.
+
+## Misc coercion, checking?
 
 Is there need for casting with something like
 
 * `asObject()`? (requires forward-ref to subtype, not really optimal -- although could maybe use local type bound of `<T extends JsonNode> -- need to test)
 * similarly, `asArray()`?
 
+### Misc other
 
+* "Bulk" add methods for scalars? ("addAll()", "putAll()") -- and maybe just for simple things like `String`, `int`, `long` values?
+    * Maybe via `JsonNodeFactory`?
 
 
 
