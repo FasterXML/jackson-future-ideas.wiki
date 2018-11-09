@@ -19,6 +19,7 @@ This would be enumeration like `DeserializationFeature` with choices like:
 * CONVERT_POJOS_FULLY (default: ?) -- when converting values (mapper.convertValue(), treeToValue()), are opaque values contained in `POJONode`:
      1. Serialized explicitly by matching serializer (true) -- which will essentially transform it into non-opaque value (like Map, List etc)
      2. Written out as "writePOJO", which in case of `TokenBuffer` will retain opaque value exactly as is
+* LENIENT_SCALAR_CONVERSION (default: false?): do we allow more speculative coercion, like `boolean` from `int` (zero -> false, otherwise true)
 
 One thing to note is that while there could be `NodeReadFeature`/`NodeWriteFeature`, I think set of values we need is small enough, and things closely related so that it makes more sense to have just one set. It is also bit easier to implement.
 
@@ -81,6 +82,50 @@ Maybe allow a way to "map"? Might become problematic for `JsonObject`, if and wh
 Will definitely need help defining good Java 8 API additions here
 
 ## Extended set of scalar value accessors
+
+As of 2.x, there are a few accessors for type like, say, `int`:
+
+* `intValue()`: return `int` if (and only if!) we got numeric integer node (`JsonToken.VALUE_NUMBER_INT`) -- but won't throw exception, returns default value (`0`) otherwise
+* `asInt()`: same as `asInt(0)`
+* `asInt(int defaultValue`): return `int` value from `JsonToken.VALUE_NUMBER_INT` (if within value range) OR if coercible (from `double` or `String`); otherwise return `defaultValue`
+
+But none actually throws exception: partly due to historical reasons (was not done initially), and also since methods do not expose `JsonProcessingException` (or `IOException`). So, due to backwards compatibility.
+
+So there are couple of things to improve:
+
+1. Should allow throwing of exceptions, for case where no default is specified. We can now do this more easily as we throw unchecked exception -- meaning accessors are still safe with Java 8 streaming
+2. Should allow use of Java 8 `Optional`, as that is useful for `stream()` operations (and now we can use Java 8 features)
+
+This would leave to bigger set of methods, once again for `int`:
+
+1. `intValue()` as before, return value if `JsonToken.VALUE_NUMBER_INT`, within Java `int` range -- but if not, throw exception
+2. `intValue(int defaultValue)` as `intValue()` except returns `defaultValue` instead of exception
+3. `optIntValue()` similar to `intValue()` but returns `OptionalInt`, either present (as per `intValue()`) or absent (instead of exception)
+4. `asInt()` (or `asIntValue()`?) similar to `intValue()` but allows coercion from `double` and `String` (and possible with config, from `true`/`false`). But if not, throw exception
+5. `asInt(int defaultValue)` like `asInt()` but instead of exception, return `defaultValue()` for case of no valid value
+6. `asOptInt()` (maybe?): similar to `asInt()` but instead of exception, return "absent" value
+
+Now: set of operations may be smaller for other more esoteric types. We should also have generic
+
+* `opt(String / int)`
+
+as counterpart to `get()` / `path()`, which would return `Optional<JsonNode>`. And could consider:
+
+* `required(String / int)` (or `req()`?) for basically "get, throw exception if no node with name/index)
+
+In fact, we could consider further `JsonNode` method(s) of:
+
+* `require()` -- returns `JsonNode` (or subtype, co-variant) unless `MissingNode`; if `MissingNode`, throw exception (unchecked, Jackson-specific)
+* `requireNonNull()` (or `requirePresent()`? -- same as `require()`, but fail both for `MissingNode` and `NullNode`
+
+### Mis coercion, checking?
+
+Is there need for casting with something like
+
+* `asObject()`? (requires forward-ref to subtype, not really optimal -- although could maybe use local type bound of `<T extends JsonNode> -- need to test)
+* similarly, `asArray()`?
+
+
 
 
 
