@@ -29,6 +29,7 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 ### New CVEs for Polymorphic Deserialization gadgets
 
 * On 29-Oct-2018, 3 more gadgets were reported. More information will sent to `jackson-dev-infosec` list; fixes for 2.9.8 and 2.8.11.3
+    * https://github.com/FasterXML/jackson-databind/issues/2186
 
 ### Jackson 3.0: test failures for `jackson-modules-base`?
 
