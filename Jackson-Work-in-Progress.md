@@ -46,11 +46,13 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 * Jackson 3.0
     * Remove mutability of `JsonGenerator`
     * https://github.com/FasterXML/jackson-databind/issues/2176: add `JsonMapper.shared()` (and ditto for other mappers)
+    * https://github.com/FasterXML/jackson-databind/issues/2187: Make `JsonNode.toString() work "as expected", remove code duplication, by using "shared" `ObjectMapper` (see above)
 * Jackson 2.10
     * Change `JsonGenerator.Feature.ESCAPE_NON_ASCII` to be based on `JsonWriteFeature.ESCAPE_NON_ASCII`
     * https://github.com/FasterXML/jackson-core/issues/495: Add `StreamReadFeature` as alias for remaining non-deprecated `JsonParser.Feature`s (for 3.0 forward compat)
     * https://github.com/FasterXML/jackson-core/issues/496: Add `StreamWriteFeature` as alias for remaining non-deprecated `JsonGenerator.Feature`s (for 3.0 forward compat)
     * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in `CharacterEscapes`
+    * https://github.com/FasterXML/jackson-databind/issues/2183: Base64 decoding, error messaging, default "no padding" encoding choice? (exception message maybe for 2.9?)
 * Jackson 2.9
     * https://github.com/FasterXML/jackson-databind/issues/2167: Large Dates are formatted/serialized incorrectly
 
