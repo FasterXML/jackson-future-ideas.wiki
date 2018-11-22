@@ -14,22 +14,11 @@ as well as one "Recently Completed" addendum.
 
 ## Last updates
 
-29-Oct-2018, tatu: Create the initial version
+* 22-Nov-2018, tatu: Update completed entries, add new oens
+* 29-Oct-2018, tatu: Create the initial version
 
 ## Urgent things
 
-### DoS vectors via `BigDecimal`, `BigInteger`
-
-Group of issues related to possible Denial-of-Service attacks, making use of surprisingly poor performance characteristics of coercing from `BigInteger` into long, and thereby also `BigDecimal` (as it is based on 2 `BigInteger`s). Mostly implemented by 29-Oct-2018, to be included in `2.9.8`
-
-* https://github.com/FasterXML/jackson-core/issues/488 -- low-level early-fail on coercion of `BigInteger` into `int`, `long`, `float`, `double`
-* https://github.com/FasterXML/jackson-databind/issues/2157 -- tests for coercion of huge `BigDecimal` into `Enum` (basically verifying streaming API's early fail)
-* https://github.com/FasterXML/jackson-modules-java8/issues/90 -- specific issue wrt `BigDecimal`, `Instant` deserializer
-
-### New CVEs for Polymorphic Deserialization gadgets
-
-* On 29-Oct-2018, 3 more gadgets were reported. More information will sent to `jackson-dev-infosec` list; fixes for 2.9.8 and 2.8.11.3
-    * https://github.com/FasterXML/jackson-databind/issues/2186
 
 ### Jackson 3.0: test failures for `jackson-modules-base`?
 
@@ -62,7 +51,23 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
     * https://github.com/FasterXML/jackson-databind/issues/2177: Change parent type of `JsonProcessingException` to be `RuntimeException`
     * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
 
+-----
+
 ## Recently completed
+
+### 2.8+
+
+* 3 New CVEs for Polymorphic Deserialization gadgets (22-Nov-2018)
+    * https://github.com/FasterXML/jackson-databind/issues/2186
+
+### 2.9
+
+#### DoS vectors via `BigDecimal`, `BigInteger`
+
+Group of issues related to possible Denial-of-Service attacks, making use of surprisingly poor performance characteristics of coercing from `BigInteger` into long, and thereby also `BigDecimal` (as it is based on 2 `BigInteger`s). Mostly implemented by 29-Oct-2018, to be included in `2.9.8`
+* https://github.com/FasterXML/jackson-core/issues/488 -- low-level early-fail on coercion of `BigInteger` into `int`, `long`, `float`, `double` (29-Oct-2018)
+* https://github.com/FasterXML/jackson-databind/issues/2157 -- tests for coercion of huge `BigDecimal` into `Enum` (basically verifying streaming API's early fail) (29-Oct-2018)
+* https://github.com/FasterXML/jackson-modules-java8/issues/90 -- specific issue wrt `BigDecimal`, `Instant` deserializer (24-Oct-2018)
 
 ### Jackson 3.0
 
