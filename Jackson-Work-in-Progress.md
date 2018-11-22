@@ -19,7 +19,6 @@ as well as one "Recently Completed" addendum.
 
 ## Urgent things
 
-
 ### Jackson 3.0: test failures for `jackson-modules-base`?
 
 ### Jackson 2.10
@@ -44,6 +43,7 @@ as well as one "Recently Completed" addendum.
     * https://github.com/FasterXML/jackson-databind/issues/2183: Base64 decoding, error messaging, default "no padding" encoding choice? (exception message maybe for 2.9?)
 * Jackson 2.9
     * https://github.com/FasterXML/jackson-databind/issues/2167: Large Dates are formatted/serialized incorrectly
+    * https://github.com/FasterXML/jackson-dataformat-xml/pull/323: XML parse performance improvement
 
 ## Important Things
 
