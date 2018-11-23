@@ -27,8 +27,6 @@ as well as one "Recently Completed" addendum.
 
 ### Jackson 2.9
 
-* https://github.com/FasterXML/jackson-databind/pull/2181: Don't re-use dynamic serializers for property-updating copy constructors
-
 ## Simple Things
 
 * Jackson 3.0
@@ -71,6 +69,7 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 Other:
 
 * https://github.com/FasterXML/jackson-databind/issues/2167: Large Dates are formatted/serialized incorrectly (22-Nov-2018)
+* https://github.com/FasterXML/jackson-databind/pull/2181: Don't re-use dynamic serializers for property-updating copy constructors (22-Nov-2018)
 
 ### 2.10
 
