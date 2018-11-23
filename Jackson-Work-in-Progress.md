@@ -40,6 +40,7 @@ as well as one "Recently Completed" addendum.
     * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in `CharacterEscapes`
 * Jackson 2.9
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/323: XML parse performance improvement
+    * https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/tiem) format support for `Duration`
 
 ## Important Things
 
