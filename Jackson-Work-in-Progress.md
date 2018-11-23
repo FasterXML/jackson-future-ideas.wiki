@@ -53,6 +53,8 @@ as well as one "Recently Completed" addendum.
 
 ## Recently completed
 
+Here are things since October 2018 (before release of `2.9.8`).
+
 ### 2.8+
 
 * 3 New CVEs for Polymorphic Deserialization gadgets (22-Nov-2018)
