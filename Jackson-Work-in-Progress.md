@@ -38,7 +38,6 @@ as well as one "Recently Completed" addendum.
     * https://github.com/FasterXML/jackson-core/issues/495: Add `StreamReadFeature` as alias for remaining non-deprecated `JsonParser.Feature`s (for 3.0 forward compat)
     * https://github.com/FasterXML/jackson-core/issues/496: Add `StreamWriteFeature` as alias for remaining non-deprecated `JsonGenerator.Feature`s (for 3.0 forward compat)
     * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in `CharacterEscapes`
-    * https://github.com/FasterXML/jackson-databind/issues/2183: Base64 decoding, error messaging, default "no padding" encoding choice? (exception message maybe for 2.9?)
 * Jackson 2.9
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/323: XML parse performance improvement
 
@@ -62,14 +61,17 @@ as well as one "Recently Completed" addendum.
 #### DoS vectors via `BigDecimal`, `BigInteger`
 
 Group of issues related to possible Denial-of-Service attacks, making use of surprisingly poor performance characteristics of coercing from `BigInteger` into long, and thereby also `BigDecimal` (as it is based on 2 `BigInteger`s). Mostly implemented by 29-Oct-2018, to be included in `2.9.8`
+
 * https://github.com/FasterXML/jackson-core/issues/488 -- low-level early-fail on coercion of `BigInteger` into `int`, `long`, `float`, `double` (29-Oct-2018)
 * https://github.com/FasterXML/jackson-databind/issues/2157 -- tests for coercion of huge `BigDecimal` into `Enum` (basically verifying streaming API's early fail) (29-Oct-2018)
 * https://github.com/FasterXML/jackson-modules-java8/issues/90 -- specific issue wrt `BigDecimal`, `Instant` deserializer (24-Oct-2018)
+
 
 Other:
 
 * https://github.com/FasterXML/jackson-databind/issues/2167: Large Dates are formatted/serialized incorrectly (22-Nov-2018)
 * https://github.com/FasterXML/jackson-databind/pull/2181: Don't re-use dynamic serializers for property-updating copy constructors (22-Nov-2018)
+* https://github.com/FasterXML/jackson-databind/issues/2183: Base64 decoding, error messaging, default "no padding" encoding choice? (22-Nov-2018)
 
 ### 2.10
 
