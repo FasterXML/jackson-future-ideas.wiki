@@ -24,6 +24,7 @@ as well as one "Recently Completed" addendum.
 ### Jackson 2.10
 
 * https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
+* https://github.com/FasterXML/jackson-core/issues/498: better Java 9+ module name support with `moditect` Maven plug-in (https://github.com/moditect/moditect)
 
 ### Jackson 2.9
 
