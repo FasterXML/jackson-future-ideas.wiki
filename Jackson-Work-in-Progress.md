@@ -14,7 +14,7 @@ as well as one "Recently Completed" addendum.
 
 ## Last updates
 
-* 22-Nov-2018, tatu: Update completed entries, add new oens
+* 22-Nov-2018, tatu: Update completed entries, add new ones
 * 29-Oct-2018, tatu: Create the initial version
 
 ## Urgent things
@@ -42,7 +42,6 @@ as well as one "Recently Completed" addendum.
     * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in `CharacterEscapes`
     * https://github.com/FasterXML/jackson-databind/issues/2183: Base64 decoding, error messaging, default "no padding" encoding choice? (exception message maybe for 2.9?)
 * Jackson 2.9
-    * https://github.com/FasterXML/jackson-databind/issues/2167: Large Dates are formatted/serialized incorrectly
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/323: XML parse performance improvement
 
 ## Important Things
@@ -68,6 +67,12 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 * https://github.com/FasterXML/jackson-core/issues/488 -- low-level early-fail on coercion of `BigInteger` into `int`, `long`, `float`, `double` (29-Oct-2018)
 * https://github.com/FasterXML/jackson-databind/issues/2157 -- tests for coercion of huge `BigDecimal` into `Enum` (basically verifying streaming API's early fail) (29-Oct-2018)
 * https://github.com/FasterXML/jackson-modules-java8/issues/90 -- specific issue wrt `BigDecimal`, `Instant` deserializer (24-Oct-2018)
+
+Other:
+
+* https://github.com/FasterXML/jackson-databind/issues/2167: Large Dates are formatted/serialized incorrectly (22-Nov-2018)
+
+### 2.10
 
 ### Jackson 3.0
 
