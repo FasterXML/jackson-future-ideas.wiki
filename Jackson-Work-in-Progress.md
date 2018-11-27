@@ -28,6 +28,7 @@ as well as one "Recently Completed" addendum.
 
 ### Jackson 2.9
 
+* https://github.com/FasterXML/jackson-dataformats-binary/issues/153: (Smile) Decorator not working for gzip
 ## Simple Things
 
 * Jackson 3.0
