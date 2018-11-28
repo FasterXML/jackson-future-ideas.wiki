@@ -30,7 +30,6 @@ as well as one "Recently Completed" addendum.
 
 Dataformats
 
-* https://github.com/FasterXML/jackson-dataformats-binary/issues/139: (cbor) Incorrect decimal fraction representation
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/140: (protobuf) Stack overflow when generating Protobuf schema  on class containing `OffsetDatetime` field
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/153: (Smile) Decorator not working for gzip
 
@@ -90,6 +89,8 @@ Other:
 * https://github.com/FasterXML/jackson-databind/issues/2183: Base64 decoding, error messaging, default "no padding" encoding choice? (22-Nov-2018)
 
 ### 2.10
+
+* https://github.com/FasterXML/jackson-dataformats-binary/issues/139: (cbor) Incorrect decimal fraction representation (27-Nov-2018)
 
 ### Jackson 3.0
 
