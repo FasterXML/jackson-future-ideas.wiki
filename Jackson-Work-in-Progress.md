@@ -31,7 +31,6 @@ as well as one "Recently Completed" addendum.
 Dataformats
 
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/140: (protobuf) Stack overflow when generating Protobuf schema  on class containing `OffsetDatetime` field
-* https://github.com/FasterXML/jackson-dataformats-binary/issues/153: (Smile) Decorator not working for gzip
 
 ## Simple Things
 
@@ -81,12 +80,12 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 * https://github.com/FasterXML/jackson-databind/issues/2157 -- tests for coercion of huge `BigDecimal` into `Enum` (basically verifying streaming API's early fail) (29-Oct-2018)
 * https://github.com/FasterXML/jackson-modules-java8/issues/90 -- specific issue wrt `BigDecimal`, `Instant` deserializer (24-Oct-2018)
 
-
-Other:
+#### Misc
 
 * https://github.com/FasterXML/jackson-databind/issues/2167: Large Dates are formatted/serialized incorrectly (22-Nov-2018)
 * https://github.com/FasterXML/jackson-databind/pull/2181: Don't re-use dynamic serializers for property-updating copy constructors (22-Nov-2018)
 * https://github.com/FasterXML/jackson-databind/issues/2183: Base64 decoding, error messaging, default "no padding" encoding choice? (22-Nov-2018)
+* https://github.com/FasterXML/jackson-dataformats-binary/issues/153: (Smile) Decorator not working for gzip (28-Nov-2018)
 
 ### 2.10
 
