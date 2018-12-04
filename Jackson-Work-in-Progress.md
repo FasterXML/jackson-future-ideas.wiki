@@ -14,6 +14,7 @@ as well as one "Recently Completed" addendum.
 
 ## Last updates
 
+* 04-Dec-2018, tatu: Update completed entries
 * 22-Nov-2018, tatu: Update completed entries, add new ones
 * 29-Oct-2018, tatu: Create the initial version
 
@@ -25,12 +26,6 @@ as well as one "Recently Completed" addendum.
 
 * https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
 * https://github.com/FasterXML/jackson-core/issues/498: better Java 9+ module name support with `moditect` Maven plug-in (https://github.com/moditect/moditect)
-
-### Jackson 2.9
-
-Dataformats
-
-* https://github.com/FasterXML/jackson-dataformats-binary/issues/140: (protobuf) Stack overflow when generating Protobuf schema  on class containing `OffsetDatetime` field
 
 ## Simple Things
 
@@ -86,6 +81,7 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 * https://github.com/FasterXML/jackson-databind/pull/2181: Don't re-use dynamic serializers for property-updating copy constructors (22-Nov-2018)
 * https://github.com/FasterXML/jackson-databind/issues/2183: Base64 decoding, error messaging, default "no padding" encoding choice? (22-Nov-2018)
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/153: (Smile) Decorator not working for gzip (28-Nov-2018)
+* https://github.com/FasterXML/jackson-dataformats-binary/issues/140: (protobuf) Stack overflow when generating Protobuf schema  on class containing `OffsetDatetime` field
 
 ### 2.10
 
@@ -93,4 +89,4 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 
 ### Jackson 3.0
 
-* Simple: https://github.com/FasterXML/jackson-core/issues/492 (backtick in error messages) (30-Oct-2018)
+* https://github.com/FasterXML/jackson-core/issues/492 (backtick in error messages) (30-Oct-2018)
