@@ -45,7 +45,7 @@ as well as one "Recently Completed" addendum.
        * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: References to nested types
 * Jackson 2.9
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/323: XML parse performance improvement
-    * https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/tiem) format support for `Duration`
+    * https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/time) format support for `Duration`
 
 ## Important Things
 
