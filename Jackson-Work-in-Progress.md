@@ -41,6 +41,8 @@ as well as one "Recently Completed" addendum.
     * Databind
         * https://github.com/FasterXML/jackson-databind/issues/2176: add `JsonMapper.shared()` (and ditto for other mappers)
         * https://github.com/FasterXML/jackson-databind/issues/2187: Make `JsonNode.toString() work "as expected", remove code duplication, by using "shared" `ObjectMapper` (see above)
+    * Dataformats
+       * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: References to nested types
 * Jackson 2.9
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/323: XML parse performance improvement
     * https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/tiem) format support for `Duration`
