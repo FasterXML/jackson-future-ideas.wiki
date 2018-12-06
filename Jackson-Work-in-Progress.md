@@ -44,7 +44,6 @@ as well as one "Recently Completed" addendum.
     * Dataformats
        * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: References to nested types
 * Jackson 2.9
-    * https://github.com/FasterXML/jackson-dataformat-xml/pull/323: XML parse performance improvement
     * https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/time) format support for `Duration`
 
 ## Important Things
@@ -84,6 +83,7 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 * https://github.com/FasterXML/jackson-databind/issues/2183: Base64 decoding, error messaging, default "no padding" encoding choice? (22-Nov-2018)
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/153: (Smile) Decorator not working for gzip (28-Nov-2018)
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/140: (protobuf) Stack overflow when generating Protobuf schema  on class containing `OffsetDatetime` field
+* https://github.com/FasterXML/jackson-dataformat-xml/pull/323: (XML) Replace slow string concatenation with faster `StringBuilder` (for long text content)
 
 ### 2.10
 
