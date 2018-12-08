@@ -43,9 +43,11 @@ as well as one "Recently Completed" addendum.
         * https://github.com/FasterXML/jackson-databind/issues/2187: Make `JsonNode.toString() work "as expected", remove code duplication, by using "shared" `ObjectMapper` (see above)
         * https://github.com/FasterXML/jackson-databind/pull/2196: Type safety wrt `TypeReference`, `ObjectMapper.readValue()`
     * Dataformats
-       * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: References to nested types
+        * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: References to nested types
+    * Other
+        * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/time) format support for `Duration` (maybe?)
 * Jackson 2.9
-    * https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/time) format support for `Duration`
+
 
 ## Important Things
 
