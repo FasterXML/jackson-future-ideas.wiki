@@ -30,7 +30,11 @@ as well as one "Recently Completed" addendum.
 ## Simple Things
 
 * Jackson 3.0
-    * Remove mutability of `JsonGenerator`
+    * Streaming
+        * Remove mutability of `JsonGenerator`
+    * Databind
+        * https://github.com/FasterXML/jackson-databind/issues/2176: add `JsonMapper.shared()` (and ditto for other mappers)
+
 * Jackson 2.10
     * Streaming
         * Change `JsonGenerator.Feature.ESCAPE_NON_ASCII` to be based on `JsonWriteFeature.ESCAPE_NON_ASCII`
@@ -39,7 +43,6 @@ as well as one "Recently Completed" addendum.
         * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in 
 `CharacterEscapes`
     * Databind
-        * https://github.com/FasterXML/jackson-databind/issues/2176: add `JsonMapper.shared()` (and ditto for other mappers)
         * https://github.com/FasterXML/jackson-databind/issues/2187: Make `JsonNode.toString() work "as expected", remove code duplication, by using "shared" `ObjectMapper` (see above)
         * https://github.com/FasterXML/jackson-databind/pull/2196: Type safety wrt `TypeReference`, `ObjectMapper.readValue()`
     * Dataformats
@@ -48,11 +51,10 @@ as well as one "Recently Completed" addendum.
         * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/time) format support for `Duration` (maybe?)
 * Jackson 2.9
 
-
 ## Important Things
 
 * Jackson 3.0:
-    * https://github.com/FasterXML/jackson-databind/issues/2177: Change parent type of `JsonProcessingException` to be `RuntimeException`
+    * https://github.com/FasterXML/jackson-databind/issues/2177: Change parent type of `JsonProcessingException` to be `RuntimeException` (maybe `UncheckedIOException`?)
     * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
 * Jackson 2.10:
     * https://github.com/FasterXML/jackson-databind/issues/2189: Bounds checks (`int`, `long`) for `TreeTraversingParser` (and verify `TokenBuffer`'s too)
