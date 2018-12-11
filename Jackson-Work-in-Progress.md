@@ -96,6 +96,7 @@ Streaming
 Databind
 
 * https://github.com/FasterXML/jackson-databind/issues/2187: Make `JsonNode.toString() work "as expected", remove code duplication, by using "shared" `ObjectMapper` (10-Dec-2018)
+* https://github.com/FasterXML/jackson-databind/issues/2204: Add `JsonNode.isEmpty()` as convenience alias (10-Dec-2018)
 
 Dataformats
 
