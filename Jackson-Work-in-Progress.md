@@ -14,7 +14,7 @@ as well as one "Recently Completed" addendum.
 
 ## Last updates
 
-* 04-Dec-2018, tatu: Update completed entries
+* 10-Dec-2018, tatu: Update completed entries
 * 22-Nov-2018, tatu: Update completed entries, add new ones
 * 29-Oct-2018, tatu: Create the initial version
 
