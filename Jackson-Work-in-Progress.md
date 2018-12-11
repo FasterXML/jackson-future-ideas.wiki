@@ -36,8 +36,6 @@ as well as one "Recently Completed" addendum.
 * Jackson 2.10
     * Streaming
         * Change `JsonGenerator.Feature.ESCAPE_NON_ASCII` to be based on `JsonWriteFeature.ESCAPE_NON_ASCII`
-        * https://github.com/FasterXML/jackson-core/issues/495: Add `StreamReadFeature` as alias for remaining non-deprecated `JsonParser.Feature`s (for 3.0 forward compat)
-        * https://github.com/FasterXML/jackson-core/issues/496: Add `StreamWriteFeature` as alias for remaining non-deprecated `JsonGenerator.Feature`s (for 3.0 forward compat)
         * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in 
 `CharacterEscapes`
     * Databind
@@ -90,6 +88,9 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 ### 2.10
 
 Streaming
+
+* https://github.com/FasterXML/jackson-core/issues/495: Add `StreamReadFeature` as alias for remaining non-deprecated `JsonParser.Feature`s (10-Dec-2018)
+* https://github.com/FasterXML/jackson-core/issues/496: Add `StreamWriteFeature` as alias for remaining non-deprecated `JsonGenerator.Feature`s (10-Dec-2018)
 
 Databind
 
