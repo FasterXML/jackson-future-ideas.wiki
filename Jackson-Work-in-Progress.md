@@ -43,7 +43,6 @@ as well as one "Recently Completed" addendum.
         * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in 
 `CharacterEscapes`
     * Databind
-        * https://github.com/FasterXML/jackson-databind/issues/2187: Make `JsonNode.toString() work "as expected", remove code duplication, by using "shared" `ObjectMapper` (see above)
         * https://github.com/FasterXML/jackson-databind/pull/2196: Type safety wrt `TypeReference`, `ObjectMapper.readValue()`
     * Dataformats
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: References to nested types
@@ -91,6 +90,14 @@ Group of issues related to possible Denial-of-Service attacks, making use of sur
 * https://github.com/FasterXML/jackson-dataformat-xml/pull/323: (XML) Replace slow string concatenation with faster `StringBuilder` (for long text content)
 
 ### 2.10
+
+Streaming
+
+Databind
+
+* https://github.com/FasterXML/jackson-databind/issues/2187: Make `JsonNode.toString() work "as expected", remove code duplication, by using "shared" `ObjectMapper` (10-Dec-2018)
+
+Dataformats
 
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/139: (cbor) Incorrect decimal fraction representation (27-Nov-2018)
 
