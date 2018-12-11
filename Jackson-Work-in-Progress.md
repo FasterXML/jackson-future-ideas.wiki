@@ -33,8 +33,6 @@ as well as one "Recently Completed" addendum.
     * Streaming
         * Remove mutability of `JsonGenerator`
     * Databind
-        * https://github.com/FasterXML/jackson-databind/issues/2176: add `JsonMapper.shared()` (and ditto for other mappers)
-
 * Jackson 2.10
     * Streaming
         * Change `JsonGenerator.Feature.ESCAPE_NON_ASCII` to be based on `JsonWriteFeature.ESCAPE_NON_ASCII`
@@ -104,4 +102,10 @@ Dataformats
 
 ### Jackson 3.0
 
+Streaming
+
 * https://github.com/FasterXML/jackson-core/issues/492 (backtick in error messages) (30-Oct-2018)
+
+Databind
+
+* https://github.com/FasterXML/jackson-databind/issues/2176: add `JsonMapper.shared()` (and ditto for other mappers)  (10-Dec-2018)
