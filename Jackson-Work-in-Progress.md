@@ -14,8 +14,7 @@ as well as one "Recently Completed" addendum.
 
 ## Last updates
 
-* 10-Dec-2018, tatu: Update completed entries
-* 22-Nov-2018, tatu: Update completed entries, add new ones
+* 15-Dec-2018, tatu: With release `2.9.8`, trim down "recently completed"
 * 29-Oct-2018, tatu: Create the initial version
 
 ## Urgent things
@@ -45,6 +44,8 @@ as well as one "Recently Completed" addendum.
     * Other
         * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/time) format support for `Duration` (maybe?)
 * Jackson 2.9
+    * Other:
+        * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
 
 ## Important Things
 
@@ -59,54 +60,12 @@ as well as one "Recently Completed" addendum.
 
 ## Recently completed
 
-Here are things since October 2018 (before release of `2.9.8`).
-
-### 2.8+
-
-* 3 New CVEs for Polymorphic Deserialization gadgets (22-Nov-2018)
-    * https://github.com/FasterXML/jackson-databind/issues/2186
+Here are things since December 2018, after release of `2.9.8` (except for 3.0 some earlier too)
 
 ### 2.9
 
-#### DoS vectors via `BigDecimal`, `BigInteger`
-
-Group of issues related to possible Denial-of-Service attacks, making use of surprisingly poor performance characteristics of coercing from `BigInteger` into long, and thereby also `BigDecimal` (as it is based on 2 `BigInteger`s). Mostly implemented by 29-Oct-2018, to be included in `2.9.8`
-
-* https://github.com/FasterXML/jackson-core/issues/488 -- low-level early-fail on coercion of `BigInteger` into `int`, `long`, `float`, `double` (29-Oct-2018)
-* https://github.com/FasterXML/jackson-databind/issues/2157 -- tests for coercion of huge `BigDecimal` into `Enum` (basically verifying streaming API's early fail) (29-Oct-2018)
-* https://github.com/FasterXML/jackson-modules-java8/issues/90 -- specific issue wrt `BigDecimal`, `Instant` deserializer (24-Oct-2018)
-
-#### Misc
-
-* https://github.com/FasterXML/jackson-databind/issues/2167: Large Dates are formatted/serialized incorrectly (22-Nov-2018)
-* https://github.com/FasterXML/jackson-databind/pull/2181: Don't re-use dynamic serializers for property-updating copy constructors (22-Nov-2018)
-* https://github.com/FasterXML/jackson-databind/issues/2183: Base64 decoding, error messaging, default "no padding" encoding choice? (22-Nov-2018)
-* https://github.com/FasterXML/jackson-dataformats-binary/issues/153: (Smile) Decorator not working for gzip (28-Nov-2018)
-* https://github.com/FasterXML/jackson-dataformats-binary/issues/140: (protobuf) Stack overflow when generating Protobuf schema  on class containing `OffsetDatetime` field
-* https://github.com/FasterXML/jackson-dataformat-xml/pull/323: (XML) Replace slow string concatenation with faster `StringBuilder` (for long text content)
-
 ### 2.10
 
-Streaming
-
-* https://github.com/FasterXML/jackson-core/issues/495: Add `StreamReadFeature` as alias for remaining non-deprecated `JsonParser.Feature`s (10-Dec-2018)
-* https://github.com/FasterXML/jackson-core/issues/496: Add `StreamWriteFeature` as alias for remaining non-deprecated `JsonGenerator.Feature`s (10-Dec-2018)
-
-Databind
-
-* https://github.com/FasterXML/jackson-databind/issues/2187: Make `JsonNode.toString() work "as expected", remove code duplication, by using "shared" `ObjectMapper` (10-Dec-2018)
-* https://github.com/FasterXML/jackson-databind/issues/2204: Add `JsonNode.isEmpty()` as convenience alias (10-Dec-2018)
-
-Dataformats
-
-* https://github.com/FasterXML/jackson-dataformats-binary/issues/139: (cbor) Incorrect decimal fraction representation (27-Nov-2018)
-
 ### Jackson 3.0
-
-Streaming
-
-* https://github.com/FasterXML/jackson-core/issues/492 (backtick in error messages) (30-Oct-2018)
-
-Databind
 
 * https://github.com/FasterXML/jackson-databind/issues/2176: add `JsonMapper.shared()` (and ditto for other mappers)  (10-Dec-2018)
