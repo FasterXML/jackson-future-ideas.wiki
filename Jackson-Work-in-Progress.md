@@ -66,7 +66,9 @@ Not unlike IETF RFCs, but bit smaller documents.
 Ideas are listed on [Jackson3+Changes)]
 
 1. [`JsonNode` revamp](Jackson3-Changes---JsonNode)
-2. 
+2. `JacksonException` to replace `JsonProcessingException`; unchecked not checked
+3. Major version upgrade details (Maven, Java package)
+4. Jackson 3.x default setting changes (Features esp)
 
 -----
 
