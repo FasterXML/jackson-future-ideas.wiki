@@ -2,11 +2,12 @@
 
 This page is a "living document" of on-going work, mostly by @cowtowncoder (Tatu), although other committers are welcome to update it as well.
 
-Contents are divided in 3 sections, of actionable (*) things:
+Contents are divided in 4 sections, of actionable (*) things:
 
 1. Urgent things -- security problems, correctness (corruption), reliability (threading/concurrency)
 2. Simple things -- low(er) hanging fruits that are likely easily fixable but also important (i.e. non-trivial)
 3. Important -- things that important strategically, or highly "voted", but that are more involved to fix/implement.
+4. Big Ideas
 
 as well as one "Recently Completed" addendum.
 
@@ -56,6 +57,16 @@ as well as one "Recently Completed" addendum.
 * Jackson 2.10:
     * https://github.com/FasterXML/jackson-databind/issues/2189: Bounds checks (`int`, `long`) for `TreeTraversingParser` (and verify `TokenBuffer`'s too)
     * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+
+## Big Ideas
+
+We should have something like "Jackson Big Ideas", maybe similar to Kafka [KIPs](https://cwiki.apache.org/confluence/display/KAFKA/Kafka+Improvement+Proposals).
+Not unlike IETF RFCs, but bit smaller documents.
+
+Ideas are listed on [Jackson3+Changes)]
+
+1. [`JsonNode` revamp](Jackson3-Changes---JsonNode)
+2. 
 
 -----
 
