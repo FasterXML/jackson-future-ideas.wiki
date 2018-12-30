@@ -48,6 +48,7 @@ as well as one "Recently Completed" addendum.
         * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
 * Jackson 2.9
     * Other:
+        * https://github.com/FasterXML/jackson-datatype-json-org/issues/15 (org.json): Can't deserialize
 
 ## Important Things
 
