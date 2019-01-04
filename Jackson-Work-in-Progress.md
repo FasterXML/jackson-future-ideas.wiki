@@ -15,6 +15,7 @@ as well as one "Recently Completed" addendum.
 
 ## Last updates
 
+* 04-Jan-2019, tatu: Keep on adding new stuff (slow progress on existing ones)
 * 15-Dec-2018, tatu: With release `2.9.8`, trim down "recently completed"
 * 29-Oct-2018, tatu: Create the initial version
 
@@ -61,6 +62,7 @@ as well as one "Recently Completed" addendum.
     * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
     * https://github.com/FasterXML/jackson-databind/issues/2211: change in `ObjectMapper.readTree()` for "no content" return value in 2.9
+    * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
 
 ## Big Ideas
 
