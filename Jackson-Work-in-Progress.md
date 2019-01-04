@@ -74,6 +74,17 @@ Ideas are listed on [Jackson3+Changes)]
 3. Major version upgrade details (Maven, Java package)
 4. Jackson 3.x default setting changes (Features esp)
 
+## Documentation
+
+(NOTE: need to include in some better way, but for now just need a place to add ideas)
+
+Another dimension of things to work is... documentation.
+
+* Rewrite `jackson-databind` `README` to make it plain that JSON is NOT the only supported format: add examples, links
+* Write blog entries about:
+    1. How does property introspection COMPLETELY work
+    2. Simple "untyped" serialization with Guava ImmutableMap/ImmutableList
+
 -----
 
 ## Recently completed
