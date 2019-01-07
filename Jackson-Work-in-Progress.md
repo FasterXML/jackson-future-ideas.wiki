@@ -44,6 +44,7 @@ as well as one "Recently Completed" addendum.
     * Dataformats, binary
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: References to nested types
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/156: Only flush outputs when FLUSH_PASSED_TO_STREAM is allowed 
+        * https://github.com/FasterXML/jackson-databind/issues/2217: Suboptimal memory allocation
     * Other
         * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/time) format support for `Duration` (maybe?)
         * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
