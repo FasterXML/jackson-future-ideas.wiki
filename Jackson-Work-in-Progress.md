@@ -51,7 +51,6 @@ as well as one "Recently Completed" addendum.
         * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
 * Jackson 2.9
     * Other:
-        * https://github.com/FasterXML/jackson-datatype-json-org/issues/15 (org.json): Can't deserialize
 
 ## Important Things
 
@@ -95,6 +94,8 @@ Another dimension of things to work is... documentation.
 Here are things since December 2018, after release of `2.9.8` (except for 3.0 some earlier too)
 
 ### 2.9
+
+* https://github.com/FasterXML/jackson-datatype-json-org/issues/15 (org.json): Misleading exception when trying to deserialize JSON String as `org.json.JSONArray` value (07-Jan-2019)
 
 ### 2.10
 
