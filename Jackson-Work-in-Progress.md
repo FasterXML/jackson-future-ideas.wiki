@@ -51,6 +51,7 @@ as well as one "Recently Completed" addendum.
         * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
 * Jackson 2.9
     * Other:
+        * https://github.com/FasterXML/jackson-modules-base/pull/70: Afterburner, `MapperFeature.ALLOW_COERCION_OF_SCALARS`
 
 ## Important Things
 
