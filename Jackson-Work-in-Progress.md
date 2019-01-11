@@ -40,7 +40,6 @@ as well as one "Recently Completed" addendum.
         * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in 
 `CharacterEscapes`
     * Databind
-        * https://github.com/FasterXML/jackson-databind/pull/2196: Type safety wrt `TypeReference`, `ObjectMapper.readValue()`
         * https://github.com/FasterXML/jackson-databind/issues/1675: Remove `IOException` from String/`byte[]` sourced parse methods
     * Dataformats, binary
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: References to nested types
@@ -104,3 +103,5 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 ### Jackson 3.0
 
 * https://github.com/FasterXML/jackson-databind/issues/2176: add `JsonMapper.shared()` (and ditto for other mappers)  (10-Dec-2018)
+* https://github.com/FasterXML/jackson-databind/pull/2196: Type safety wrt `TypeReference`, `ObjectMapper.readValue()` (10-Jan-2019)
+
