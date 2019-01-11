@@ -62,7 +62,7 @@ This exception type should retain and expose information like:
 
 ### Misc access
 
-* `isEmpty()`
+* `isEmpty()` ([databind#2204](https://github.com/FasterXML/jackson-databind/issues/2204))
 
 ### Traversal
 
