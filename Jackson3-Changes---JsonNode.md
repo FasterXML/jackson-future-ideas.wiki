@@ -27,6 +27,7 @@ One thing to note is that while there could be `NodeReadFeature`/`NodeWriteFeatu
 
 As per [databind#2176](https://github.com/FasterXML/jackson-databind/issues/2176) there is finally a globally shared "default" `ObjectMapper` available (in 3.0), and this mean `JsonNode.toString()` can use real, non-duplicated, full serialization functionality (before this change, I was planning to actually remove ability altogether since output of 2.x before 2.10 was NOT guaranteed to be valid JSON).
 
+This has been implemented for 2.10 already as [databind#2187](https://github.com/FasterXML/jackson-databind/issues/2187)
 
 ## Exception reporting
 
@@ -37,7 +38,7 @@ With 3.0, plan is to change `JsonProcessingException` to be unchecked:
 This is relevant for `JsonNode`, too, since we can start throwing formal Jackson exceptions, without having to declare them separately for all (or just some) accessors.
 This is relevant for a few entries here:
 
-* `JsonNode.toString()` can pass any exceptions for real serializationn as-is, with no additional wrapping
+* `JsonNode.toString()` can pass any exceptions for real serialization as-is, with no additional wrapping
 
 However: I think it also makes sense to introduce at least one new Jackson exception type, like:
 
