@@ -25,16 +25,8 @@ One thing to note is that while there could be `NodeReadFeature`/`NodeWriteFeatu
 
 ## Opportunities from `JsonMapper.shared()`
 
-As per
+As per [databind#2176](https://github.com/FasterXML/jackson-databind/issues/2176) there is finally a globally shared "default" `ObjectMapper` available (in 3.0), and this mean `JsonNode.toString()` can use real, non-duplicated, full serialization functionality (before this change, I was planning to actually remove ability altogether since output of 2.x before 2.10 was NOT guaranteed to be valid JSON).
 
-    https://github.com/FasterXML/jackson-databind/issues/2176
-
-there is finally a globally shared "default" `ObjectMapper` available, and this allows some things that were not formerly available:
-
-1. `JsonNode.toString()` can use real, non-duplicated, full serialization functionality!
-    * before this change, I was planning to actually remove ability altogether since output of 2.x is NOT guaranteed to be valid JSON, and much of functionality from mapper-originated serialization (`ObjectMapper.writeValueAsString()` is simply not available -- and cost of instantiating mapper (or heaven help, `ThreadLocal`...) is too expensive for such usage
-    * but now `toString()` can just return `JsonMapper.shared().writeValueAsString()`
-    * also see section about exception reporting: we will be able to allow full error reporting, too
 
 ## Exception reporting
 
