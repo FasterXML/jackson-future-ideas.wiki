@@ -31,9 +31,7 @@ This has been implemented for 2.10 already as [databind#2187](https://github.com
 
 ## Exception reporting
 
-With 3.0, plan is to change `JsonProcessingException` to be unchecked:
-
-* https://github.com/FasterXML/jackson-databind/issues/2177
+With 3.0, plan is to change `JsonProcessingException` to be unchecked (see [databind#2177](https://github.com/FasterXML/jackson-databind/issues/2177))
 
 This is relevant for `JsonNode`, too, since we can start throwing formal Jackson exceptions, without having to declare them separately for all (or just some) accessors.
 This is relevant for a few entries here:
