@@ -34,6 +34,7 @@ as well as one "Recently Completed" addendum.
     * Streaming
         * Remove mutability of `JsonGenerator`
     * Databind
+        * https://github.com/FasterXML/jackson-databind/issues/2220: avoid short-circuit for `ObjectMapper.convertValue()`
 * Jackson 2.10
     * Streaming
         * Change `JsonGenerator.Feature.ESCAPE_NON_ASCII` to be based on `JsonWriteFeature.ESCAPE_NON_ASCII`
