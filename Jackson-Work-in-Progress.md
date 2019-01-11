@@ -41,6 +41,7 @@ as well as one "Recently Completed" addendum.
 `CharacterEscapes`
     * Databind
         * https://github.com/FasterXML/jackson-databind/pull/2196: Type safety wrt `TypeReference`, `ObjectMapper.readValue()`
+        * https://github.com/FasterXML/jackson-databind/issues/1675: Remove `IOException` from String/`byte[]` sourced parse methods
     * Dataformats, binary
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: References to nested types
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/156: Only flush outputs when FLUSH_PASSED_TO_STREAM is allowed 
