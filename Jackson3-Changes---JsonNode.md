@@ -120,6 +120,7 @@ Is there need for casting with something like
 
 ### Misc other
 
+* Rename methods with "text" to use "string", similarly types ("TextNode" -> "StringNode"): deprecate old methods in cases where significant usage exists (`textValue()`, `asText()`)
 * "Bulk" add methods for scalars? ("addAll()", "putAll()") -- and maybe just for simple things like `String`, `int`, `long` values?
     * Maybe via `JsonNodeFactory`?
 
