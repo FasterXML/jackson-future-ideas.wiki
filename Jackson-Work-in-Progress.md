@@ -42,7 +42,6 @@ as well as one "Recently Completed" addendum.
 `CharacterEscapes`
     * Databind
         * https://github.com/FasterXML/jackson-databind/issues/1675: Remove `IOException` from String/`byte[]` sourced parse methods
-        * https://github.com/FasterXML/jackson-databind/issues/2223: add `missingNode()` method in `JsonNodeFactory`
     * Dataformats, binary
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: References to nested types
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/156: Only flush outputs when FLUSH_PASSED_TO_STREAM is allowed 
@@ -100,6 +99,8 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-datatype-json-org/issues/15 (org.json): Misleading exception when trying to deserialize JSON String as `org.json.JSONArray` value (07-Jan-2019)
 
 ### 2.10
+
+* https://github.com/FasterXML/jackson-databind/issues/2223: Add `missingNode()` method in `JsonNodeFactory` (11-Jan-2019)
 
 ### Jackson 3.0
 
