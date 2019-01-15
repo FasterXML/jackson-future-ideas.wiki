@@ -32,7 +32,7 @@ as well as one "Recently Completed" addendum.
 
 * Jackson 3.0
     * Streaming
-        * Remove mutability of `JsonGenerator`
+        * Remove mutability of `JsonGenerator`: NOTE, `CharacterEscapes` hard (due to JSONP); pretty-printer easier, max-non-escaped easy too? Features?
         * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
     * Databind
         * https://github.com/FasterXML/jackson-databind/issues/2220: avoid short-circuit for `ObjectMapper.convertValue()`
