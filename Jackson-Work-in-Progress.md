@@ -37,7 +37,6 @@ as well as one "Recently Completed" addendum.
         * https://github.com/FasterXML/jackson-databind/issues/2220: avoid short-circuit for `ObjectMapper.convertValue()`
 * Jackson 2.10
     * Streaming
-        * Change `JsonGenerator.Feature.ESCAPE_NON_ASCII` to be based on `JsonWriteFeature.ESCAPE_NON_ASCII`
         * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in 
 `CharacterEscapes`
     * Databind
