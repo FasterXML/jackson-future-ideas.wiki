@@ -38,8 +38,6 @@ as well as one "Recently Completed" addendum.
         * https://github.com/FasterXML/jackson-databind/issues/2220: avoid short-circuit for `ObjectMapper.convertValue()`
 * Jackson 2.10
     * Streaming
-        * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in 
-`CharacterEscapes`
     * Databind
         * https://github.com/FasterXML/jackson-databind/issues/1675: Remove `IOException` from String/`byte[]` sourced parse methods
     * Dataformats, binary
@@ -101,6 +99,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 
 * https://github.com/FasterXML/jackson-databind/issues/2223: Add `missingNode()` method in `JsonNodeFactory` (11-Jan-2019)
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/155: Only flush outputs when FLUSH_PASSED_TO_STREAM is allowed (14-Jan-2019)
+* https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in `JsonFactory.builder()` (14-Jan-2019)
 
 ### Jackson 3.0
 
