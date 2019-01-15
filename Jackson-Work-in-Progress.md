@@ -28,6 +28,10 @@ as well as one "Recently Completed" addendum.
 * https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
 * https://github.com/FasterXML/jackson-core/issues/498: better Java 9+ module name support with `moditect` Maven plug-in (https://github.com/moditect/moditect)
 
+### Jackson 2.9
+
+* https://github.com/FasterXML/jackson-databind/issues/1408: Sync on `getBounds()`
+
 ## Simple Things
 
 * Jackson 3.0
