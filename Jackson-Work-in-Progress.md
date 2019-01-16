@@ -33,12 +33,15 @@ as well as one "Recently Completed" addendum.
 ## Simple Things
 
 ### 3.0
+
     * Streaming
         * Remove mutability of `JsonGenerator`: NOTE, `CharacterEscapes` hard (due to JSONP); pretty-printer easier, max-non-escaped easy too? Features?
         * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
     * Databind
         * https://github.com/FasterXML/jackson-databind/issues/2220: avoid short-circuit for `ObjectMapper.convertValue()`
+
 ### 2.10
+
     * Streaming
     * Databind
         * https://github.com/FasterXML/jackson-databind/issues/1675: Remove `IOException` from String/`byte[]` sourced parse methods
