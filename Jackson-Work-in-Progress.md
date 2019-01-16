@@ -21,24 +21,24 @@ as well as one "Recently Completed" addendum.
 
 ## Urgent things
 
-### Jackson 3.0: test failures for `jackson-modules-base`?
+### 3.0: test failures for `jackson-modules-base`?
 
-### Jackson 2.10
+### 2.10
 
 * https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
 * https://github.com/FasterXML/jackson-core/issues/498: better Java 9+ module name support with `moditect` Maven plug-in (https://github.com/moditect/moditect)
 
-### Jackson 2.9
+### 2.9
 
 ## Simple Things
 
-* Jackson 3.0
+### 3.0
     * Streaming
         * Remove mutability of `JsonGenerator`: NOTE, `CharacterEscapes` hard (due to JSONP); pretty-printer easier, max-non-escaped easy too? Features?
         * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
     * Databind
         * https://github.com/FasterXML/jackson-databind/issues/2220: avoid short-circuit for `ObjectMapper.convertValue()`
-* Jackson 2.10
+### 2.10
     * Streaming
     * Databind
         * https://github.com/FasterXML/jackson-databind/issues/1675: Remove `IOException` from String/`byte[]` sourced parse methods
@@ -48,21 +48,24 @@ as well as one "Recently Completed" addendum.
         * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/time) format support for `Duration` (maybe?)
         * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
         * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
-* Jackson 2.9
+### Jackson 2.9
     * Other:
         * https://github.com/FasterXML/jackson-modules-base/pull/70: Afterburner, `MapperFeature.ALLOW_COERCION_OF_SCALARS`
 
 ## Important Things
 
-* Jackson 3.0:
+### 3.0
     * https://github.com/FasterXML/jackson-databind/issues/2177: Change parent type of `JsonProcessingException` to be `RuntimeException` (maybe `UncheckedIOException`?)
     * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
-* Jackson 2.10:
+
+### 2.10
     * https://github.com/FasterXML/jackson-databind/issues/2189: Bounds checks (`int`, `long`) for `TreeTraversingParser` (and verify `TokenBuffer`'s too)
     * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
     * https://github.com/FasterXML/jackson-databind/issues/2211: change in `ObjectMapper.readTree()` for "no content" return value in 2.9
     * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
+
+### 2.9
 
 ## Big Ideas
 
@@ -104,7 +107,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/155: Only flush outputs when FLUSH_PASSED_TO_STREAM is allowed (14-Jan-2019)
 * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in `JsonFactory.builder()` (14-Jan-2019)
 
-### Jackson 3.0
+### 3.0
 
 * https://github.com/FasterXML/jackson-databind/issues/2176: add `JsonMapper.shared()` (and ditto for other mappers)  (10-Dec-2018)
 * https://github.com/FasterXML/jackson-databind/pull/2196: Type safety wrt `TypeReference`, `ObjectMapper.readValue()` (10-Jan-2019)
