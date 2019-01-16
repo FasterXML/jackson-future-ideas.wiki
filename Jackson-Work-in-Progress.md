@@ -79,7 +79,7 @@ as well as one "Recently Completed" addendum.
 We should have something like "Jackson Big Ideas", maybe similar to Kafka [KIPs](https://cwiki.apache.org/confluence/display/KAFKA/Kafka+Improvement+Proposals).
 Not unlike IETF RFCs, but bit smaller documents.
 
-Ideas are listed on [Jackson3+Changes]
+Ideas are listed on [Jackson3 Changes](Jackson3+Changes) page.
 
 1. [`JsonNode` revamp](Jackson3-Changes---JsonNode)
 2. `JacksonException` to replace `JsonProcessingException`; unchecked not checked
