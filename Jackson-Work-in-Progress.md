@@ -30,8 +30,6 @@ as well as one "Recently Completed" addendum.
 
 ### Jackson 2.9
 
-* https://github.com/FasterXML/jackson-databind/issues/1408: Sync on `getBounds()`
-
 ## Simple Things
 
 * Jackson 3.0
@@ -100,6 +98,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 ### 2.9
 
 * https://github.com/FasterXML/jackson-datatype-json-org/issues/15 (org.json): Misleading exception when trying to deserialize JSON String as `org.json.JSONArray` value (07-Jan-2019)
+* https://github.com/FasterXML/jackson-databind/issues/1408: Sync on `getBounds()` (15-Jan-2019)
 
 ### 2.10
 
