@@ -30,6 +30,8 @@ as well as one "Recently Completed" addendum.
 
 ### 2.9
 
+* https://github.com/FasterXML/jackson-core/pull/510: `ArrayIndexOutOfBounds` for unquoted names, reader-parser.
+
 ## Simple Things
 
 ### 3.0
