@@ -15,7 +15,7 @@ as well as one "Recently Completed" addendum.
 
 ## Last updates
 
-* 04-Jan-2019, tatu: Keep on adding new stuff (slow progress on existing ones)
+* 16-Jan-2019, tatu: Incremental progress with simple/urgent stuff, mostly for 2.10
 * 15-Dec-2018, tatu: With release `2.9.8`, trim down "recently completed"
 * 29-Oct-2018, tatu: Create the initial version
 
@@ -30,7 +30,6 @@ as well as one "Recently Completed" addendum.
 
 ### 2.9
 
-* https://github.com/FasterXML/jackson-core/pull/510: `ArrayIndexOutOfBounds` for unquoted names, reader-parser.
 
 ## Simple Things
 
@@ -68,7 +67,6 @@ as well as one "Recently Completed" addendum.
 
 ### 2.10
 
-* https://github.com/FasterXML/jackson-databind/issues/2189: Bounds checks (`int`, `long`) for `TreeTraversingParser` (and verify `TokenBuffer`'s too)
 * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
 * https://github.com/FasterXML/jackson-databind/issues/2211: change in `ObjectMapper.readTree()` for "no content" return value in 2.9
@@ -109,12 +107,14 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 
 * https://github.com/FasterXML/jackson-datatype-json-org/issues/15 (org.json): Misleading exception when trying to deserialize JSON String as `org.json.JSONArray` value (07-Jan-2019)
 * https://github.com/FasterXML/jackson-databind/issues/1408: Sync on `getBounds()` (15-Jan-2019)
+* https://github.com/FasterXML/jackson-core/pull/510: `ArrayIndexOutOfBounds` for unquoted names, reader-parser. (16-Jan-2019)
 
 ### 2.10
 
 * https://github.com/FasterXML/jackson-databind/issues/2223: Add `missingNode()` method in `JsonNodeFactory` (11-Jan-2019)
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/155: Only flush outputs when FLUSH_PASSED_TO_STREAM is allowed (14-Jan-2019)
 * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in `JsonFactory.builder()` (14-Jan-2019)
+* https://github.com/FasterXML/jackson-databind/issues/2189: Bounds checks (`int`, `long`) for `TreeTraversingParser` (and verify `TokenBuffer`'s too) (16-Jan-2019)
 
 ### 3.0
 
