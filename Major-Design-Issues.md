@@ -4,6 +4,11 @@ This page contains an overview of bigger areas of Design that have problems big 
 
 Document last updated: 14-Jan-2017
 
+## Sub-pages
+
+* [Tree Model](Jackson3-Changes---JsonNode)
+* [Java 9](Jackson3-Changes---Beyond-Java8)
+
 ## Creator Method handling
 
 One significant issue with creator (`@JsonCreator` annotated constructor or static method) handling is that so-called creator properties (ones passed as argument for Creator) are not discovered at same time as regular properties. This is problematic with respect to merging of all information, and leads to some issues regarding things like property renaming.
