@@ -36,10 +36,10 @@ as well as one "Recently Completed" addendum.
 ### 3.0
 
 * Streaming
-        * Remove mutability of `JsonGenerator`: NOTE, `CharacterEscapes` hard (due to JSONP); pretty-printer easier, max-non-escaped easy too? Features?
-        * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
+    * Remove mutability of `JsonGenerator`: NOTE, `CharacterEscapes` hard (due to JSONP); pretty-printer easier, max-non-escaped easy too? Features?
+    * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
 * Databind
-        * https://github.com/FasterXML/jackson-databind/issues/2220: avoid short-circuit for `ObjectMapper.convertValue()`
+    * https://github.com/FasterXML/jackson-databind/issues/2220: avoid short-circuit for `ObjectMapper.convertValue()`
 
 ### 2.10
 
@@ -49,14 +49,14 @@ as well as one "Recently Completed" addendum.
 * Dataformats, binary
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Other
-        * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/time) format support for `Duration` (maybe?)
-        * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
-        * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
+    * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/time) format support for `Duration` (maybe?)
+    * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
+    * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
 
 ### 2.9
 
 * Other:
-        * https://github.com/FasterXML/jackson-modules-base/pull/70: Afterburner, `MapperFeature.ALLOW_COERCION_OF_SCALARS`
+    * https://github.com/FasterXML/jackson-modules-base/pull/70: Afterburner, `MapperFeature.ALLOW_COERCION_OF_SCALARS`
 
 ## Important Things
 
