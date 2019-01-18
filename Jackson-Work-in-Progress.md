@@ -55,6 +55,8 @@ as well as one "Recently Completed" addendum.
 
 ### 2.9
 
+* Databind
+    * https://github.com/FasterXML/jackson-databind/issues/2221: `DeserializationProblemHandler`, type `Void.class`
 * Other:
     * https://github.com/FasterXML/jackson-modules-base/pull/70: Afterburner, `MapperFeature.ALLOW_COERCION_OF_SCALARS`
 
