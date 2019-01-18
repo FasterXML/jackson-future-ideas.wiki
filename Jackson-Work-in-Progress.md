@@ -27,9 +27,9 @@ as well as one "Recently Completed" addendum.
 
 * https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
 * https://github.com/FasterXML/jackson-core/issues/498: better Java 9+ module name support with `moditect` Maven plug-in (https://github.com/moditect/moditect)
+* Update `maven-shade-plugin` to `3.2.1` for Java 9+
 
 ### 2.9
-
 
 ## Simple Things
 
@@ -45,9 +45,9 @@ as well as one "Recently Completed" addendum.
 
 * Streaming
 * Databind
-        * https://github.com/FasterXML/jackson-databind/issues/1675: Remove `IOException` from String/`byte[]` sourced parse methods
+    * https://github.com/FasterXML/jackson-databind/issues/1675: Remove `IOException` from String/`byte[]` sourced parse methods
 * Dataformats, binary
-        * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
+    * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Other
     * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/time) format support for `Duration` (maybe?)
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
