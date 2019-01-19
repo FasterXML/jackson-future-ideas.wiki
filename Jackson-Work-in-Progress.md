@@ -80,11 +80,13 @@ Not unlike IETF RFCs, but bit smaller documents.
 
 Ideas are listed on [Jackson3 Changes](Jackson3+Changes) page.
 
-1. [`JsonNode` revamp](Jackson3-Changes---JsonNode)
-2. `JacksonException` to replace `JsonProcessingException`; unchecked not checked
+1. Major version upgrade details (Maven package, Java package; keep Annotations compatible)
+2. Jackson 3.x default setting changes (Features esp)
+3. [`JsonNode` revamp](Jackson3-Changes---JsonNode)
+4. `JacksonException` to replace `JsonProcessingException`; unchecked not checked
     * https://github.com/FasterXML/jackson-databind/issues/2177 (Change parent type of `JsonProcessingException` to be `RuntimeException`)
-3. Major version upgrade details (Maven, Java package)
-4. Jackson 3.x default setting changes (Features esp)
+    * `JsonMappingException` -> `DatabindException` (and other renaming)
+    * How to unify location handling between "streaming"/"databind" (former `JsonProcessingException` vs `JsonMappingException`)
 
 ## Documentation
 
