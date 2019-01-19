@@ -62,7 +62,6 @@ as well as one "Recently Completed" addendum.
 
 ### 3.0
 
-* https://github.com/FasterXML/jackson-databind/issues/2177: Change parent type of `JsonProcessingException` to be `RuntimeException` (maybe `UncheckedIOException`?)
 * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
 
 ### 2.10
@@ -83,6 +82,7 @@ Ideas are listed on [Jackson3 Changes](Jackson3+Changes) page.
 
 1. [`JsonNode` revamp](Jackson3-Changes---JsonNode)
 2. `JacksonException` to replace `JsonProcessingException`; unchecked not checked
+    * https://github.com/FasterXML/jackson-databind/issues/2177 (Change parent type of `JsonProcessingException` to be `RuntimeException`)
 3. Major version upgrade details (Maven, Java package)
 4. Jackson 3.x default setting changes (Features esp)
 
