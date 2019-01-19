@@ -55,7 +55,6 @@ as well as one "Recently Completed" addendum.
 ### 2.9
 
 * Databind
-    * https://github.com/FasterXML/jackson-databind/pull/2227: Enum exception typo
 * Other:
     * https://github.com/FasterXML/jackson-modules-base/pull/70: Afterburner, `MapperFeature.ALLOW_COERCION_OF_SCALARS`
 
@@ -110,6 +109,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-databind/issues/1408: Sync on `getBounds()` (15-Jan-2019)
 * https://github.com/FasterXML/jackson-core/pull/510: `ArrayIndexOutOfBounds` for unquoted names, reader-parser. (16-Jan-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2221: `DeserializationProblemHandler`, type `Void.class` (17-Jan-2019)
+* https://github.com/FasterXML/jackson-databind/pull/2227: Enum exception typo (18-Jan-2019)
 
 ### 2.10
 
