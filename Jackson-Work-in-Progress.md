@@ -27,7 +27,6 @@ as well as one "Recently Completed" addendum.
 
 * https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
 * https://github.com/FasterXML/jackson-core/issues/498: better Java 9+ module name support with `moditect` Maven plug-in (https://github.com/moditect/moditect)
-* Update `maven-shade-plugin` to `3.2.1` for Java 9+
 
 ### 2.9
 
