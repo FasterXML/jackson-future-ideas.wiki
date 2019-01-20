@@ -77,10 +77,11 @@ as well as one "Recently Completed" addendum.
 
 We should have something like "Jackson Big Ideas", maybe similar to Kafka [KIPs](https://cwiki.apache.org/confluence/display/KAFKA/Kafka+Improvement+Proposals).
 Not unlike IETF RFCs, but bit smaller documents.
+Name tentatively chosen is "JSTEP" (Jackson STrategic Enhancement Proposal").
 
 Ideas are listed on [Jackson3 Changes](Jackson3+Changes) page.
 
-1. Major version upgrade details (Maven package, Java package; keep Annotations compatible)
+1. Major version upgrade details: #34
 2. Jackson 3.x default setting changes (Features esp)
 3. [`JsonNode` revamp](Jackson3-Changes---JsonNode)
 4. `JacksonException` to replace `JsonProcessingException`; unchecked not checked
