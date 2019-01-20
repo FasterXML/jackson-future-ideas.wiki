@@ -10,7 +10,7 @@ Contents are divided in 3 sections, of actionable (*) things:
 
 as well as one "Recently Completed" addendum.
 
-Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are covered on separate [JSTEP] page.
+Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are covered on separate [JSTEP](JSTEP) page.
 
 (*) actionable meaning, in general, that progress is only/mostly limited by time available and not by inherent difficulty, or lack of design or ideas of how to tackle the need.
 
