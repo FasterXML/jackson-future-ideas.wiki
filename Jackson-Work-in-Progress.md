@@ -82,8 +82,8 @@ Name tentatively chosen is "JSTEP" (Jackson STrategic Enhancement Proposal").
 Ideas are listed on [Jackson3 Changes](Jackson3+Changes) page.
 
 1. Major version upgrade details: [JSTEP-1](../issues/34)
-2. Jackson 3.x default setting changes (Features esp)
-3. [`JsonNode` revamp](Jackson3-Changes---JsonNode)
+2. Jackson 3 default setting changes: [JSTEP-2](../issues/35)
+3. `JsonNode` changes for Jackson 3 [JSTEP-2](../issues/36)
 4. `JacksonException` to replace `JsonProcessingException`; unchecked not checked
     * https://github.com/FasterXML/jackson-databind/issues/2177 (Change parent type of `JsonProcessingException` to be `RuntimeException`)
     * `JsonMappingException` -> `DatabindException` (and other renaming)
