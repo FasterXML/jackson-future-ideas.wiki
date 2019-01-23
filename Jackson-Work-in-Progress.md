@@ -52,6 +52,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
     * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/92: (Java 8 date/time) format support for `Duration` (maybe?)
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
+    * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/126: new feature to allow missing referred entities.
 
 ### 2.9
 
