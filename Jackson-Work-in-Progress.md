@@ -58,6 +58,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2230: `BigDecimal`, `@JsonFormat`
+    * https://github.com/FasterXML/jackson-databind/pull/2235: Not checking `Iterator.hasNext()`
 * Other:
     * https://github.com/FasterXML/jackson-modules-base/pull/70: Afterburner, `MapperFeature.ALLOW_COERCION_OF_SCALARS`
 
