@@ -64,7 +64,7 @@ Active issues:
 
 ### Configuring format-specific features via `ObjectReader`, `ObjectWriter`
 
-And especially how to do that efficiently and safely.
+[implemented for Jackson 3.0]
 
 ### Support for pluggable, format-specific input sources, output targets
 
