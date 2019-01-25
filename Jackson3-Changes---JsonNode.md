@@ -20,6 +20,7 @@ This would be enumeration like `DeserializationFeature` with choices like:
      1. Serialized explicitly by matching serializer (true) -- which will essentially transform it into non-opaque value (like Map, List etc)
      2. Written out as "writePOJO", which in case of `TokenBuffer` will retain opaque value exactly as is
 * LENIENT_SCALAR_CONVERSION (default: false?): do we allow more speculative coercion, like `boolean` from `int` (zero -> false, otherwise true)
+* TRIM_DECIMAL_TRAILING_ZEROES (default: true?): do we force dropping of trailing zeroes for `BigDecimal` valued nodes?
 
 One thing to note is that while there could be `NodeReadFeature`/`NodeWriteFeature`, I think set of values we need is small enough, and things closely related so that it makes more sense to have just one set. It is also bit easier to implement.
 
