@@ -97,24 +97,3 @@ However: some of existing entities with `json` in their name -- say, `JsonProces
 ## Major API change areas
 
 * `JsonNode` needs major rework; can do binary-incompatible return value changes
-
-## Changes to defaults
-
-(will require wiki sub-page)
-
-* `MapperFeature`
-    * `SORT_PROPERTIES_ALPHABETICALLY`: default to `true` (`false` really doesn't make much sense since it is unstable, and arbitrary based on JVM/JDK)
-* `DeserializationFeature`
-    * `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`)
-    * `FAIL_ON_UNKNOWN_PROPERTIES`: default to `false`? (TOP REQUEST by users)
-* `SerializationFeature`
-    * `FAIL_ON_EMPTY_BEANS`: default to `false`
-* Other
-    * Date/time
-        * Disable `lenient` setting (that is: default to "strict")
-        * Check defaults of date/time handling
-
-## Misc Impl Changes
-
-* `JsonStreamContext`: implement "currentValue" access in base class (remove from sub-classes)
-
