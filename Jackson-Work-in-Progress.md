@@ -73,7 +73,6 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
-* https://github.com/FasterXML/jackson-databind/issues/2211: change in `ObjectMapper.readTree()` for "no content" return value in 2.9
 * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
 
 ### 2.9
@@ -112,6 +111,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/155: Only flush outputs when FLUSH_PASSED_TO_STREAM is allowed (14-Jan-2019)
 * https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in `JsonFactory.builder()` (14-Jan-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2189: Bounds checks (`int`, `long`) for `TreeTraversingParser` (and verify `TokenBuffer`'s too) (16-Jan-2019)
+* https://github.com/FasterXML/jackson-databind/issues/2211: change in `ObjectMapper.readTree()` for "no content" return value in 2.9 (24-Jan-2019)
 
 ### 3.0
 
