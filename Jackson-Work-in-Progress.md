@@ -111,7 +111,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-databind/issues/2189: Bounds checks (`int`, `long`) for `TreeTraversingParser` (and verify `TokenBuffer`'s too) (16-Jan-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2211: change in `ObjectMapper.readTree()` for "no content" return value in 2.9 (24-Jan-2019)
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/issues/125: Ignore missing entities when lazy loading is enabled, if (newly added) `Feature.WRITE_MISSING_ENTITIES_AS_NULL` is enabled (24-Jan-2019)
-    * https://github.com/FasterXML/jackson-databind/issues/2220: avoid short-circuit for `ObjectMapper.convertValue()` (25-Jan-2019)
+* https://github.com/FasterXML/jackson-databind/issues/2220: avoid short-circuit for `ObjectMapper.convertValue()` (25-Jan-2019)
 
 ### 3.0
 
