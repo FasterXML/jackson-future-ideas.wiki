@@ -16,7 +16,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ## Last updates
 
-* 16-Jan-2019, tatu: Incremental progress with simple/urgent stuff, mostly for 2.10
+* 25-Jan-2019, tatu: Incremental progress, mostly for 2.10
 * 15-Dec-2018, tatu: With release `2.9.8`, trim down "recently completed"
 * 29-Oct-2018, tatu: Create the initial version
 
@@ -28,7 +28,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 * https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
 * https://github.com/FasterXML/jackson-core/issues/498: better Java 9+ module name support with `moditect` Maven plug-in (https://github.com/moditect/moditect)
-* https://github.com/FasterXML/jackson-modules-base/pull/50: (afterburner) Locking of class loading
+* https://github.com/FasterXML/jackson-modules-base/issues/49 (PR https://github.com/FasterXML/jackson-modules-base/pull/50): (afterburner) Locking of class loading
 
 ### 2.9
 
