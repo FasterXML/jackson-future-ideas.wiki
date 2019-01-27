@@ -24,11 +24,6 @@ This would be enumeration like `DeserializationFeature` with choices like:
 
 One thing to note is that while there could be `NodeReadFeature`/`NodeWriteFeature`, I think set of values we need is small enough, and things closely related so that it makes more sense to have just one set. It is also bit easier to implement.
 
-## Opportunities from `JsonMapper.shared()`
-
-As per [databind#2176](https://github.com/FasterXML/jackson-databind/issues/2176) there is finally a globally shared "default" `ObjectMapper` available (in 3.0), and this mean `JsonNode.toString()` can use real, non-duplicated, full serialization functionality (before this change, I was planning to actually remove ability altogether since output of 2.x before 2.10 was NOT guaranteed to be valid JSON).
-
-This has been implemented for 2.10 already as [databind#2187](https://github.com/FasterXML/jackson-databind/issues/2187)
 
 ## Exception reporting
 
