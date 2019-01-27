@@ -1,5 +1,12 @@
 # Jackson 3 changes: JsonNode
 
+## Improvements in 2.10
+
+Before listing proposes changes for 3.0, some preliminary work will already be include in 2.10:
+
+* `JsonNode.toString()` now DOES guarantee valid JSON output (assuming default vanilla `ObjectMapper` settings)
+* `JsonNode.isEmpty()` works as alias for idiom `size() == 0`
+
 ## Configurability
 
 As of Jackson 2.x, only some of `DeserializationFeature`s (and few if any `SerializationFeature`s) affect handling of `JsonNode`. This is due to most of them being POJO-centric, as `JsonNode` is meant to be faithful representation of JSON that was read, or is to be written out, with few changes.
@@ -53,10 +60,6 @@ This exception type should retain and expose information like:
 * For `ContainerNode` (`JsonObject`, `JsonArray`):
     * `removeNullValues()` (or: separate for object ("removeNullProperties()") vs array ("removeNullElements")?)
     * `clear()` (remove all entries)
-
-### Misc access
-
-* `isEmpty()` ([databind#2204](https://github.com/FasterXML/jackson-databind/issues/2204))
 
 ### Traversal
 
