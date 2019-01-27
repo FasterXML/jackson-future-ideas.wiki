@@ -62,6 +62,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
     * https://github.com/FasterXML/jackson-databind/pull/2235: Not checking `Iterator.hasNext()`
 * Other:
     * https://github.com/FasterXML/jackson-modules-base/pull/70: Afterburner, `MapperFeature.ALLOW_COERCION_OF_SCALARS`
+    * https://github.com/FasterXML/jackson-dataformats-text/issues/63 (yaml): Null ids written.
 
 ## Important Things
 
