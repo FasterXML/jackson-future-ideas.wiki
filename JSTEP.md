@@ -9,8 +9,8 @@ Name tentatively chosen is "JSTEP" (Jackson STrategic Enhancement Proposal").
 
 1. Major version upgrade details: [JSTEP-1](../issues/34)
 2. Jackson 3 default setting changes: [JSTEP-2](../issues/35)
-3. `JsonNode` changes for Jackson 3: [JSTEP-2](../issues/36)
-4. `JacksonException` to replace `JsonProcessingException`: [JSTEP-2](../issues/37)
+3. `JsonNode` changes for Jackson 3: [JSTEP-3](../issues/36)
+4. `JacksonException` to replace `JsonProcessingException`: [JSTEP-4](../issues/37)
 
 ## Sources for new JSTEPs
 
