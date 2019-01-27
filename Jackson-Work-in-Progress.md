@@ -74,6 +74,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
 * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
+* https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
 
 ### 2.9
 
