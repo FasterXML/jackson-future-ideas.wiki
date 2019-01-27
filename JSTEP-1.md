@@ -1,6 +1,6 @@
 # JSTEP-1: Major Version 3.x Upgrade Compatibility Details
 
-Note: matching github issue: [#35](../issues/35)
+Note: matching github issue: [#34](../issues/34)
 
 ## Author
 
