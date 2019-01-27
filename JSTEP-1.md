@@ -59,7 +59,17 @@ It may be that this would be tied to possible bigger changes like joining one of
 
 ### Maven coordinates
 
+We have decide how to come with new group id names that differ from 2.x (as per above), but once decided, we should consistently use the same translation, with the possible exception of `jackson-annotations` (see below).
+
+We should keep existing artifact ids, except for selected packages where we feel we can improve on naming.
+
+List of artifact ids to rename:
+
+    NONE CURRENTLY
+
 ### Java packages
+
+As with 2.x, I think we should use Maven group id, followed with (part of) artifact id as the root package name (omitting "jackson-" prefix from artifact id).
 
 ### Handling of `jackson-annotations`
 
