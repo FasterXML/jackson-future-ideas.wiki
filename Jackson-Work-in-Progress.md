@@ -81,6 +81,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ## Big Ideas
 
+Note: many Big Ideas now included on [JSTEP](JSTEP) page.
 
 ## Documentation
 
