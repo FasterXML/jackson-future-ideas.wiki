@@ -59,7 +59,6 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
     * https://github.com/FasterXML/jackson-databind/issues/2230: `BigDecimal`, `@JsonFormat`
     * https://github.com/FasterXML/jackson-databind/pull/2235: Not checking `Iterator.hasNext()`
 * Other:
-    * https://github.com/FasterXML/jackson-modules-base/pull/70: Afterburner, `MapperFeature.ALLOW_COERCION_OF_SCALARS`
     * https://github.com/FasterXML/jackson-dataformats-text/issues/63 (yaml): Null ids written.
 
 ## Important Things
@@ -106,6 +105,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-core/pull/510: `ArrayIndexOutOfBounds` for unquoted names, reader-parser. (16-Jan-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2221: `DeserializationProblemHandler`, type `Void.class` (17-Jan-2019)
 * https://github.com/FasterXML/jackson-databind/pull/2227: Enum exception typo (18-Jan-2019)
+* https://github.com/FasterXML/jackson-modules-base/pull/70: Afterburner, `MapperFeature.ALLOW_COERCION_OF_SCALARS` (28-Jan-2019)
 
 ### 2.10
 
