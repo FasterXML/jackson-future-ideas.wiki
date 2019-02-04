@@ -56,7 +56,6 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 ### 2.9
 
 * Databind
-    * https://github.com/FasterXML/jackson-databind/issues/2230: `BigDecimal`, `@JsonFormat`
     * https://github.com/FasterXML/jackson-databind/pull/2235: Not checking `Iterator.hasNext()`
 * Other:
     * https://github.com/FasterXML/jackson-dataformats-text/issues/63 (yaml): Null ids written.
