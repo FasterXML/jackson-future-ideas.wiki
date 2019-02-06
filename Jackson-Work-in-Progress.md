@@ -66,6 +66,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 ### 3.0
 
 * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
+* https://github.com/FasterXML/jackson-databind/issues/2246: "Iterable" `JavaType` for `Stream`, `Iterator` etc
 
 ### 2.10
 
