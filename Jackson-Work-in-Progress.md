@@ -22,7 +22,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ## Urgent things
 
-### 3.0: test failures for `jackson-modules-base`?
+### 3.0
 
 ### 2.10
 
