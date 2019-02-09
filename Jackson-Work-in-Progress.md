@@ -33,8 +33,6 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ### 2.9
 
-* https://github.com/FasterXML/jackson-databind/issues/2236: `Double.NaN`, polymorphic type info due to serialization as String.
-
 ## Simple Things
 
 ### 3.0
@@ -119,6 +117,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-databind/issues/2220: avoid short-circuit for `ObjectMapper.convertValue()` (25-Jan-2019)
 * https://github.com/FasterXML/jackson-databind/pull/2241: Add `PropertyNamingStrategy.LOWER_DOT_CASE` (04-Feb-2019)
 * https://github.com/FasterXML/jackson-databind/issues/1675: Remove `IOException` from String/`byte[]` sourced parse methods (04-Feb-2019)
+* https://github.com/FasterXML/jackson-databind/issues/2236: `Double.NaN`, polymorphic type info due to serialization as String (08-Feb-2019)
 
 ### 3.0
 
