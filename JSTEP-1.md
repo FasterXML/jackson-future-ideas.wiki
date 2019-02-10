@@ -33,6 +33,8 @@ Jackson follows [Semantic Versioning](https://semver.org/), and as such Major Ve
 * Renaming of public API classes
 * Changes to default settings, behavior
 
+A particular important reason for this specific upgrade, however, is the desire to make 2 core abstractions fully immutable: `ObjectMapper` and `JsonFactory` (now to be renamed `TokenStreamFactory`). This requires combination of above changes, and can not be done in a way that retains Jackson 2.x source level compatibility.
+
 ## Prior art
 
 Jackson has already undergone one major version upgrade: from 1.9 to 2.0. We consider that upgrade largely successful and positive, due to changes taken to avoid class-loading collisions across 1.x and 2.x, which essentially allow 1.x and 2.x implementations to co-exist within same JVM.
