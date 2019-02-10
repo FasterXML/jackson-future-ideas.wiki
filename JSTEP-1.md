@@ -10,9 +10,22 @@ Tatu Saloranta (@cowtowncoder)
 
 2019-01-26: first revision
 
+## TL; DNR;
+
+The basic proposal is that for Jackson 3, we will change
+
+* Maven coordinates AND Java package names BUT NOT (most of) Java class names
+    * exception being `jackson-annotations`, for which none of above would be changed
+* Maven coordinate change (minus annotations) would be `com.fasterxml.jackson` to `com.fasterxml.jackson3`
+* Java package name change, similarly, would be `com.fasterxml.jackson` to `com.fasterxml.jackson3`
+* `jackson-annotations` would be a special case in that it would CONTINUE USING jackson 2.x Maven artifact and Java package names
+    * this implies that Jackson 2.x could use Jackson 3.x annotation package, and vice versa: this is indeed the intent -- no need for duplication of annotations unlike with Jackson 1.x -> 2.x upgrade
+
+For full details and discussion on why proposal is like this, continue reading.
+
 ## Background
 
-Jackson follows [Semantic Versioning](https://semver.org/), and as such Major Version change planned from 2.x to 3.0 indicates major, backwards-incompatible changes. Such changes are made in order to improve Jackson in ways to would not otherwise be possible, including (but not limited to) things like:
+Jackson follows [Semantic Versioning](https://semver.org/), and as such Major Version change planned from 2.x to 3.0 indicates major, backwards-incompatible changes. Such changes are made in order to improve Jackson in ways that would not otherwise be possible, including (but not limited to) things like:
 
 * Removal of deprecated methods in public API (note: Jackson minor versions allow more aggressive removal of internal methods)
 * Changes to required abstract methods (for abstract classes and interfaces)
