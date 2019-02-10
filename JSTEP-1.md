@@ -40,21 +40,23 @@ A particular important reason for this specific upgrade, however, is the desire 
 Jackson has already undergone one major version upgrade: from 1.9 to 2.0. We consider that upgrade largely successful and positive, due to changes taken to avoid class-loading collisions across 1.x and 2.x, which essentially allow 1.x and 2.x implementations to co-exist within same JVM.
 There are of course downsides -- there is no perfect way to upgrade; and it could be argued that need to do major upgrade is a sign of fundamental problems with upgrade -- main complaint being that upgrade process even for simplest cases is more involved than just upgraded dependency version number.
 
-What was done with 1.9-to-2.0 upgrade was essentially
+What was done with 1.9-to-2.0 upgrade can be summarized as:
 
 1. Move root Java package from `org.codehaus.jackson` to `com.fasterxml.jackson`, to avoid class collisions
 2. Change Maven group id from `org.codehaus.jackson` to `com.fasterxml.jackson[.core]`
-    * Some maven artifact ids were also changed (like `jackson-mapper-asl` to `jackson-databind`), but that was optional cleanup; change of group id would have sufficed for isolation.
+    * Some Maven artifact ids were also changed (like `jackson-mapper-asl` to `jackson-databind`), but that was optional cleanup; change of group id would have sufficed for isolation.
+
+One thing that was done to simplify upgrade was to keep most public API type names unchanged -- specifically `ObjectMapper` and `JsonFactory` (as well as `JsonParser`, `JsonGenerator`) -- doing this meant that in many cases all that was needed was to mechanically change `import` statements and Maven `pom.xml` dependency declarations.
 
 ### Potential avoidable problems
 
 Although upgrade from Jackson 1 to Jackson 2 seemed to go largely well for most users (when they chose to do that), one somewhat painful and potentially unnecessary part was handling of annotations.
-Since annotations are more of metadata, and since changes between 1.9 and 2.0 were minimal, it was possible to create value classes (POJOs with no Jackson dependency exception for annotations) that worked with both Jackson 1.x and 2.x -- but if any annotations were required, both 1.x and 2.x annotations were needed as neither could read "other" annotations (note: it is actually possible to implement Jackson `AnnotationIntrospector` that DOES understand both -- and such implementations were written by 3rd party developers).
+Since annotations are type of metadata, and since changes between 1.9 and 2.0 were minimal, it was possible to create value classes (POJOs with no Jackson dependency exception for annotations) that worked with both Jackson 1.x and 2.x -- but if any annotations were required, both 1.x and 2.x annotations were needed as neither could read "other" annotations (note: it is actually possible to implement Jackson `AnnotationIntrospector` that DOES understand both -- and such implementations were written by 3rd party developers).
 But it seems that it might have been possible to handle annotation package compatibility different from other packages: we will extend on this in sections below, suggesting another way to tackle version evolution for annotations.
 
 ## High-level Proposal
 
-We should follow footsteps of Jackson-1-to-Jackson-2 upgrade in most parts, renaming Maven group-id (and possibly some of artifact ids) as well as Java packages.
+We should follow footsteps of Jackson-1-to-Jackson-2 upgrade in most parts, renaming Maven group-id (and possibly some of artifact ids) as well as Java packages, but to keep many/most of existing high-level API type names unchanged (in cases where there is no important reasons for actually changing names -- for example, for reducing references to "json" for format-agnostic abstractions).
 
 But one exception is that we should consider keeping `jackson-annotations` compatible across major versions.
 This would require keeping same Maven group and artifact ids, as well as Java package name.
@@ -72,6 +74,8 @@ There is one general naming question to decide first. Should we make:
 If we wanted to do latter, we'd have to come up with a new reverse domain name (real or virtual), and
 probably the only reason to go with (2) would be to get rid of legacy `fasterxml` part.
 It may be that this would be tied to possible bigger changes like joining one of foundations (such as if Jackson was to join Apache or Eclipse foundation -- purely hypothetical at this point, but nevertheless possibility).
+
+Current assumption is that we go with (1).
 
 ### Maven coordinates
 
@@ -95,16 +99,23 @@ This because:
 1. Annotations are added as metadata on non-Jackson value types, and these should ideally be compatible across many Jackson versions (historically just across all 1.x or 2.x versions)
 2. Annotation evolution is slower, and so far they have been strictly backwards compatibility across both major versions -- unlike `jackson-core`, or, in particular `jackson-databind`. This means that keeping strict compatibility would likely be possible across (otherwise) major version boundary.
 
-So. How about we actually KEEP existing Maven and Java package names for `jackson-annotations`?
+So. I propose we KEEP existing Maven and Java package names for `jackson-annotations`.
 This would allow use of a single set of annotations during migration from 2.x to 3.x for processing; as well as exposing value libraries (by 3rd parties) that similarly work fine with both Jackson 2.x and Jackson 3.x
 
-But there are some challenges/downsides too:
+There are some challenges/downsides too:
 
 * Difference in Maven group id between annotations and other components can be confusing to users.
 * If we are to publish more 2.x versions, concurrently with 3.0 (a possibility but not certainty), we will probably need to be bit more careful in ensuring version compatibility (probably need to limit or even prevent changes in 2.x series after 2.10, to make 3.x annotations a strict superset of all 2.x annotations)
 
-These do not seem too significant downsides to prevent taking this approach.
+These do not seem too significant downsides to prevent taking this approach, but are worth considering.
 
+#### Annotations versioning: drop patch version
+
+Another related idea for 3.x annotations is to do something that has been planned for a while -- stop releasing patch versions. With Jackson 2.x, all patch versions are identical, and for example 2.9.0 and 2.9.5 have no differences. The reason we publish separate versions is simply because some users felt that doing this is simpler, and works better with existing tooling (such as Maven or Gradle plugins that verify consistent set of versions).
+
+But with addition of `jackson-bom` with Jackson 2.8, there is now a better mechanism for getting compatible version sets; something where only single version is needed for reference.
+
+So: part of versioning change is to start publishing `jackson-annotations` versions `3.0`, `3.1` and so on; the only exception being if, for some reason, we absolutely have to make a patch release: if so, patch number will be used, but it does NOT have to match patch version of other components.
 
 
 
