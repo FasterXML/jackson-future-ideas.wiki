@@ -8,7 +8,8 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-2019-01-26: first revision
+* 2019-01-26: first revision
+* 2019-02-09: minor touchup
 
 ## TL; DNR;
 
