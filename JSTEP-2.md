@@ -8,7 +8,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-* 2019-02-10: create skeletal version
+* 2019-02-10: create first version from earlier notes
 
 ## Overview
 
