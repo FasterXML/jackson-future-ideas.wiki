@@ -42,7 +42,7 @@ One thing to note is that while there could be `NodeReadFeature`/`NodeWriteFeatu
 
 ## Changes: Exception reporting
 
-With 3.0, plan is to change `JsonProcessingException` to be unchecked (see [databind#2177](https://github.com/FasterXML/jackson-databind/issues/2177))
+With 3.0, plan is to change `JsonProcessingException` to be unchecked (see [JSTEP-4](JSTEP-4))
 
 This is relevant for `JsonNode`, too, since we can start throwing formal Jackson exceptions, without having to declare them separately for all (or just some) accessors.
 This is relevant for a few entries here:
@@ -51,7 +51,7 @@ This is relevant for a few entries here:
 
 However: I think it also makes sense to introduce at least one new Jackson exception type, like:
 
-* `ValueCoercionException`
+* `ValueCoercionException` (similar to new Streaming API exception, `InputCoercionException`)
 
 which can then be used by methods that attempt coercion (like `JsonNode.asIntValue()`), but fail due to incompatible types (or perhaps parsing error, from String to number).
 This exception type should retain and expose information like:
