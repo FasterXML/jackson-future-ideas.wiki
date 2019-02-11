@@ -1,4 +1,4 @@
- JSTEP-4: `JacksonException` to replace `JsonProcessingException`
+ JSTEP-4: Unchecked `JacksonException` to replace checked `JsonProcessingException`
 
 Note: matching github issue: [#37](../issues/37)
 
