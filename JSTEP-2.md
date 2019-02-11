@@ -24,16 +24,40 @@ Note that at the time of writing (February 2019), some of the work has already b
 
 ### `MapperFeature`
 
+First, following deprecated features are to be removed from 3.0:
+
+* `USE_STD_BEAN_NAMING`: should always be enabled, no need for old slightly differing algorithm
+* `AUTO_DETECT_xxx`: old limited settings superceded by more granular settings -- frees up 5 features
+
+And defaults to following features will be changed:
+
 * `SORT_PROPERTIES_ALPHABETICALLY`: default to `true` (`false` really doesn't make much sense since it is unstable, and arbitrary based on JVM/JDK)
 
 ### `DeserializationFeature`
 
+Changes to defaults:
+
 * `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`)
 * `FAIL_ON_UNKNOWN_PROPERTIES`: default to `false`? (TOP REQUEST by users)
 
+Other changes, potential:
+
+* Although all features still make sense, would make sense to try to combine some, and/or create new type of configuration to use instead of feature -- for example
+    * `FAIL_xxx` are all kind of similar. `DeserializationFail`, or "check" or... ?
+    * `READ_xxx_as_yyy`, similarly
+    * `ACCEPT_xxx_as_yyy`, similarly
+
 ### `SerializationFeature`
 
+Changes to defaults:
+
 * `FAIL_ON_EMPTY_BEANS`: default to `false`
+
+Other changes, potential:
+
+* Most if not all features seem to make sense, but there are groups that could use unification of some kind
+    * `FAIL_ON_xxx`
+    * `WRITE_xxx_as_yyy`
 
 ## Changes to Date/Time defaults
 
