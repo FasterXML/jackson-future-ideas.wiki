@@ -1,6 +1,8 @@
  JSTEP-4: Unchecked `JacksonException` to replace checked `JsonProcessingException`
 
-Note: matching github issue: [#37](../issues/37)
+Note: matching github issue: [#37](../issues/37). Related implementation issues:
+
+* Databind: https://github.com/FasterXML/jackson-databind/issues/2177
 
 ## Author
 
@@ -9,3 +11,41 @@ Tatu Saloranta (@cowtowncoder)
 ## Version history
 
 2019-02-10: first skeletal revision
+
+## Background
+
+Although choice of `JsonProcessingException` to extend `IOException` made sense originally, later developments -- in particular, Java 8 Streams and functional approach in general -- have made use of checked exceptions cumbersome for many use cases. And although there are minor benefits to being able to simply let underlying `IOException`s propagate through reading, actual work to catch and rethrow these are streaming API is quite modest (verified by brief investigation to number of actual stream-read methods).
+
+But due to backwards compatibility concerns, change of base exception type has not been possible within 2.x releases.
+
+Now that we are working on 3.0 we can, however, make this change. Compared to alternative of providing alternate subtypes of `ObjectMapper`, `ObjectReader` and/or `ObjectWriter` (ones that do not declare checked exceptions for methods), this leads to simpler API.
+
+## Proposal
+
+### New shared base exception
+
+It is proposed that we add `JacksonException` that directly extends `RuntimeException`.
+
+An alternative would be for it to extend `UncheckedIOException` (an existing JDK type): problem is that one can only be created if there is an actual `IOException` to wrap -- and this would only be true for streaming read/write methods, but not for exceptions Jackson itself throws.
+
+### Handling of stream-level `IOException`s from reading/writing
+
+One thing to consider when wrapping low-level `IOException` from `InputStream` and `OutputStream` is whether to:
+
+1. Throw a new type of subtype of `JacksonException` (`JacksonIOException`), OR
+2. Wrap these as `UncheckedIOException`s and only make Jackson's "own" exception (thrown by it directly, not by wrapping) be subtypes of `JacksonException`
+
+Although both approaches would work,  our current thinking is to go with (1).
+
+### Mapping existing exception hierarchy to new hierarchy
+
+First question on mapping is whether to use existing names, and to what degree. At extremes we could:
+
+1. Rename everything to optimal names (mostly get rid of "json" in names), or
+2. Keep all existing exception names, and at most add new types (approach similar to how 2.x developed)
+
+We should probably do something in-between, to try to balance convenience of upgrade (if names remain mostly the same, only import statements need to be changed, see [JSTEP-1](JSTEP-1)) with the goal of improving naming in general.
+
+*TODO* - actual detailed proposal
+
+
