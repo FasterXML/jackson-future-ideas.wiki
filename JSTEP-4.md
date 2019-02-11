@@ -46,6 +46,18 @@ First question on mapping is whether to use existing names, and to what degree. 
 
 We should probably do something in-between, to try to balance convenience of upgrade (if names remain mostly the same, only import statements need to be changed, see [JSTEP-1](JSTEP-1)) with the goal of improving naming in general.
 
-*TODO* - actual detailed proposal
+Here are currently proposed changes to naming:
+
+* Streaming:
+    * `JsonProcessingException` -> `StreamProcessingException`
+    * `JsonParseException` -> `StreamReadException`
+    * `JsonGenerationException` -> `StreamWriteException`
+* Databind:
+    * `JsonMappingException` -> `DatabindException`
+
+### Open Issues
+
+Currently (2.x) only databind-level (`JsonMappingException`) exceptions contain logical position within decoded/encoded content. But although streaming exceptions can not create such location in 2.x, with 3.0 we can change this through new context object that parser/generators have... so how should we expose such additional information? Perhaps there could/should be co-variant accessors for location information... ?
+
 
 
