@@ -1,6 +1,6 @@
-# JSTEP-3: `JsonNode` changes for Jackson 3:
+# `JsonNode` improvements for Jackson 3
 
-Note: matching github issue: [#36](../issues/36)
+Related change issues:
 
 ## Author
 
