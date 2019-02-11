@@ -8,7 +8,8 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-2019-01-26: first skeletal revision
+* 2019-01-26: first skeletal revision
+* 2019-02-10: copy existing plan over from earlier wiki page, with minimal edits
 
 ## Background
 
