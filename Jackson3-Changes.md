@@ -11,11 +11,12 @@ NOTE: contents, discussion be moved to https://github.com/FasterXML/jackson3-dev
 
 ## Structural
 
-### Maven modules (jars)
+### Maven modules (jars), Java packages
 
 * Embed some/all Java8 modules
     * Embed "parameter names", "datatypes" (`Optional`)
     * Need to think of Java 8 date/time module (size)
+* Renaming/repackaging: see [JSTEP-1](JSTEP-1)
 
 ### Git Repos
 
