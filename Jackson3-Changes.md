@@ -7,7 +7,6 @@ NOTE: contents, discussion be moved to https://github.com/FasterXML/jackson3-dev
 ## JVM/JDK Compatibility
 
 * Jackson 3.x will require and be based on Java 8
-    * with possible exception of `jackson-core` and `jackson-annotations` (?)
 
 ## Structural
 
