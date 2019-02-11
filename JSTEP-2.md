@@ -10,7 +10,11 @@ Tatu Saloranta (@cowtowncoder)
 
 * 2019-02-10: create skeletal version
 
-## TL; DNR;
+## Overview
+
+During Jackson 2.x development, certain default settings have proven either problematic by development team, or non-intuitive/non-optimal by users: latter indicated both by filed issues and comments on mailing list discussions. Since default settings and behavior are important part of the public API, changes have had to wait until major version change in most cases.
+
+This document details proposed/planned changes.
 
 ## Prior Work
 
