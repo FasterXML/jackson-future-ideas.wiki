@@ -1,6 +1,4 @@
-# JSTEP-2: Jackson 3 default setting, behavior changes
-
-Note: matching github issue: [#35](../issues/35)
+# Jackson 3 default setting, behavior changes
 
 ## Author
 
