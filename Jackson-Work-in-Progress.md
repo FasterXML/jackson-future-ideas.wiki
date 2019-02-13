@@ -32,6 +32,8 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ### 2.9
 
+* https://github.com/FasterXML/jackson-core/issues/516: `_inputPtr` OBO
+
 ## Simple Things
 
 ### 3.0
