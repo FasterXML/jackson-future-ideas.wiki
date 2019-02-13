@@ -36,6 +36,8 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ### 3.0
 
+* Annotations
+    * https://github.com/FasterXML/jackson-annotations/pull/149: Use `@Repeated` on annotations like `JsonSubtypes.Type`
 * Streaming
     * Remove mutability of `JsonGenerator`: NOTE, `CharacterEscapes` hard (due to JSONP); pretty-printer easier, max-non-escaped easy too? Features?
     * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
