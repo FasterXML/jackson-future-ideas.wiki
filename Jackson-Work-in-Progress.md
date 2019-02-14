@@ -48,6 +48,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 * Streaming
 * Databind
+    * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Other
