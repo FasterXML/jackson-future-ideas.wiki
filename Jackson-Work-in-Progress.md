@@ -69,11 +69,17 @@ None.
 
 ### 2.10
 
+Databind
+
 * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
-* https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
-* https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
+* https://github.com/FasterXML/jackson-databind/issues/2237: (XML) `JsonNode` improvements.
 * https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
+
+Other
+
+* https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
+* https://github.com/FasterXML/jackson-jr/issues/32: (Jackson-jr) Support subset of Jackson annotations (`@JsonProperty` et al)
 
 ### 2.9
 
