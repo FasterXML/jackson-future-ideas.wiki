@@ -47,6 +47,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 ### 2.10
 
 * Streaming
+    * https://github.com/FasterXML/jackson-core/pull/518: Perf improvement for `int`/`long` decoding from `char-backed sources
 * Databind
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
 * Dataformats, binary
