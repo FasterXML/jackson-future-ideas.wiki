@@ -32,6 +32,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ### 2.9
 
+* https://github.com/FasterXML/jackson-dataformats-text/issues/122: CSV. `readValues(null)`, infinite loop?
 
 ## Simple Things
 
