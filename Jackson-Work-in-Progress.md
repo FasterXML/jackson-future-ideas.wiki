@@ -89,6 +89,10 @@ Other
 
 Note: many Big Ideas now included on [JSTEP](JSTEP) page.
 
+But a scratchpad for stuff can be retained...
+
+* Add new `JsonToken` type for "Native Object Id Reference", mostly for YAML?
+
 ## Documentation
 
 (NOTE: need to include in some better way, but for now just need a place to add ideas)
