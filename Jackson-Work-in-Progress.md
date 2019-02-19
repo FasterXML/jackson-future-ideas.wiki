@@ -81,6 +81,7 @@ Other
 
 * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
 * https://github.com/FasterXML/jackson-jr/issues/32: (Jackson-jr) Support subset of Jackson annotations (`@JsonProperty` et al)
+* https://github.com/FasterXML/jackson-dataformats-text/issues/123: (YAML) Problem with ObjectId
 
 ### 2.9
 
