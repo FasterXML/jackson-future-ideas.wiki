@@ -115,7 +115,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-modules-base/pull/70: Afterburner, `MapperFeature.ALLOW_COERCION_OF_SCALARS` (28-Jan-2019)
 * https://github.com/FasterXML/jackson-dataformats-text/issues/63 (yaml): Null Object Ids written.
 * https://github.com/FasterXML/jackson-core/issues/516: `_inputPtr` OBO (13-Feb-2019)
-* https://github.com/FasterXML/jackson-dataformats-text/issues/122: CSV. `readValues(null)`, infinite loop
+* https://github.com/FasterXML/jackson-dataformats-text/issues/122: CSV. `readValues(null)`, infinite loop (18-Feb-2019)
 
 ### 2.10
 
