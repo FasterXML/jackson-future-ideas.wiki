@@ -76,6 +76,7 @@ Databind
 * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
 * https://github.com/FasterXML/jackson-databind/issues/2237: (XML) `JsonNode` improvements.
 * https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
+* https://github.com/FasterXML/jackson-dataformats-text/issues/123 (YAML): ObjectId/Anchor problem
 
 Other
 
