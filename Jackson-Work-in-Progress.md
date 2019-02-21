@@ -16,7 +16,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ## Last updates
 
-* 25-Jan-2019, tatu: Incremental progress, mostly for 2.10
+* 20-Feb-2019, tatu: Fixes, fixes, fixes
 * 15-Dec-2018, tatu: With release `2.9.8`, trim down "recently completed"
 * 29-Oct-2018, tatu: Create the initial version
 
@@ -52,9 +52,10 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
-* Other
+* Dataformats, text
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
+    * https://github.com/FasterXML/jackson-dataformats-text/issues/90: (YAML) base64 problems
 
 ### 2.9
 
