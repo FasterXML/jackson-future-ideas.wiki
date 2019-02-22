@@ -59,6 +59,8 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ### 2.9
 
+* https://github.com/FasterXML/jackson-dataformat-xml/issues/333: (XML) no Decorator applied
+
 None.
 
 ## Important Things
