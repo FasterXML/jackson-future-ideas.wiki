@@ -46,7 +46,6 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 ### 2.10
 
 * Streaming
-    * https://github.com/FasterXML/jackson-core/pull/518: Perf improvement for `int`/`long` decoding from `char-backed sources
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
@@ -139,6 +138,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-databind/pull/2241: Add `PropertyNamingStrategy.LOWER_DOT_CASE` (04-Feb-2019)
 * https://github.com/FasterXML/jackson-databind/issues/1675: Remove `IOException` from String/`byte[]` sourced parse methods (04-Feb-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2236: `Double.NaN`, polymorphic type info due to serialization as String (08-Feb-2019)
+* https://github.com/FasterXML/jackson-core/pull/518: Perf improvement for `int`/`long` decoding from `char-backed sources
 
 ### 3.0
 
