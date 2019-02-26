@@ -28,7 +28,6 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 * https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
 * https://github.com/FasterXML/jackson-core/issues/498: better Java 9+ module name support with `moditect` Maven plug-in (https://github.com/moditect/moditect)
-* https://github.com/FasterXML/jackson-modules-base/issues/49 (PR https://github.com/FasterXML/jackson-modules-base/pull/50): (afterburner) Locking of class loading
 
 ### 2.9
 
@@ -124,6 +123,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-dataformats-text/issues/63 (yaml): Null Object Ids written.
 * https://github.com/FasterXML/jackson-core/issues/516: `_inputPtr` OBO (13-Feb-2019)
 * https://github.com/FasterXML/jackson-dataformats-text/issues/122: CSV. `readValues(null)`, infinite loop (18-Feb-2019)
+* https://github.com/FasterXML/jackson-modules-base/issues/49: (afterburner) Locking of class loading (16-Feb-2019)
 * https://github.com/FasterXML/jackson-dataformats-text/issues/123: (YAML) Problem with ObjectId (20-Feb-2019)
 * https://github.com/FasterXML/jackson-dataformat-xml/issues/333: (XML) no Decorator applied
 
