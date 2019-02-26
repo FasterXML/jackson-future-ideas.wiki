@@ -60,7 +60,6 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ### 2.9
 
-* https://github.com/FasterXML/jackson-dataformat-xml/issues/333: (XML) no Decorator applied
 
 None.
 
@@ -126,6 +125,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-core/issues/516: `_inputPtr` OBO (13-Feb-2019)
 * https://github.com/FasterXML/jackson-dataformats-text/issues/122: CSV. `readValues(null)`, infinite loop (18-Feb-2019)
 * https://github.com/FasterXML/jackson-dataformats-text/issues/123: (YAML) Problem with ObjectId (20-Feb-2019)
+* https://github.com/FasterXML/jackson-dataformat-xml/issues/333: (XML) no Decorator applied
 
 ### 2.10
 
