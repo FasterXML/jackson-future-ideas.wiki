@@ -16,7 +16,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ## Last updates
 
-* 20-Feb-2019, tatu: Fixes, fixes, fixes
+* 26-Feb-2019, tatu: Fixes, fixes, fixes
 * 15-Dec-2018, tatu: With release `2.9.8`, trim down "recently completed"
 * 29-Oct-2018, tatu: Create the initial version
 
@@ -57,7 +57,6 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
     * https://github.com/FasterXML/jackson-dataformats-text/issues/68: (YAML) escaping of reserved names
-    * https://github.com/FasterXML/jackson-dataformats-text/issues/90: (YAML) base64 problems
     * https://github.com/FasterXML/jackson-dataformats-text/issues/91: (Properties) escaping or not
 
 ### 2.9
@@ -129,6 +128,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-modules-base/issues/49: (afterburner) Locking of class loading (16-Feb-2019)
 * https://github.com/FasterXML/jackson-dataformats-text/issues/123: (YAML) Problem with ObjectId (20-Feb-2019)
 * https://github.com/FasterXML/jackson-dataformat-xml/issues/333: (XML) no Decorator applied
+* https://github.com/FasterXML/jackson-dataformats-text/issues/90: (YAML) base64 encoding problem (26-Feb-2019)
 
 ### 2.10
 
