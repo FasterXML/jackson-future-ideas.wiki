@@ -42,6 +42,8 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
     * Remove mutability of `JsonGenerator`: NOTE, `CharacterEscapes` hard (due to JSONP); pretty-printer easier, max-non-escaped easy too? Features?
     * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
 * Databind
+* Formats
+   * https://github.com/FasterXML/jackson-dataformats-text/pull/106 (YAML): update to `SnakeYAML` engine
 
 ### 2.10
 
