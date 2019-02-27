@@ -57,6 +57,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
     * https://github.com/FasterXML/jackson-dataformats-text/issues/90: (YAML) base64 problems
+    * https://github.com/FasterXML/jackson-dataformats-text/issues/91: (Properties) escaping or not
 
 ### 2.9
 
