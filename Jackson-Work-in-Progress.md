@@ -20,6 +20,12 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 * 15-Dec-2018, tatu: With release `2.9.8`, trim down "recently completed"
 * 29-Oct-2018, tatu: Create the initial version
 
+## Very Next things:
+
+* Simple / 2.9: https://github.com/FasterXML/jackson-databind/issues/2265 -- Unmodifiable List, polymorphic
+* Simple / 2.9 or 2.10: https://github.com/FasterXML/jackson-dataformats-text/issues/91: (Properties) escaping or not
+
+
 ## Urgent things
 
 ### 3.0
@@ -55,7 +61,6 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 * Dataformats, text
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
-    * https://github.com/FasterXML/jackson-dataformats-text/issues/91: (Properties) escaping or not
 
 ### 2.9
 
