@@ -43,7 +43,6 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
     * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
 * Databind
 * Formats
-   * https://github.com/FasterXML/jackson-dataformats-text/pull/106 (YAML): update to `SnakeYAML` engine
 
 ### 2.10
 
@@ -148,4 +147,4 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 
 * https://github.com/FasterXML/jackson-databind/issues/2176: add `JsonMapper.shared()` (and ditto for other mappers)  (10-Dec-2018)
 * https://github.com/FasterXML/jackson-databind/pull/2196: Type safety wrt `TypeReference`, `ObjectMapper.readValue()` (10-Jan-2019)
-
+* https://github.com/FasterXML/jackson-dataformats-text/pull/106 (YAML): update to `SnakeYAML` engine (27-Feb-2019)
