@@ -20,6 +20,10 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 * 15-Dec-2018, tatu: With release `2.9.8`, trim down "recently completed"
 * 29-Oct-2018, tatu: Create the initial version
 
+## Next likely things:
+
+* (important/2.10) https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
+
 ## Urgent things
 
 ### 3.0
@@ -76,7 +80,6 @@ Databind
 * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
 * https://github.com/FasterXML/jackson-databind/issues/2237: (XML) `JsonNode` improvements.
-* https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
 
 Other
 
