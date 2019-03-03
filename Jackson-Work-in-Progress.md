@@ -22,7 +22,6 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ## Very Next things:
 
-* Simple / 2.9: https://github.com/FasterXML/jackson-databind/issues/2265 -- Unmodifiable List, polymorphic
 * Simple / 2.9 or 2.10: https://github.com/FasterXML/jackson-dataformats-text/issues/91: (Properties) escaping or not
 
 
@@ -133,6 +132,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-dataformat-xml/issues/333: (XML) no Decorator applied
 * https://github.com/FasterXML/jackson-dataformats-text/issues/90: (YAML) base64 encoding problem (26-Feb-2019)
 * https://github.com/FasterXML/jackson-dataformats-text/issues/68: (YAML) escaping of reserved names (27-Feb-2019)
+* https://github.com/FasterXML/jackson-databind/issues/2265 -- Unmodifiable List, polymorphic (02-Mar-2019)
 
 ### 2.10
 
