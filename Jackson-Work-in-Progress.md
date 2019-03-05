@@ -31,10 +31,8 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 ### 2.10
 
 * https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
-* https://github.com/FasterXML/jackson-core/issues/498: better Java 9+ module name support with `moditect` Maven plug-in (https://github.com/moditect/moditect)
 
 ### 2.9
-
 
 ## Simple Things
 
@@ -84,6 +82,7 @@ Databind
 Module info with Moditect:
 
 * Annotations: https://github.com/FasterXML/jackson-annotations/pull/151
+* Streaming: https://github.com/FasterXML/jackson-core/pull/527
 
 Other
 
