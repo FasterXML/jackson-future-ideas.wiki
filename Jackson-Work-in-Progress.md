@@ -81,6 +81,10 @@ Databind
 * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
 * https://github.com/FasterXML/jackson-databind/issues/2237: (XML) `JsonNode` improvements.
 
+Module info with Moditect:
+
+* Annotations: https://github.com/FasterXML/jackson-annotations/pull/151
+
 Other
 
 * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
