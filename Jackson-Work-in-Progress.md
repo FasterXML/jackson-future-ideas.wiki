@@ -57,6 +57,8 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 * Dataformats, text
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
+* Other
+    * https://github.com/FasterXML/jackson-datatypes-collections/issues/45 (Guava): `HostAndPort`
 
 ### 2.9
 
