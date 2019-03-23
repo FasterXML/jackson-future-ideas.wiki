@@ -59,6 +59,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
 * Other
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/45 (Guava): `HostAndPort`
+    * https://github.com/FasterXML/jackson-modules-base/pull/52 (MrBean): allow overrides
 
 ### 2.9
 
