@@ -52,6 +52,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
+    * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Dataformats, text
