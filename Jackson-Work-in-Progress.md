@@ -8,7 +8,7 @@ Contents are divided in 3 sections, of actionable (*) things:
 2. Simple things -- low(er) hanging fruits that are likely easily fixable but also important (i.e. non-trivial)
 3. Important -- things that important strategically, or highly "voted", but that are more involved to fix/implement.
 
-as well as one "Recently Completed" addendum.
+as well as one "Recently Completed" addendum. Plus, I try to give "safe harbor" style guestimate on timing of next minor (and in case of 3.0, major) releases.
 
 Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are covered on separate [JSTEP](JSTEP) page.
 
@@ -16,9 +16,18 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ## Last updates
 
-* 26-Feb-2019, tatu: Fixes, fixes, fixes
+* 29-Mar-2019, tatu: Add guestimates for 2.10, 3.0 release timing
 * 15-Dec-2018, tatu: With release `2.9.8`, trim down "recently completed"
 * 29-Oct-2018, tatu: Create the initial version
+
+## When will 2.10 and 3.0 be out?
+
+While patch releases occur somewhat frequently -- after initial minor version, usually once per month for 2 or 3, then 2-3 months after that -- minor versions have gone from "every 3 months" (with 1.x) to "every 6 months" (later 2.x) to "I don't quite know". And with 2.x -> 3.0 work being ambitious, that is even less predictable.
+
+But, currently I think that:
+
+* 2.10 MAY be released by end of April 2019 but IS LIKELY to be released by end of May 2019. Release may well mean "the first release candidate"
+* 3.0 is UNLIKELY to be released BEFORE end of 2019: work is mostly on hold until `2.10` is out, but should pick up after that gets released.
 
 ## Next likely things:
 
