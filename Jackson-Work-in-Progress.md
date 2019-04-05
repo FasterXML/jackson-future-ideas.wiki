@@ -90,11 +90,7 @@ Databind
 * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
 * https://github.com/FasterXML/jackson-databind/issues/2237: (XML) `JsonNode` improvements.
 * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- need `supportsTextualNumbers()` in `JsonParser`?
-
-Module info with Moditect:
-
-* Annotations: https://github.com/FasterXML/jackson-annotations/pull/151
-* Streaming: https://github.com/FasterXML/jackson-core/pull/527
+* https://github.com/FasterXML/jackson-databind/issues/2087: Performance improvement for `BigDecimal` (see the end of comment section)
 
 Other
 
