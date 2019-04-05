@@ -68,7 +68,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
 * Other
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/45 (Guava): `HostAndPort`
-    * https://github.com/FasterXML/jackson-modules-base/pull/52 (MrBean): allow overrides
 
 ### 2.9
 
@@ -167,3 +166,4 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-databind/issues/2176: add `JsonMapper.shared()` (and ditto for other mappers)  (10-Dec-2018)
 * https://github.com/FasterXML/jackson-databind/pull/2196: Type safety wrt `TypeReference`, `ObjectMapper.readValue()` (10-Jan-2019)
 * https://github.com/FasterXML/jackson-dataformats-text/pull/106 (YAML): update to `SnakeYAML` engine (27-Feb-2019)
+* https://github.com/FasterXML/jackson-modules-base/pull/52 (MrBean): allow overrides (04-Apr-2019)
