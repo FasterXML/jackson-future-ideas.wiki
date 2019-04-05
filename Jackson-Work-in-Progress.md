@@ -58,6 +58,7 @@ But, currently I think that:
 ### 2.10
 
 * Streaming
+    * https://github.com/FasterXML/jackson-core/issues/531: incorrect location offset for async parser
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
