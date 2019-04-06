@@ -31,7 +31,6 @@ But, currently I think that:
 
 ## Next likely things:
 
-* (important/2.10) https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
 
 ## Urgent things
 
@@ -82,11 +81,15 @@ But, currently I think that:
 
 ### 2.10
 
-Databind
+Databind - obligatory
 
-* https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
-* https://github.com/FasterXML/jackson-databind/issues/2237: (XML) `JsonNode` improvements.
+
+Databind - important
+
+* https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
+* https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+* https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
 * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
 * https://github.com/FasterXML/jackson-databind/issues/2087: Performance improvement for `BigDecimal` (see the end of comment section)
 
