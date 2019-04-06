@@ -68,7 +68,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
 * Other
-    * https://github.com/FasterXML/jackson-datatypes-collections/issues/45 (Guava): `HostAndPort`
 
 ### 2.9
 
@@ -143,6 +142,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-dataformats-text/issues/68: (YAML) escaping of reserved names (27-Feb-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2265 -- Unmodifiable List, polymorphic (02-Mar-2019)
 * https://github.com/FasterXML/jackson-dataformats-text/issues/91: (textformat/Properties) Should not escape when writing `Properties` object
+* https://github.com/FasterXML/jackson-datatypes-collections/issues/45 (Guava): `HostAndPort`
 
 ### 2.10
 
