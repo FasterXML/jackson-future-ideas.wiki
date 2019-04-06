@@ -87,7 +87,7 @@ Databind
 * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
 * https://github.com/FasterXML/jackson-databind/issues/2237: (XML) `JsonNode` improvements.
-* https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- need `supportsTextualNumbers()` in `JsonParser`?
+* https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
 * https://github.com/FasterXML/jackson-databind/issues/2087: Performance improvement for `BigDecimal` (see the end of comment section)
 
 Other
