@@ -58,7 +58,6 @@ But, currently I think that:
 ### 2.10
 
 * Streaming
-    * https://github.com/FasterXML/jackson-core/issues/531: incorrect location offset for async parser
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
@@ -142,7 +141,8 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-dataformats-text/issues/68: (YAML) escaping of reserved names (27-Feb-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2265 -- Unmodifiable List, polymorphic (02-Mar-2019)
 * https://github.com/FasterXML/jackson-dataformats-text/issues/91: (textformat/Properties) Should not escape when writing `Properties` object
-* https://github.com/FasterXML/jackson-datatypes-collections/issues/45 (Guava): `HostAndPort`
+* https://github.com/FasterXML/jackson-datatypes-collections/issues/45 (Guava): `HostAndPort` (05-Apr-2019)
+* https://github.com/FasterXML/jackson-core/issues/531: incorrect location offset for async parser (05-Apr-2019)
 
 ### 2.10
 
