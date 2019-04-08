@@ -42,6 +42,8 @@ But, currently I think that:
 
 ### 2.9
 
+* JAX-RS: https://github.com/FasterXML/jackson-jaxrs-providers/issues/111 -- annotation equality can not be assumed
+
 ## Simple Things
 
 ### 3.0
