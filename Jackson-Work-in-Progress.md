@@ -72,6 +72,7 @@ But, currently I think that:
 ### 2.9
 
 * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
+* https://github.com/FasterXML/jackson-databind/pull/2297 -- NPE for unknown properties
 
 ## Important Things
 
