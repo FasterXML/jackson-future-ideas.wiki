@@ -68,6 +68,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
 * Other
+    * https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
 
 ### 2.9
 
