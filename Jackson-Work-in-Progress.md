@@ -75,6 +75,7 @@ But, currently I think that:
 ### 2.9
 
 * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
+* https://github.com/FasterXML/jackson-databind/issues/2303: Reference type deserializer, null values
 * https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
 
 ## Important Things
