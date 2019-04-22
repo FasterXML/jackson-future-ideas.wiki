@@ -64,6 +64,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
 * Dataformats, binary
+    * https://github.com/FasterXML/jackson-dataformats-binary/issues/159: (`cbor`) Use of longer-than-optimal encoding for String lengths
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Dataformats, text
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
