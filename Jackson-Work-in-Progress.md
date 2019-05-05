@@ -26,7 +26,7 @@ While patch releases occur somewhat frequently -- after initial minor version, u
 
 But, currently I think that:
 
-* 2.10 MAY be released by end of April 2019 but IS LIKELY to be released by end of May 2019. Release may well mean "the first release candidate"
+* 2.10 MAY be released by end of May 2019 but IS LIKELY to be released by end of June 2019. Release may well mean "the first release candidate"
 * 3.0 is UNLIKELY to be released BEFORE end of 2019: work is mostly on hold until `2.10` is out, but should pick up after that gets released.
 
 ## Next likely things:
@@ -39,6 +39,11 @@ But, currently I think that:
 ### 2.10
 
 * https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
+* Java 9 Modules work:
+    * https://github.com/FasterXML/jackson-modules-base/pull/81
+* Class name validator, a MUST-HAVE for 2.10
+    * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
+
 
 ### 2.9
 
@@ -89,10 +94,6 @@ But, currently I think that:
 * https://github.com/FasterXML/jackson-core/issues/485: Add `vanilla` version for generators, to optimize handling
 
 ### 2.10
-
-Databind - obligatory
-
-* https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
 
 Databind - important
 
