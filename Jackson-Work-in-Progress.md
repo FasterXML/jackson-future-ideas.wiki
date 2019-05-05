@@ -42,7 +42,6 @@ But, currently I think that:
 
 ### 2.9
 
-* JAX-RS: https://github.com/FasterXML/jackson-jaxrs-providers/issues/111 -- annotation equality can not be assumed
 
 ## Simple Things
 
@@ -170,6 +169,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-databind/issues/1675: Remove `IOException` from String/`byte[]` sourced parse methods (04-Feb-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2236: `Double.NaN`, polymorphic type info due to serialization as String (08-Feb-2019)
 * https://github.com/FasterXML/jackson-core/pull/518: Perf improvement for `int`/`long` decoding from `char-backed sources
+* JAX-RS: https://github.com/FasterXML/jackson-jaxrs-providers/issues/111 -- annotation equality can not be assumed (05-May-2019)
 
 ### 3.0
 
