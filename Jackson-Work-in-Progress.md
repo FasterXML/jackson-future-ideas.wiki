@@ -68,7 +68,6 @@ But, currently I think that:
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
-    * https://github.com/FasterXML/jackson-databind/issues/2311: Unnecessary multi-view check creation
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Dataformats, text
@@ -173,6 +172,8 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-databind/issues/2236: `Double.NaN`, polymorphic type info due to serialization as String (08-Feb-2019)
 * https://github.com/FasterXML/jackson-core/pull/518: Perf improvement for `int`/`long` decoding from `char-backed sources
 * JAX-RS: https://github.com/FasterXML/jackson-jaxrs-providers/issues/111 -- annotation equality can not be assumed (05-May-2019)
+* https://github.com/FasterXML/jackson-databind/issues/2311: Unnecessary multi-view check creation
+ (06-May-2019)
 
 ### 3.0
 
