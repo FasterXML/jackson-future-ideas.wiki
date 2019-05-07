@@ -70,7 +70,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
     * https://github.com/FasterXML/jackson-databind/issues/2311: Unnecessary multi-view check creation
 * Dataformats, binary
-    * https://github.com/FasterXML/jackson-dataformats-binary/issues/159: (`cbor`) Use of longer-than-optimal encoding for String lengths
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Dataformats, text
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
@@ -157,6 +156,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-dataformats-text/issues/91: (textformat/Properties) Should not escape when writing `Properties` object
 * https://github.com/FasterXML/jackson-datatypes-collections/issues/45 (Guava): `HostAndPort` (05-Apr-2019)
 * https://github.com/FasterXML/jackson-core/issues/531: incorrect location offset for async parser (05-Apr-2019)
+* https://github.com/FasterXML/jackson-dataformats-binary/issues/159: (`cbor`) Use of longer-than-optimal encoding for String lengths (06-May-2019)
 
 ### 2.10
 
