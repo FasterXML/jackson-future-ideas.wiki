@@ -69,6 +69,8 @@ But, currently I think that:
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
+    * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
+        * PR: https://github.com/FasterXML/jackson-databind/pull/2284
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Dataformats, text
@@ -81,8 +83,6 @@ But, currently I think that:
 
 ### 2.9
 
-* https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
-    * PR: https://github.com/FasterXML/jackson-databind/pull/2284
 * https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
 
 ## Important Things
