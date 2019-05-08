@@ -82,7 +82,6 @@ But, currently I think that:
 ### 2.9
 
 * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
-* https://github.com/FasterXML/jackson-databind/issues/2303: Reference type deserializer, null values
 * https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
 
 ## Important Things
@@ -158,6 +157,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-datatypes-collections/issues/45 (Guava): `HostAndPort` (05-Apr-2019)
 * https://github.com/FasterXML/jackson-core/issues/531: incorrect location offset for async parser (05-Apr-2019)
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/159: (`cbor`) Use of longer-than-optimal encoding for String lengths (06-May-2019)
+* https://github.com/FasterXML/jackson-databind/issues/2303: Reference type deserializer, null values (07-May-2019)
 
 ### 2.10
 
