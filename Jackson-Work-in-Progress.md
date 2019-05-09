@@ -47,8 +47,6 @@ But, currently I think that:
 
 ### 2.9
 
-* https://github.com/FasterXML/jackson-databind/issues/2320 -- 2.9->2.10 breakage of polymorphic serialization
-
 ## Simple Things
 
 ### 3.0
