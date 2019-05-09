@@ -82,6 +82,9 @@ But, currently I think that:
 ### 2.9
 
 * https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
+* AVRO: https://github.com/FasterXML/jackson-dataformats-binary/issues/161
+    * pr https://github.com/FasterXML/jackson-dataformats-binary/pull/162
+
 
 ## Important Things
 
