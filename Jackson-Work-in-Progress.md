@@ -76,7 +76,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
 * Other
-    * https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling
+    * (PR) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling
     * https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
         * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
     * https://github.com/FasterXML/jackson-modules-java8/pull/110: Java 8 date/time PR
