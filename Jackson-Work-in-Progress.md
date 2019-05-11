@@ -69,7 +69,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
     * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
         * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
-    * https://github.com/FasterXML/jackson-databind/issues/2324: problem with `StringCollection`, custom deser
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Dataformats, text
@@ -162,6 +161,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-core/issues/531: incorrect location offset for async parser (05-Apr-2019)
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/159: (`cbor`) Use of longer-than-optimal encoding for String lengths (06-May-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2303: Reference type deserializer, null values (07-May-2019)
+* https://github.com/FasterXML/jackson-databind/issues/2324: problem with `StringCollection`, custom deser (10-May-2019)
 
 ### 2.10
 
