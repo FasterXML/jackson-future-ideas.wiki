@@ -70,6 +70,8 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
         * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
     * https://github.com/FasterXML/jackson-databind/issues/2323: BigDecimal As-plain + As-String combination not working.
+   * https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
+        * Due to "all implicit" vs "all explicit": not sure if should change
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Dataformats, text
@@ -83,7 +85,6 @@ But, currently I think that:
 
 ### 2.9
 
-* https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
 * AVRO: https://github.com/FasterXML/jackson-dataformats-binary/issues/161
     * pr https://github.com/FasterXML/jackson-dataformats-binary/pull/162
 
