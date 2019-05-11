@@ -69,6 +69,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
     * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
         * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
+    * https://github.com/FasterXML/jackson-databind/issues/2323: BigDecimal As-plain + As-String combination not working.
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Dataformats, text
