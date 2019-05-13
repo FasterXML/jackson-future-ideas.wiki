@@ -92,7 +92,8 @@ But, currently I think that:
 
 * AVRO: https://github.com/FasterXML/jackson-dataformats-binary/issues/161
     * pr https://github.com/FasterXML/jackson-dataformats-binary/pull/162
-
+* Java 8 date/time:
+    * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
 
 ## Important Things
 
