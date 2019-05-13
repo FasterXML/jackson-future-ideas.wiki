@@ -49,8 +49,9 @@ But, currently I think that:
 * Class name validator, a MUST-HAVE for 2.10
     * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
 
-
 ### 2.9
+
+* CVE: https://github.com/FasterXML/jackson-databind/issues/2326
 
 ## Simple Things
 
