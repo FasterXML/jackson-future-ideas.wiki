@@ -5,7 +5,7 @@ This page is a "living document" of on-going work, mostly by @cowtowncoder (Tatu
 Contents are divided in 3 sections, of actionable (*) things:
 
 1. Urgent things -- security problems, correctness (corruption), reliability (threading/concurrency)
-2. Simple things -- low(er) hanging fruits that are likely easily fixable but also important (i.e. non-trivial)
+2. Simple things -- low(er) hanging fruits that are likely relatively easily fixable (and important enough to include here)
 3. Important -- things that important strategically, or highly "voted", but that are more involved to fix/implement.
 
 as well as one "Recently Completed" addendum. Plus, I try to give "safe harbor" style guestimate on timing of next minor (and in case of 3.0, major) releases.
