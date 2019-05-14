@@ -80,7 +80,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
 * Java 8 date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
-    * https://github.com/FasterXML/jackson-modules-java8/pull/110: Java 8 date/time PR
+    * (PR) https://github.com/FasterXML/jackson-modules-java8/pull/110: Java 8 date/time -- nanoseconds
     * https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
         * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
 * Other
