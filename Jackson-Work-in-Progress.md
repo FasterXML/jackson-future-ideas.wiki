@@ -31,12 +31,6 @@ But, currently I think that:
 
 ## Next likely things:
 
-## To evaluate:
-
-### 2.9
-
-* https://github.com/FasterXML/jackson-databind/issues/2318: `@JsonCreator`, custom (de)serializers
-
 ## Urgent things
 
 ### 3.0
