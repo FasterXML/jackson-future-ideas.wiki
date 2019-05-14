@@ -45,7 +45,6 @@ But, currently I think that:
 
 ### 2.9
 
-* CVE: https://github.com/FasterXML/jackson-databind/issues/2326
 
 ## Simple Things
 
@@ -166,6 +165,7 @@ Here are things since December 2018, after release of `2.9.8` (except for 3.0 so
 * https://github.com/FasterXML/jackson-dataformats-binary/issues/159: (`cbor`) Use of longer-than-optimal encoding for String lengths (06-May-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2303: Reference type deserializer, null values (07-May-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2324: problem with `StringCollection`, custom deser (10-May-2019)
+* CVE: https://github.com/FasterXML/jackson-databind/issues/2326 (14-MAy-2019)
 
 ### 2.10
 
