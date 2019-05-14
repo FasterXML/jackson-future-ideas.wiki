@@ -80,6 +80,8 @@ But, currently I think that:
 * Java 8 date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
     * (PR) https://github.com/FasterXML/jackson-modules-java8/pull/110: Java 8 date/time -- nanoseconds
+    * https://github.com/FasterXML/jackson-modules-java8/issues/105: LocalTime should be `time`, not `datetime` in schema
+         * (PR) https://github.com/FasterXML/jackson-modules-java8/pull/104
     * https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
         * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
 * Other
