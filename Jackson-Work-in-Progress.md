@@ -33,7 +33,8 @@ But, currently I think that:
 
 ### 2.10
 
-* Java 8 date/time: https://github.com/FasterXML/jackson-modules-java8/issues/112
+* Java 8 date/time: https://github.com/FasterXML/jackson-modules-java8/issues/112 -- JDK 8 vs JDK 10, `Instant`
+* YAML: https://github.com/FasterXML/jackson-dataformats-text/issues/132 -- multi-document, `readValue()`
 
 ## Urgent things
 
