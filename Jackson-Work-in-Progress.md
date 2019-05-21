@@ -112,6 +112,7 @@ Databind - important
 * https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
 * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
 * https://github.com/FasterXML/jackson-databind/issues/2087: Performance improvement for `BigDecimal` (see the end of comment section)
+* https://github.com/FasterXML/jackson-databind/issues/1196: Collect multiple errors
 
 Other
 
