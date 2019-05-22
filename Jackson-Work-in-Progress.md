@@ -34,6 +34,7 @@ But, currently I think that:
 ### 2.10
 
 * Java 8 date/time: https://github.com/FasterXML/jackson-modules-java8/issues/112 -- JDK 8 vs JDK 10, `Instant`
+* Databind: https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype
 
 ## Urgent things
 
