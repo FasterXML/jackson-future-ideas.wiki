@@ -148,54 +148,14 @@ Another dimension of things to work is... documentation.
 
 ## Recently completed
 
-Here are things since December 2018, after release of `2.9.8` (except for 3.0 some earlier too)
+Here are things since December May 25, after release of `2.9.9` (except for 3.0 some earlier too)
 
 ### 2.9
 
-* https://github.com/FasterXML/jackson-datatype-json-org/issues/15 (org.json): Misleading exception when trying to deserialize JSON String as `org.json.JSONArray` value (07-Jan-2019)
-* https://github.com/FasterXML/jackson-databind/issues/1408: Sync on `getBounds()` (15-Jan-2019)
-* https://github.com/FasterXML/jackson-core/pull/510: `ArrayIndexOutOfBounds` for unquoted names, reader-parser. (16-Jan-2019)
-* https://github.com/FasterXML/jackson-databind/issues/2221: `DeserializationProblemHandler`, type `Void.class` (17-Jan-2019)
-* https://github.com/FasterXML/jackson-databind/pull/2227: Enum exception typo (18-Jan-2019)
-* https://github.com/FasterXML/jackson-modules-base/pull/70: Afterburner, `MapperFeature.ALLOW_COERCION_OF_SCALARS` (28-Jan-2019)
-* https://github.com/FasterXML/jackson-dataformats-text/issues/63 (yaml): Null Object Ids written.
-* https://github.com/FasterXML/jackson-core/issues/516: `_inputPtr` OBO (13-Feb-2019)
-* https://github.com/FasterXML/jackson-dataformats-text/issues/122: CSV. `readValues(null)`, infinite loop (18-Feb-2019)
-* https://github.com/FasterXML/jackson-modules-base/issues/49: (afterburner) Locking of class loading (16-Feb-2019)
-* https://github.com/FasterXML/jackson-dataformats-text/issues/123: (YAML) Problem with ObjectId (20-Feb-2019)
-* https://github.com/FasterXML/jackson-dataformat-xml/issues/333: (XML) no Decorator applied
-* https://github.com/FasterXML/jackson-dataformats-text/issues/90: (YAML) base64 encoding problem (26-Feb-2019)
-* https://github.com/FasterXML/jackson-dataformats-text/issues/68: (YAML) escaping of reserved names (27-Feb-2019)
-* https://github.com/FasterXML/jackson-databind/issues/2265 -- Unmodifiable List, polymorphic (02-Mar-2019)
-* https://github.com/FasterXML/jackson-dataformats-text/issues/91: (textformat/Properties) Should not escape when writing `Properties` object
-* https://github.com/FasterXML/jackson-datatypes-collections/issues/45 (Guava): `HostAndPort` (05-Apr-2019)
-* https://github.com/FasterXML/jackson-core/issues/531: incorrect location offset for async parser (05-Apr-2019)
-* https://github.com/FasterXML/jackson-dataformats-binary/issues/159: (`cbor`) Use of longer-than-optimal encoding for String lengths (06-May-2019)
-* https://github.com/FasterXML/jackson-databind/issues/2303: Reference type deserializer, null values (07-May-2019)
-* https://github.com/FasterXML/jackson-databind/issues/2324: problem with `StringCollection`, custom deser (10-May-2019)
-* CVE: https://github.com/FasterXML/jackson-databind/issues/2326 (14-MAy-2019)
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/161 -- problem with Unions, schema evolution
-
 ### 2.10
-
-* https://github.com/FasterXML/jackson-databind/issues/2223: Add `missingNode()` method in `JsonNodeFactory` (11-Jan-2019)
-* https://github.com/FasterXML/jackson-dataformats-binary/issues/155: Only flush outputs when FLUSH_PASSED_TO_STREAM is allowed (14-Jan-2019)
-* https://github.com/FasterXML/jackson-core/issues/464: Add "maximum unescaped char" limit option in `JsonFactory.builder()` (14-Jan-2019)
-* https://github.com/FasterXML/jackson-databind/issues/2189: Bounds checks (`int`, `long`) for `TreeTraversingParser` (and verify `TokenBuffer`'s too) (16-Jan-2019)
-* https://github.com/FasterXML/jackson-databind/issues/2211: change in `ObjectMapper.readTree()` for "no content" return value in 2.9 (24-Jan-2019)
-* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/issues/125: Ignore missing entities when lazy loading is enabled, if (newly added) `Feature.WRITE_MISSING_ENTITIES_AS_NULL` is enabled (24-Jan-2019)
-* https://github.com/FasterXML/jackson-databind/issues/2220: avoid short-circuit for `ObjectMapper.convertValue()` (25-Jan-2019)
-* https://github.com/FasterXML/jackson-databind/pull/2241: Add `PropertyNamingStrategy.LOWER_DOT_CASE` (04-Feb-2019)
-* https://github.com/FasterXML/jackson-databind/issues/1675: Remove `IOException` from String/`byte[]` sourced parse methods (04-Feb-2019)
-* https://github.com/FasterXML/jackson-databind/issues/2236: `Double.NaN`, polymorphic type info due to serialization as String (08-Feb-2019)
-* https://github.com/FasterXML/jackson-core/pull/518: Perf improvement for `int`/`long` decoding from `char-backed sources
-* JAX-RS: https://github.com/FasterXML/jackson-jaxrs-providers/issues/111 -- annotation equality can not be assumed (05-May-2019)
-* https://github.com/FasterXML/jackson-databind/issues/2311: Unnecessary multi-view check creation
- (06-May-2019)
 
 ### 3.0
 
-* https://github.com/FasterXML/jackson-databind/issues/2176: add `JsonMapper.shared()` (and ditto for other mappers)  (10-Dec-2018)
 * https://github.com/FasterXML/jackson-databind/pull/2196: Type safety wrt `TypeReference`, `ObjectMapper.readValue()` (10-Jan-2019)
 * https://github.com/FasterXML/jackson-dataformats-text/pull/106 (YAML): update to `SnakeYAML` engine (27-Feb-2019)
 * https://github.com/FasterXML/jackson-modules-base/pull/52 (MrBean): allow overrides (04-Apr-2019)
