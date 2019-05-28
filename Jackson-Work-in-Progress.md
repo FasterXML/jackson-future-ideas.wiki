@@ -51,6 +51,7 @@ But, currently I think that:
 
 ### 2.9
 
+* https://github.com/FasterXML/jackson-databind/issues/2334: Another CVE, post-2.9.9 (may need a micro-patch)
 
 ## Simple Things
 
