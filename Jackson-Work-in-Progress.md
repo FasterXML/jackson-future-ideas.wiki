@@ -47,6 +47,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-modules-base/pull/81
 * Class name validator, a MUST-HAVE for 2.10
     * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
+* JAX-RS: https://github.com/FasterXML/jackson-jaxrs-providers/issues/113 -- wrong scope for `@JacksonAnnotations`
 
 ### 2.9
 
