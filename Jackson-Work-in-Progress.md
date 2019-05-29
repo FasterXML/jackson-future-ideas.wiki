@@ -48,7 +48,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-modules-base/pull/81
 * Class name validator, a MUST-HAVE for 2.10
     * https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction for `ClassNameValidator`, for default typing, `@JsonTypeInfo`
-* JAX-RS: https://github.com/FasterXML/jackson-jaxrs-providers/issues/113 -- wrong scope for `@JacksonAnnotations`
 
 ### 2.9
 
@@ -159,6 +158,7 @@ Here are things since December May 25, after release of `2.9.9` (except for 3.0 
 
 * (databind) https://github.com/FasterXML/jackson-core/issues/533: BOM unaccounted for wrt `Location` (28-May-2019)
     * (PR) https://github.com/FasterXML/jackson-core/pull/534
+* (JAX-RS( https://github.com/FasterXML/jackson-jaxrs-providers/issues/113 -- wrong scope for `@JacksonAnnotations`
 
 ### 3.0
 
