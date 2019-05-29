@@ -2,18 +2,18 @@
 
 This page is a "living document" of on-going work, mostly by @cowtowncoder (Tatu), although other committers are welcome to update it as well.
 
-Contents are divided in multiple sections, first of actionable (*) things:
+Contents are divided in multiple sections, first in a few kinds of actionable (*) things:
 
-0. Things to evaluate -- haven't yet had a chance to fully grok
-1. Urgent things -- security problems, correctness (corruption), reliability (threading/concurrency)
-2. Simple things -- low(er) hanging fruits that are likely relatively easily fixable (and important enough to include here)
-3. Important -- things that important strategically, or highly "voted", but that are more involved to fix/implement.
+* Things to evaluate -- haven't yet had a chance to fully grok
+* Urgent to fix -- security problems, correctness (corruption), reliability (threading/concurrency)
+* Simple to fix -- low(er) hanging fruits that are likely relatively easily fixable (and important enough to include here)
+* Important to fix -- things that important strategically, or highly "voted", but that are more involved to fix/implement.
 
-and then one other theoretically-cationally category
+and then one other theoretically-actionable category:
 
 1. Things to contemplate (not easy to fix and not even sure if behavior should change and/or if attempting to fix is worth the hassle or even possible)
 
-as well as one "Recently Completed" addendum. Plus, I try to give "safe harbor" style guestimate on timing of next minor (and in case of 3.0, major) releases.
+as finally the "Recently Completed" addendum. Plus, I try to give "safe harbor" style guesstimate on timing of next minor (and in case of 3.0, major) releases.
 
 Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are covered on separate [JSTEP](JSTEP) page.
 
@@ -32,7 +32,7 @@ While patch releases occur somewhat frequently -- after initial minor version, u
 
 But, currently I think that:
 
-* 2.10 MAY be released by end of May 2019 but IS LIKELY to be released by end of June 2019. Release may well mean "the first release candidate"
+* 2.10 MAY be released by mid June 2019 but IS LIKELY to be released by end of June 2019. Release may well mean "the first release candidate"
 * 3.0 is UNLIKELY to be released BEFORE end of 2019: work is mostly on hold until `2.10` is out, but should pick up after that gets released.
 
 ## To evaluate
@@ -90,9 +90,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
     * (PR) https://github.com/FasterXML/jackson-modules-java8/pull/110: Java 8 date/time -- nanoseconds
     * https://github.com/FasterXML/jackson-modules-java8/issues/105: LocalTime should be `time`, not `datetime` in schema
-         * (PR) https://github.com/FasterXML/jackson-modules-java8/pull/104
-    * https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
-        * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
+        * (PR) https://github.com/FasterXML/jackson-modules-java8/pull/104
 * Collections
     * (PR) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
@@ -136,6 +134,8 @@ These entries have been evaluated and deemed not-actionable at this point in tim
     * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
     * Due to "all implicit" vs "all explicit": not sure if should change
+* (Java8) https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
+    * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
 
 ## Big Ideas
 
