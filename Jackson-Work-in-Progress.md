@@ -114,8 +114,6 @@ Databind - important
 * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
 * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
-* https://github.com/FasterXML/jackson-databind/issues/2087: Performance improvement for `BigDecimal` (see the end of comment section)
-* https://github.com/FasterXML/jackson-databind/issues/1196: Collect multiple errors
 
 Other
 
@@ -130,10 +128,13 @@ Other
 
 These entries have been evaluated and deemed not-actionable at this point in time:
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
-    * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
-    * Due to "all implicit" vs "all explicit": not sure if should change
+* Databind
+    * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
+        * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
+    * https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
+        * Due to "all implicit" vs "all explicit": not sure if should change
+    * https://github.com/FasterXML/jackson-databind/issues/2087: Performance improvement for `BigDecimal` (see the end of comment section)
+    * https://github.com/FasterXML/jackson-databind/issues/1196: Collect multiple errors
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
     * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
 
