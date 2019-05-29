@@ -2,11 +2,16 @@
 
 This page is a "living document" of on-going work, mostly by @cowtowncoder (Tatu), although other committers are welcome to update it as well.
 
-Contents are divided in 3 sections, of actionable (*) things:
+Contents are divided in multiple sections, first of actionable (*) things:
 
+0. Things to evaluate -- haven't yet had a chance to fully grok
 1. Urgent things -- security problems, correctness (corruption), reliability (threading/concurrency)
 2. Simple things -- low(er) hanging fruits that are likely relatively easily fixable (and important enough to include here)
 3. Important -- things that important strategically, or highly "voted", but that are more involved to fix/implement.
+
+and then one other theoretically-cationally category
+
+1. Things to contemplate (not easy to fix and not even sure if behavior should change and/or if attempting to fix is worth the hassle or even possible)
 
 as well as one "Recently Completed" addendum. Plus, I try to give "safe harbor" style guestimate on timing of next minor (and in case of 3.0, major) releases.
 
@@ -73,11 +78,7 @@ But, currently I think that:
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
-    * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
-        * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
     * https://github.com/FasterXML/jackson-databind/issues/2323: BigDecimal As-plain + As-String combination not working.
-   * https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
-        * Due to "all implicit" vs "all explicit": not sure if should change
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Dataformats, text
@@ -126,6 +127,15 @@ Other
    * PR: https://github.com/FasterXML/jackson-dataformats-text/pull/105
 
 ### 2.9
+
+## Things to contemplate
+
+These entries have been evaluated and deemed not-actionable at this point in time:
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
+    * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
+    * Due to "all implicit" vs "all explicit": not sure if should change
 
 ## Big Ideas
 
