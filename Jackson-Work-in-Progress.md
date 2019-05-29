@@ -70,8 +70,6 @@ But, currently I think that:
 
 * Streaming
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
-    * https://github.com/FasterXML/jackson-core/issues/533: BOM unaccounted for wrt `Location`
-        * (PR) https://github.com/FasterXML/jackson-core/pull/534
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
@@ -157,6 +155,9 @@ Here are things since December May 25, after release of `2.9.9` (except for 3.0 
 ### 2.9
 
 ### 2.10
+
+* (databind) https://github.com/FasterXML/jackson-core/issues/533: BOM unaccounted for wrt `Location` (28-May-2019)
+    * (PR) https://github.com/FasterXML/jackson-core/pull/534
 
 ### 3.0
 
