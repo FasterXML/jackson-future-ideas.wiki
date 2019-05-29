@@ -89,8 +89,6 @@ But, currently I think that:
 * Java 8 date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
     * (PR) https://github.com/FasterXML/jackson-modules-java8/pull/110: Java 8 date/time -- nanoseconds
-    * https://github.com/FasterXML/jackson-modules-java8/issues/105: LocalTime should be `time`, not `datetime` in schema
-        * (PR) https://github.com/FasterXML/jackson-modules-java8/pull/104
 * Collections
     * (PR) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
@@ -168,8 +166,8 @@ Here are things since December May 25, after release of `2.9.9` (except for 3.0 
 ### 2.10
 
 * (databind) https://github.com/FasterXML/jackson-core/issues/533: BOM unaccounted for wrt `Location` (28-May-2019)
-    * (PR) https://github.com/FasterXML/jackson-core/pull/534
-* (JAX-RS( https://github.com/FasterXML/jackson-jaxrs-providers/issues/113 -- wrong scope for `@JacksonAnnotations`
+* (JAX-RS( https://github.com/FasterXML/jackson-jaxrs-providers/issues/113 -- wrong scope for `@JacksonAnnotations` (28-May-2019)
+* (Java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/105: LocalTime should be `time`, not `datetime` in schema (28-May-2019)
 
 ### 3.0
 
