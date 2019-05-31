@@ -23,8 +23,6 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 * 30-May-2019, tatu: Reorder "important" before "simple" (because, yeah...)
 * 16-May-2019, tatu: Move now obsolete "recently completed" after 2.9.9 release, to make room
-* 29-Mar-2019, tatu: Add guestimates for 2.10, 3.0 release timing
-* 15-Dec-2018, tatu: With release `2.9.8`, trim down "recently completed"
 * 29-Oct-2018, tatu: Create the initial version
 
 ## When will 2.10 and 3.0 be out?
