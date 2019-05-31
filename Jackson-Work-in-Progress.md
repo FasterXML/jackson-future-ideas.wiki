@@ -105,6 +105,7 @@ Other
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Dataformats, text
+    * https://github.com/FasterXML/jackson-dataformats-text/issues/134: (CSV) not closing input
     * https://github.com/FasterXML/jackson-dataformats-text/issues/116: (YAML) handle "null" String by quoting
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
