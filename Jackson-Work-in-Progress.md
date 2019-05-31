@@ -84,7 +84,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformats-text/issues/116: (YAML) handle "null" String by quoting
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
-    * https://github.com/FasterXML/jackson-dataformats-text/issues/133: (YAML) Document multi-doc use case, differences
 * Java 8 date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
     * (PR) https://github.com/FasterXML/jackson-modules-java8/pull/110: Java 8 date/time -- nanoseconds
@@ -147,6 +146,7 @@ But a scratchpad for stuff can be retained...
 
 Another dimension of things to work is... documentation.
 
+* https://github.com/FasterXML/jackson-dataformats-text/issues/133: (YAML) Document multi-doc use case, differences
 * Rewrite `jackson-databind` `README` to make it plain that JSON is NOT the only supported format: add examples, links
 * Write blog entries about:
     1. How does property introspection COMPLETELY work
