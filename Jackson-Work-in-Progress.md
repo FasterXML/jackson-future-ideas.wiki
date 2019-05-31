@@ -57,6 +57,30 @@ But, currently I think that:
 
 * https://github.com/FasterXML/jackson-databind/issues/2334: Another CVE, post-2.9.9 (may need a micro-patch)
 
+## Important Things
+
+### 3.0
+
+* Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
+* https://github.com/FasterXML/jackson-databind/issues/2246: "Iterable" `JavaType` for `Stream`, `Iterator` etc
+* https://github.com/FasterXML/jackson-core/issues/485: Add `vanilla` version for generators, to optimize handling
+
+### 2.10
+
+Databind - important
+
+* https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
+* https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+* https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
+* https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
+
+Other
+
+* https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
+* https://github.com/FasterXML/jackson-jr/issues/32: (Jackson-jr) Support subset of Jackson annotations (`@JsonProperty` et al)
+
+### 2.9
+
 ## Simple Things
 
 ### 3.0
@@ -91,30 +115,6 @@ But, currently I think that:
     * (PR) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/51 (PR)
-
-### 2.9
-
-## Important Things
-
-### 3.0
-
-* Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
-* https://github.com/FasterXML/jackson-databind/issues/2246: "Iterable" `JavaType` for `Stream`, `Iterator` etc
-* https://github.com/FasterXML/jackson-core/issues/485: Add `vanilla` version for generators, to optimize handling
-
-### 2.10
-
-Databind - important
-
-* https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
-* https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
-* https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
-* https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
-
-Other
-
-* https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
-* https://github.com/FasterXML/jackson-jr/issues/32: (Jackson-jr) Support subset of Jackson annotations (`@JsonProperty` et al)
 
 ### 2.9
 
