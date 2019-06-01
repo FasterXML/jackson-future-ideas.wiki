@@ -167,7 +167,8 @@ Here are things since December May 25, after release of `2.9.9` (except for 3.0 
 * (JAX-RS) https://github.com/FasterXML/jackson-jaxrs-providers/issues/113 -- wrong scope for `@JacksonAnnotations` (28-May-2019)
 * (Java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/105: LocalTime should be `time`, not `datetime` in schema (28-May-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction `PolymorphicTypeValidator`, for limiting subtypes allowed by default typing, `@JsonTypeInfo` (30-May-2019)
-* (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/100: (Properties) -- allow support for Prefixes
+* (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/100: (Properties) -- allow support for Prefixes (30-May-2019)
+* (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/50: (yaml) -- quote empty String always
 
 ### 3.0
 
