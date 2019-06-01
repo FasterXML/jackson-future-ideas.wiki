@@ -109,7 +109,6 @@ Other
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
 * Java 8 date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
-    * (PR) https://github.com/FasterXML/jackson-modules-java8/pull/110: Java 8 date/time -- nanoseconds
 * Collections
     * (PR) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
@@ -130,6 +129,7 @@ These entries have been evaluated and deemed not-actionable at this point in tim
     * https://github.com/FasterXML/jackson-databind/issues/1196: Collect multiple errors
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
     * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
+    * (date/time) https://github.com/FasterXML/jackson-modules-java8/issues/109: `Instant`, integer/nanoseconds -- probably NOT a bug, but need to verify
 
 ## Big Ideas
 
