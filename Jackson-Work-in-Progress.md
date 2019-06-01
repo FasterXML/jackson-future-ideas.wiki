@@ -104,7 +104,6 @@ Other
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Dataformats, text
-    * https://github.com/FasterXML/jackson-dataformats-text/issues/134: (CSV) not closing input
     * https://github.com/FasterXML/jackson-dataformats-text/issues/116: (YAML) handle "null" String by quoting
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
@@ -170,7 +169,7 @@ Here are things since December May 25, after release of `2.9.9` (except for 3.0 
 * (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/50: (yaml) -- quote empty String always (31-May-2019)
 * (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/116: (yaml) -- quote "null" String value always (31-May-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2338: `JsonNode.withArray()`, result type (31-May-2019)
-
+* (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/134: (CSV) not closing input (01-Jun-2019)
 
 ### 3.0
 
