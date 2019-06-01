@@ -169,6 +169,7 @@ Here are things since December May 25, after release of `2.9.9` (except for 3.0 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction `PolymorphicTypeValidator`, for limiting subtypes allowed by default typing, `@JsonTypeInfo` (30-May-2019)
 * (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/100: (Properties) -- allow support for Prefixes (30-May-2019)
 * (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/50: (yaml) -- quote empty String always
+* (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/116: (yaml) -- quote "null" String value always
 
 ### 3.0
 
