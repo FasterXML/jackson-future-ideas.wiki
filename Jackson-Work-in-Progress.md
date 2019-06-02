@@ -169,6 +169,7 @@ Here are things since December May 25, after release of `2.9.9` (except for 3.0 
 * (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/116: (yaml) -- quote "null" String value always (31-May-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2338: `JsonNode.withArray()`, result type (31-May-2019)
 * (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/134: (CSV) not closing input (01-Jun-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2339: Suboptimal return type for `ObjectNode.set()`
 
 ### 3.0
 
