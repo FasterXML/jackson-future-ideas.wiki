@@ -5,6 +5,7 @@ This page is a "living document" of on-going work, mostly by @cowtowncoder (Tatu
 Contents are divided in multiple sections, first in a few kinds of actionable (*) things:
 
 * Things to evaluate -- haven't yet had a chance to fully grok
+* Next up -- items to start work on (or being worked on)
 * Urgent to fix -- security problems, correctness (corruption), reliability (threading/concurrency)
 * Simple to fix -- low(er) hanging fruits that are likely relatively easily fixable (and important enough to include here)
 * Important to fix -- things that important strategically, or highly "voted", but that are more involved to fix/implement.
@@ -42,6 +43,19 @@ But, currently I think that:
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps
 
+## Next up
+
+(usually simple entries)
+
+* Databind/2.10:
+    * https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
+    * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
+    * https://github.com/FasterXML/jackson-databind/issues/2323: BigDecimal As-plain + As-String combination not working.
+* Java 8 date/time:
+    * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
+
+### Simple
+
 ## Urgent things
 
 ### 3.0
@@ -68,10 +82,8 @@ But, currently I think that:
 
 Databind - important
 
-* https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
 * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
-* https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
 
 Other
 
@@ -100,14 +112,11 @@ Other
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
-    * https://github.com/FasterXML/jackson-databind/issues/2323: BigDecimal As-plain + As-String combination not working.
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Dataformats, text
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/311: (XML) namespace binding issue
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
-* Java 8 date/time:
-    * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
 * Collections
     * (PR) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
