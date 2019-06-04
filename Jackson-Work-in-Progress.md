@@ -85,6 +85,7 @@ Databind - important
 
 * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
+* https://github.com/FasterXML/jackson-databind/issues/1983: `MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`, type id case
 
 Other
 
