@@ -70,6 +70,7 @@ But, currently I think that:
 ### 2.9
 
 * https://github.com/FasterXML/jackson-databind/issues/2334: Another CVE, post-2.9.9 (may need a micro-patch)
+* https://github.com/FasterXML/jackson-databind/issues/2341: ... and another CVE -- first allocate CVE ID
 
 ## Important Things
 
