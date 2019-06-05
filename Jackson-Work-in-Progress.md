@@ -49,7 +49,6 @@ But, currently I think that:
 (usually simple entries)
 
 * Databind/2.10:
-    * https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
     * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
     * https://github.com/FasterXML/jackson-databind/issues/2323: BigDecimal As-plain + As-String combination not working.
 * Java 8 date/time:
@@ -181,6 +180,8 @@ Here are things since December May 25, after release of `2.9.9` (except for 3.0 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2338: `JsonNode.withArray()`, result type (31-May-2019)
 * (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/134: (CSV) not closing input (01-Jun-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2339: Suboptimal return type for `ObjectNode.set()`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
+(04-Jun-2019)
 
 ### 3.0
 
