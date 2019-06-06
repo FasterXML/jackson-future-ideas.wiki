@@ -39,7 +39,6 @@ But, currently I think that:
 
 ### 2.10
 
-* Databind: https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps
 
 ## Next up
@@ -49,6 +48,7 @@ But, currently I think that:
 * Databind/2.10:
     * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
     * https://github.com/FasterXML/jackson-databind/issues/2323: BigDecimal As-plain + As-String combination not working.
+    * https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype
 * Java 8 date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
 
