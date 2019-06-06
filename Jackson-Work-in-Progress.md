@@ -41,7 +41,6 @@ But, currently I think that:
 
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps
-* Avro: https://github.com/FasterXML/jackson-dataformats-binary/issues/164 -- reader/writer schema, union
 
 ## Next up
 
@@ -90,6 +89,7 @@ Other
 
 * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
 * https://github.com/FasterXML/jackson-jr/issues/32: (Jackson-jr) Support subset of Jackson annotations (`@JsonProperty` et al)
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/164 -- reader/writer schema, union
 
 ## Simple Things
 
