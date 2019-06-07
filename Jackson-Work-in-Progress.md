@@ -51,8 +51,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype
 * Java 8 date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
-* Other:
-    * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/131: update dependency
 
 ### Simple
 
