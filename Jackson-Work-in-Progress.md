@@ -51,6 +51,8 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype
 * Java 8 date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
+* Misc
+   * https://github.com/FasterXML/jackson-databind/issues/2347: Links to JSON Schema generator
 
 ### Simple
 
