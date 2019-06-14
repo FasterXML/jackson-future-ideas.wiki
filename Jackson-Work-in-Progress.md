@@ -39,7 +39,6 @@ But, currently I think that:
 
 ### 2.10
 
-* Streaming: https://github.com/FasterXML/jackson-core/issues/539 -- reduce max size of recycled chunks
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
 * XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/340 -- Woodstox vs stax2 version issue for 2.9.9
@@ -192,6 +191,7 @@ Here are things since December May 25, after release of `2.9.9` (except for 3.0 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2339: Suboptimal return type for `ObjectNode.set()`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
 (04-Jun-2019)
+* (streaming) https://github.com/FasterXML/jackson-core/issues/539 -- reduce max size of recycled chunks (14-Jun-2019)
 
 ### 3.0
 
