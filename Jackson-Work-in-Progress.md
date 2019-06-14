@@ -1,6 +1,6 @@
 # Jackson & Friends WIP
 
-This page is a "living document" of on-going work, mostly by @cowtowncoder (Tatu), although other committers are welcome to update it as well.
+This page is a "living document" of on-going work, mostly by `@cowtowncoder` (Tatu), although other committers are welcome to update it as well.
 
 Contents are divided in multiple sections, first in a few kinds of actionable (*) things:
 
@@ -39,6 +39,7 @@ But, currently I think that:
 
 ### 2.10
 
+* Streaming: https://github.com/FasterXML/jackson-core/issues/539 -- reduce max size of recycled chunks
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
 * XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/340 -- Woodstox vs stax2 version issue for 2.9.9
