@@ -45,6 +45,7 @@ But, currently I think that:
 
 ### Misc other:
 
+* (woodstox) https://github.com/FasterXML/woodstox/issues/70 -- Moditect -- but maybe Shade some deps? 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/77 -- Can not use woodstox SAX Parser with JAXB due to unrecognized feature
 
 ## Next up
