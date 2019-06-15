@@ -54,7 +54,6 @@ But, currently I think that:
 * Java 8 date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
 * Misc
-   * https://github.com/FasterXML/jackson-databind/issues/2347: Links to JSON Schema generator
    * (woodstox) https://github.com/FasterXML/woodstox/issues/70 -- Moditect -- but maybe Shade some deps? 
    * (woodstox) https://github.com/FasterXML/woodstox/issues/77 -- Can not use woodstox SAX Parser with JAXB due to unrecognized feature
 
