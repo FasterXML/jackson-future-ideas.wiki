@@ -43,11 +43,6 @@ But, currently I think that:
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
 * XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/340 -- Woodstox vs stax2 version issue for 2.9.9
 
-### Misc other:
-
-* (woodstox) https://github.com/FasterXML/woodstox/issues/70 -- Moditect -- but maybe Shade some deps? 
-* (woodstox) https://github.com/FasterXML/woodstox/issues/77 -- Can not use woodstox SAX Parser with JAXB due to unrecognized feature
-
 ## Next up
 
 (usually simple entries)
@@ -60,6 +55,8 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
 * Misc
    * https://github.com/FasterXML/jackson-databind/issues/2347: Links to JSON Schema generator
+   * (woodstox) https://github.com/FasterXML/woodstox/issues/70 -- Moditect -- but maybe Shade some deps? 
+   * (woodstox) https://github.com/FasterXML/woodstox/issues/77 -- Can not use woodstox SAX Parser with JAXB due to unrecognized feature
 
 ### Simple
 
