@@ -43,6 +43,7 @@ But, currently I think that:
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
 * XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/340 -- Woodstox vs stax2 version issue for 2.9.9
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2358 -- `Optional` as POJO?
+* JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 
 ## Next up
 
