@@ -33,7 +33,7 @@ While patch releases occur somewhat frequently -- after initial minor version, u
 
 But, currently I think that:
 
-* 2.10 MAY be released by mid June 2019 but IS LIKELY to be released by end of June 2019. Release may well mean "the first release candidate"
+* 2.10 MAY be released by mid July 2019 but IS LIKELY to be released by end of July 2019. Release may well mean "the first release candidate"
 * 3.0 is UNLIKELY to be released BEFORE end of 2019: work is mostly on hold until `2.10` is out, but should pick up after that gets released.
 
 ## To evaluate
@@ -51,6 +51,8 @@ But, currently I think that:
 
 (usually simple entries)
 
+* Streaming/2.10:
+    * https://github.com/FasterXML/jackson-core/issues/541: incorrect `BufferRecycler` index mapping for "concat char[] buffer"
 * Databind/2.10:
     * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
     * https://github.com/FasterXML/jackson-databind/issues/2323: BigDecimal As-plain + As-String combination not working.
