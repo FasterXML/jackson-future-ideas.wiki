@@ -44,6 +44,7 @@ But, currently I think that:
 * XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/340 -- Woodstox vs stax2 version issue for 2.9.9
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2358 -- `Optional` as POJO?
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
+* Streaming: https://github.com/FasterXML/jackson-core/pull/540 -- bad `byte` to `int` conversion
 
 ## Next up
 
