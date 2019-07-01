@@ -46,6 +46,7 @@ But, currently I think that:
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2358 -- `Optional` as POJO?
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 * Streaming: https://github.com/FasterXML/jackson-core/pull/540 -- bad `byte` to `int` conversion
+* Avro: https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 
 ## Next up
 
