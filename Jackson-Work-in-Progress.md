@@ -48,6 +48,7 @@ But, currently I think that:
 * Streaming: https://github.com/FasterXML/jackson-core/pull/540 -- bad `byte` to `int` conversion
 * Avro: https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 * CBOR: https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
+* JUG: https://github.com/cowtowncoder/java-uuid-generator/issues/30 -- something about misuse of crypto API
 
 ## Next up
 
