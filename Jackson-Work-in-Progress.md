@@ -55,8 +55,6 @@ But, currently I think that:
 
 * Streaming/2.10:
     * https://github.com/FasterXML/jackson-core/issues/541: incorrect `BufferRecycler` index mapping for "concat char[] buffer"
-* Databind/2.9:
-    * https://github.com/FasterXML/jackson-databind/pull/2374: NPE for "registered modules"
 * Databind/2.10:
     * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
     * https://github.com/FasterXML/jackson-databind/issues/2323: BigDecimal As-plain + As-String combination not working.
@@ -179,9 +177,11 @@ Another dimension of things to work is... documentation.
 
 ## Recently completed
 
-Here are things since December May 25, after release of `2.9.9` (except for 3.0 some earlier too)
+Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some earlier too)
 
 ### 2.9
+
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2374: NPE for "registered modules"
 
 ### 2.10
 
