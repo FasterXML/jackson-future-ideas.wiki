@@ -54,6 +54,8 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformats-text/issues/129 -- More quoting
          * https://github.com/FasterXML/jackson-dataformats-text/pull/137 (PR for above)
 * JUG: https://github.com/cowtowncoder/java-uuid-generator/issues/30 -- something about misuse of crypto API
+* Date/Time:
+    * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
 
 ## Next up
 
