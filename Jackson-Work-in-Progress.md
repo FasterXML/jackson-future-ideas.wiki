@@ -50,6 +50,9 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/167 -- Apache Avro lib problem?
 * CBOR: https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
+* YAML:
+    * https://github.com/FasterXML/jackson-dataformats-text/issues/129 -- More quoting
+         * https://github.com/FasterXML/jackson-dataformats-text/pull/137 (PR for above)
 * JUG: https://github.com/cowtowncoder/java-uuid-generator/issues/30 -- something about misuse of crypto API
 
 ## Next up
