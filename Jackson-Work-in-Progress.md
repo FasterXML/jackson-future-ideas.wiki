@@ -56,6 +56,7 @@ But, currently I think that:
 * JUG: https://github.com/cowtowncoder/java-uuid-generator/issues/30 -- something about misuse of crypto API
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
+   * https://github.com/FasterXML/jackson-modules-java8/issues/115 -- ignoring custom serializer
 
 ## Next up
 
