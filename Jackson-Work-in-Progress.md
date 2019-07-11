@@ -56,7 +56,6 @@ But, currently I think that:
 * JUG: https://github.com/cowtowncoder/java-uuid-generator/issues/30 -- something about misuse of crypto API
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
-   * https://github.com/FasterXML/jackson-modules-java8/issues/115 -- ignoring custom serializer
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
 
 ## Next up
@@ -69,6 +68,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype
 * Java 8 date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
+    *    * https://github.com/FasterXML/jackson-modules-java8/issues/115 -- ignoring custom serializer
 * Misc
    * (woodstox) https://github.com/FasterXML/woodstox/issues/70 -- Moditect -- but maybe Shade some deps? 
    * (woodstox) https://github.com/FasterXML/woodstox/issues/77 -- Can not use woodstox SAX Parser with JAXB due to unrecognized feature
