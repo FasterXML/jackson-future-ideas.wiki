@@ -48,6 +48,8 @@ But, currently I think that:
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 * Streaming: https://github.com/FasterXML/jackson-core/pull/540 -- bad `byte` to `int` conversion
 * Avro
+    * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union type problem
+        * (PR) https://github.com/FasterXML/jackson-dataformats-binary/pull/170 
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/167 -- Apache Avro lib problem?
 * CBOR: https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
