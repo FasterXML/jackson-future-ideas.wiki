@@ -87,8 +87,6 @@ But, currently I think that:
 
 ### 2.9
 
-* https://github.com/FasterXML/jackson-databind/issues/2334: Another CVE, post-2.9.9 (may need a micro-patch)
-* https://github.com/FasterXML/jackson-databind/issues/2341: ... and another CVE -- first allocate CVE ID
 
 ## Important Things
 
@@ -189,6 +187,8 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 
 ### 2.9
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2334: Another CVE, post-2.9.9 (may need a micro-patch)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2341: ... and another CVE -- first allocate CVE ID
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2374: NPE for "registered modules"
 
 ### 2.10
