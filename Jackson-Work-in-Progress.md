@@ -72,7 +72,6 @@ But, currently I think that:
     *    * https://github.com/FasterXML/jackson-modules-java8/issues/115 -- ignoring custom serializer
 * Misc
    * (woodstox) https://github.com/FasterXML/woodstox/issues/70 -- Moditect -- but maybe Shade some deps? 
-   * (woodstox) https://github.com/FasterXML/woodstox/issues/77 -- Can not use woodstox SAX Parser with JAXB due to unrecognized feature
 
 ### Simple
 
