@@ -63,8 +63,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
     * https://github.com/FasterXML/jackson-databind/issues/2323: BigDecimal As-plain + As-String combination not working.
     * https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype
-* Java 8 date/time:
-    * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
 * YAML: https://github.com/FasterXML/jackson-dataformats-text/issues/129 -- More quoting
     * https://github.com/FasterXML/jackson-dataformats-text/pull/137 (PR for above)
 
@@ -199,6 +197,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 (04-Jun-2019)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/65: Allow registration of custom readers, writers (to support 3rd party, custom types)  (10-Jun-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/539 -- reduce max size of recycled chunks (14-Jun-2019)
+* https://github.com/FasterXML/jackson-modules-java8/issues/121: `MonthDaySerializer` can not deserialize from array (16-Jul-2019)
 
 ### 3.0
 
