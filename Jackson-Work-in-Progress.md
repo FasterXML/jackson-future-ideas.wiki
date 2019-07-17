@@ -68,7 +68,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype
 * Java 8 date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
-    * https://github.com/FasterXML/jackson-modules-java8/issues/115 -- ignoring custom serializer
 * YAML: https://github.com/FasterXML/jackson-dataformats-text/issues/129 -- More quoting
     * https://github.com/FasterXML/jackson-dataformats-text/pull/137 (PR for above)
 
