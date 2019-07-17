@@ -72,8 +72,6 @@ But, currently I think that:
 * Java 8 date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/107: `MonthDaySerializer` serialization
     *    * https://github.com/FasterXML/jackson-modules-java8/issues/115 -- ignoring custom serializer
-* Misc
-   * (woodstox) https://github.com/FasterXML/woodstox/issues/70 -- Moditect -- but maybe Shade some deps? 
 
 ### Simple
 
@@ -216,3 +214,6 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * https://github.com/FasterXML/jackson-modules-base/pull/52 (MrBean): allow overrides (04-Apr-2019)
 * https://github.com/FasterXML/jackson-databind/pull/2297 -- NPE for unknown properties (11-Apr-2019)
 
+### Other
+
+* (woodstox) https://github.com/FasterXML/woodstox/issues/70 -- Moditect -- but maybe Shade some deps? (15-Jul-2019)
