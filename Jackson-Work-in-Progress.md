@@ -43,7 +43,6 @@ But, currently I think that:
 * https://github.com/FasterXML/jackson-databind/issues/2379 -- mix-ins, subtype annotation
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
-* XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/340 -- Woodstox vs stax2 version issue for 2.9.9
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2358 -- `Optional` as POJO?
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 * Avro
