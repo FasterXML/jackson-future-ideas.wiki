@@ -46,7 +46,6 @@ But, currently I think that:
 * XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/340 -- Woodstox vs stax2 version issue for 2.9.9
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2358 -- `Optional` as POJO?
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
-* Streaming: https://github.com/FasterXML/jackson-core/pull/540 -- bad `byte` to `int` conversion
 * Avro
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union type problem
         * (PR) https://github.com/FasterXML/jackson-dataformats-binary/pull/170 
@@ -188,6 +187,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2334: Another CVE, post-2.9.9 (may need a micro-patch)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2341: ... and another CVE -- first allocate CVE ID
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2374: NPE for "registered modules"
+* (streaming): https://github.com/FasterXML/jackson-core/pull/540 -- bad `byte` to `int` conversion (16-Jul-2019)
 
 ### 2.10
 
