@@ -78,11 +78,8 @@ But, currently I think that:
 ### 2.10
 
 * https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
-* Java 9 Modules work:
-    * https://github.com/FasterXML/jackson-modules-base/pull/81
 
 ### 2.9
-
 
 ## Important Things
 
