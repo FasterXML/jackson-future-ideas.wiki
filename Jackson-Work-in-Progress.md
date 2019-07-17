@@ -100,7 +100,6 @@ Other
 
 * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/65: Allow registration of custom readers, writers (to support 3rd party, custom types) 
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/164 -- reader/writer schema, union
 
 ## Simple Things
@@ -198,6 +197,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2339: Suboptimal return type for `ObjectNode.set()`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
 (04-Jun-2019)
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/65: Allow registration of custom readers, writers (to support 3rd party, custom types)  (10-Jun-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/539 -- reduce max size of recycled chunks (14-Jun-2019)
 
 ### 3.0
