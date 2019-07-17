@@ -51,7 +51,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/167 -- Apache Avro lib problem?
 * CBOR: https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
-* JUG: https://github.com/cowtowncoder/java-uuid-generator/issues/30 -- something about misuse of crypto API
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
