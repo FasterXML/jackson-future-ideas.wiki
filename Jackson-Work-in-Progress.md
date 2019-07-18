@@ -59,6 +59,7 @@ But, currently I think that:
 (usually simple entries)
 
 * Databind/2.10:
+    * https://github.com/FasterXML/jackson-databind/issues/2382: Support `AutoClosable`
     * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
     * https://github.com/FasterXML/jackson-databind/issues/2323: BigDecimal As-plain + As-String combination not working.
     * https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype
