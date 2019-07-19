@@ -66,8 +66,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2323: BigDecimal As-plain + As-String combination not working.
     * https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype
 
-### Simple
-
 ## Urgent things
 
 ### 3.0
@@ -132,6 +130,7 @@ Other
     * (PR) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/51 (PR)
+* Properties: https://github.com/FasterXML/jackson-dataformats-text/issues/139
 
 ## Things to contemplate
 
