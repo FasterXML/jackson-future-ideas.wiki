@@ -130,7 +130,7 @@ Other
     * (PR) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/51 (PR)
-* Properties: https://github.com/FasterXML/jackson-dataformats-text/issues/139
+* Properties: https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source
 
 ## Things to contemplate
 
