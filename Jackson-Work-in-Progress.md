@@ -54,6 +54,7 @@ But, currently I think that:
 * CBOR: https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
+    * https://github.com/FasterXML/jackson-modules-java8/issues/120 -- non-equal ser/deser with nanos for `Instant`
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
 
 ## Next up
