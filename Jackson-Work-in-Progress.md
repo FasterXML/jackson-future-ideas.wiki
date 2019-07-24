@@ -42,6 +42,7 @@ But, currently I think that:
 
 * Kotlin:
     * https://github.com/FasterXML/jackson-module-kotlin/issues/239 -- sealed classes, subtypes
+        * ^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/240
 * Databind:
     * https://github.com/FasterXML/jackson-databind/issues/2379 -- mix-ins, subtype annotation
     * https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps
