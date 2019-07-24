@@ -67,6 +67,8 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
+* Formats
+    * Properties: https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source
 
 ## Urgent things
 
@@ -130,7 +132,6 @@ Other
     * (PR) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/51 (PR)
-* Properties: https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source
 
 ## Things to contemplate
 
