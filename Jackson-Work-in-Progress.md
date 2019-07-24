@@ -198,7 +198,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (streaming) https://github.com/FasterXML/jackson-core/issues/539 -- reduce max size of recycled chunks (14-Jun-2019)
 * https://github.com/FasterXML/jackson-modules-java8/issues/121: `MonthDaySerializer` can not deserialize from array (16-Jul-2019)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/129 -- More quoting (17-Jul-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2331 -- `TypeFactory` resolving complex self-referential `List` subtype (23-Jul-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2331 -- `JsonMappingException` through nested getter with generic wildcard return type (23-Jul-2019)
 
 ### 3.0
 
