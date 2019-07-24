@@ -46,6 +46,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
     * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup
     * https://github.com/FasterXML/jackson-databind/issues/2384 -- JsonCreator, type variables
+    * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 * Avro
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union type problem
@@ -56,7 +57,6 @@ But, currently I think that:
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
     * https://github.com/FasterXML/jackson-modules-java8/issues/120 -- non-equal ser/deser with nanos for `Instant`
-* Databind: https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
 
 ## Next up
 
