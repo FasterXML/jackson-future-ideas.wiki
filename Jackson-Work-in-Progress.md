@@ -33,7 +33,7 @@ While patch releases occur somewhat frequently -- after initial minor version, u
 
 But, currently I think that:
 
-* 2.10 MAY be released by mid July 2019 but IS LIKELY to be released by end of July 2019. Release may well mean "the first release candidate"
+* First pre-release candidate (2.10.0.pr1) was released mid-July 2019, so at best 2.10.0 final might be out by end of August 2019
 * 3.0 is UNLIKELY to be released BEFORE end of 2019: work is mostly on hold until `2.10` is out, but should pick up after that gets released.
 
 ## To evaluate
@@ -50,6 +50,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup
     * https://github.com/FasterXML/jackson-databind/issues/2384 -- JsonCreator, type variables
     * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
+* XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/351 -- Any getter filtering
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 * Avro
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union type problem
