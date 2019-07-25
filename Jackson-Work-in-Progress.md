@@ -50,7 +50,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup
     * https://github.com/FasterXML/jackson-databind/issues/2384 -- JsonCreator, type variables
     * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
-* XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/351 -- Any getter filtering
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 * Avro
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union type problem
@@ -210,7 +209,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/129 -- More quoting (17-Jul-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2331 -- `JsonMappingException` through nested getter with generic wildcard return type (23-Jul-2019)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/140 -- Integer keys for maps (24-Jul-2019)
-
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/351 -- Any getter filtering (24-Jul-2019)
 
 ### 3.0
 
