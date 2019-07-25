@@ -73,7 +73,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * Formats
     * (Properties) https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source
-    * (YAML) https://github.com/FasterXML/jackson-dataformats-text/issues/140
 
 ## Urgent things
 
@@ -209,6 +208,8 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * https://github.com/FasterXML/jackson-modules-java8/issues/121: `MonthDaySerializer` can not deserialize from array (16-Jul-2019)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/129 -- More quoting (17-Jul-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2331 -- `JsonMappingException` through nested getter with generic wildcard return type (23-Jul-2019)
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/140 -- Integer keys for maps (24-Jul-2019)
+
 
 ### 3.0
 
