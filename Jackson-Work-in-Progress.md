@@ -95,6 +95,10 @@ But, currently I think that:
 
 ### 2.10
 
+Streaming
+
+* https://github.com/FasterXML/jackson-core/issues/546 -- add `writeFieldId()` in `JsonWriteContext`
+
 Databind - important
 
 * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
