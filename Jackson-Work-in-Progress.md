@@ -68,6 +68,7 @@ But, currently I think that:
 
 * Databind/2.10:
     * https://github.com/FasterXML/jackson-databind/issues/2393: wrong bounds check for `TreeTraversingParser.getLongValue()`
+    * https://github.com/FasterXML/jackson-databind/issues/2392: custom deserializer, modifier not called
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
