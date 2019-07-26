@@ -50,7 +50,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup
     * https://github.com/FasterXML/jackson-databind/issues/2384 -- JsonCreator, type variables
     * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
-    * * https://github.com/FasterXML/jackson-databind/issues/2390 -- Filter, Iterable
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 * Avro
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union type problem
@@ -70,6 +69,7 @@ But, currently I think that:
 * Databind/2.10:
     * https://github.com/FasterXML/jackson-databind/issues/2393: wrong bounds check for `TreeTraversingParser.getLongValue()`
     * https://github.com/FasterXML/jackson-databind/issues/2392: custom deserializer, modifier not called
+    * https://github.com/FasterXML/jackson-databind/issues/2390: Iterable, Filter
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
