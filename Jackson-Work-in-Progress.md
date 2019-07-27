@@ -82,7 +82,8 @@ But, currently I think that:
 
 ### 2.10
 
-* https://github.com/FasterXML/jackson-core/issues/479: rewrite `BufferRecycler` fix
+* (streaming) https://github.com/FasterXML/jackson-core/issues/547 -- Symbol table rehash crash
+* (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
 
 ### 2.9
 
