@@ -67,7 +67,6 @@ But, currently I think that:
 (usually simple entries)
 
 * Databind/2.10:
-    * https://github.com/FasterXML/jackson-databind/issues/2393: wrong bounds check for `TreeTraversingParser.getLongValue()`
     * https://github.com/FasterXML/jackson-databind/issues/2392: custom deserializer, modifier not called
     * https://github.com/FasterXML/jackson-databind/issues/2390: Iterable, Filter
 * Jackson-jr
@@ -213,6 +212,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2331 -- `JsonMappingException` through nested getter with generic wildcard return type (23-Jul-2019)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/140 -- Integer keys for maps (24-Jul-2019)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/351 -- Any getter filtering (24-Jul-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2393: wrong bounds check for `TreeTraversingParser.getLongValue()` (26-Jul-2019)
 
 ### 3.0
 
