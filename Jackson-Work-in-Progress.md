@@ -82,6 +82,7 @@ But, currently I think that:
 
 ### 2.10
 
+* (databind) *CVE* https://github.com/FasterXML/jackson-databind/issues/2394 -- another gadget
 * (streaming) https://github.com/FasterXML/jackson-core/issues/547 -- Symbol table rehash crash
 * (streaming) https://github.com/FasterXML/jackson-core/issues/548 -- Another symbol table problem
 * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
