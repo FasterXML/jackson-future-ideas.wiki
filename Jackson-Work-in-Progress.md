@@ -84,7 +84,6 @@ But, currently I think that:
 
 ### 2.10
 
-* (streaming) https://github.com/FasterXML/jackson-core/issues/548 -- Another symbol table problem
 * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
 
 ### 2.9
@@ -217,6 +216,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/351 -- Any getter filtering (24-Jul-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2393: wrong bounds check for `TreeTraversingParser.getLongValue()` (26-Jul-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/547 -- Symbol table rehash crash (28-Jul-2019)
+* (streaming) https://github.com/FasterXML/jackson-core/issues/548 -- Another symbol table problem (30-Jul-2019)
 
 ### 3.0
 
