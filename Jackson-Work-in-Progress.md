@@ -66,7 +66,6 @@ But, currently I think that:
 (usually simple entries)
 
 * Databind/2.10:
-    * https://github.com/FasterXML/jackson-databind/issues/2392: custom deserializer, modifier not called
     * https://github.com/FasterXML/jackson-databind/issues/2390: Iterable, Filter
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
@@ -215,6 +214,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (streaming) https://github.com/FasterXML/jackson-core/issues/547 -- Symbol table rehash crash (28-Jul-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/548 -- Another symbol table problem (30-Jul-2019)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/239 -- sealed classes, subtypes
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2392: custom deserializer, modifier not called
 
 ### 3.0
 
