@@ -116,7 +116,7 @@ Other
 * Annotations
     * https://github.com/FasterXML/jackson-annotations/pull/149: Use `@Repeated` on annotations like `JsonSubtypes.Type`
 * Streaming
-    * Remove mutability of `JsonGenerator`: NOTE, `CharacterEscapes` hard (due to JSONP); pretty-printer easier, max-non-escaped easy too? Features?
+    *  Remove mutability of `JsonGenerator`: NOTE, `CharacterEscapes` hard (due to JSONP); pretty-printer easier, max-non-escaped easy too? Features?
     * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/1687: JsonView with JsonNode (convenience method)
@@ -126,6 +126,7 @@ Other
 
 * Streaming
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
+    * https://github.com/FasterXML/jackson-core/issues/549: Allow configuration quote character
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
