@@ -40,9 +40,6 @@ But, currently I think that:
 
 ### 2.10
 
-* Kotlin:
-    * https://github.com/FasterXML/jackson-module-kotlin/issues/239 -- sealed classes, subtypes
-        * ^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/240
 * Databind:
     * https://github.com/FasterXML/jackson-databind/issues/2379 -- mix-ins, subtype annotation
     * https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps
@@ -217,6 +214,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2393: wrong bounds check for `TreeTraversingParser.getLongValue()` (26-Jul-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/547 -- Symbol table rehash crash (28-Jul-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/548 -- Another symbol table problem (30-Jul-2019)
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/239 -- sealed classes, subtypes
 
 ### 3.0
 
