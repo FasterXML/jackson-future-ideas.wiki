@@ -90,6 +90,7 @@ But, currently I think that:
 * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
 * https://github.com/FasterXML/jackson-databind/issues/2246: "Iterable" `JavaType` for `Stream`, `Iterator` etc
 * https://github.com/FasterXML/jackson-core/issues/485: Add `vanilla` version for generators, to optimize handling
+    * f.ex. one with no `PrettyPrinter`, using standard quoting
 
 ### 2.10
 
@@ -129,6 +130,7 @@ Other
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuration quote character
 * Databind
+    * https://github.com/FasterXML/jackson-databind/pull/2348: `null` checks for `ObjectMapper`
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
     * https://github.com/FasterXML/jackson-databind/issues/2382: Support `AutoClosable` (NOTE: not as trivial to implement as I thought)
