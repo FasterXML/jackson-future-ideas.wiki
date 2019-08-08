@@ -44,7 +44,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2379 -- mix-ins, subtype annotation
     * https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps
     * https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
-    * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup
     * https://github.com/FasterXML/jackson-databind/issues/2384 -- JsonCreator, type variables
     * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
@@ -58,18 +57,19 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
     * https://github.com/FasterXML/jackson-modules-java8/issues/120 -- non-equal ser/deser with nanos for `Instant`
     * https://github.com/FasterXML/jackson-modules-java8/issues/122 -- auto-register, README
-* Collections
-    * https://github.com/FasterXML/jackson-datatypes-collections/issues/53 -- Guava Optional, `ImmutableList`
 
 ## Next up
 
 (usually simple entries)
 
 * Databind/2.10:
+    * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
+* Collections
+    * https://github.com/FasterXML/jackson-datatypes-collections/issues/53 -- Guava Optional, `ImmutableList`
 * Formats
     * (Properties) https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source
 
