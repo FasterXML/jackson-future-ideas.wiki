@@ -65,8 +65,6 @@ But, currently I think that:
 
 (usually simple entries)
 
-* Afterburder:
-    * https://github.com/FasterXML/jackson-modules-base/issues/83: LICENSE
 * Databind/2.10:
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
@@ -194,6 +192,8 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2341: ... and another CVE -- first allocate CVE ID
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2374: NPE for "registered modules"
 * (streaming): https://github.com/FasterXML/jackson-core/pull/540 -- bad `byte` to `int` conversion (16-Jul-2019)
+* (afterburner): https://github.com/FasterXML/jackson-modules-base/issues/83: Missing ASM License info
+
 
 ### 2.10
 
