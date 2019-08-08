@@ -65,6 +65,8 @@ But, currently I think that:
 
 (usually simple entries)
 
+* Afterburder:
+    * https://github.com/FasterXML/jackson-modules-base/issues/83: LICENSE
 * Databind/2.10:
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
