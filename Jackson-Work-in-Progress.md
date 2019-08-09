@@ -68,8 +68,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
-* Collections
-    * https://github.com/FasterXML/jackson-datatypes-collections/issues/53 -- Guava Optional, `ImmutableList`
 * Formats
     * (Properties) https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source
 
@@ -222,6 +220,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/239 -- sealed classes, subtypes
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2392: custom deserializer, modifier not called (02-Aug-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2390: Iterable, Filter (06-Aug-2019)
+* (collection) https://github.com/FasterXML/jackson-datatypes-collections/issues/53 -- Guava Optional, `ImmutableList` (08-Aug-2019)
 
 ### 3.0
 
