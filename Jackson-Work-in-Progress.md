@@ -89,6 +89,7 @@ But, currently I think that:
 * https://github.com/FasterXML/jackson-databind/issues/2246: "Iterable" `JavaType` for `Stream`, `Iterator` etc
 * https://github.com/FasterXML/jackson-core/issues/485: Add `vanilla` version for generators, to optimize handling
     * f.ex. one with no `PrettyPrinter`, using standard quoting
+* https://github.com/FasterXML/jackson-databind/issues/2418: Offer `BeanDescription` via `Supplier` (or something)
 
 ### 2.10
 
