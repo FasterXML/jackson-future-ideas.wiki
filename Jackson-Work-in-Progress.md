@@ -190,9 +190,10 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2334: Another CVE, post-2.9.9 (may need a micro-patch)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2341: ... and another CVE -- first allocate CVE ID
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2374: NPE for "registered modules"
-* (streaming): https://github.com/FasterXML/jackson-core/pull/540 -- bad `byte` to `int` conversion (16-Jul-2019)
-* (afterburner): https://github.com/FasterXML/jackson-modules-base/issues/83: Missing ASM License info
-
+* (streaming) https://github.com/FasterXML/jackson-core/pull/540 -- bad `byte` to `int` conversion (16-Jul-2019)
+* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/83: Missing ASM License info
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2410: Another CVE (09-Aug-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2420: Another CVE (09-Aug-2019)
 
 ### 2.10
 
