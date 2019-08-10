@@ -65,7 +65,6 @@ But, currently I think that:
 * Streaming/2.10:
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
 * Databind/2.10:
-    * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
@@ -156,6 +155,7 @@ These entries have been evaluated and deemed not-actionable at this point in tim
         * Due to "all implicit" vs "all explicit": not sure if should change
     * https://github.com/FasterXML/jackson-databind/issues/2087: Performance improvement for `BigDecimal` (see the end of comment section)
     * https://github.com/FasterXML/jackson-databind/issues/1196: Collect multiple errors
+    * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup (change order from current)
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
     * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
     * (date/time) https://github.com/FasterXML/jackson-modules-java8/issues/109: `Instant`, integer/nanoseconds -- probably NOT a bug, but need to verify
