@@ -66,7 +66,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-core/issues/546: add `writeFieldId()` in `JsonWriteContext`
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
 * Databind/2.10:
-    * https://github.com/FasterXML/jackson-databind/pull/2348: `null` checks for `ObjectMapper`
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
@@ -222,6 +221,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2392: custom deserializer, modifier not called (02-Aug-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2390: Iterable, Filter (06-Aug-2019)
 * (collection) https://github.com/FasterXML/jackson-datatypes-collections/issues/53 -- Guava Optional, `ImmutableList` (08-Aug-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2348: `null` checks for `ObjectMapper` (09-Aug-2019)
 
 ### 3.0
 
