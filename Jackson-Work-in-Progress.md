@@ -63,7 +63,10 @@ But, currently I think that:
 
 * Streaming/2.10:
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
+    * https://github.com/FasterXML/jackson-core/issues/546: add `writeFieldId()` in `JsonWriteContext`
+    * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
 * Databind/2.10:
+    * https://github.com/FasterXML/jackson-databind/pull/2348: `null` checks for `ObjectMapper`
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
@@ -93,9 +96,6 @@ But, currently I think that:
 
 ### 2.10
 
-Streaming
-
-* https://github.com/FasterXML/jackson-core/issues/546 -- add `writeFieldId()` in `JsonWriteContext`
 
 Databind
 
@@ -126,9 +126,7 @@ Other
 ### 2.10
 
 * Streaming
-    * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
 * Databind
-    * https://github.com/FasterXML/jackson-databind/pull/2348: `null` checks for `ObjectMapper`
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
     * https://github.com/FasterXML/jackson-databind/issues/2382: Support `AutoClosable` (NOTE: not as trivial to implement as I thought)
