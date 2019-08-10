@@ -46,7 +46,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
     * https://github.com/FasterXML/jackson-databind/issues/2384 -- JsonCreator, type variables
     * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
-* JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 * Avro
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union type problem
         * (PR) https://github.com/FasterXML/jackson-dataformats-binary/pull/170 
@@ -159,6 +158,7 @@ These entries have been evaluated and deemed not-actionable at this point in tim
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
     * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
     * (date/time) https://github.com/FasterXML/jackson-modules-java8/issues/109: `Instant`, integer/nanoseconds -- probably NOT a bug, but need to verify
+* JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 
 ## Big Ideas
 
