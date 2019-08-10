@@ -62,6 +62,8 @@ But, currently I think that:
 
 (usually simple entries)
 
+* Streaming/2.10:
+    * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
 * Databind/2.10:
     * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup
 * Jackson-jr
@@ -127,7 +129,6 @@ Other
 
 * Streaming
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
-    * https://github.com/FasterXML/jackson-core/issues/549: Allow configuration quote character
 * Databind
     * https://github.com/FasterXML/jackson-databind/pull/2348: `null` checks for `ObjectMapper`
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
