@@ -41,7 +41,6 @@ But, currently I think that:
 ### 2.10
 
 * Databind:
-    * https://github.com/FasterXML/jackson-databind/issues/2379 -- mix-ins, subtype annotation
     * https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps
     * https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
     * https://github.com/FasterXML/jackson-databind/issues/2384 -- JsonCreator, type variables
