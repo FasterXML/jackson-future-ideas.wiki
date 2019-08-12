@@ -54,7 +54,6 @@ But, currently I think that:
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
     * https://github.com/FasterXML/jackson-modules-java8/issues/120 -- non-equal ser/deser with nanos for `Instant`
-    * https://github.com/FasterXML/jackson-modules-java8/issues/122 -- auto-register, README
 
 ## Next up
 
@@ -221,6 +220,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2390: Iterable, Filter (06-Aug-2019)
 * (collection) https://github.com/FasterXML/jackson-datatypes-collections/issues/53 -- Guava Optional, `ImmutableList` (08-Aug-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2348: `null` checks for `ObjectMapper` (09-Aug-2019)
+* (java 8/datetime https://github.com/FasterXML/jackson-modules-java8/issues/122 -- auto-register, README (11-Aug-2019)
 
 ### 3.0
 
