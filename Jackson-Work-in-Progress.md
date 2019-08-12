@@ -72,6 +72,8 @@ But, currently I think that:
     * (Properties) https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source
 * XML
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
+* JAXB
+    * https://github.com/FasterXML/jackson-modules-base/issues/84 -- Properly initialize DOM deserializer factory
 
 ## Urgent things
 
