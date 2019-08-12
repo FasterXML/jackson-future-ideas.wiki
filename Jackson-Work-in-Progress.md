@@ -70,6 +70,8 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * Formats
     * (Properties) https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source
+* XML
+    * https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
 
 ## Urgent things
 
