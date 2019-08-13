@@ -67,8 +67,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
-* Formats
-    * (Properties) https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source
 * XML
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
 * Date/time:
@@ -234,6 +232,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2348: `null` checks for `ObjectMapper` (09-Aug-2019)
 * (Java8/datetime) https://github.com/FasterXML/jackson-modules-java8/issues/122 -- auto-register, README (11-Aug-2019)
 * (jaxb) https://github.com/FasterXML/jackson-modules-base/issues/84 -- Properly initialize DOM deserializer factory (13-Aug-2019)
+* (Properties) https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source (13-Aug-2019)
 
 ### 3.0
 
