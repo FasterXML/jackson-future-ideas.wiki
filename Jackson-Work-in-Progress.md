@@ -77,6 +77,7 @@ But, currently I think that:
 * Date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/106 -- Odd value, "7", accepted.
     * https://github.com/FasterXML/jackson-modules-java8/issues/86 -- `Optional`, polymorphic types
+    * (EASY) https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
 
 ## Urgent things
 
