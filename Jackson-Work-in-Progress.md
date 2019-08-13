@@ -78,6 +78,8 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-modules-java8/issues/106 -- Odd value, "7", accepted.
     * https://github.com/FasterXML/jackson-modules-java8/issues/86 -- `Optional`, polymorphic types
     * (EASY) https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
+    * https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive
+        * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
 
 ## Urgent things
 
