@@ -71,8 +71,6 @@ But, currently I think that:
     * (Properties) https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source
 * XML
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
-* JAXB
-    * https://github.com/FasterXML/jackson-modules-base/issues/84 -- Properly initialize DOM deserializer factory
 * Date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/106 -- Odd value, "7", accepted.
     * https://github.com/FasterXML/jackson-modules-java8/issues/86 -- `Optional`, polymorphic types
@@ -234,7 +232,8 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2390: Iterable, Filter (06-Aug-2019)
 * (collection) https://github.com/FasterXML/jackson-datatypes-collections/issues/53 -- Guava Optional, `ImmutableList` (08-Aug-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2348: `null` checks for `ObjectMapper` (09-Aug-2019)
-* (java 8/datetime https://github.com/FasterXML/jackson-modules-java8/issues/122 -- auto-register, README (11-Aug-2019)
+* (Java8/datetime) https://github.com/FasterXML/jackson-modules-java8/issues/122 -- auto-register, README (11-Aug-2019)
+* (jaxb) https://github.com/FasterXML/jackson-modules-base/issues/84 -- Properly initialize DOM deserializer factory (13-Aug-2019)
 
 ### 3.0
 
