@@ -49,7 +49,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union type problem
         * (PR) https://github.com/FasterXML/jackson-dataformats-binary/pull/170 
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
-    * https://github.com/FasterXML/jackson-dataformats-binary/issues/167 -- Apache Avro lib problem?
 * CBOR: https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
@@ -165,6 +164,10 @@ These entries have been evaluated and deemed not-actionable at this point in tim
     * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
     * (date/time) https://github.com/FasterXML/jackson-modules-java8/issues/109: `Instant`, integer/nanoseconds -- probably NOT a bug, but need to verify
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
+* Formats
+    * Avro
+        * https://github.com/FasterXML/jackson-dataformats-binary/issues/167 -- Apache Avro lib 1.8/1.9 problem
+
 
 ## Big Ideas
 
