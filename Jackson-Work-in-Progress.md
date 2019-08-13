@@ -74,6 +74,8 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
 * JAXB
     * https://github.com/FasterXML/jackson-modules-base/issues/84 -- Properly initialize DOM deserializer factory
+* Date/time:
+    * https://github.com/FasterXML/jackson-modules-java8/issues/106 -- Odd value, "7", accepted.
 
 ## Urgent things
 
