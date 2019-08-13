@@ -76,6 +76,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-modules-base/issues/84 -- Properly initialize DOM deserializer factory
 * Date/time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/106 -- Odd value, "7", accepted.
+    * https://github.com/FasterXML/jackson-modules-java8/issues/86 -- `Optional`, polymorphic types
 
 ## Urgent things
 
