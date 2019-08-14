@@ -62,7 +62,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
     * https://github.com/FasterXML/jackson-core/issues/546: add `writeFieldId()` in `JsonWriteContext`
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
-* Databind/2.10:
+    * https://github.com/FasterXML/jackson-core/issues/552: Move `WRITE_NUMBERS_AS_STRINGS` from "general" to JSON-specific write feature
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
