@@ -46,9 +46,11 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2384 -- JsonCreator, type variables
     * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
 * Avro
-    * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union type problem
-        * (PR) https://github.com/FasterXML/jackson-dataformats-binary/pull/170 
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
+    * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union type problem
+        * (PR) https://github.com/FasterXML/jackson-dataformats-binary/pull/176
+    * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union, parse exception
+         * https://github.com/FasterXML/jackson-dataformats-binary/pull/176
 * CBOR: https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
