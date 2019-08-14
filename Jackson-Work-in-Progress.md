@@ -45,6 +45,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
     * https://github.com/FasterXML/jackson-databind/issues/2384 -- JsonCreator, type variables
     * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
+    * https://github.com/FasterXML/jackson-databind/issues/2422 -- Scala Map, type refinement work-arounds.
 * Avro
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union, parse exception
