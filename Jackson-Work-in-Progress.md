@@ -64,7 +64,6 @@ But, currently I think that:
 
 * Streaming/2.10:
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
-    * https://github.com/FasterXML/jackson-core/issues/546: add `writeFieldId()` in `JsonWriteContext`
     * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
     * https://github.com/FasterXML/jackson-core/issues/552: Move `WRITE_NUMBERS_AS_STRINGS` from "general" to JSON-specific write feature
 * Jackson-jr
