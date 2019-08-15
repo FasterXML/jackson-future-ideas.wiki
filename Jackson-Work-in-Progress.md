@@ -48,8 +48,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2422 -- Scala Map, type refinement work-arounds.
 * Avro
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
-    * https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union, parse exception
-        * (PR) https://github.com/FasterXML/jackson-dataformats-binary/pull/176
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/173 -- Union ser performance
          * https://github.com/FasterXML/jackson-dataformats-binary/pull/175
 * CBOR
@@ -238,6 +236,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (Java8/datetime) https://github.com/FasterXML/jackson-modules-java8/issues/122 -- auto-register, README (11-Aug-2019)
 * (jaxb) https://github.com/FasterXML/jackson-modules-base/issues/84 -- Properly initialize DOM deserializer factory (13-Aug-2019)
 * (Properties) https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source (13-Aug-2019)
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union, parse exception
 
 ### 3.0
 
