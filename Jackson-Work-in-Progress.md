@@ -60,7 +60,6 @@ But, currently I think that:
 
 * Streaming/2.10:
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
-    * https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)`
     * https://github.com/FasterXML/jackson-core/issues/552: Move `WRITE_NUMBERS_AS_STRINGS` from "general" to JSON-specific write feature
 * Databind
     * https://github.com/FasterXML/jackson-core/issues/553: `JsonNode` serialization vs `writeStartArray(length)`, `writeStartObjet(length)`.
@@ -234,8 +233,9 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (Java8/datetime) https://github.com/FasterXML/jackson-modules-java8/issues/122 -- auto-register, README (11-Aug-2019)
 * (jaxb) https://github.com/FasterXML/jackson-modules-base/issues/84 -- Properly initialize DOM deserializer factory (13-Aug-2019)
 * (Properties) https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source (13-Aug-2019)
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union, parse exception
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/173 -- Union ser performance
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union, parse exception (14-Aug-2019)
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/173 -- Union ser performance (14-Aug-2019)
+* (streaming) https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)` (15-Aug-2019)
 
 ### 3.0
 
