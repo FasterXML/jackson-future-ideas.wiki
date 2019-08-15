@@ -48,8 +48,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2422 -- Scala Map, type refinement work-arounds.
 * Avro
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
-    * https://github.com/FasterXML/jackson-dataformats-binary/issues/173 -- Union ser performance
-         * https://github.com/FasterXML/jackson-dataformats-binary/pull/175
 * CBOR
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
 * Date/Time:
@@ -237,6 +235,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (jaxb) https://github.com/FasterXML/jackson-modules-base/issues/84 -- Properly initialize DOM deserializer factory (13-Aug-2019)
 * (Properties) https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source (13-Aug-2019)
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union, parse exception
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/173 -- Union ser performance
 
 ### 3.0
 
