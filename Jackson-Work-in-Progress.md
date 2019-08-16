@@ -57,6 +57,7 @@ But, currently I think that:
 (usually simple entries)
 
 * Streaming/2.10:
+    * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
     * https://github.com/FasterXML/jackson-core/issues/552: Move `WRITE_NUMBERS_AS_STRINGS` from "general" to JSON-specific write feature
 * Databind
@@ -81,8 +82,6 @@ But, currently I think that:
 ### 3.0
 
 ### 2.10
-
-* (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
 
 ### 2.9
 
