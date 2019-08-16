@@ -59,7 +59,6 @@ But, currently I think that:
 * Streaming/2.10:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
-    * https://github.com/FasterXML/jackson-core/issues/552: Move `WRITE_NUMBERS_AS_STRINGS` from "general" to JSON-specific write feature
 * Databind
     * https://github.com/FasterXML/jackson-core/issues/553: `JsonNode` serialization vs `writeStartArray(length)`, `writeStartObjet(length)`.
 * Jackson-jr
@@ -235,6 +234,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union, parse exception (14-Aug-2019)
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/173 -- Union ser performance (14-Aug-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)` (15-Aug-2019)
+* (streaming) https://github.com/FasterXML/jackson-core/issues/552: Move `WRITE_NUMBERS_AS_STRINGS` from "general" to JSON-specific write feature (15-Aug-2019)
 
 ### 3.0
 
