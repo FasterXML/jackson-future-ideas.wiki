@@ -45,7 +45,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
     * https://github.com/FasterXML/jackson-databind/issues/2384 -- JsonCreator, type variables
     * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
-    * https://github.com/FasterXML/jackson-databind/issues/2422 -- Scala Map, type refinement work-arounds.
 * Avro
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 * Date/Time:
@@ -61,6 +60,7 @@ But, currently I think that:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
 * Databind
+    * https://github.com/FasterXML/jackson-databind/issues/2422 -- Scala Map, type refinement work-arounds.
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
