@@ -60,7 +60,6 @@ But, currently I think that:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
 * Databind
-    * https://github.com/FasterXML/jackson-core/issues/553: `JsonNode` serialization vs `writeStartArray(length)`, `writeStartObjet(length)`.
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
