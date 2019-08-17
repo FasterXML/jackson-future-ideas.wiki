@@ -50,7 +50,8 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
-    * https://github.com/FasterXML/jackson-modules-java8/issues/120 -- non-equal ser/deser with nanos for `Instant`
+    * https://github.com/FasterXML/jackson-modules-java8/issues/120 -- non-equal ser/deser with nanos for 
+`Instant`
 
 ## Next up
 
@@ -73,6 +74,7 @@ But, currently I think that:
     * (EASY) https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
     * https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive
         * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
+    * https://github.com/FasterXML/jackson-modules-java8/issues/129 - Support `lenient` setting with `LocalDateDeserializer`
 * CBOR
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
 
