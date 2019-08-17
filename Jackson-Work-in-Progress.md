@@ -69,7 +69,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types
 * Date/time:
-    * https://github.com/FasterXML/jackson-modules-java8/issues/106 -- Odd value, "7", accepted.
     * https://github.com/FasterXML/jackson-modules-java8/issues/86 -- `Optional`, polymorphic types
     * (EASY) https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
     * https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive
