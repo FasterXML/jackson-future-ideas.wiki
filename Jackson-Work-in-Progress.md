@@ -183,6 +183,8 @@ Another dimension of things to work is... documentation.
 * Write blog entries about:
     1. How does property introspection COMPLETELY work
     2. Simple "untyped" serialization with Guava ImmutableMap/ImmutableList
+    3. Using "Config Overrides"
+    4. 2.10 features pre-sneak
 
 -----
 
