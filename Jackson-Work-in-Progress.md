@@ -60,6 +60,7 @@ But, currently I think that:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
 * Databind
+    * https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
     * https://github.com/FasterXML/jackson-databind/issues/2422 -- Scala Map, type refinement work-arounds.
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
@@ -122,7 +123,6 @@ Other
     * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/1687: JsonView with JsonNode (convenience method)
-    * https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
 * Formats
 
 ### 2.10
