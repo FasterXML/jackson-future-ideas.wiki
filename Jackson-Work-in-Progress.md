@@ -74,7 +74,6 @@ But, currently I think that:
     * (EASY) https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
     * https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive
         * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
-    * https://github.com/FasterXML/jackson-modules-java8/issues/129 - Support `lenient` setting with `LocalDateDeserializer`
 * CBOR
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
 
@@ -238,6 +237,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/173 -- Union ser performance (14-Aug-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)` (15-Aug-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/552: Move `WRITE_NUMBERS_AS_STRINGS` from "general" to JSON-specific write feature (15-Aug-2019)
+* https://github.com/FasterXML/jackson-modules-java8/issues/129 - Support `lenient` setting with `LocalDateDeserializer` (17-Aug-2019)
 
 ### 3.0
 
