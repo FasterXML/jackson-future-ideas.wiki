@@ -1,4 +1,4 @@
-# Jackson & Friends WIP
+# Jackson & Friends W-I-P
 
 This page is a "living document" of on-going work, mostly by `@cowtowncoder` (Tatu), although other committers are welcome to update it as well.
 
@@ -12,7 +12,9 @@ Contents are divided in multiple sections, first in a few kinds of actionable (*
 
 and then one other theoretically-actionable category:
 
-1. Things to contemplate (not easy to fix and not even sure if behavior should change and/or if attempting to fix is worth the hassle or even possible)
+* Things to contemplate (not easy to fix and not even sure if behavior should change and/or if attempting to fix is worth the hassle or even possible), divided into
+    1. May revisit
+    2. Unlikely to revisit
 
 as finally the "Recently Completed" addendum. Plus, I try to give "safe harbor" style guesstimate on timing of next minor (and in case of 3.0, major) releases.
 
@@ -141,27 +143,31 @@ Other
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/51 (PR)
 
-## Things to contemplate
+## Deferred
 
-These entries have been evaluated and deemed not-actionable at this point in time:
+These entries have been evaluated but not solved (either worked without full solution, or deemed unlikely to be solved and no attempt made)
+
+### Deferred - hope to revisit (when time permist)
 
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
         * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
-    * https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
-        * Due to "all implicit" vs "all explicit": not sure if should change
     * https://github.com/FasterXML/jackson-databind/issues/2087: Performance improvement for `BigDecimal` (see the end of comment section)
     * https://github.com/FasterXML/jackson-databind/issues/1196: Collect multiple errors
-    * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup for KEY deserializers (change order from current)
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
     * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
     * (datatypes)https://github.com/FasterXML/jackson-modules-java8/issues/86 -- `Optional`, polymorphic types -- bug it seems, but hard to reason about.
     * (date/time) https://github.com/FasterXML/jackson-modules-java8/issues/109: `Instant`, integer/nanoseconds -- probably NOT a bug, but need to verify
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
-* Formats
-    * Avro
-        * https://github.com/FasterXML/jackson-dataformats-binary/issues/167 -- Apache Avro lib 1.8/1.9 problem
+* Formats - Avro
+    * https://github.com/FasterXML/jackson-dataformats-binary/issues/167 -- Apache Avro lib 1.8/1.9 problem
 
+### Deferred - unlike to revisit
+
+* Databind
+    * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup for KEY deserializers (change order from current)
+    * https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
+        * Due to "all implicit" vs "all explicit": not sure if should change
 
 ## Big Ideas
 
