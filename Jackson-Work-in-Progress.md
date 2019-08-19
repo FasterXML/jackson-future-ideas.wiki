@@ -70,7 +70,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types
 * Date/time:
-    * https://github.com/FasterXML/jackson-modules-java8/issues/86 -- `Optional`, polymorphic types
     * (EASY) https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
     * https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive
         * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
@@ -156,6 +155,7 @@ These entries have been evaluated and deemed not-actionable at this point in tim
     * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup for KEY deserializers (change order from current)
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
     * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
+    * (datatypes)https://github.com/FasterXML/jackson-modules-java8/issues/86 -- `Optional`, polymorphic types -- bug it seems, but hard to reason about.
     * (date/time) https://github.com/FasterXML/jackson-modules-java8/issues/109: `Instant`, integer/nanoseconds -- probably NOT a bug, but need to verify
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 * Formats
