@@ -47,8 +47,9 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
     * https://github.com/FasterXML/jackson-databind/issues/2384 -- JsonCreator, type variables
     * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
-* Avro
-    * https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
+* Dataformats
+    * Avro: https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
+    * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
     * https://github.com/FasterXML/jackson-modules-java8/issues/120 -- non-equal ser/deser with nanos for 
