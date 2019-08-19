@@ -62,8 +62,9 @@ But, currently I think that:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
 * Databind
-    * https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
     * https://github.com/FasterXML/jackson-databind/issues/2422 -- Scala Map, type refinement work-arounds.
+    * https://github.com/FasterXML/jackson-databind/issues/2425: mix-in annotation, subtypes
+    * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
