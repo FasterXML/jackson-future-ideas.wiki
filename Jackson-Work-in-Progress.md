@@ -68,7 +68,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2428: `enableDefaultTyping()` -> `activateDefaultTyping()`
     * https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars
     * https://github.com/FasterXML/jackson-databind/issues/2422: Scala Map, type refinement work-arounds.
-    * https://github.com/FasterXML/jackson-databind/issues/2425: mix-in annotation, subtypes
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
