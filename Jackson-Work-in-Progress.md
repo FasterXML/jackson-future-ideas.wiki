@@ -50,6 +50,8 @@ But, currently I think that:
 * Dataformats
     * Avro: https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
+    * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/45 -- trailing linefeed
+        * (PR) ^^^ https://github.com/FasterXML/jackson-dataformats-text/pull/46
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
     * https://github.com/FasterXML/jackson-modules-java8/issues/120 -- non-equal ser/deser with nanos for 
