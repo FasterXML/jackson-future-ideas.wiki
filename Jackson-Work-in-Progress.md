@@ -43,7 +43,6 @@ But, currently I think that:
 ### 2.10
 
 * Databind:
-    * https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps
     * https://github.com/FasterXML/jackson-databind/issues/2349 -- polymorphic base type for root values, default typing
     * https://github.com/FasterXML/jackson-databind/issues/2384 -- JsonCreator, type variables
     * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
@@ -249,6 +248,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (streaming) https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)` (15-Aug-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/552: Move `WRITE_NUMBERS_AS_STRINGS` from "general" to JSON-specific write feature (15-Aug-2019)
 * https://github.com/FasterXML/jackson-modules-java8/issues/129 - Support `lenient` setting with `LocalDateDeserializer` (17-Aug-2019)
+* https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps (20-Aug-2019)
 
 ### 3.0
 
