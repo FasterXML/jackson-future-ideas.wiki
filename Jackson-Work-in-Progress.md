@@ -71,7 +71,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2398: Limit recursion for `TokenBuffer.copyCurrentStructure()`
     * Verify that `null` converts to `NullNode` with `treeToValue()` NOT `null`
 * Jackson-jr
-    * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * XML
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
@@ -250,7 +249,8 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (streaming) https://github.com/FasterXML/jackson-core/issues/552: Move `WRITE_NUMBERS_AS_STRINGS` from "general" to JSON-specific write feature (15-Aug-2019)
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/129 - Support `lenient` setting with `LocalDateDeserializer` (17-Aug-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps (20-Aug-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2428: `enableDefaultTyping()` -> `activateDefaultTyping()`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2428: `enableDefaultTyping()` -> `activateDefaultTyping()` (20-Aug-2019)
+* https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming (21-Aug-2019)
 
 ### 3.0
 
