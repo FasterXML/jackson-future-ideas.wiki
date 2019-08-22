@@ -64,12 +64,12 @@ But, currently I think that:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
 * Databind
-    * Verify that `null` converts to `NullNode` NOT `null` value
     * https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars
     * https://github.com/FasterXML/jackson-databind/issues/2422: Scala Map, type refinement work-arounds.
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
     * https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
     * https://github.com/FasterXML/jackson-databind/issues/2398: Limit recursion for `TokenBuffer.copyCurrentStructure()`
+    * Verify that `null` converts to `NullNode` with `treeToValue()` NOT `null`
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer`
     * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming
