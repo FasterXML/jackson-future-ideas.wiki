@@ -135,7 +135,6 @@ Other
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
-    * https://github.com/FasterXML/jackson-databind/issues/2382: Support `AutoClosable` (NOTE: not as trivial to implement as I thought)
     * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
@@ -154,6 +153,7 @@ These entries have been evaluated but not solved (either worked without full sol
 ### Deferred - hope to revisit (when time permist)
 
 * Databind
+    * https://github.com/FasterXML/jackson-databind/issues/2382: Support `AutoClosable` (NOTE: not as trivial to implement as I thought)
     * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
         * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
     * https://github.com/FasterXML/jackson-databind/issues/2087: Performance improvement for `BigDecimal` (see the end of comment section)
