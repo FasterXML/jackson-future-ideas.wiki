@@ -62,6 +62,7 @@ But, currently I think that:
 (usually simple entries)
 
 * Streaming/2.10:
+    * (streaming) https://github.com/FasterXML/jackson-core/issues/556 -- UTF8JsonGenerator.writeString(Reader, len), negative `len`
     * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
     * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
 * Databind
