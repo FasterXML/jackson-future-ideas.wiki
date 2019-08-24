@@ -64,7 +64,6 @@ But, currently I think that:
 * Streaming/2.10:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/556 -- UTF8JsonGenerator.writeString(Reader, len), negative `len`
     * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix
-    * https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
@@ -249,10 +248,12 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (streaming) https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)` (15-Aug-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/552: Move `WRITE_NUMBERS_AS_STRINGS` from "general" to JSON-specific write feature (15-Aug-2019)
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/129 - Support `lenient` setting with `LocalDateDeserializer` (17-Aug-2019)
+* (streaming) https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character (19-Aug-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps (20-Aug-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2428: `enableDefaultTyping()` -> `activateDefaultTyping()` (20-Aug-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2422: Scala Map, type refinement work-arounds. (20-Aug-2019)
 * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming (21-Aug-2019)
+
 
 ### 3.0
 
