@@ -68,7 +68,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
     * https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
-    * https://github.com/FasterXML/jackson-databind/issues/2398: Limit recursion for `TokenBuffer.copyCurrentStructure()`
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * XML
@@ -253,7 +252,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2428: `enableDefaultTyping()` -> `activateDefaultTyping()` (20-Aug-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2422: Scala Map, type refinement work-arounds. (20-Aug-2019)
 * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming (21-Aug-2019)
-
+* https://github.com/FasterXML/jackson-databind/issues/2398: Limit recursion for `TokenBuffer.copyCurrentStructure()` (24-Aug-2019)
 
 ### 3.0
 
