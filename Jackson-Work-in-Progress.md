@@ -48,6 +48,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
 * Dataformats
     * Avro: https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
+    * (PR) Avro: https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/45 -- trailing linefeed
         * (PR) ^^^ https://github.com/FasterXML/jackson-dataformats-text/pull/46
