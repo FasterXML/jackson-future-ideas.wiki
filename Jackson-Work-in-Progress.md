@@ -52,7 +52,7 @@ But, currently I think that:
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/45 -- trailing linefeed
         * (PR) ^^^ https://github.com/FasterXML/jackson-dataformats-text/pull/46
-    * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/7 -- accept "null value" as `null`
+    * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/7 -- Support coercion of empty strings to null objects
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
     * https://github.com/FasterXML/jackson-modules-java8/issues/120 -- non-equal ser/deser with nanos for 
