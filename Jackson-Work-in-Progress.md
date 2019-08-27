@@ -75,6 +75,7 @@ But, currently I think that:
 * XML
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types
+    * https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in generl
 * Date/time:
     * (EASY) https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
     * https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive
