@@ -84,6 +84,9 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
 * Avro:
     * https://github.com/FasterXML/jackson-dataformats-binary/pull/146 -- default `null` values
+* Guava
+    * https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range`
+        * https://github.com/FasterXML/jackson-datatypes-collections/pull/57
 
 ## Urgent things
 
