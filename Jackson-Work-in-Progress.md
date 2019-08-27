@@ -70,6 +70,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
     * https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
+    * https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * XML
