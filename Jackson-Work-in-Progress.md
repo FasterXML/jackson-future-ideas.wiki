@@ -83,7 +83,6 @@ But, currently I think that:
 * CBOR
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
 * Avro:
-    * https://github.com/FasterXML/jackson-dataformats-binary/pull/177 -- empty Schema  (test)
     * https://github.com/FasterXML/jackson-dataformats-binary/pull/146 -- default `null` values
 
 ## Urgent things
@@ -257,6 +256,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * https://github.com/FasterXML/jackson-databind/issues/2422: Scala Map, type refinement work-arounds. (20-Aug-2019)
 * https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming (21-Aug-2019)
 * https://github.com/FasterXML/jackson-databind/issues/2398: Limit recursion for `TokenBuffer.copyCurrentStructure()` (24-Aug-2019)
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/177 -- empty Schema (26-Aug-2019)
 
 ### 3.0
 
