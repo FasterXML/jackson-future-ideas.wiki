@@ -65,7 +65,6 @@ But, currently I think that:
 (usually simple entries)
 
 * Streaming/2.10:
-    * (streaming) https://github.com/FasterXML/jackson-core/issues/556 -- UTF8JsonGenerator.writeString(Reader, len), negative `len`
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
@@ -262,6 +261,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * https://github.com/FasterXML/jackson-databind/issues/2398: Limit recursion for `TokenBuffer.copyCurrentStructure()` (24-Aug-2019)
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/177 -- empty Schema (26-Aug-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix (26-Aug-2019)
+* (streaming) https://github.com/FasterXML/jackson-core/issues/556 -- UTF8JsonGenerator.writeString(Reader, len), negative `len` (27-Aug-2019)
 
 ### 3.0
 
