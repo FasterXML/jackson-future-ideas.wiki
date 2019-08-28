@@ -57,8 +57,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
     * https://github.com/FasterXML/jackson-modules-java8/issues/120 -- non-equal ser/deser with nanos for 
 `Instant`
-* Formats
-    * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN`
 
 ## Next up
 
@@ -82,11 +80,14 @@ But, currently I think that:
         * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
 * CBOR
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
-* Avro:
-    * https://github.com/FasterXML/jackson-dataformats-binary/pull/146 -- default `null` values
 * Guava
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range`
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/57
+* Smile
+    * https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN`
+* Avro:
+    * https://github.com/FasterXML/jackson-dataformats-binary/pull/146 -- default `null` values
+
 
 ## Urgent things
 
