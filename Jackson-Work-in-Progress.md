@@ -63,7 +63,6 @@ But, currently I think that:
 
 * Streaming/2.10:
 * Databind
-    * https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements.
     * https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
     * https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
@@ -263,6 +262,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix (26-Aug-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/556 -- UTF8JsonGenerator.writeString(Reader, len), negative `len` (27-Aug-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2349 -- Default typing, including final (to support Kotlin, f.ex) (28-Aug-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements: "required". (29-Aug-2019)
 
 ### 3.0
 
