@@ -48,8 +48,6 @@ But, currently I think that:
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/45 -- trailing linefeed
         * (PR) ^^^ https://github.com/FasterXML/jackson-dataformats-text/pull/46
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/7 -- Support coercion of empty strings to null objects
-* Date/Time:
-    * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
 
 ## Next up: for 2.10 inclusion
 
@@ -123,6 +121,8 @@ Other
 * Collections
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/51 (PR)
+* Java 8
+    * (date/time) https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
 
 ## Deferred
 
