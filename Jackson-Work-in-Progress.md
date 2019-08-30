@@ -54,8 +54,6 @@ But, currently I think that:
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/7 -- Support coercion of empty strings to null objects
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
-    * https://github.com/FasterXML/jackson-modules-java8/issues/120 -- non-equal ser/deser with nanos for 
-`Instant`
 
 ## Next up
 
@@ -263,6 +261,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * (streaming) https://github.com/FasterXML/jackson-core/issues/556 -- UTF8JsonGenerator.writeString(Reader, len), negative `len` (27-Aug-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2349 -- Default typing, including final (to support Kotlin, f.ex) (28-Aug-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements: "required". (29-Aug-2019)
+* (Java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/69 -- non-equal ser/deser with nanos for `Instant`
 
 ### 3.0
 
