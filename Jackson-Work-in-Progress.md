@@ -43,7 +43,6 @@ But, currently I think that:
 ### 2.10
 
 * Dataformats
-    * Avro: https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
     * (PR) Avro: https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/45 -- trailing linefeed
@@ -61,21 +60,20 @@ But, currently I think that:
 * (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range`
     * https://github.com/FasterXML/jackson-datatypes-collections/pull/57 (PR)
 
-## Next up
-
-(usually simple entries)
+## Next up: not necessarily 2.10 (but would be nice)
 
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
-* XML
-    * https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
 * Date/time:
     * (EASY) https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
     * https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive
         * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
+* Formats
+    * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
+    * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
 
 ## Important Things
 
@@ -111,7 +109,6 @@ Other
     * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/1687: JsonView with JsonNode (convenience method)
-* Formats
 
 ### 2.10
 
