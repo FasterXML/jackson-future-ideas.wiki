@@ -79,11 +79,10 @@ But, currently I think that:
 * Guava
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range`
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/57
-* Smile
-    * https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN`
 * Avro:
     * https://github.com/FasterXML/jackson-dataformats-binary/pull/146 -- default `null` values
-
+* Waiting for update from submitter:
+    * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN`
 
 ## Urgent things
 
