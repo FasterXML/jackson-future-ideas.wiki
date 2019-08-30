@@ -55,36 +55,30 @@ But, currently I think that:
 * Date/Time:
     * https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
 
+## Next up: for 2.10 inclusion
+
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
+    * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
+* (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range`
+    * https://github.com/FasterXML/jackson-datatypes-collections/pull/57 (PR)
+
 ## Next up
 
 (usually simple entries)
 
-* Streaming/2.10:
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
-    * https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * XML
-    * https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
-    * https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types
-    * https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in generl
+    * https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
 * Date/time:
     * (EASY) https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
     * https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive
         * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
-* Guava
-    * https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range`
-        * https://github.com/FasterXML/jackson-datatypes-collections/pull/57
-
-## Urgent things
-
-### 3.0
-
-### 2.10
-
-### 2.9
 
 ## Important Things
 
