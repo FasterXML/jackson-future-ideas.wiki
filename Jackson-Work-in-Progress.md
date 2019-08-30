@@ -79,8 +79,6 @@ But, currently I think that:
 * Guava
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range`
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/57
-* Waiting for update from submitter:
-    * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN`
 
 ## Urgent things
 
@@ -102,7 +100,6 @@ But, currently I think that:
 
 ### 2.10
 
-
 Databind
 
 * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
@@ -120,7 +117,8 @@ Other
 * Annotations
     * https://github.com/FasterXML/jackson-annotations/pull/149: Use `@Repeated` on annotations like `JsonSubtypes.Type`
 * Streaming
-    *  Remove mutability of `JsonGenerator`: NOTE, `CharacterEscapes` hard (due to JSONP), max-non-escaped easy too? Features?
+    * Remove mutability of `JsonGenerator`: NOTE, `CharacterEscapes` hard (due to JSONP), max-non-escaped easy too? Features?
+    * Remove `JsonParser.setSchema()`
     * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/1687: JsonView with JsonNode (convenience method)
@@ -128,7 +126,6 @@ Other
 
 ### 2.10
 
-* Streaming
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
     * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
@@ -145,6 +142,11 @@ Other
 
 These entries have been evaluated but not solved (either worked without full solution, or deemed unlikely to be solved and no attempt made)
 
+### Deferred - waiting for input/more information/CLA
+
+* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN`
+* (Guava) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling (PR)
+
 ### Deferred - hope to revisit (when time permits)
 
 * Databind
@@ -157,10 +159,6 @@ These entries have been evaluated but not solved (either worked without full sol
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer` (but what abstraction? `JSON` probably, otherwise too many overloads) - problem, no `ObjectWriter` equivalent for jackson-jr
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
-
-### Deferred - waiting for input/more information/CLA
-
-* (Guava) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling (PR)
 
 ### Deferred - for now
 
