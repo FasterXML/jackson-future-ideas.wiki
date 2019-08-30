@@ -79,8 +79,6 @@ But, currently I think that:
 * Guava
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range`
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/57
-* Avro:
-    * https://github.com/FasterXML/jackson-dataformats-binary/pull/146 -- default `null` values
 * Waiting for update from submitter:
     * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN`
 
@@ -268,6 +266,7 @@ Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some
 * https://github.com/FasterXML/jackson-dataformats-text/pull/106 (YAML): update to `SnakeYAML` engine (27-Feb-2019)
 * https://github.com/FasterXML/jackson-modules-base/pull/52 (MrBean): allow overrides (04-Apr-2019)
 * https://github.com/FasterXML/jackson-databind/pull/2297 -- NPE for unknown properties (11-Apr-2019)
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/146 -- default `null` values (29-Aug-2019)
 
 ### Other
 
