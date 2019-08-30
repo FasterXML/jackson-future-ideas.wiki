@@ -42,8 +42,6 @@ But, currently I think that:
 
 ### 2.10
 
-* Databind:
-    * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
 * Dataformats
     * Avro: https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
     * (PR) Avro: https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
@@ -133,9 +131,10 @@ Other
 
 These entries have been evaluated but not solved (either worked without full solution, or deemed unlikely to be solved and no attempt made)
 
-### Deferred - waiting for input/more information/CLA
+### Deferred - waiting for test-case/CLA/more information/
 
-* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN` (need test to reproduce)
+* https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias (need test case)
+* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN` (need test case)
 * (Guava) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling (PR) (need CLA)
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values (waiting for possible PR)
 
