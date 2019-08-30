@@ -146,32 +146,34 @@ Other
 
 These entries have been evaluated but not solved (either worked without full solution, or deemed unlikely to be solved and no attempt made)
 
-### Deferred - hope to revisit (when time permist)
+### Deferred - hope to revisit (when time permits)
 
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
     * https://github.com/FasterXML/jackson-databind/issues/2382: Support `AutoClosable` (NOTE: not as trivial to implement as I thought)
-    * https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
-        * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
     * https://github.com/FasterXML/jackson-databind/issues/2087: Performance improvement for `BigDecimal` (see the end of comment section)
     * https://github.com/FasterXML/jackson-databind/issues/1196: Collect multiple errors
-* (Java8) https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability
-    * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
-    * (datatypes)https://github.com/FasterXML/jackson-modules-java8/issues/86 -- `Optional`, polymorphic types -- bug it seems, but hard to reason about.
-    * (date/time) https://github.com/FasterXML/jackson-modules-java8/issues/109: `Instant`, integer/nanoseconds -- probably NOT a bug, but need to verify
+* (Java 8 / datatypes) https://github.com/FasterXML/jackson-modules-java8/issues/86 -- `Optional`, polymorphic types -- bug it seems, but hard to reason about.
+* (Java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/109: `Instant`, integer/nanoseconds -- probably NOT a bug, but need to verify
 * Jackson-jr
-    * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer` (but what abstraction? `JSON` probably, otherwise too many overloads)
+    * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer` (but what abstraction? `JSON` probably, otherwise too many overloads) - problem, no `ObjectWriter` equivalent for jackson-jr
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
-* Formats - Avro
-    * https://github.com/FasterXML/jackson-dataformats-binary/issues/167 -- Apache Avro lib 1.8/1.9 problem
 
-### Deferred - unlike to revisit
+### Deferred - for now
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
+    * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 -- Apache Avro lib 1.8/1.9 problem
+
+### Deferred - unlikely to revisit
 
 * Databind
     * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup for KEY deserializers (change order from current)
     * https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
         * Due to "all implicit" vs "all explicit": not sure if should change
-
+* (Java8) https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability 
+    * `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
+    * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to 
 ## Big Ideas
 
 Note: many Big Ideas now included on [JSTEP](JSTEP) page.
