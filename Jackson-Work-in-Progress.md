@@ -45,8 +45,6 @@ But, currently I think that:
 * Dataformats
     * (PR) Avro: https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
-    * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/45 -- trailing linefeed
-        * (PR) ^^^ https://github.com/FasterXML/jackson-dataformats-text/pull/46
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/7 -- Support coercion of empty strings to null objects
 
 ## Next up: for 2.10 inclusion
@@ -128,7 +126,7 @@ Other
 
 These entries have been evaluated but not solved (either worked without full solution, or deemed unlikely to be solved and no attempt made)
 
-### Deferred - waiting for test-case/CLA/more information/
+### Deferred - waiting for test-case/CLA/more information
 
 * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias (need test case)
 * (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN` (need test case)
@@ -147,6 +145,9 @@ These entries have been evaluated but not solved (either worked without full sol
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer` (but what abstraction? `JSON` probably, otherwise too many overloads) - problem, no `ObjectWriter` equivalent for jackson-jr
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
+* Formats:
+    * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/45 -- trailing linefeed
+        * (PR) ^^^ https://github.com/FasterXML/jackson-dataformats-text/pull/46 -- ideally rewrite
 
 ### Deferred - for now
 
