@@ -53,7 +53,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
 * (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range`
     * https://github.com/FasterXML/jackson-datatypes-collections/pull/57 (PR)
-* *CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 
 ## Next up: not necessarily 2.10 (but would be nice)
 
