@@ -45,7 +45,6 @@ But, currently I think that:
 * Dataformats
     * (PR) Avro: https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
-    * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/7 -- Support coercion of empty strings to null objects
 
 ## Next up: for 2.10 inclusion
 
@@ -146,7 +145,8 @@ These entries have been evaluated but not solved (either worked without full sol
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer` (but what abstraction? `JSON` probably, otherwise too many overloads) - problem, no `ObjectWriter` equivalent for jackson-jr
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 * Formats:
-    * CSV: https://github.com/FasterXML/jackson-dataformats-text/issues/45 -- trailing linefeed
+    * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7 -- Support coercion of empty strings to null objects
+    * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/45 -- trailing linefeed
         * (PR) ^^^ https://github.com/FasterXML/jackson-dataformats-text/pull/46 -- ideally rewrite
 
 ### Deferred - for now
