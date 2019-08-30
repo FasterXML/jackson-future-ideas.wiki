@@ -74,8 +74,6 @@ But, currently I think that:
     * (EASY) https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
     * https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive
         * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
-* CBOR
-    * https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values
 * Guava
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range`
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/57
@@ -144,8 +142,9 @@ These entries have been evaluated but not solved (either worked without full sol
 
 ### Deferred - waiting for input/more information/CLA
 
-* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN`
-* (Guava) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling (PR)
+* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN` (need test to reproduce)
+* (Guava) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling (PR) (need CLA)
+* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values (waiting for possible PR)
 
 ### Deferred - hope to revisit (when time permits)
 
