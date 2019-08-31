@@ -48,6 +48,7 @@ But, currently I think that:
 ## Next up: for 2.10 inclusion
 
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
@@ -58,7 +59,6 @@ But, currently I think that:
 ## Next up: not necessarily 2.10 (but would be nice)
 
 * Databind
-    * https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
