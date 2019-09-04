@@ -46,6 +46,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
 * Dataformats
     * (PR) Avro: https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
+    * XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/242 -- Attribute order
 
 ## Next up: for 2.10 inclusion
 
