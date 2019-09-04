@@ -57,6 +57,8 @@ But, currently I think that:
 * (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range`
     * https://github.com/FasterXML/jackson-datatypes-collections/pull/57 (PR)
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
+* (date/time): https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
+    * https://github.com/FasterXML/jackson-modules-java8/pull/134 (PR)
 
 ## Next up: not necessarily 2.10 (but would be nice)
 
@@ -65,7 +67,6 @@ But, currently I think that:
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * Date/time:
-    * (EASY) https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
     * https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive
         * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
 * Formats
