@@ -24,6 +24,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ## Last updates
 
+* 31-Aug-2019, tatu: `2.10.0.pr2` released, possibly last pre-release, 2.10.0 is nigh
 * 19-Jul-2019, tatu: `2.10.0.pr1` released, work towards 2.10.0 continues
 * 30-May-2019, tatu: Reorder "important" before "simple" (because, yeah...)
 * 16-May-2019, tatu: Move now obsolete "recently completed" after 2.9.9 release, to make room
