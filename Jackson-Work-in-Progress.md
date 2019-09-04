@@ -40,6 +40,10 @@ But, currently I think that:
 
 ## To evaluate
 
+### 3.0?
+
+* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/82 -- Java 12 problem (also, Java 8 date/time)
+
 ### 2.10
 
 * Databind:
