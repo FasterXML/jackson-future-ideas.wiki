@@ -65,6 +65,7 @@ But, currently I think that:
 
 * Databind
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
+    * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * Date/time:
@@ -131,7 +132,6 @@ These entries have been evaluated but not solved (either worked without full sol
 
 ### Deferred - waiting for test-case/CLA/more information
 
-* https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias (need test case)
 * (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN` (need test case)
 * (Guava) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling (PR) (need CLA)
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values (waiting for possible PR)
