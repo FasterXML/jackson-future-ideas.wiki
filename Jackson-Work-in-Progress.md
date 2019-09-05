@@ -60,8 +60,6 @@ But, currently I think that:
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
-* (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range`
-    * https://github.com/FasterXML/jackson-datatypes-collections/pull/57 (PR)
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * (date/time): https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
     * https://github.com/FasterXML/jackson-modules-java8/pull/134 (PR)
@@ -199,76 +197,13 @@ Another dimension of things to work is... documentation.
 
 ## Recently completed
 
-Here are things since May 25 2019, after release of `2.9.9` (except for 3.0 some earlier too)
+Here are things since August 31, 2019 (after 2.10.0.pr2)
 
 ### 2.9
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2334: Another CVE, post-2.9.9 (may need a micro-patch)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2341: ... and another CVE -- first allocate CVE ID
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2374: NPE for "registered modules"
-* (streaming) https://github.com/FasterXML/jackson-core/pull/540 -- bad `byte` to `int` conversion (16-Jul-2019)
-* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/83: Missing ASM License info
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2410: Another CVE (09-Aug-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2420: Another CVE (09-Aug-2019)
-
 ### 2.10
 
-* (databind) https://github.com/FasterXML/jackson-core/issues/533: BOM unaccounted for wrt `Location` (28-May-2019)
-* (JAX-RS) https://github.com/FasterXML/jackson-jaxrs-providers/issues/113 -- wrong scope for `@JacksonAnnotations` (28-May-2019)
-* (Java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/105: LocalTime should be `time`, not `datetime` in schema (28-May-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2195: Add abstraction `PolymorphicTypeValidator`, for limiting subtypes allowed by default typing, `@JsonTypeInfo` (30-May-2019)
-* (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/100: (Properties) -- allow support for Prefixes (30-May-2019)
-* (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/50: (yaml) -- quote empty String always (31-May-2019)
-* (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/116: (yaml) -- quote "null" String value always (31-May-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2338: `JsonNode.withArray()`, result type (31-May-2019)
-* (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/134: (CSV) not closing input (01-Jun-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2339: Suboptimal return type for `ObjectNode.set()`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/18: Make `JsonNode` JDK Serializable
-(04-Jun-2019)
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/65: Allow registration of custom readers, writers (to support 3rd party, custom types)  (10-Jun-2019)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/539 -- reduce max size of recycled chunks (14-Jun-2019)
-* https://github.com/FasterXML/jackson-modules-java8/issues/121: `MonthDaySerializer` can not deserialize from array (16-Jul-2019)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/129 -- More quoting (17-Jul-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2331 -- `JsonMappingException` through nested getter with generic wildcard return type (23-Jul-2019)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/140 -- Integer keys for maps (24-Jul-2019)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/351 -- Any getter filtering (24-Jul-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2393: wrong bounds check for `TreeTraversingParser.getLongValue()` (26-Jul-2019)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/547 -- Symbol table rehash crash (28-Jul-2019)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/548 -- Another symbol table problem (30-Jul-2019)
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/239 -- sealed classes, subtypes
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2392: custom deserializer, modifier not called (02-Aug-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2390: Iterable, Filter (06-Aug-2019)
-* (collection) https://github.com/FasterXML/jackson-datatypes-collections/issues/53 -- Guava Optional, `ImmutableList` (08-Aug-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2348: `null` checks for `ObjectMapper` (09-Aug-2019)
-* (Java8/datetime) https://github.com/FasterXML/jackson-modules-java8/issues/122 -- auto-register, README (11-Aug-2019)
-* (jaxb) https://github.com/FasterXML/jackson-modules-base/issues/84 -- Properly initialize DOM deserializer factory (13-Aug-2019)
-* (Properties) https://github.com/FasterXML/jackson-dataformats-text/issues/139 -- support `Properties-like-Maps` as input source (13-Aug-2019)
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/168 -- Union, parse exception (14-Aug-2019)
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/173 -- Union ser performance (14-Aug-2019)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/517: add `JsonGenerator.writeStartObject(Object, int)` (15-Aug-2019)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/552: Move `WRITE_NUMBERS_AS_STRINGS` from "general" to JSON-specific write feature (15-Aug-2019)
-* (databind) https://github.com/FasterXML/jackson-modules-java8/issues/129 - Support `lenient` setting with `LocalDateDeserializer` (17-Aug-2019)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/549: Allow configuring quote character (19-Aug-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2336 -- Merge, polymorphic Maps (20-Aug-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2428: `enableDefaultTyping()` -> `activateDefaultTyping()` (20-Aug-2019)
-* https://github.com/FasterXML/jackson-databind/issues/2422: Scala Map, type refinement work-arounds. (20-Aug-2019)
-* https://github.com/FasterXML/jackson-jr/issues/60: Root values, streaming (21-Aug-2019)
-* https://github.com/FasterXML/jackson-databind/issues/2398: Limit recursion for `TokenBuffer.copyCurrentStructure()` (24-Aug-2019)
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/177 -- empty Schema (26-Aug-2019)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/479 -- rewrite `BufferRecycler` fix (26-Aug-2019)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/556 -- UTF8JsonGenerator.writeString(Reader, len), negative `len` (27-Aug-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2349 -- Default typing, including final (to support Kotlin, f.ex) (28-Aug-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2237: `JsonNode` improvements: "required". (29-Aug-2019)
-* (Java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/69 -- non-equal ser/deser with nanos for `Instant`
+* (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range` (04-Sep-2019)
 
 ### 3.0
 
-* https://github.com/FasterXML/jackson-databind/pull/2196: Type safety wrt `TypeReference`, `ObjectMapper.readValue()` (10-Jan-2019)
-* https://github.com/FasterXML/jackson-dataformats-text/pull/106 (YAML): update to `SnakeYAML` engine (27-Feb-2019)
-* https://github.com/FasterXML/jackson-modules-base/pull/52 (MrBean): allow overrides (04-Apr-2019)
-* https://github.com/FasterXML/jackson-databind/pull/2297 -- NPE for unknown properties (11-Apr-2019)
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/146 -- default `null` values (29-Aug-2019)
-
-### Other
-
-* (woodstox) https://github.com/FasterXML/woodstox/issues/70 -- Moditect -- but maybe Shade some deps? (15-Jul-2019)
