@@ -67,6 +67,7 @@ But, currently I think that:
 ## Next up: not necessarily 2.10 (but would be nice)
 
 * Streaming: https://github.com/FasterXML/jackson-core/issues/455 -- wrong location for EOF
+    * https://github.com/FasterXML/jackson-core/pull/557 (PR)
 * Databind
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
 * Jackson-jr
