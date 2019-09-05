@@ -56,6 +56,7 @@ But, currently I think that:
 
 * (xml): https://github.com/FasterXML/jackson-dataformat-xml/issues/242 -- Attribute order
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2442 -- `null`s via `ArrayNode.addAll()`
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
