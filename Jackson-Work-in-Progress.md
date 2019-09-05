@@ -204,6 +204,7 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 ### 2.10
 
 * (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range` (04-Sep-2019)
+* (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/58: Drop support for pre-v14 Guava (04-Sep-2019)
 
 ### 3.0
 
