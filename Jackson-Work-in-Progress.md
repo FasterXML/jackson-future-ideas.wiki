@@ -51,10 +51,11 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
 * Dataformats
     * (PR) Avro: https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
-    * XML: https://github.com/FasterXML/jackson-dataformat-xml/issues/242 -- Attribute order
 
 ## Next up: for 2.10 inclusion
 
+* (xml): https://github.com/FasterXML/jackson-dataformat-xml/issues/242 -- Attribute order
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
@@ -66,7 +67,6 @@ But, currently I think that:
 
 * Databind
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
-    * https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * Date/time:
