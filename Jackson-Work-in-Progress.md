@@ -48,6 +48,7 @@ But, currently I think that:
 ### 2.10
 
 * Databind:
+    * https://github.com/FasterXML/jackson-databind/issues/2309 -- Enum, `null`s
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
 * Dataformats
     * (PR) Avro: https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
