@@ -47,7 +47,6 @@ But, currently I think that:
 
 ### 2.10
 
-* Streaming: https://github.com/FasterXML/jackson-core/issues/455 -- wrong location for EOF
 * Databind:
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
 * Dataformats
@@ -66,6 +65,7 @@ But, currently I think that:
 
 ## Next up: not necessarily 2.10 (but would be nice)
 
+* Streaming: https://github.com/FasterXML/jackson-core/issues/455 -- wrong location for EOF
 * Databind
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
 * Jackson-jr
