@@ -61,8 +61,6 @@ But, currently I think that:
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
-* (date/time): https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer
-    * https://github.com/FasterXML/jackson-modules-java8/pull/134 (PR)
 
 ## Next up: not necessarily 2.10 (but would be nice)
 
@@ -205,6 +203,7 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 
 * (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range` (04-Sep-2019)
 * (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/58: Drop support for pre-v14 Guava (04-Sep-2019)
+* (date/time): https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer (04-Sep-2019)
 
 ### 3.0
 
