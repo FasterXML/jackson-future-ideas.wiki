@@ -56,7 +56,6 @@ But, currently I think that:
 ## Next up: for 2.10 inclusion
 
 * (xml): https://github.com/FasterXML/jackson-dataformat-xml/issues/242 -- Attribute order
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2442 -- `null`s via `ArrayNode.addAll()`
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
@@ -208,6 +207,7 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range` (04-Sep-2019)
 * (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/58: Drop support for pre-v14 Guava (04-Sep-2019)
 * (date/time): https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer (04-Sep-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias (05-Sep-2019)
 
 ### 3.0
 
