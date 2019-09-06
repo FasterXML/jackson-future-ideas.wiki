@@ -76,7 +76,8 @@ But, currently I think that:
         * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
 * Formats
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
-    * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/326 -- force Repairing Mode for output
 
 ## Important Things
 
