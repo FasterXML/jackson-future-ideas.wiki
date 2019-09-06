@@ -49,7 +49,6 @@ But, currently I think that:
 
 * Databind:
     * https://github.com/FasterXML/jackson-databind/issues/2309 -- Enum, `null`s
-    * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
 * Dataformats
     * (PR) Avro: https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
 
@@ -68,6 +67,7 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-core/pull/557 (PR)
 * Databind
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
+    * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * Date/time:
