@@ -55,6 +55,8 @@ But, currently I think that:
 
 ## Next up: for 2.10 inclusion
 
+* (streaming) https://github.com/FasterXML/jackson-core/issues/455 -- wrong location for EOF
+    * https://github.com/FasterXML/jackson-core/pull/557 (PR)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
@@ -64,8 +66,6 @@ But, currently I think that:
 
 ## Next up: not necessarily 2.10 (but would be nice)
 
-* Streaming: https://github.com/FasterXML/jackson-core/issues/455 -- wrong location for EOF
-    * https://github.com/FasterXML/jackson-core/pull/557 (PR)
 * Databind
     * (3.0) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
