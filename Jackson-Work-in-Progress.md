@@ -50,7 +50,8 @@ But, currently I think that:
 * Databind:
     * https://github.com/FasterXML/jackson-databind/issues/2309 -- Enum, `null`s
 * Dataformats
-    * (PR) Avro: https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
+    * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
 
 ## Next up: for 2.10 inclusion
 
@@ -120,8 +121,6 @@ Other
     * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
-* Dataformats, text
-    * https://github.com/FasterXML/jackson-dataformat-xml/issues/325: (XML) polymorphic ids
 * Collections
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/51 (PR)
