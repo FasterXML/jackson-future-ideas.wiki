@@ -59,9 +59,11 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-core/pull/557 (PR)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
-    * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
+* XML
+    (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
+        * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/326 -- force Repairing Mode for output
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 
 ## Next up: not necessarily 2.10 (but would be nice)
@@ -77,7 +79,7 @@ But, currently I think that:
 * Formats
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/326 -- force Repairing Mode for output
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil`
 
 ## Important Things
 
