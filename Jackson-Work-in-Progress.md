@@ -49,6 +49,7 @@ But, currently I think that:
 
 * Databind:
     * https://github.com/FasterXML/jackson-databind/issues/2309 -- Enum, `null`s
+    * https://github.com/FasterXML/jackson-databind/issues/2446 -- Java 7 support vs JDK 11 (module info)
 * Dataformats
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
