@@ -66,7 +66,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 * XML
-    (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/354 -- `xsi:nil` support
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
         * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/326 -- force Repairing Mode for output
@@ -96,6 +95,7 @@ But, currently I think that:
 * https://github.com/FasterXML/jackson-core/issues/485: Add `vanilla` version for generators, to optimize handling
     * f.ex. one with no `PrettyPrinter`, using standard quoting
 * https://github.com/FasterXML/jackson-databind/issues/2418: Offer `BeanDescription` via `Supplier` (or something)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/359 -- Test fail wrt String `null` vs ""
 
 ### 2.10
 
