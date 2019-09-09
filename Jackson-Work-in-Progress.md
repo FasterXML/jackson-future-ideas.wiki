@@ -52,6 +52,8 @@ But, currently I think that:
 * Dataformats
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
+* JR:
+    * https://github.com/FasterXML/jackson-jr/issues/66 -- add `Json.mapOfFrom()`?
 
 ## Next up: for 2.10 inclusion
 
