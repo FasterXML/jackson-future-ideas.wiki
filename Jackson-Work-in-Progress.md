@@ -54,6 +54,7 @@ But, currently I think that:
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
 * JR:
     * https://github.com/FasterXML/jackson-jr/issues/66 -- add `Json.mapOfFrom()`?
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/178 -- fix a problem with offsets
 
 ## Next up: for 2.10 inclusion
 
