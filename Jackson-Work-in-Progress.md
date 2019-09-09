@@ -53,8 +53,6 @@ But, currently I think that:
 * Dataformats
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/83 -- Context/location incorrect
-    * PR: https://github.com/FasterXML/jackson-dataformats-text/pull/143
 
 ## Next up: for 2.10 inclusion
 
@@ -213,6 +211,7 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/326 -- force Repairing Mode for output (09-Sep-2019)
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/issues/148 -- add an overload for schema generation (09-Sep-2019)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/178 -- fix a problem with offsets (09-Sep-2019)
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/83 -- Context/location incorrect (09-Sep-2019)
 
 ### 3.0
 
