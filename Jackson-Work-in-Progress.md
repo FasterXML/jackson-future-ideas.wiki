@@ -66,7 +66,6 @@ But, currently I think that:
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
         * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/326 -- force Repairing Mode for output
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 
 ## Next up: not necessarily 2.10 (but would be nice)
@@ -214,6 +213,7 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/242 -- Attribute order (05-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2442 -- `null`s via `ArrayNode.addAll()` (06-Sep-2019)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/66 -- add `Json.mapOfFrom()`? (09-Sep-2019)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/326 -- force Repairing Mode for output (09-Sep-2019)
 
 ### 3.0
 
