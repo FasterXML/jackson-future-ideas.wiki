@@ -82,6 +82,7 @@ But, currently I think that:
 
 ### 3.0
 
+* (streaming) https://github.com/FasterXML/jackson-core/issues/559: Replace `JsonReadContext` with `SimpleTokenReadContext` for non-JSON backends.
 * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
 * https://github.com/FasterXML/jackson-databind/issues/2246: "Iterable" `JavaType` for `Stream`, `Iterator` etc
 * https://github.com/FasterXML/jackson-core/issues/485: Add `vanilla` version for generators, to optimize handling
