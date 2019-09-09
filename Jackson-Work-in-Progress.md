@@ -56,6 +56,8 @@ But, currently I think that:
 * JR:
     * https://github.com/FasterXML/jackson-jr/issues/66 -- add `Json.mapOfFrom()`?
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/178 -- fix a problem with offsets
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/83 -- Context/location incorrect
+    * PR: https://github.com/FasterXML/jackson-dataformats-text/pull/143
 
 ## Next up: for 2.10 inclusion
 
