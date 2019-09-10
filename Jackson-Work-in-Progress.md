@@ -53,15 +53,15 @@ But, currently I think that:
 
 ## Next up: for 2.10 inclusion
 
-* (streaming) https://github.com/FasterXML/jackson-core/issues/455 -- wrong location for EOF
-    * https://github.com/FasterXML/jackson-core/pull/557 (PR)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
         * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * (mixed) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
+* (streaming) https://github.com/FasterXML/jackson-core/issues/455 -- wrong location for EOF -- waiting for CLA
+    * https://github.com/FasterXML/jackson-core/pull/557 (PR)
 
 ## Next up: not necessarily 2.10 (but would be nice)
 
