@@ -51,6 +51,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/789 -- ObjectWriter, base type for generics?
 * Dataformats
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
