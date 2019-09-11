@@ -213,6 +213,7 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2446 -- Java 7 support vs JDK 11 (module info) (09-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2309 -- Enum, `null`s (09-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles (10-Sep-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2357: Better error reporting (11-Sep-2019)
 
 ### 3.0
 
