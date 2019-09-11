@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 * 2019-01-26: first skeletal revision
 * 2019-02-10: copy existing plan over from earlier wiki page, with minimal edits
+* 2019-09-10: Update wrt work on [databind#2237](https://github.com/FasterXML/jackson-databind/issues/2237)
 
 ## Background
 
@@ -108,16 +109,16 @@ Now: set of operations may be smaller for other more esoteric types. We should a
 
 * `opt(String / int)`
 
-as counterpart to `get()` / `path()`, which would return `Optional<JsonNode>`. And could consider:
+as counterpart to `get()` / `path()`, which would return `Optional<JsonNode>`.
 
-* `required(String / int)` (or `req()`?) for basically "get, throw exception if no node with name/index)
+## Changes: "required" methods (added in 2.10)
 
-In fact, we could consider further `JsonNode` method(s) of:
+(note: these were added via [databind#2237](https://github.com/FasterXML/jackson-databind/issues/2237))
 
+* `required(String / int)` for basically "get, throw exception if no node with name/index)
+* `requiredAt(JsonPointer)`: same as above, but with `JsonPointer`
 * `require()` -- returns `JsonNode` (or subtype, co-variant) unless `MissingNode`; if `MissingNode`, throw exception (unchecked, Jackson-specific)
-* `requireNonNull()` (or `requirePresent()`? -- same as `require()`, but fail both for `MissingNode` and `NullNode`
-
-although, with exceptions from `intValue()` (etc), are these needed? Not much to add, for sure, but while there are already many, many methods, I like to avoid adding useless methods where we can.
+* `requireNonNull()` -- same as `require()`, but fail both for `MissingNode` and `NullNode`
 
 ## Changes: Misc coercion, checking?
 
