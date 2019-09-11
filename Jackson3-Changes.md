@@ -81,3 +81,7 @@ However: some of existing entities with `json` in their name -- say, `JsonProces
 ## Major API change areas
 
 * `JsonNode` needs major rework: see [JSTEP-3](JSTEP-3) for details
+* XML module should have its own "Tree Model", distinct from `JsonNode` (but ideally `TreeNode`?) that handles
+    * Duplicate element names (sequences, often representing Arrays)
+    * Distinction between XML elements, attributes
+
