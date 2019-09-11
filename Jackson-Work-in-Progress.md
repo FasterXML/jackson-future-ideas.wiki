@@ -54,7 +54,6 @@ But, currently I think that:
 
 ## Next up: for 2.10 inclusion
 
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
@@ -211,6 +210,7 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/83 -- Context/location incorrect (09-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2446 -- Java 7 support vs JDK 11 (module info) (09-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2309 -- Enum, `null`s (09-Sep-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles (10-Sep-2019)
 
 ### 3.0
 
