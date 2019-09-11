@@ -48,6 +48,7 @@ But, currently I think that:
 ### 2.10
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2449 -- another polymorphic CVE
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR)
 * Dataformats
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
