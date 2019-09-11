@@ -111,15 +111,6 @@ Now: set of operations may be smaller for other more esoteric types. We should a
 
 as counterpart to `get()` / `path()`, which would return `Optional<JsonNode>`.
 
-## Changes: "required" methods (added in 2.10)
-
-(note: these were added via [databind#2237](https://github.com/FasterXML/jackson-databind/issues/2237))
-
-* `required(String / int)` for basically "get, throw exception if no node with name/index)
-* `requiredAt(JsonPointer)`: same as above, but with `JsonPointer`
-* `require()` -- returns `JsonNode` (or subtype, co-variant) unless `MissingNode`; if `MissingNode`, throw exception (unchecked, Jackson-specific)
-* `requireNonNull()` -- same as `require()`, but fail both for `MissingNode` and `NullNode`
-
 ## Changes: Misc coercion, checking?
 
 Is there need for casting with something like
@@ -132,6 +123,18 @@ Is there need for casting with something like
 * Rename methods with "text" to use "string", similarly types ("TextNode" -> "StringNode"): deprecate old methods in cases where significant usage exists (`textValue()`, `asText()`)
 * "Bulk" add methods for scalars? ("addAll()", "putAll()") -- and maybe just for simple things like `String`, `int`, `long` values?
     * Maybe via `JsonNodeFactory`?
-* `JsonNode.toString()` will guarantee valid JSON output (assuming default vanilla `ObjectMapper` settings) (NOTE: included in 2.10)
-* `JsonNode.isEmpty()` works as alias for idiom `size() == 0` (NOTE: included in 2.10)
 
+------
+
+## Changes: Misc added in 2.10
+
+* `JsonNode.toString()` will guarantee valid JSON output (assuming default vanilla `ObjectMapper` settings) * `JsonNode.isEmpty()` works as alias for idiom `size() == 0`
+
+## Changes: "required" methods (added in 2.10)
+
+(note: these were added via [databind#2237](https://github.com/FasterXML/jackson-databind/issues/2237))
+
+* `required(String / int)` for basically "get, throw exception if no node with name/index)
+* `requiredAt(JsonPointer)`: same as above, but with `JsonPointer`
+* `require()` -- returns `JsonNode` (or subtype, co-variant) unless `MissingNode`; if `MissingNode`, throw exception (unchecked, Jackson-specific)
+* `requireNonNull()` -- same as `require()`, but fail both for `MissingNode` and `NullNode`
