@@ -67,6 +67,8 @@ But, currently I think that:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
     * (mixed) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time
+* Regression fixes
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2129 -- Enum-as-index for Map keys
 
 ## Next up: not necessarily 2.10 (but would be nice)
 
