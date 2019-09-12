@@ -48,7 +48,6 @@ But, currently I think that:
 ### 2.10
 
 * (Woodstox) https://github.com/FasterXML/woodstox/issues/82 -- BufferRecycler problem
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2449 -- another polymorphic CVE
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
@@ -59,7 +58,9 @@ But, currently I think that:
 
 ## Next up: for 2.10 inclusion
 
-* (streaming) https://github.com/FasterXML/jackson-core/issues/561: Improve parsing error message for unquoted token
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2449 -- another polymorphic CVE
+* (streaming) https://github.com/FasterXML/jackson-core/issues/561 -- Improve parsing error message for unquoted token
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
