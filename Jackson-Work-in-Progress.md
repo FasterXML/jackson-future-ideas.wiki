@@ -42,7 +42,6 @@ But, currently I think that:
 ## Urgent things
 
 * (Woodstox) https://github.com/FasterXML/woodstox/issues/82 -- BufferRecycler problem
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2449 -- another polymorphic CVE
 
 ## To evaluate
 
@@ -228,5 +227,6 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2357: Better error reporting (11-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2453: Add `DeserializationContext.readTree(JsonParser)` convenience method (11-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2164: `FactoryBasedEnumDeserializer` does not respect `DeserializationFeature.WRAP_EXCEPTIONS` (11-Sep-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2449 -- another polymorphic CV (12-Sep-2019)
 
 ### 3.0
