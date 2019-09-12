@@ -58,6 +58,7 @@ But, currently I think that:
 
 ## Next up: for 2.10 inclusion
 
+* (streaming) https://github.com/FasterXML/jackson-databind/issues/2431: Improve parsing error message for unquoted token
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
