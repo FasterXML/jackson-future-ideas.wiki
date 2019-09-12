@@ -39,6 +39,11 @@ But, currently I think that:
 * First pre-release candidate (2.10.0.pr1) was released mid-July 2019, with 2.10.0.pr2 likely by end of August; final 2.10.0 thereby possible by end of September
 * 3.0 is UNLIKELY to be released BEFORE end of 2019: work is mostly on hold until `2.10` is out, but should pick up after that gets released.
 
+## Urgent things
+
+* (Woodstox) https://github.com/FasterXML/woodstox/issues/82 -- BufferRecycler problem
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2449 -- another polymorphic CVE
+
 ## To evaluate
 
 ### 3.0?
@@ -47,7 +52,6 @@ But, currently I think that:
 
 ### 2.10
 
-* (Woodstox) https://github.com/FasterXML/woodstox/issues/82 -- BufferRecycler problem
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
@@ -58,7 +62,6 @@ But, currently I think that:
 
 ## Next up: for 2.10 inclusion
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2449 -- another polymorphic CVE
 * (streaming) https://github.com/FasterXML/jackson-core/issues/561 -- Improve parsing error message for unquoted token
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
@@ -97,9 +100,9 @@ But, currently I think that:
     * f.ex. one with no `PrettyPrinter`, using standard quoting
 * https://github.com/FasterXML/jackson-databind/issues/2418: Offer `BeanDescription` via `Supplier` (or something)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/359 -- Test fail wrt String `null` vs ""
+* (databind) Introspection callbacks ("json schema"): simplify String-type callbacks etc
 
 ### 2.10
-
 
 Other
 
