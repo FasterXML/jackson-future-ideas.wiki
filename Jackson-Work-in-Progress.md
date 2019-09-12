@@ -47,6 +47,7 @@ But, currently I think that:
 
 ### 2.10
 
+* (Woodstox) https://github.com/FasterXML/woodstox/issues/82 -- BufferRecycler problem
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2449 -- another polymorphic CVE
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
