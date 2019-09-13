@@ -63,9 +63,8 @@ But, currently I think that:
 
 * Regression fixes
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2129 -- Enum-as-index for Map keys
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
 * (databind) https://github.com/FasterXML/jackson-databind/issues/789 -- ObjectWriter, base type for generics?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
