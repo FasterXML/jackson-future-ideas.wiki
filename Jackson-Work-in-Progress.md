@@ -54,7 +54,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
-* (databind) https://github.com/FasterXML/jackson-databind/issues/789 -- ObjectWriter, base type for generics?
 * Dataformats
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
@@ -64,6 +63,7 @@ But, currently I think that:
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/561 -- Improve parsing error message for unquoted token
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
+* (databind) https://github.com/FasterXML/jackson-databind/issues/789 -- ObjectWriter, base type for generics?
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
