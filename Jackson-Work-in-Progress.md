@@ -48,6 +48,7 @@ But, currently I think that:
 ### 3.0?
 
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/82 -- Java 12 problem (also, Java 8 date/time)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2456 -- LookupCache interface
 
 ### 2.10
 
