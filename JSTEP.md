@@ -13,6 +13,9 @@ Name tentatively chosen is "JSTEP" (Jackson STrategic Enhancement Proposal").
 4. Replace checked `JsonProcessingException` with unchecked `JacksonException: [JSTEP-4](JSTEP-4)
 5. Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time
 6. Add proper Tree Model for `jackson-dataformat-xml`
+7. More modular on/off "Feature"s beyond existing mapper/ser/deser, token-factory/parser/generator
+     * Note that [JSTEP-3] above contains one for `JsonNode` configuration
+     * First other one: contain `Enum`-specific definitions? (`toString()` vs `name()` vs `index()`
 
 ## Sources for new JSTEPs
 
