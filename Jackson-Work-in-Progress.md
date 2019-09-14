@@ -199,6 +199,9 @@ Another dimension of things to work is... documentation.
     2. Simple "untyped" serialization with Guava ImmutableMap/ImmutableList
     3. Using "Config Overrides"
     4. 2.10 features pre-sneak
+    5. Jackson-jr custom `ValueReader`s, `ValueWriter`s (2.10)
+    6. How are `JsonSerializer`s located, initialized
+    7. How are `JsonDeserializer`s located, initialized
 
 -----
 
