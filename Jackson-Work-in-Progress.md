@@ -61,7 +61,6 @@ None currently
 
 ## Next up: for 2.10 inclusion
 
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/789 -- ObjectWriter, base type for generics?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
@@ -230,5 +229,6 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/561 -- Improve parsing error message for unquoted token (13-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2129 -- Enum-as-index for Map keys (14-Sep-2019)
 * (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not) (15-Sep-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR) (15-Sep-2019)
 
 ### 3.0
