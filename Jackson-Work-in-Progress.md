@@ -74,6 +74,7 @@ None currently
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
     * (mixed) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
 
 ## Next up: not necessarily 2.10 (but would be nice)
 
@@ -86,7 +87,6 @@ None currently
 * Formats
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil`
 
 ## Important Things
 
