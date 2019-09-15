@@ -52,6 +52,7 @@ None currently
 
 ### 2.10
 
+* (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/136 -- PR for Strict handling for ""
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
