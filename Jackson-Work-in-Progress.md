@@ -52,7 +52,6 @@ None currently
 
 ### 2.10
 
-* (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/136 -- PR for Strict handling for ""
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
@@ -132,8 +131,6 @@ Other
 * Collections
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/51 (PR)
-* Java 8
-    * (date/time) https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not)
 
 ## Deferred
 
@@ -232,5 +229,6 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2449 -- another polymorphic CV (12-Sep-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/561 -- Improve parsing error message for unquoted token (13-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2129 -- Enum-as-index for Map keys (14-Sep-2019)
+* (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not) (15-Sep-2019)
 
 ### 3.0
