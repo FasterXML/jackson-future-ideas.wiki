@@ -62,8 +62,6 @@ But, currently I think that:
 
 ## Next up: for 2.10 inclusion
 
-* Regression fixes
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2129 -- Enum-as-index for Map keys
 * (databind) https://github.com/FasterXML/jackson-databind/issues/789 -- ObjectWriter, base type for generics?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
@@ -232,5 +230,6 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2164: `FactoryBasedEnumDeserializer` does not respect `DeserializationFeature.WRAP_EXCEPTIONS` (11-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2449 -- another polymorphic CV (12-Sep-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/561 -- Improve parsing error message for unquoted token (13-Sep-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2129 -- Enum-as-index for Map keys (14-Sep-2019)
 
 ### 3.0
