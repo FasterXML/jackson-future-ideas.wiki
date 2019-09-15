@@ -41,7 +41,7 @@ But, currently I think that:
 
 ## Urgent things
 
-* (Woodstox) https://github.com/FasterXML/woodstox/issues/82 -- BufferRecycler problem
+None currently
 
 ## To evaluate
 
