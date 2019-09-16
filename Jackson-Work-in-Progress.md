@@ -53,15 +53,13 @@ None currently
 ### 2.10
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
 * Dataformats
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
-* Joda: https://github.com/FasterXML/jackson-datatype-joda/issues/108 -- shape overridden
 
 ## Next up: for 2.10 inclusion
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
@@ -72,6 +70,8 @@ None currently
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
     * (mixed) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
+* (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/108 -- shape overridden
 
 ## Next up: not necessarily 2.10 (but would be nice)
 
