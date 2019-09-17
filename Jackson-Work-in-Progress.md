@@ -41,7 +41,7 @@ But, currently I think that:
 
 ## Urgent things
 
-None currently
+* https://github.com/FasterXML/jackson-databind/issues/2460 -- another serialization gadget (CVE), wrt `ehcache`
 
 ## To evaluate
 
