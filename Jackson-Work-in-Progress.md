@@ -57,6 +57,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2458 -- `@JsonCreator`, null replacement
 * Dataformats
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/145 -- `ON` as `true`, `Enum` values
 
 ## Next up: for 2.10 inclusion
 
