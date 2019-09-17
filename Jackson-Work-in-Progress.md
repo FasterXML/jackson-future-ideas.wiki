@@ -52,6 +52,7 @@ None currently
 
 ### 2.10
 
+* (core) https://github.com/FasterXML/jackson-core/issues/563 -- Async parser, array, location
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2458 -- `@JsonCreator`, null replacement
 * Dataformats
