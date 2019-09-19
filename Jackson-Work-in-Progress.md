@@ -43,13 +43,13 @@ But, currently I think that:
 ## Urgent things
 
 * https://github.com/FasterXML/jackson-databind/issues/2460 -- another serialization gadget (CVE), wrt `ehcache`
+* https://github.com/FasterXML/jackson-databind/issues/2466 -- JDK7 `java.nio.file.Path`, Android, issue
 
 ## To evaluate
 
 ### 3.0?
 
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/82 -- Java 12 problem (also, Java 8 date/time)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2456 -- LookupCache interface
 
 ### 2.10
 
