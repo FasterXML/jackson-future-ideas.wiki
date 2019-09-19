@@ -53,7 +53,6 @@ But, currently I think that:
 
 ### 2.10
 
-* (core) https://github.com/FasterXML/jackson-core/issues/563 -- Async parser, array, location
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2458 -- `@JsonCreator`, null replacement
 * Dataformats
@@ -236,5 +235,6 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not) (15-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR) (15-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1093 -- ObjectWriter, base type for generics? (15-Sep-2019)
+* (core) https://github.com/FasterXML/jackson-core/issues/563 -- Async parser, array, location (18-Sep-2019)
 
 ### 3.0
