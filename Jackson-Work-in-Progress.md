@@ -59,10 +59,14 @@ But, currently I think that:
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/145 -- `ON` as `true`, `Enum` values
 
-## Next up: for 2.10 inclusion
+## Next up: working
 
 * (mixed) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time
     * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
+* (Guava) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling (PR) 
+
+## Next up: for 2.10 inclusion
+
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/108 -- shape overridden
@@ -75,7 +79,6 @@ But, currently I think that:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
-* (Guava) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling (PR) (need CLA)
 
 ## Next up: not necessarily 2.10 (but would be nice)
 
