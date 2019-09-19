@@ -59,6 +59,7 @@ But, currently I think that:
 * Dataformats
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/145 -- `ON` as `true`, `Enum` values
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2457 -- Enum subtypes as Map keys
 
 ## Next up: working
 
