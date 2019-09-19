@@ -63,7 +63,6 @@ But, currently I think that:
 
 * (mixed) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time
     * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
-* (Guava) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling (PR) 
 
 ## Next up: for 2.10 inclusion
 
@@ -240,5 +239,6 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR) (15-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1093 -- ObjectWriter, base type for generics? (15-Sep-2019)
 * (core) https://github.com/FasterXML/jackson-core/issues/563 -- Async parser, array, location (18-Sep-2019)
+* (datatypes-collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling (18-Sep-2019)
 
 ### 3.0
