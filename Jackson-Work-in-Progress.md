@@ -42,8 +42,9 @@ But, currently I think that:
 
 ## Urgent things
 
-* https://github.com/FasterXML/jackson-databind/issues/2460 -- another serialization gadget (CVE), wrt `ehcache`
-* https://github.com/FasterXML/jackson-databind/issues/2466 -- JDK7 `java.nio.file.Path`, Android, issue
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2460 -- another serialization gadget (CVE), wrt `ehcache`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2466 -- JDK7 `java.nio.file.Path`, Android, issue
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2461 -- `@JsonUnwrapped`, serializer caching
 
 ## To evaluate
 
@@ -108,8 +109,6 @@ But, currently I think that:
 * (databind) Introspection callbacks ("json schema"): simplify String-type callbacks etc
 
 ### 2.10
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2461 -- `@JsonUnwrapped`, serializer caching
 
 Other
 
