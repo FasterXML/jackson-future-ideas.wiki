@@ -60,6 +60,7 @@ But, currently I think that:
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/145 -- `ON` as `true`, `Enum` values
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2457 -- Enum subtypes as Map keys
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
 
 ## Next up: working
 
