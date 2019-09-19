@@ -66,6 +66,7 @@ But, currently I think that:
 
 ## Next up: for 2.10 inclusion
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2464 -- JDK 11, `setCause()`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/108 -- shape overridden
