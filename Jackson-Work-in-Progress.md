@@ -42,7 +42,6 @@ But, currently I think that:
 
 ## Urgent things
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2460 -- another serialization gadget (CVE), wrt `ehcache`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2461 -- `@JsonUnwrapped`, serializer caching
 
 ## To evaluate
@@ -242,5 +241,6 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (core) https://github.com/FasterXML/jackson-core/issues/563 -- Async parser, array, location (18-Sep-2019)
 * (datatypes-collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling (18-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2466 -- JDK7 `java.nio.file.Path`, Android, issue (19-Sep-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2460 -- another serialization gadget (CVE), wrt `ehcache` (19-Sep-2019)
 
 ### 3.0
