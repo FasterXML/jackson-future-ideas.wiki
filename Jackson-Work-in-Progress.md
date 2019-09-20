@@ -62,14 +62,14 @@ But, currently I think that:
 
 ## Next up: working
 
-* (mixed) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
+* (mixed) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time (merge conflicts)
     * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
 
 ## Next up: for 2.10 inclusion
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2464 -- JDK 11, `setCause()`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2464 -- JDK 12, `setCause()`
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/108 -- shape overridden
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
