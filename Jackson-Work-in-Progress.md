@@ -62,7 +62,6 @@ But, currently I think that:
 
 ## Next up: working
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
 * (mixed) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time (merge conflicts)
     * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
@@ -84,6 +83,7 @@ But, currently I think that:
 ## Next up: not necessarily 2.10 (but would be nice)
 
 * Databind
+    * https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array for root value
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
     * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * https://github.com/FasterXML/jackson-databind/issues/1983: `MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`, type id case
