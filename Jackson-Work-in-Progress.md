@@ -83,7 +83,6 @@ But, currently I think that:
 ## Next up: not necessarily 2.10 (but would be nice)
 
 * Databind
-    * https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array for root value
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
     * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * https://github.com/FasterXML/jackson-databind/issues/1983: `MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`, type id case
@@ -243,5 +242,6 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2466 -- JDK7 `java.nio.file.Path`, Android, issue (19-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2460 -- another serialization gadget (CVE), wrt `ehcache` (19-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2467 -- Accept `JsonTypeInfo.As.WRAPPER_ARRAY` with no second argument to deserialize as "null value"
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array for root value (20-Sep-2019)
 
 ### 3.0
