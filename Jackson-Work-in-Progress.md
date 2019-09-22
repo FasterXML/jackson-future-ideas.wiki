@@ -63,8 +63,6 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2458 -- `@JsonCreator`, null replacement
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
-* (mixed) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time (merge conflicts)
-    * https://github.com/FasterXML/jackson-modules-java8/pull/83 (PR)
 
 ## Next up: for 2.10 inclusion
 
@@ -243,5 +241,6 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2460 -- another serialization gadget (CVE), wrt `ehcache` (19-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2467 -- Accept `JsonTypeInfo.As.WRAPPER_ARRAY` with no second argument to deserialize as "null value"
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array for root value (20-Sep-2019)
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time (22-Sep-2019)
 
 ### 3.0
