@@ -64,11 +64,11 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2458 -- `@JsonCreator`, null replacement
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
+* (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/108 -- shape overridden
 
 ## Next up: for 2.10 inclusion
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2464 -- JDK 12, `setCause()`
-* (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/108 -- shape overridden
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
