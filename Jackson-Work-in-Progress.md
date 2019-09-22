@@ -64,7 +64,6 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2458 -- `@JsonCreator`, null replacement
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
-* (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/108 -- shape overridden
 
 ## Next up: for 2.10 inclusion
 
@@ -78,6 +77,7 @@ But, currently I think that:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
+* (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/108 -- shape overridden (need test case)
 
 ## Next up: not necessarily 2.10 (but would be nice)
 
