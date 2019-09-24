@@ -63,7 +63,6 @@ But, currently I think that:
 
 ## Next up: working
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids
 
 ## Next up: for 2.10 inclusion
 
@@ -244,5 +243,6 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array for root value (20-Sep-2019)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time (22-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2458 -- `@JsonCreator`, null replacement (22-Sep-2019)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids (23-Sep-2019)
 
 ### 3.0
