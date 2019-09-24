@@ -43,7 +43,6 @@ But, currently I think that:
 ## Urgent things
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2461 -- `@JsonUnwrapped`, serializer caching
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2472 -- polymorphic, default typing, NPE (2.10.0.pr3)
 
 ## To evaluate
 
@@ -246,5 +245,6 @@ Here are things since August 31, 2019 (after 2.10.0.pr2)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time (22-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2458 -- `@JsonCreator`, null replacement (22-Sep-2019)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids (23-Sep-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2472 -- polymorphic, default typing, NPE (2.10.0.pr3) (24-Sep-2019)
 
 ### 3.0
