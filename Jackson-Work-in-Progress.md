@@ -43,6 +43,7 @@ But, currently I think that:
 ## Urgent things
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2461 -- `@JsonUnwrapped`, serializer caching
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2472 -- polymorphic, default typing, NPE (2.10.0.pr3)
 
 ## To evaluate
 
