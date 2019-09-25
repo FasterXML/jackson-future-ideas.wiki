@@ -42,8 +42,6 @@ But, currently I think that:
 
 ## Urgent things
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2461 -- `@JsonUnwrapped`, serializer caching
-
 ## To evaluate
 
 ### 3.0?
@@ -175,6 +173,8 @@ These entries have been evaluated but not solved (either worked without full sol
     * https://github.com/FasterXML/jackson-databind/pull/2180 -- order of Constructor / Factory method lookup for KEY deserializers (change order from current)
     * https://github.com/FasterXML/jackson-databind/issues/2305: problem with `@JsonCreator`, single string argument
         * Due to "all implicit" vs "all explicit": not sure if should change
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2461 -- `@JsonUnwrapped`, serializer caching
+        * Would be good to fully understand, but may be fundamental problem with multi-level nesting
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability 
     * `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
     * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to 
