@@ -66,6 +66,7 @@ But, currently I think that:
 ### Other/Misc
 
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/33 -- switch to `slf4j` API
+* (Woodstox) https://github.com/FasterXML/woodstox/issues/84 -- test fail on Windows
 
 ## Next up: working
 
