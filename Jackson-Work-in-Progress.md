@@ -31,16 +31,19 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 * 16-May-2019, tatu: Move now obsolete "recently completed" after 2.9.9 release, to make room
 * 29-Oct-2018, tatu: Create the initial version
 
-## When will 2.10 and 3.0 be out?
+## When will 2.11 and 3.0 be out?
 
 While patch releases occur somewhat frequently -- after initial minor version, usually once per month for 2 or 3, then 2-3 months after that -- minor versions have gone from "every 3 months" (with 1.x) to "every 6 months" (later 2.x) to "I don't quite know". And with 2.x -> 3.0 work being ambitious, that is even less predictable.
 
 But, currently I think that:
 
-* First pre-release candidate (2.10.0.pr1) was released mid-July 2019, 2.10.0.pr2 by end of August; final 2.10.0 thereby possible by end of September
-* 3.0 is UNLIKELY to be released BEFORE end of 2019: work is mostly on hold until `2.10` is out, but should pick up after that gets released.
+* 2.10.0 was released on September 26, 2019
+* Depending on scope of 2.11, first pre-release candidate could be out by end of 2019, with release in early 2020.
+* 3.0 is UNLIKELY to be released BEFORE end of 2019, but work on it will continue after 2.10 release.
 
 ## Urgent things
+
+    None
 
 ## To evaluate
 
@@ -59,11 +62,11 @@ But, currently I think that:
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- Long number deserialization
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2473 -- error location reporting, custom String deserializer in `List`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2475 -- `setCurrentValue()`, `StringCollectionSerializer`
 
 ## Next up: working
 
-
-## Next up: for 2.10 inclusion
+## Next up: for 2.10 patches
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2464 -- JDK 12, `setCause()`
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
