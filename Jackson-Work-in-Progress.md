@@ -68,7 +68,6 @@ But, currently I think that:
 ### Other/Misc
 
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/33 -- switch to `slf4j` API
-* (Woodstox) https://github.com/FasterXML/woodstox/issues/84 -- test fail on Windows
 
 ## Next up: working
 
@@ -234,3 +233,4 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 ### Other
 
 * ["Jackson 2.10 features"](https://medium.com/@cowtowncoder/jackson-2-10-features-cd880674d8a2) (28-Sep-2019)
+* (Woodstox) https://github.com/FasterXML/woodstox/issues/84 -- test fail on Windows (28-Sep-2019)
