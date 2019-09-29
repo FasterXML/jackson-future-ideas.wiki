@@ -216,44 +216,13 @@ Another dimension of things to work is... documentation.
 
 ## Recently completed
 
-Here are things since August 31, 2019 (after 2.10.0.pr2)
+Here are things since September 26, 2019 (time of 2.10.0 release)
 
 ### 2.9
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2478 -- CVE wrt `commons-dbcp`
+
 ### 2.10
 
-* (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/56: Property naming for `Range` (04-Sep-2019)
-* (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/58: Drop support for pre-v14 Guava (04-Sep-2019)
-* (date/time): https://github.com/FasterXML/jackson-modules-java8/issues/51 -- Year key deserializer (04-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2378 -- `@JsonCreator`, alias (05-Sep-2019)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/242 -- Attribute order (05-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2442 -- `null`s via `ArrayNode.addAll()` (06-Sep-2019)
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/66 -- add `Json.mapOfFrom()`? (09-Sep-2019)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/326 -- force Repairing Mode for output (09-Sep-2019)
-* (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/issues/148 -- add an overload for schema generation (09-Sep-2019)
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/178 -- fix a problem with offsets (09-Sep-2019)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/83 -- Context/location incorrect (09-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2446 -- Java 7 support vs JDK 11 (module info) (09-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2309 -- Enum, `null`s (09-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2432: Module Bundles (10-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2357: Better error reporting (11-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2453: Add `DeserializationContext.readTree(JsonParser)` convenience method (11-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2164: `FactoryBasedEnumDeserializer` does not respect `DeserializationFeature.WRAP_EXCEPTIONS` (11-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2449 -- another polymorphic CV (12-Sep-2019)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/561 -- Improve parsing error message for unquoted token (13-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2129 -- Enum-as-index for Map keys (14-Sep-2019)
-* (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/114 -- empty String "" as `null` Date/Time (or not) (15-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2133 -- Improved Error handling (PR) (15-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1093 -- ObjectWriter, base type for generics? (15-Sep-2019)
-* (core) https://github.com/FasterXML/jackson-core/issues/563 -- Async parser, array, location (18-Sep-2019)
-* (datatypes-collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/50: Guava, `RangeSet` handling (18-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2466 -- JDK7 `java.nio.file.Path`, Android, issue (19-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2460 -- another serialization gadget (CVE), wrt `ehcache` (19-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2467 -- Accept `JsonTypeInfo.As.WRAPPER_ARRAY` with no second argument to deserialize as "null value"
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2077 -- Odd Shape vs empty POJO/array for root value (20-Sep-2019)
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/80 -- case-insensitive values; annotation, java 8 date/time (22-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2458 -- `@JsonCreator`, null replacement (22-Sep-2019)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/325: XML polymorphic ids (23-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2472 -- polymorphic, default typing, NPE (2.10.0.pr3) (24-Sep-2019)
 
 ### 3.0
