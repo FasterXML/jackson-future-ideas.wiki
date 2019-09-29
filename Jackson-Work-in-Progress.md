@@ -55,7 +55,6 @@ None
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
 * Dataformats
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2457 -- Enum subtypes as Map keys
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/145 -- `ON` as `true`, `Enum` values
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- Long number deserialization
@@ -67,9 +66,10 @@ None
 
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/33 -- switch to `slf4j` API
 
-## Next up: working
+## Next up: work-in-progress
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads -- PR, need CLA
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2457 -- Enum subtypes as Map keys
 
 ## Next up: for 2.10 patches
 
