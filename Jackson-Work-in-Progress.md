@@ -203,6 +203,10 @@ Another dimension of things to work is... documentation.
 
 * https://github.com/FasterXML/jackson-dataformats-text/issues/133: (YAML) Document multi-doc use case, differences
 * Rewrite `jackson-databind` `README` to make it plain that JSON is NOT the only supported format: add examples, links
+* Jackson 2.10 release documentation:
+    1. Using `BasicPolymorphicTypeValidator`
+    2. `JsonNode` usability improvements
+    3. Jackson-jr improvements: read value sequences, custom `ValueReader`s, `ValueWriter`s
 * Write blog entries about:
     1. How does property introspection COMPLETELY work
     2. Simple "untyped" serialization with Guava ImmutableMap/ImmutableList
@@ -220,9 +224,13 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 
 ### 2.9
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2478 -- CVE wrt `commons-dbcp`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2478 -- CVE wrt `commons-dbcp` (28-Sep-2019)
 
 ### 2.10
 
 
 ### 3.0
+
+### Other
+
+* ["Jackson 2.10 features"](https://medium.com/@cowtowncoder/jackson-2-10-features-cd880674d8a2) (28-Sep-2019)
