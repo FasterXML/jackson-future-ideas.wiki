@@ -66,7 +66,6 @@ None
 ## Next up: work-in-progress
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads -- PR, need CLA
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2457 -- Enum subtypes as Map keys
 
 ## Next up: for 2.10 patches
 
@@ -225,6 +224,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 ### 2.10
 
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/82 -- Java 12 problem (also, Java 8 date/time) (28-Sep-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2457 -- Enum subtypes as Map keys (29-Sep-2019)
 
 ### 3.0
 
