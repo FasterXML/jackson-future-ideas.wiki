@@ -69,7 +69,6 @@ None
 
 ## Next up: for 2.10 patches
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2464 -- JDK 12, `setCause()`
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
@@ -170,6 +169,7 @@ These entries have been evaluated but not solved (either worked without full sol
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
     * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 -- Apache Avro lib 1.8/1.9 problem
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2464 -- JDK 12, `setCause()` -- can not reproduce
 
 ### Deferred - unlikely to revisit
 
