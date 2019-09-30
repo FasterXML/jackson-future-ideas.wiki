@@ -63,6 +63,7 @@ None
 
 ## Next up: work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
 * (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads -- PR, need CLA
 
 ## Next up: for 2.10 patches
@@ -85,7 +86,6 @@ None
     * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * https://github.com/FasterXML/jackson-databind/issues/1983: `MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`, type id case
     * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
-    * https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * Formats
