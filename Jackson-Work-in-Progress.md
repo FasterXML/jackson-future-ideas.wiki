@@ -56,7 +56,6 @@ None
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/145 -- `ON` as `true`, `Enum` values
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- Long number deserialization
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2473 -- error location reporting, custom String deserializer in `List`
 
 ### Other/Misc
 
@@ -225,6 +224,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/82 -- Java 12 problem
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2457 -- Enum subtypes as Map keys (29-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2475 -- `setCurrentValue()`, `StringCollectionSerializer` (29-Sep-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2473 -- error location reporting, custom String deserializer in `List` (29-Sep-2019)
 
 ### 3.0
 
