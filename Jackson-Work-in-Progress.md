@@ -46,6 +46,10 @@ None
 
 ### 3.0?
 
+### 2.11
+
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7
+    * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/150
 
 ### 2.10
 
