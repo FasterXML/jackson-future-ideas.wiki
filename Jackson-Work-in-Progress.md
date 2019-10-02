@@ -60,6 +60,7 @@ None
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/145 -- `ON` as `true`, `Enum` values
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- Long number deserialization
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location in exception
 
 ### Other/Misc
 
