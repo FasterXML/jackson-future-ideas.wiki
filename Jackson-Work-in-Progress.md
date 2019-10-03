@@ -87,6 +87,7 @@ Waiting....
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * XML
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-whitespace) String
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
         * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
