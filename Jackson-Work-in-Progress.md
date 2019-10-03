@@ -60,9 +60,9 @@ None
 
 ### 2.11
 
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7: Support coercion of empty strings to null objects
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/150
-* (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type`
+* (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads -- PR, need CLA
 
