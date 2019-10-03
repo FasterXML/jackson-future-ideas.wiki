@@ -53,8 +53,6 @@ None
     * https://github.com/FasterXML/jackson-jaxrs-providers/pull/116/files -- PR ^^^ by `@GedMarc`
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/127
     * https://github.com/FasterXML/jackson-modules-java8/pull/140: ^^^ PR
-* (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- offset ignored for `Interval`
-    * ^^^ PR: https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- need CLA, must go in 2.11?
 
 ## To evaluate
 
@@ -67,6 +65,11 @@ None
 * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type`
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads -- PR, need CLA
+
+Waiting....
+
+* (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- offset ignored for `Interval`
+    * ^^^ PR: https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- need CLA, must go in 2.11?
 
 ### 2.10
 
