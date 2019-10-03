@@ -46,6 +46,14 @@ But, currently I think that:
 
 None
 
+## Work-in-progress
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
+* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/114 -- module-info `javax.ws.rs-api`
+    * https://github.com/FasterXML/jackson-jaxrs-providers/pull/116/files -- PR ^^^ by `@GedMarc`
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/127
+    * https://github.com/FasterXML/jackson-modules-java8/pull/140: ^^^ PR
+
 ## To evaluate
 
 ### 3.0?
@@ -55,6 +63,8 @@ None
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/150
 * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type`
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
+* (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads -- PR, need CLA
 
 ### 2.10
 
@@ -67,20 +77,7 @@ None
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location in exception
 
-### Other/Misc
-
-* (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/33 -- switch to `slf4j` API
-
-## Next up: work-in-progress
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
-* (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads -- PR, need CLA
-* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/114 -- module-info `javax.ws.rs-api`
-    * https://github.com/FasterXML/jackson-jaxrs-providers/pull/116/files -- PR ^^^ by `@GedMarc`
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/127
-    * https://github.com/FasterXML/jackson-modules-java8/pull/140: ^^^ PR
-
-## Next up: for 2.10 patches
+## 2.10
 
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
@@ -90,19 +87,20 @@ None
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/108 -- shape overridden (need test case)
-
-## Next up: not necessarily 2.10 (but would be nice)
-
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
     * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * https://github.com/FasterXML/jackson-databind/issues/1983: `MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`, type id case
     * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
-* Jackson-jr
-    * https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
-* Formats
-    * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
+* XML
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
+* Avro
+    * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
+
+### Other/Misc
+
+* (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/33 -- switch to `slf4j` API
 
 ## Important Things
 
