@@ -71,36 +71,38 @@ Waiting....
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- offset ignored for `Interval`
     * ^^^ PR: https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- need CLA, must go in 2.11?
 
+## 2.10, next
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1983: `MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`, type id case
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws)
+
+## 2.10, later
+
 ### 2.10
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
-* Dataformats
-    * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/145 -- `ON` as `true`, `Enum` values
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location in exception
-
-## 2.10
-
 * Avro
+    * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * XML
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-whitespace) String
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
         * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
+* YAML
+    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/145 -- `ON` as `true`, `Enum` values
 * Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 * Databind
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
     * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
-    * https://github.com/FasterXML/jackson-databind/issues/1983: `MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`, type id case
-    * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location in exception
 
 ### Other/Misc
 
