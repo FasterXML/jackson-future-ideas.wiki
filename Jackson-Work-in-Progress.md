@@ -54,6 +54,7 @@ None
 
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/150
+* (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type`
 
 ### 2.10
 
