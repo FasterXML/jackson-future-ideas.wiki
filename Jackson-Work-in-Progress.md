@@ -73,30 +73,29 @@ None
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/145 -- `ON` as `true`, `Enum` values
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- Long number deserialization
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location in exception
 
 ## 2.10
 
+* Avro
+    * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
-    * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
+* XML
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
+        * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
 * Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/108 -- shape overridden (need test case)
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
     * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * https://github.com/FasterXML/jackson-databind/issues/1983: `MapperFeature.ACCEPT_CASE_INSENSITIVE_PROPERTIES`, type id case
     * https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
-* XML
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
-* Avro
-    * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 
 ### Other/Misc
 
