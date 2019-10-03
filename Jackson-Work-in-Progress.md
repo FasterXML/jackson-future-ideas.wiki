@@ -77,6 +77,8 @@ None
 * (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads -- PR, need CLA
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/114 -- module-info `javax.ws.rs-api`
     * https://github.com/FasterXML/jackson-jaxrs-providers/pull/116/files -- PR ^^^ by `@GedMarc`
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/127
+    * https://github.com/FasterXML/jackson-modules-java8/pull/140: ^^^ PR
 
 ## Next up: for 2.10 patches
 
