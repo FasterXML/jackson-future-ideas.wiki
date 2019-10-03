@@ -56,6 +56,10 @@ None
 
 ## To evaluate
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array
+
+## To work on
+
 ### 3.0?
 
 ### 2.11
