@@ -53,6 +53,8 @@ None
     * https://github.com/FasterXML/jackson-jaxrs-providers/pull/116/files -- PR ^^^ by `@GedMarc`
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/127
     * https://github.com/FasterXML/jackson-modules-java8/pull/140: ^^^ PR
+* (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- offset ignored for `Interval`
+    * ^^^ PR: https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- need CLA, must go in 2.11?
 
 ## To evaluate
 
