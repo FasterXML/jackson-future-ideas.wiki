@@ -64,6 +64,7 @@ None
 
 ### 2.11
 
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2488: New method for Builder-based deserializer construction
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7: Support coercion of empty strings to null objects
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/150
 * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
