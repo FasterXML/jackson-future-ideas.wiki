@@ -249,7 +249,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 ### 2.11
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads (04-Oct-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2488: New method for Builder-based deserializer construction (04-Oct-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2487: BeanDeserializerBuilder Protected Factory Method for Extension (04-Oct-2019)
 
 ### 3.0
 
