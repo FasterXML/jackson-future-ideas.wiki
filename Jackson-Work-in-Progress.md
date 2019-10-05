@@ -69,7 +69,6 @@ None
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/150
 * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads -- PR, need CLA
 
 Waiting....
 
@@ -247,6 +246,10 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2475 -- `setCurrentValue()`, `StringCollectionSerializer` (29-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2473 -- error location reporting, custom String deserializer in `List` (29-Sep-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/455 -- wrong location for EOF
+
+### 2.11
+
+* (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads (04-Oct-2019)
 
 ### 3.0
 
