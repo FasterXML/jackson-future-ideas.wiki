@@ -64,7 +64,6 @@ None
 
 ### 2.11
 
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2488: New method for Builder-based deserializer construction
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7: Support coercion of empty strings to null objects
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/150
 * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
@@ -250,6 +249,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 ### 2.11
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads (04-Oct-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2488: New method for Builder-based deserializer construction (04-Oct-2019)
 
 ### 3.0
 
