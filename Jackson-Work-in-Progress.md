@@ -71,9 +71,6 @@ None
 
 Waiting....
 
-* (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- offset ignored for `Interval`
-    * ^^^ PR: https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- need CLA, must go in 2.11?
-
 ## 2.10, next
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1114: `@JsonFormat`, number formatting -- can use `JsonGenerator.canWriteFormattedNumbers()` (added in 2.8)
@@ -249,6 +246,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads (04-Oct-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2487: BeanDeserializerBuilder Protected Factory Method for Extension (04-Oct-2019)
+* (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- offset ignored for `Interval` (05-Oct-2019)
 
 ### 3.0
 
