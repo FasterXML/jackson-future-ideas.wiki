@@ -69,7 +69,9 @@ None
 * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 
-Waiting....
+### Waiting....
+
+* CLA: (databind) https://github.com/FasterXML/jackson-databind/pull/2484: Test improvements 
 
 ## 2.10, next
 
