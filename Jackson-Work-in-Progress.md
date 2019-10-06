@@ -71,6 +71,7 @@ None
 
 * CLA: (databind) https://github.com/FasterXML/jackson-databind/pull/2484 -- Test improvements 
 * Code review: (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/244 -- singleton handling
+* CLA?: (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/109 -- Security access for class load
 
 ## 2.10, next
 
