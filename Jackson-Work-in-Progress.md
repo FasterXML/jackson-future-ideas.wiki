@@ -51,8 +51,6 @@ None
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/114 -- module-info `javax.ws.rs-api`
     * https://github.com/FasterXML/jackson-jaxrs-providers/pull/116/files -- PR ^^^ by `@GedMarc`
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/127
-    * https://github.com/FasterXML/jackson-modules-java8/pull/140: ^^^ PR
 
 ## To evaluate
 
@@ -242,7 +240,8 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2475 -- `setCurrentValue()`, `StringCollectionSerializer` (29-Sep-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2473 -- error location reporting, custom String deserializer in `List` (29-Sep-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/455 -- wrong location for EOF
-* (joda) [#108](https://github.com/FasterXML/jackson-datatype-joda/issues/108): `JodaDateSerializer` Discards Shape Override Preference (05-Oct-2019)
+* (joda) [#108](https://github.com/FasterXML/jackson-datatype-joda/issues/108) -- `JodaDateSerializer` Discards Shape Override Preference (05-Oct-2019)
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/127 -- ZonedDateTime in map keys ignores option to write Zone IDs
 
 ### 2.11
 
