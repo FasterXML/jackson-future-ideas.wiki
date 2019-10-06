@@ -71,7 +71,8 @@ None
 
 ### Waiting....
 
-* CLA: (databind) https://github.com/FasterXML/jackson-databind/pull/2484: Test improvements 
+* CLA: (databind) https://github.com/FasterXML/jackson-databind/pull/2484 -- Test improvements 
+* Code review: (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/244 -- singleton handling
 
 ## 2.10, next
 
