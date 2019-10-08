@@ -49,6 +49,8 @@ None
 ## Work-in-progress
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2489 -- `Map.Entry`-as-POJO serialization
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2464 -- Try to avoid some of processing wrt JDK types (was: JDK 12, `setCause()`)
 
 ## To evaluate
 
@@ -179,7 +181,6 @@ These entries have been evaluated but not solved (either worked without full sol
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
     * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 -- Apache Avro lib 1.8/1.9 problem
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2464 -- JDK 12, `setCause()` -- can not reproduce
 
 ### Deferred - unlikely to revisit
 
