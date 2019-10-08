@@ -44,7 +44,7 @@ But, currently I think that:
 
 ## Urgent things
 
-None
+* JAX-RS / 3.0.0-SNAPSHOT: test failures wrt indentation
 
 ## Work-in-progress
 
