@@ -101,7 +101,6 @@ But, currently I think that:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
     * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location in exception
 
 ### Other/Misc
 
