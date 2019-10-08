@@ -241,7 +241,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (joda) [#108](https://github.com/FasterXML/jackson-datatype-joda/issues/108) -- `JodaDateSerializer` Discards Shape Override Preference (05-Oct-2019)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/127 -- ZonedDateTime in map keys ignores option to write Zone IDs (06-Oct-2019)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/114 -- module-info `javax.ws.rs-api` (06-Oct-2019)
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/15 -- Add a `CsvParser.Feature.SKIP_EMPTY_LINES` to allow skipping empty rows
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/15 -- Add a `CsvParser.Feature.SKIP_EMPTY_LINES` to allow skipping empty rows (07-Oct-2019)
 
 ### 2.11
 
