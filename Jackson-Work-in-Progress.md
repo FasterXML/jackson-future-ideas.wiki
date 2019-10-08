@@ -48,6 +48,8 @@ None
 
 ## Work-in-progress
 
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/15 -- 
+    * https://github.com/FasterXML/jackson-dataformats-text/pull/153
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2306 -- `@JsonValue` for key serializers?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2489 -- `Map.Entry`-as-POJO serialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2464 -- Try to avoid some of processing wrt JDK types (was: JDK 12, `setCause()`)
