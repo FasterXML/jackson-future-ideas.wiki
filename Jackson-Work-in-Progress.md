@@ -67,7 +67,6 @@ None
 
 ### Waiting....
 
-* CLA: (databind) https://github.com/FasterXML/jackson-databind/pull/2484 -- Test improvements 
 * Code review: (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/244 -- singleton handling
 * CLA?: (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/109 -- Security access for class load
 
@@ -248,6 +247,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads (04-Oct-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2487: BeanDeserializerBuilder Protected Factory Method for Extension (04-Oct-2019)
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- offset ignored for `Interval` (05-Oct-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2484 -- Test stability improvements 
 
 ### 3.0
 
