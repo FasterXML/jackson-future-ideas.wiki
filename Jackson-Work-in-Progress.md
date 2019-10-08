@@ -55,6 +55,7 @@ But, currently I think that:
 
 ## To evaluate
 
+* (jsr-353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/13 -- Support other types
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array
 
 ## To work on
