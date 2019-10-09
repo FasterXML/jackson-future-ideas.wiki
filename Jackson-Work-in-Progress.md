@@ -55,6 +55,8 @@ But, currently I think that:
 
 ## To evaluate
 
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/176
+    * ^^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/230
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array
 
 ## To work on
