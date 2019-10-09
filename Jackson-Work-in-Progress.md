@@ -250,6 +250,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- offset ignored for `Interval` (05-Oct-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2484 -- Test stability improvements (07-Oct-2019)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/109 -- Security access for class load (07-Oct-2019)
+* (Java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/58 -- Should not parse `LocalDate`s from number (timestamp) -- or at least should have an option preventing (08-Oct-2019)
 
 ### 3.0
 
