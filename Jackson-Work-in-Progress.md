@@ -55,8 +55,6 @@ But, currently I think that:
 
 ## To evaluate
 
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/176
-    * ^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/255
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array
 
 ## To work on
@@ -72,7 +70,10 @@ But, currently I think that:
 
 ### Waiting....
 
-* Code review: (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/244 -- singleton handling
+* Code review
+    * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/244 -- singleton handling
+    * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/176
+        * ^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/255
 
 ## 2.10, next
 
