@@ -142,6 +142,7 @@ Other
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
     * https://github.com/FasterXML/jackson-databind/issues/1687: JsonView with JsonNode (convenience method)
+    * https://github.com/FasterXML/jackson-databind/issues/2496: "null key" and "null value" serializers via `MapperBuilder`, not module?
 
 ### 2.10
 
