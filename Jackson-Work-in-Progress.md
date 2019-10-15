@@ -54,7 +54,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2491
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2489 -- `Map.Entry`-as-POJO serialization
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2464 -- Try to avoid some of processing wrt JDK types (was: JDK 12, `setCause()`)
 
 ## To evaluate
 
