@@ -49,6 +49,8 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7: Support coercion of empty strings to null objects
+    * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/150 -- CLA received
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2491
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2489 -- `Map.Entry`-as-POJO serialization
@@ -65,8 +67,6 @@ But, currently I think that:
 
 ### 2.11
 
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7: Support coercion of empty strings to null objects
-    * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/150
 * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 
