@@ -47,6 +47,7 @@ But, currently I think that:
 * JAX-RS / 3.0.0-SNAPSHOT: test failures wrt indentation
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/185 -- possible DoS with nested tags 
 * Add 2.11 branch for `org.json`, `jsr-353`.
+* Document moditect: https://github.com/FasterXML/jackson-datatypes-collections/issues/61
 
 ## Work-in-progress
 
