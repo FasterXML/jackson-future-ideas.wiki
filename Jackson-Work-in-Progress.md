@@ -51,8 +51,8 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2454 -- Custom Map keys
-* (databind) https://github.com/FasterXML/jackson-databind/issues/947 -- Caching of Key serializers
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2503 -- Support `@JsonSerialize(keyUsing)` and `@JsonDeserialize(keyUsing)` on Key class itself
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/947 -- Caching of Key serializers
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7: Support coercion of empty strings to null objects
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/150 -- CLA received
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
