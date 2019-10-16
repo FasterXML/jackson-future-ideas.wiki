@@ -51,8 +51,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2503 -- Support `@JsonSerialize(keyUsing)` and `@JsonDeserialize(keyUsing)` on Key class itself
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/947 -- Caching of Key serializers
+* (databind) https://github.com/FasterXML/jackson-databind/issues/947 -- Caching of Key serializers
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7: Support coercion of empty strings to null objects
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/150 -- CLA received
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
@@ -259,6 +258,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2484 -- Test stability improvements (07-Oct-2019)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/109 -- Security access for class load (07-Oct-2019)
 * (Java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/58 -- Should not parse `LocalDate`s from number (timestamp) -- or at least should have an option preventing (08-Oct-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2503 -- Support `@JsonSerialize(keyUsing)` and `@JsonDeserialize(keyUsing)` on Key class itself (16-Oct-2019)
 
 ### 3.0
 
