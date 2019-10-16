@@ -51,6 +51,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2454 -- Custom Map keys
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/7: Support coercion of empty strings to null objects
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/150 -- CLA received
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
