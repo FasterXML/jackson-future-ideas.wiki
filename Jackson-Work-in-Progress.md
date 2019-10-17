@@ -74,6 +74,8 @@ But, currently I think that:
 ### Waiting....
 
 * Code review
+    * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/80: Boolean property handling
+        * ^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/256
     * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/244 -- singleton handling
     * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/176
         * ^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/255
