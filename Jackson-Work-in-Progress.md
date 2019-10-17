@@ -69,6 +69,7 @@ But, currently I think that:
 
 * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Max lengths for things
 
 ### Waiting....
 
