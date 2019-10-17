@@ -33,6 +33,7 @@ This would be enumeration like `DeserializationFeature` with choices like:
 * READ_NULL_PROPERTIES (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `JsonObject` or skipped?
 * WRITE_NULL_PROPERTIES (default: true) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped?
 * SORT_KEYS_ALPHABETICALLY (default: false) -- Similar to `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY`, but for `ObjectNode`s
+    * Only on output (explicit sort) or using `TreeMap` as underlying type? Maybe latter
 * READ_NULL_ELEMENTS (default: true) -- are `null` elements in JSON arrays represented as `NullNode`s in resulting `JsonArray` or skipped?
 * WRITE_NULL_ELEMENTS (default: true) -- are `null` elements in `ArrayNode` written out as JSON or skipped?
 * CONVERT_POJOS_FULLY (default: ?) -- when converting values (mapper.convertValue(), treeToValue()), are opaque values contained in `POJONode`:
