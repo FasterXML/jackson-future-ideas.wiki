@@ -62,6 +62,7 @@ But, currently I think that:
 ## To evaluate
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2513 -- `BigDecimal`, "as string"
 
 ## To work on
 
