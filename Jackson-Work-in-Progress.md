@@ -56,6 +56,8 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2491
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2489 -- `Map.Entry`-as-POJO serialization
+* (collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
+    * https://github.com/FasterXML/jackson-datatypes-collections/pull/51 (PR)
 
 ## To evaluate
 
@@ -154,9 +156,6 @@ Other
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
-* Collections
-    * https://github.com/FasterXML/jackson-datatypes-collections/issues/38: Support fastutil
-        * https://github.com/FasterXML/jackson-datatypes-collections/pull/51 (PR)
 
 ## Deferred
 
