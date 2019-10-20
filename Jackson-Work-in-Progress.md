@@ -62,7 +62,6 @@ But, currently I think that:
 ## To evaluate
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2513 -- `BigDecimal`, "as string"
 
 ## To work on
 
@@ -251,6 +250,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/127 -- ZonedDateTime in map keys ignores option to write Zone IDs (06-Oct-2019)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/114 -- module-info `javax.ws.rs-api` (06-Oct-2019)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/15 -- Add a `CsvParser.Feature.SKIP_EMPTY_LINES` to allow skipping empty rows (07-Oct-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2513 -- `BigDecimal`, "as string" (19-Oct-2019)
 
 ### 2.11
 
