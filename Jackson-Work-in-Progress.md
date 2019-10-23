@@ -55,7 +55,7 @@ But, currently I think that:
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2491 -- waiting for CLA
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2489 -- `Map.Entry`-as-POJO serialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2501: Provide config "WRITE_SELF_REFERENCES_AS_NULL" in SerializationFeature
-    * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2516
+    * merged but need to handle "POJO as array" case!!!
 
 ## To evaluate
 
