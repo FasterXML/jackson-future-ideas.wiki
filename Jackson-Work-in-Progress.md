@@ -60,7 +60,6 @@ But, currently I think that:
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2519 -- `BigDecimal` "as-string" in `List<Object>`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array
 
 ## To work on
@@ -84,6 +83,8 @@ But, currently I think that:
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
         * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
+* Databind
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2519 -- `BigDecimal` "as-string" in `List<Object>`
 
 ## 2.10, later
 
