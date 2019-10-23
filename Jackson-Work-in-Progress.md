@@ -51,6 +51,8 @@ But, currently I think that:
 
 ## Work-in-progress
 
+*     * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/80: Boolean property handling
+        * ^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/256 -- CLA received, ready for merge
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2491 -- waiting for CLA
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2489 -- `Map.Entry`-as-POJO serialization
@@ -73,9 +75,6 @@ But, currently I think that:
 
 ### Waiting....
 
-* Code review
-    * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/80: Boolean property handling
-        * ^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/256
 
 ## 2.10, next
 
