@@ -79,6 +79,7 @@ But, currently I think that:
 ## 2.10, next
 
 * XML
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/pull/366 -- `xsi:nil` problem with nesting
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
