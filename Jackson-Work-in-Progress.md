@@ -76,9 +76,6 @@ But, currently I think that:
 * Code review
     * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/80: Boolean property handling
         * ^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/256
-    * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/244 -- singleton handling
-    * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/176
-        * ^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/255
 
 ## 2.10, next
 
@@ -248,7 +245,9 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/127 -- ZonedDateTime in map keys ignores option to write Zone IDs (06-Oct-2019)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/114 -- module-info `javax.ws.rs-api` (06-Oct-2019)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/15 -- Add a `CsvParser.Feature.SKIP_EMPTY_LINES` to allow skipping empty rows (07-Oct-2019)
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/176 -- Android compatibility (14-Oct-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2513 -- `BigDecimal`, "as string" (19-Oct-2019)
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/244 -- singleton handling (21-Oct-2019)
 
 ### 2.11
 
