@@ -83,8 +83,6 @@ But, currently I think that:
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
         * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
-* Databind
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2519 -- `BigDecimal` "as-string" in `List<Object>`
 
 ## 2.10, later
 
@@ -246,6 +244,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/176 -- Android compatibility (14-Oct-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2513 -- `BigDecimal`, "as string" (19-Oct-2019)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/244 -- singleton handling (21-Oct-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2519 -- `BigDecimal` "as-string" in `List<Object>` (23-Oct-2019)
 
 ### 2.11
 
