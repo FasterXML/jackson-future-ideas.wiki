@@ -44,6 +44,7 @@ But, currently I think that:
 
 ## Urgent things
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2526 -- new CVE
 * JAX-RS / 3.0.0-SNAPSHOT: test failures wrt indentation
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/185 -- possible DoS with nested tags 
 * Document moditect: https://github.com/FasterXML/jackson-datatypes-collections/issues/61
