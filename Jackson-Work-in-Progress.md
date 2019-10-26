@@ -53,7 +53,7 @@ But, currently I think that:
 ## Work-in-progress
 
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/130 -- Default parameter handling
-    * ^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/257
+    * ^^^ PR: https://github.com/FasterXML/jackson-module-kotlin/pull/259
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2491 -- waiting for CLA
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2489 -- `Map.Entry`-as-POJO serialization
