@@ -252,13 +252,15 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 ### 2.11
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads (04-Oct-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2487: BeanDeserializerBuilder Protected Factory Method for Extension (04-Oct-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2487 -- BeanDeserializerBuilder Protected Factory Method for Extension (04-Oct-2019)
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- offset ignored for `Interval` (05-Oct-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2484 -- Test stability improvements (07-Oct-2019)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/109 -- Security access for class load (07-Oct-2019)
 * (Java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/58 -- Should not parse `LocalDate`s from number (timestamp) -- or at least should have an option preventing (08-Oct-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2503 -- Support `@JsonSerialize(keyUsing)` and `@JsonDeserialize(keyUsing)` on Key class itself (16-Oct-2019)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/7: Support coercion of empty strings to null objects (21-Oct-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2049: TreeTraversingParser and UTF8StreamJsonParser create contexts differently (25-Oct-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2525: Incorrect `JsonStreamContext` for `TokenBuffer` and `TreeTraversingParser` (25-Oct-2019)
 
 ### 3.0
 
