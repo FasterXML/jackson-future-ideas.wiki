@@ -51,11 +51,9 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
-    * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2491 -- waiting for CLA
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2489 -- `Map.Entry`-as-POJO serialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2509 -- `AnnotatedMethod.setValue()`, exception unwrapping
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2532 -- arrays, `PolymorphicTypeValidator`
 
 ## To evaluate
 
@@ -73,8 +71,11 @@ But, currently I think that:
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Max lengths for things
 
-### Waiting....
+## Waiting....
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2509 -- `AnnotatedMethod.setValue()`, exception unwrapping -- need Test
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
+    * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2491 -- waiting for CLA
 
 ## 2.10, next
 
