@@ -44,7 +44,6 @@ But, currently I think that:
 
 ## Urgent things
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2526 -- new CVE
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/185 -- possible DoS with nested tags 
 * Document moditect: https://github.com/FasterXML/jackson-datatypes-collections/issues/61
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2508 -- security disclosures
@@ -263,6 +262,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/80: Boolean property handling (25-Oct-2019)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/130 -- Default parameter handling (25-Oct-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2529 -- `@JsonSetter` tests for `EnumSet` / `EnumMap` (28-Oct-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2526 -- CVE wrt `ehcache`/JNDI (01-Nov-2019)
 
 ### 3.0
 
