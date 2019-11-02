@@ -49,7 +49,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2489 -- `Map.Entry`-as-POJO serialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2532 -- arrays, `PolymorphicTypeValidator`
 * (woodstox) https://github.com/FasterXML/woodstox/pull/88 -- missing trailing quote?
