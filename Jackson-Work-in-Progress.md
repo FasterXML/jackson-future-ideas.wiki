@@ -51,7 +51,6 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2532 -- arrays, `PolymorphicTypeValidator`
-* (woodstox) https://github.com/FasterXML/woodstox/pull/88 -- missing trailing quote?
 
 ## To evaluate
 
@@ -268,4 +267,5 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 ### Other
 
 * ["Jackson 2.10 features"](https://medium.com/@cowtowncoder/jackson-2-10-features-cd880674d8a2) (28-Sep-2019)
-* (Woodstox) https://github.com/FasterXML/woodstox/issues/84 -- test fail on Windows (28-Sep-2019)
+* (woodstox) https://github.com/FasterXML/woodstox/issues/84 -- test fail on Windows (28-Sep-2019)
+* (woodstox) https://github.com/FasterXML/woodstox/pull/88 -- missing trailing quote? (01-Nov-2019)
