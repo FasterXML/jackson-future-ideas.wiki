@@ -54,8 +54,6 @@ But, currently I think that:
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array
-
 ## To work on
 
 ### 3.0?
@@ -73,6 +71,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2509 -- `AnnotatedMethod.setValue()`, exception unwrapping -- need Test
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2491 -- waiting for CLA
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array
 
 ## 2.10, next
 
