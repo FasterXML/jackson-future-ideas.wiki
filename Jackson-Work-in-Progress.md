@@ -44,7 +44,6 @@ But, currently I think that:
 
 ## Urgent things
 
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/185 -- possible DoS with nested tags 
 * Document moditect: https://github.com/FasterXML/jackson-datatypes-collections/issues/61
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2508 -- security disclosures
 
@@ -246,6 +245,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2513 -- `BigDecimal`, "as string" (19-Oct-2019)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/244 -- singleton handling (21-Oct-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2519 -- `BigDecimal` "as-string" in `List<Object>` (23-Oct-2019)
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/185 -- possible DoS with nested tags (01-Nov-2019)
 
 ### 2.11
 
