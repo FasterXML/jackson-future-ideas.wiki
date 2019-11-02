@@ -16,6 +16,7 @@ Name tentatively chosen is "JSTEP" (Jackson STrategic Enhancement Proposal").
 7. More modular on/off "Feature"s beyond existing mapper/ser/deser, token-factory/parser/generator
      * Note that [JSTEP-3] above contains one for `JsonNode` configuration
      * First other one: contain `Enum`-specific definitions? (`toString()` vs `name()` vs `index()`
+8. Add some kind of processing limits for accepted input (max depth of nesting, number of keys per Object), to protected against DoS attacks. Similar to (for example), Woodstox' limits.
 
 ## Sources for new JSTEPs
 
