@@ -56,9 +56,7 @@ But, currently I think that:
 
 ## To work on
 
-### 3.0?
-
-* (streaming) https://github.com/FasterXML/jackson-core/issues/559: Replace `JsonReadContext` with `SimpleTokenReadContext` for non-JSON backends.
+### 3.0
 
 ### 2.11
 
