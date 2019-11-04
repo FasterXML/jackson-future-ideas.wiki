@@ -51,6 +51,8 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2532 -- arrays, `PolymorphicTypeValidator`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2515
+    * (PR) https://github.com/FasterXML/jackson-databind/pull/2523
 
 ## To evaluate
 
