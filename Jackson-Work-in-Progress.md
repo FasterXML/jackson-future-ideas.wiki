@@ -56,6 +56,8 @@ But, currently I think that:
 
 ## To evaluate
 
+* (java 8 optional) https://github.com/FasterXML/jackson-modules-java8/issues/154: `Optional<JsonNode>` not working.
+
 ## To work on
 
 ### 3.0
