@@ -51,8 +51,6 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2532 -- arrays, `PolymorphicTypeValidator`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2515 -- multiple type ids
-    * (PR) https://github.com/FasterXML/jackson-databind/pull/2523 -- ok, CLA received
 
 ## To evaluate
 
@@ -260,6 +258,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/130 -- Default parameter handling (25-Oct-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2529 -- `@JsonSetter` tests for `EnumSet` / `EnumMap` (28-Oct-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2526 -- CVE wrt `ehcache`/JNDI (01-Nov-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2515 -- multiple type ids (05-Nov-2019)
 
 ### 3.0
 
