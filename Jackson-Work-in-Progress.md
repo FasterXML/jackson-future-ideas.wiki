@@ -208,9 +208,8 @@ Another dimension of things to work is... documentation.
 
 * https://github.com/FasterXML/jackson-dataformats-text/issues/133: (YAML) Document multi-doc use case, differences
 * Rewrite `jackson-databind` `README` to make it plain that JSON is NOT the only supported format: add examples, links
-* Jackson 2.10 release documentation: (PolymorphicTypeValidator done)
-    1. `JsonNode` usability improvements
-    2. Jackson-jr improvements: read value sequences, custom `ValueReader`s, `ValueWriter`s
+* Jackson 2.10 release documentation: (PolymorphicTypeValidator, JsonNode impr done)
+    1. Jackson-jr improvements: read value sequences, custom `ValueReader`s, `ValueWriter`s
 * Write blog entries about:
     1. How does property introspection COMPLETELY work
     2. Simple "untyped" serialization with Guava ImmutableMap/ImmutableList
