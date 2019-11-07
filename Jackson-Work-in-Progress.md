@@ -49,8 +49,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2535 -- `byte[]` to `String` coercion for String collection/array deserializers
-    * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/188 -- See ^^^ add tests to verify
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (PR / 2.11) https://github.com/FasterXML/jackson-databind/pull/2533 -- prevent use of "unsafe" base class with PTV.
 
@@ -244,6 +242,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2519 -- `BigDecimal` "as-string" in `List<Object>` (23-Oct-2019)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/185 -- possible DoS with nested tags (01-Nov-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2534 -- arrays, `PolymorphicTypeValidator` (06-Nov-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2535 -- `byte[]` to `String` coercion for String collection/array deserializers (07-Nov-2019)
 
 ### 2.11
 
