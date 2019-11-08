@@ -56,6 +56,7 @@ But, currently I think that:
 ## To evaluate
 
 * (java 8 optional) https://github.com/FasterXML/jackson-modules-java8/issues/154: `Optional<JsonNode>` not working.
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 
 
 ## To work on
 
