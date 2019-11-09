@@ -51,6 +51,7 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (PR / 2.11) https://github.com/FasterXML/jackson-databind/pull/2533 -- prevent use of "unsafe" base class with PTV.
+* (2.11 / databind) https://github.com/FasterXML/jackson-databind/issues/2539 -- Add `Deserializer.hasDeserializerFor()`.
 
 ## To evaluate
 
