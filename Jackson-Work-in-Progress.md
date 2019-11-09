@@ -40,7 +40,7 @@ But, currently I think that:
 
 * 2.10.0 was released on September 26, 2019
 * Depending on scope of 2.11, first pre-release candidate could be out by end of 2019, with release in early 2020.
-* 3.0 is UNLIKELY to be released BEFORE end of 2019, but work on it will continue after 2.10 release.
+* 3.0 is UNLIKELY to be released BEFORE early 2020, but work on it will continue after 2.10 release.
 
 ## Urgent things
 
