@@ -59,6 +59,8 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/160 -- Polymorphic types, native type id.
+* https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
+    * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/159
 
 ## To work on
 
@@ -126,7 +128,6 @@ But, currently I think that:
 
 Other
 
-* https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/164 -- reader/writer schema, union
 
 ## Simple Things
