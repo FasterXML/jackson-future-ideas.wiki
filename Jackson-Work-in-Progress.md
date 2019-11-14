@@ -50,7 +50,6 @@ But, currently I think that:
 ## Work-in-progress
 
 * (2.11 / databind) https://github.com/FasterXML/jackson-databind/issues/2539 -- Add `Deserializer.hasDeserializerFor()`.
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2480 -- Fix `JavaType.isEnumType()` to support sub-classes
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (PR / 2.11) https://github.com/FasterXML/jackson-databind/pull/2533 -- prevent use of "unsafe" base class with PTV.
 
@@ -267,6 +266,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2529 -- `@JsonSetter` tests for `EnumSet` / `EnumMap` (28-Oct-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2526 -- CVE wrt `ehcache`/JNDI (01-Nov-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2515 -- multiple type ids (05-Nov-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2480 -- Fix `JavaType.isEnumType()` to support sub-classes (13-Nov-2019)
 
 ### 3.0
 
