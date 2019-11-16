@@ -78,6 +78,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2491 -- waiting for CLA
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array
+* https://github.com/FasterXML/jackson-modules-java8/issues/157 -- Enum, `@JsonCreator`, name "-1"
 
 ## 2.10, next
 
