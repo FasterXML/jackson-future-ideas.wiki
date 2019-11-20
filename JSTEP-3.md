@@ -41,6 +41,7 @@ This would be enumeration like `DeserializationFeature` with choices like:
      2. Written out as "writePOJO", which in case of `TokenBuffer` will retain opaque value exactly as is
 * LENIENT_SCALAR_CONVERSION (default: false?): do we allow more speculative coercion, like `boolean` from `int` (zero -> false, otherwise true)
 * TRIM_DECIMAL_TRAILING_ZEROES (default: true?): do we force dropping of trailing zeroes for `BigDecimal` valued nodes?
+* Something about forcing use of `BigDecimal`? There is `DeserializationFeature.USE_BIG_DECIMAL_FOR_FLOATS` already, but should we have something separate?
 
 One thing to note is that while there could be `NodeReadFeature`/`NodeWriteFeature`, I think set of values we need is small enough, and things closely related so that it makes more sense to have just one set. It is also bit easier to implement.
 
