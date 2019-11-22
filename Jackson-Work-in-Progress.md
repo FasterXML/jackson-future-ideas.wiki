@@ -52,12 +52,12 @@ But, currently I think that:
 * (2.11 / databind) https://github.com/FasterXML/jackson-databind/issues/2539 -- Add `Deserializer.hasDeserializerFor()`.
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (PR / 2.11) https://github.com/FasterXML/jackson-databind/pull/2533 -- prevent use of "unsafe" base class with PTV.
+* (PR / 2.11 / rebase / CSV) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 
 ## To evaluate
 
 * (java 8 optional) https://github.com/FasterXML/jackson-modules-java8/issues/154: `Optional<JsonNode>` not working.
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/160 -- Polymorphic types, native type id.
 * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/159
