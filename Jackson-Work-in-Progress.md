@@ -55,6 +55,7 @@ But, currently I think that:
 * (PR / 2.11 / rebase / CSV) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2491 -- waiting for CLA
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/179 -- `canWriteBinaryNatively()`
 
 ## To evaluate
 
