@@ -123,6 +123,7 @@ But, currently I think that:
 * https://github.com/FasterXML/jackson-databind/issues/2548: default `SubTypeValidator` in 3.0 for `@JsonTypeInfo`
     * and likely new annotation? (`@JsonSubTypeValidator`?)
 * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
+* https://github.com/FasterXML/jackson-databind/issues/2550: Rewrite Enum introspection via `AnnotationIntrospector`
 * https://github.com/FasterXML/jackson-databind/issues/2246: "Iterable" `JavaType` for `Stream`, `Iterator` etc
 * https://github.com/FasterXML/jackson-core/issues/485: Add `vanilla` version for generators, to optimize handling
     * f.ex. one with no `PrettyPrinter`, using standard quoting
