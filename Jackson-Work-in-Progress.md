@@ -53,8 +53,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (PR / 2.11) https://github.com/FasterXML/jackson-databind/pull/2533 -- prevent use of "unsafe" base class with PTV.
 * (PR / 2.11 / rebase / CSV) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums
-    * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2491 -- waiting for CLA
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/179 -- `canWriteBinaryNatively()`
 
 ## To evaluate
@@ -273,6 +271,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2526 -- CVE wrt `ehcache`/JNDI (01-Nov-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2515 -- multiple type ids (05-Nov-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2480 -- Fix `JavaType.isEnumType()` to support sub-classes (13-Nov-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums (24-Nov-2019)
 
 ### 3.0
 
