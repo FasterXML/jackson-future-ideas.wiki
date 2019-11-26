@@ -63,6 +63,7 @@ But, currently I think that:
 * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/159
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2545 -- ClassCast via Spring, polymorphic typing
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/162: Ignoring `@JsonPropertyOrder` etc
 
 ## To work on
 
