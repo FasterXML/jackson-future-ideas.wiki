@@ -79,6 +79,8 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2509 -- `AnnotatedMethod.setValue()`, exception unwrapping (need Test)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array (Need Test)
+* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN` (need test case)
+* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values (waiting for possible PR)
 
 ## 2.10, next
 
@@ -159,12 +161,6 @@ Other
 ## Deferred
 
 These entries have been evaluated but not solved (either worked without full solution, or deemed unlikely to be solved and no attempt made)
-
-### Deferred - waiting for test-case/CLA/more information
-
-* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN` (need test case)
-* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values (waiting for possible PR)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/145 -- `ON` as `true`, `Enum` values (need test case)
 
 ### Deferred - hope to revisit (when time permits)
 
