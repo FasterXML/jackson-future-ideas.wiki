@@ -57,13 +57,13 @@ But, currently I think that:
 
 ## To evaluate
 
-* (java 8 optional) https://github.com/FasterXML/jackson-modules-java8/issues/154: `Optional<JsonNode>` not working.
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/160 -- Polymorphic types, native type id.
 * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/159
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2545 -- ClassCast via Spring, polymorphic typing
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/162: Ignoring `@JsonPropertyOrder` etc
+* https://github.com/FasterXML/jackson-databind/issues/2353 -- Both DELEGATING and PROPERTIES creator (should already work?)
 
 ## To work on
 
@@ -176,6 +176,8 @@ These entries have been evaluated but not solved (either worked without full sol
     * https://github.com/FasterXML/jackson-databind/issues/1196: Collect multiple errors
 * (Java 8 / datatypes) https://github.com/FasterXML/jackson-modules-java8/issues/86 -- `Optional`, polymorphic types -- bug it seems, but hard to reason about.
 * (Java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/109: `Instant`, integer/nanoseconds -- probably NOT a bug, but need to verify
+* (Kava 8 optional) https://github.com/FasterXML/jackson-modules-java8/issues/154: `Optional<JsonNode>` not working.
+    * Not a bug per se, but could this be improved?
 * Jackson-jr
     * https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer` (but what abstraction? `JSON` probably, otherwise too many overloads) - problem, no `ObjectWriter` equivalent for jackson-jr
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
