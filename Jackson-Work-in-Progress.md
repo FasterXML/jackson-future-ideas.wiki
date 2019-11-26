@@ -44,8 +44,6 @@ But, currently I think that:
 
 ## Urgent things
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2508 -- security disclosures
-
 ## Work-in-progress
 
 * (2.11 / databind) https://github.com/FasterXML/jackson-databind/issues/2539 -- Add `Deserializer.hasDeserializerFor()`.
