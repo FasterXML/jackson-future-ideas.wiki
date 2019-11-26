@@ -26,7 +26,7 @@ But users do have legitimate need/desire to make SOME changes. It's just that th
 
 With that, I suggest addition of...
 
-### `NodeFeature`
+### `JsonNodeFeature`
 
 This would be enumeration like `DeserializationFeature` with choices like:
 
