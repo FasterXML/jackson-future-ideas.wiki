@@ -44,7 +44,6 @@ But, currently I think that:
 
 ## Urgent things
 
-* Document moditect: https://github.com/FasterXML/jackson-datatypes-collections/issues/61
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2508 -- security disclosures
 
 ## Work-in-progress
