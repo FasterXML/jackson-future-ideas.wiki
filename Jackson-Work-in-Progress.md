@@ -54,7 +54,6 @@ But, currently I think that:
 ## To evaluate
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/160 -- Polymorphic types, native type id.
 * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/159
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2545 -- ClassCast via Spring, polymorphic typing
