@@ -56,7 +56,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
 * https://github.com/FasterXML/jackson-dataformats-text/issues/115: (CSV) `JsonProperty.index` is not honored by `CsvSchema` builder
     * ^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/159
-* https://github.com/FasterXML/jackson-databind/issues/2353 -- Both DELEGATING and PROPERTIES creator (should already work?)
 
 ## To work on
 
