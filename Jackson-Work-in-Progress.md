@@ -74,6 +74,7 @@ But, currently I think that:
 * (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN` (need test case)
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values (waiting for possible PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2545 -- ClassCast via Spring, polymorphic typing -- need Test Case
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s -- should work, waiting for confirmation
 
 ## 2.10, next
 
@@ -100,7 +101,6 @@ But, currently I think that:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 * Databind
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2353 -- multiple `@JsonCreator`s
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
     * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
