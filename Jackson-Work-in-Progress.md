@@ -45,6 +45,8 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/953 -- Localization, Turkish I
+    * PR: https://github.com/FasterXML/jackson-databind/pull/2554
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (PR / 2.11) https://github.com/FasterXML/jackson-databind/pull/2533 -- prevent use of "unsafe" base class with PTV.
 * (PR / 2.11 / rebase / CSV) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
