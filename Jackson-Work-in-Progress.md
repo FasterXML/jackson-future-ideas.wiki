@@ -45,6 +45,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (streaming) https://github.com/FasterXML/jackson-core/issues/582 -- `writeStartArray()` delegation
 * (databind) https://github.com/FasterXML/jackson-databind/issues/953 -- Localization, Turkish I
     * PR: https://github.com/FasterXML/jackson-databind/pull/2554
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
