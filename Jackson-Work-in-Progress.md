@@ -45,7 +45,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2556 -- TypeId caching, sync
 * (databind) https://github.com/FasterXML/jackson-databind/issues/953 -- Localization, Turkish I
     * PR: https://github.com/FasterXML/jackson-databind/pull/2554
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
@@ -244,6 +243,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/185 -- possible DoS with nested tags (01-Nov-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2534 -- arrays, `PolymorphicTypeValidator` (06-Nov-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2535 -- `byte[]` to `String` coercion for String collection/array deserializers (07-Nov-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2556 -- TypeId caching, sync (30-Nov-2019)
 
 ### 2.11
 
@@ -264,7 +264,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2515 -- multiple type ids (05-Nov-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2480 -- Fix `JavaType.isEnumType()` to support sub-classes (13-Nov-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums (24-Nov-2019)
-* (2.11 / databind) https://github.com/FasterXML/jackson-databind/issues/2539 -- Add `Deserializer.hasDeserializerFor()` (26-Nov-2019)
+* (/ databind) https://github.com/FasterXML/jackson-databind/issues/2539 -- Add `Deserializer.hasDeserializerFor()` (26-Nov-2019)
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/179 -- `canWriteBinaryNatively()`  (26-Nov-2019)
 
 ### 3.0
