@@ -126,7 +126,11 @@ But, currently I think that:
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/359 -- Test fail wrt String `null` vs ""
 * (databind) Introspection callbacks ("json schema"): simplify String-type callbacks etc
 
-### 2.10
+### 2.11
+
+Databind/annotations:
+
+* https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties`
 
 Other
 
