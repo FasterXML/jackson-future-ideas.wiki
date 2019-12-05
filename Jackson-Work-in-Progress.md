@@ -247,6 +247,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2535 -- `byte[]` to `String` coercion for String collection/array deserializers (07-Nov-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2556 -- TypeId caching, sync (30-Nov-2019)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/582 -- `writeStartArray()` delegation (02-Dec-2019)
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/269 -- `Regex` deserializer (05-Dec-2019)
 
 ### 2.11
 
