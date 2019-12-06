@@ -45,7 +45,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (Woodstox) https://github.com/FasterXML/woodstox/issues/97 -- ArrayIndexOutOfBounds with copyEvent
 * (databind) https://github.com/FasterXML/jackson-databind/issues/953 -- Localization, Turkish I
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (PR / 2.11) https://github.com/FasterXML/jackson-databind/pull/2533 -- prevent use of "unsafe" base class with PTV.
@@ -283,3 +282,4 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * ["Jackson 2.10 features"](https://medium.com/@cowtowncoder/jackson-2-10-features-cd880674d8a2) (28-Sep-2019)
 * (woodstox) https://github.com/FasterXML/woodstox/issues/84 -- test fail on Windows (28-Sep-2019)
 * (woodstox) https://github.com/FasterXML/woodstox/pull/88 -- missing trailing quote? (01-Nov-2019)
+* (woodstox) https://github.com/FasterXML/woodstox/issues/97 -- ArrayIndexOutOfBounds with copyEvent
