@@ -55,6 +55,7 @@ But, currently I think that:
 
 ## To evaluate
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- `@JsonUnwrapped` with XML
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1850 -- Enum, `@JsonValue`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/163 -- `SequenceWriter` does not write multiple docs
