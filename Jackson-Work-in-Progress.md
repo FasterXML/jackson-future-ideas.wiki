@@ -151,10 +151,11 @@ Other
     * https://github.com/FasterXML/jackson-databind/issues/1687: JsonView with JsonNode (convenience method)
     * https://github.com/FasterXML/jackson-databind/issues/2496: "null key" and "null value" serializers via `MapperBuilder`, not module?
 
-### 2.10
+### 2.11
 
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
+    * https://github.com/FasterXML/jackson-databind/issues/1850: Enum, `@JsonValue`, `int`/`long`
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 
