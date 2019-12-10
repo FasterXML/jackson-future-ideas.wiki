@@ -45,8 +45,9 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2566 -- `MissingNode` vs "null"
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2567 -- target type, Boolean vs List
+* (databind/2.10) https://github.com/FasterXML/jackson-databind/issues/2566 -- `MissingNode` vs "null"
+* (databind/2.10) https://github.com/FasterXML/jackson-databind/issues/2567 -- target type, Boolean vs List
+* (databind/2.10) https://github.com/FasterXML/jackson-databind/issues/2565 -- Optional with String
 * (jaxrs/2.10) https://github.com/FasterXML/jackson-jaxrs-providers/pull/121 -- module-info wrt api/impl
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
 * (databind) https://github.com/FasterXML/jackson-databind/issues/953 -- Localization, Turkish I
