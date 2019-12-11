@@ -47,7 +47,6 @@ But, currently I think that:
 ## Work-in-progress
 
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/163 -- `SequenceWriter` does not write multiple docs
-* (jaxrs/2.10) https://github.com/FasterXML/jackson-jaxrs-providers/pull/121 -- module-info wrt api/impl
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
 * (databind) https://github.com/FasterXML/jackson-databind/issues/953 -- Localization, Turkish I
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
@@ -256,6 +255,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/269 -- `Regex` deserializer (05-Dec-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2567 -- target type, Boolean vs List (09-Dec-2019)
 * (databind/2.10) https://github.com/FasterXML/jackson-databind/issues/2566 -- `MissingNode` vs "null" (10-Dec-2019)
+* (jaxrs/2.10) https://github.com/FasterXML/jackson-jaxrs-providers/pull/121 -- module-info wrt api/impl (10-Dec-2019)
 
 ### 2.11
 
