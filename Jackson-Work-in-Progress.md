@@ -28,6 +28,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ## Last updates
 
+* 10-Dec-2019, tatu: (regular daily update)
 * 26-Sep-2019, tatu: `2.10.0` (final) released: clear up "recently completed" entries
 * 16-May-2019, tatu: Move now obsolete "recently completed" after 2.9.9 release, to make room
 * 29-Oct-2018, tatu: Create the initial version
