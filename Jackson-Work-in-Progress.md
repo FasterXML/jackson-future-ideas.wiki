@@ -59,7 +59,6 @@ But, currently I think that:
 ## To evaluate
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1850 -- Enum, `@JsonValue`
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 
 ## To work on
