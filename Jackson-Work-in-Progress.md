@@ -45,7 +45,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind/2.10) https://github.com/FasterXML/jackson-databind/issues/2566 -- `MissingNode` vs "null"
 * (woodstox) https://github.com/FasterXML/woodstox/pull/98 -- Unit test PR
 * (jaxrs/2.10) https://github.com/FasterXML/jackson-jaxrs-providers/pull/121 -- module-info wrt api/impl
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
@@ -257,6 +256,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/582 -- `writeStartArray()` delegation (02-Dec-2019)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/269 -- `Regex` deserializer (05-Dec-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2567 -- target type, Boolean vs List (09-Dec-2019)
+* (databind/2.10) https://github.com/FasterXML/jackson-databind/issues/2566 -- `MissingNode` vs "null" (10-Dec-2019)
 
 ### 2.11
 
