@@ -47,7 +47,6 @@ But, currently I think that:
 ## Work-in-progress
 
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/163 -- `SequenceWriter` does not write multiple docs
-* (woodstox) https://github.com/FasterXML/woodstox/pull/98 -- Unit test PR
 * (jaxrs/2.10) https://github.com/FasterXML/jackson-jaxrs-providers/pull/121 -- module-info wrt api/impl
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
 * (databind) https://github.com/FasterXML/jackson-databind/issues/953 -- Localization, Turkish I
@@ -61,6 +60,7 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1850 -- Enum, `@JsonValue`
+* (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 
 ## To work on
 
