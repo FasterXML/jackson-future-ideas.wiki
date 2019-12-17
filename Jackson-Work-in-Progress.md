@@ -48,6 +48,8 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/189 -- writeValues()
+    * (pr) ^^^ https://github.com/FasterXML/jackson-dataformats-binary/pull/190
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/70 -- `ReaderWriterModifier`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
