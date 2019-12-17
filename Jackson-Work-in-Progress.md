@@ -46,6 +46,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (PR / 2.11) https://github.com/FasterXML/jackson-databind/pull/2533 -- prevent use of "unsafe" base class with PTV.
