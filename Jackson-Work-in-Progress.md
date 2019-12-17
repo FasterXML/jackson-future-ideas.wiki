@@ -44,6 +44,8 @@ But, currently I think that:
 
 ## Urgent things
 
+* Document process for verifying PGP keys used for signing
+
 ## Work-in-progress
 
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/70 -- `ReaderWriterModifier`
