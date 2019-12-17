@@ -48,8 +48,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/189 -- writeValues()
-    * (pr) ^^^ https://github.com/FasterXML/jackson-dataformats-binary/pull/190
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/70 -- `ReaderWriterModifier`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
@@ -266,6 +264,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (databind/2.10) https://github.com/FasterXML/jackson-databind/issues/2566 -- `MissingNode` vs "null" (10-Dec-2019)
 * (jaxrs/2.10) https://github.com/FasterXML/jackson-jaxrs-providers/pull/121 -- module-info wrt api/impl (10-Dec-2019)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/163 -- `SequenceWriter` does not write multiple docs (11-Dec-2019)
+* (ion) * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/189 -- writeValues() (17-Dec-2019)
 
 ### 2.11
 
