@@ -46,7 +46,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/70 -- `ReaderWriterModifier`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (PR / 2.11) https://github.com/FasterXML/jackson-databind/pull/2533 -- prevent use of "unsafe" base class with PTV.
@@ -153,6 +153,9 @@ Other
 
 ### 2.11
 
+* Jackson-jr
+    * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names
+    * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/51 -- Dup detection for trees
 * Databind
     * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
     * https://github.com/FasterXML/jackson-databind/issues/1850: Enum, `@JsonValue`, `int`/`long`
