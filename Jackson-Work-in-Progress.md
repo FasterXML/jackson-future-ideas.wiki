@@ -289,6 +289,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2539 -- Add `Deserializer.hasDeserializerFor()` (26-Nov-2019)
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/179 -- `canWriteBinaryNatively()` (26-Nov-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2565 -- Optional with String (09-Dec-2019)
+* (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/192 -- Allow `IonObjectMapper` with class name annotation introspector to deserialize generic subtypes (18-Dec-2019)
 
 ### 3.0
 
