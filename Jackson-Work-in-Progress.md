@@ -64,6 +64,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2573 -- Map inclusion rules
+* (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone
 
 ## To work on
 
