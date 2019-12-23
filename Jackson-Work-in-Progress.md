@@ -59,11 +59,11 @@ But, currently I think that:
 ## To evaluate
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, `null`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2573 -- Map inclusion rules
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2573 -- Map inclusion rules
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone
 
 ## To work on
