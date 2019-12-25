@@ -49,6 +49,7 @@ But, currently I think that:
 ## Work-in-progress
 
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/70 -- `ReaderWriterModifier`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2573 -- Map inclusion rules
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (PR / 2.11) https://github.com/FasterXML/jackson-databind/pull/2533 -- prevent use of "unsafe" base class with PTV.
@@ -59,7 +60,6 @@ But, currently I think that:
 ## To evaluate
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2573 -- Map inclusion rules
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
