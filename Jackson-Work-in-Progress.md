@@ -59,7 +59,6 @@ But, currently I think that:
 
 ## To evaluate
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/380 -- `Instant` serialization as root value
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
