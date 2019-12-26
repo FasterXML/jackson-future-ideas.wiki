@@ -49,7 +49,6 @@ But, currently I think that:
 ## Work-in-progress
 
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/70 -- `ReaderWriterModifier`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2573 -- Map inclusion rules
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (PR / 2.11) https://github.com/FasterXML/jackson-databind/pull/2533 -- prevent use of "unsafe" base class with PTV.
@@ -268,6 +267,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (jaxrs/2.10) https://github.com/FasterXML/jackson-jaxrs-providers/pull/121 -- module-info wrt api/impl (10-Dec-2019)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/163 -- `SequenceWriter` does not write multiple docs (11-Dec-2019)
 * (ion) * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/189 -- writeValues() (17-Dec-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2573 -- Map inclusion rules -- 26-Dec-2019
 
 ### 2.11
 
