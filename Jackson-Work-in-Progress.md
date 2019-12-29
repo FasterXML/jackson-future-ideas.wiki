@@ -51,7 +51,6 @@ But, currently I think that:
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/70 -- `ReaderWriterModifier`
    * Needed for: (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters"
 * (PR / 2.11) https://github.com/FasterXML/jackson-databind/pull/2533 -- prevent use of "unsafe" base class with PTV.
 * (PR / 2.11 / rebase / CSV) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/572 -- configurable filtering
@@ -292,6 +291,7 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/179 -- `canWriteBinaryNatively()` (26-Nov-2019)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2565 -- Optional with String (09-Dec-2019)
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/192 -- Allow `IonObjectMapper` with class name annotation introspector to deserialize generic subtypes (18-Dec-2019)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters" (27-Dec-2019)
 
 ### 3.0
 
