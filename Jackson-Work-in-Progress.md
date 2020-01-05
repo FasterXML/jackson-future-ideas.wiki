@@ -88,7 +88,6 @@ But, currently I think that:
 ## 2.10, next
 
 * XML
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/pull/366 -- `xsi:nil` problem with nesting
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
@@ -268,7 +267,8 @@ Here are things since September 26, 2019 (time of 2.10.0 release)
 * (jaxrs/2.10) https://github.com/FasterXML/jackson-jaxrs-providers/pull/121 -- module-info wrt api/impl (10-Dec-2019)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/163 -- `SequenceWriter` does not write multiple docs (11-Dec-2019)
 * (ion) * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/189 -- writeValues() (17-Dec-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2573 -- Map inclusion rules -- 26-Dec-2019
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2573 -- Map inclusion rules (26-Dec-2019)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/pull/366 -- `xsi:nil` problem with nesting (04-Jan-2020)
 
 ### 2.11
 
