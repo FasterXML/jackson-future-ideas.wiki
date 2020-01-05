@@ -235,71 +235,15 @@ Another dimension of things to work is... documentation.
 
 ## Recently completed
 
-Here are things since September 26, 2019 (time of 2.10.0 release)
+Here are things since January 05, 2020 (time of 2.10.2 release)
 
-### 2.9
+## 2.10
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2478 -- CVE wrt `commons-dbcp` (28-Sep-2019)
-
-### 2.10
-
-* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/82 -- Java 12 problem
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2457 -- Enum subtypes as Map keys (29-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2475 -- `setCurrentValue()`, `StringCollectionSerializer` (29-Sep-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2473 -- error location reporting, custom String deserializer in `List` (29-Sep-2019)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/455 -- wrong location for EOF
-* (joda) [#108](https://github.com/FasterXML/jackson-datatype-joda/issues/108) -- `JodaDateSerializer` Discards Shape Override Preference (05-Oct-2019)
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/127 -- ZonedDateTime in map keys ignores option to write Zone IDs (06-Oct-2019)
-* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/114 -- module-info `javax.ws.rs-api` (06-Oct-2019)
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/15 -- Add a `CsvParser.Feature.SKIP_EMPTY_LINES` to allow skipping empty rows (07-Oct-2019)
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/176 -- Android compatibility (14-Oct-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2513 -- `BigDecimal`, "as string" (19-Oct-2019)
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/244 -- singleton handling (21-Oct-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2519 -- `BigDecimal` "as-string" in `List<Object>` (23-Oct-2019)
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/185 -- possible DoS with nested tags (01-Nov-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2534 -- arrays, `PolymorphicTypeValidator` (06-Nov-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2535 -- `byte[]` to `String` coercion for String collection/array deserializers (07-Nov-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2556 -- TypeId caching, sync (30-Nov-2019)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/582 -- `writeStartArray()` delegation (02-Dec-2019)
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/269 -- `Regex` deserializer (05-Dec-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2567 -- target type, Boolean vs List (09-Dec-2019)
-* (databind/2.10) https://github.com/FasterXML/jackson-databind/issues/2566 -- `MissingNode` vs "null" (10-Dec-2019)
-* (jaxrs/2.10) https://github.com/FasterXML/jackson-jaxrs-providers/pull/121 -- module-info wrt api/impl (10-Dec-2019)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/163 -- `SequenceWriter` does not write multiple docs (11-Dec-2019)
-* (ion) * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/189 -- writeValues() (17-Dec-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2573 -- Map inclusion rules (26-Dec-2019)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/pull/366 -- `xsi:nil` problem with nesting (04-Jan-2020)
 
 ### 2.11
 
-* (streaming) https://github.com/FasterXML/jackson-core/issues/565 -- add missing `writeNumberField()` overloads (04-Oct-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2487 -- BeanDeserializerBuilder Protected Factory Method for Extension (04-Oct-2019)
-* (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/105 -- offset ignored for `Interval` (05-Oct-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2484 -- Test stability improvements (07-Oct-2019)
-* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/109 -- Security access for class load (07-Oct-2019)
-* (Java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/58 -- Should not parse `LocalDate`s from number (timestamp) -- or at least should have an option preventing (08-Oct-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2503 -- Support `@JsonSerialize(keyUsing)` and `@JsonDeserialize(keyUsing)` on Key class itself (16-Oct-2019)
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/7: Support coercion of empty strings to null objects (21-Oct-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2049: TreeTraversingParser and UTF8StreamJsonParser create contexts differently (25-Oct-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2525: Incorrect `JsonStreamContext` for `TokenBuffer` and `TreeTraversingParser` (25-Oct-2019)
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/80: Boolean property handling (25-Oct-2019)
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/130 -- Default parameter handling (25-Oct-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2529 -- `@JsonSetter` tests for `EnumSet` / `EnumMap` (28-Oct-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2526 -- CVE wrt `ehcache`/JNDI (01-Nov-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2515 -- multiple type ids (05-Nov-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2480 -- Fix `JavaType.isEnumType()` to support sub-classes (13-Nov-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2352 -- Aliases for Enums (24-Nov-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2539 -- Add `Deserializer.hasDeserializerFor()` (26-Nov-2019)
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/179 -- `canWriteBinaryNatively()` (26-Nov-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2565 -- Optional with String (09-Dec-2019)
-* (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/192 -- Allow `IonObjectMapper` with class name annotation introspector to deserialize generic subtypes (18-Dec-2019)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2527 -- Add `MapperFeature` to support Kotlin's "is-getters" (27-Dec-2019)
 
 ### 3.0
 
 ### Other
 
-* ["Jackson 2.10 features"](https://medium.com/@cowtowncoder/jackson-2-10-features-cd880674d8a2) (28-Sep-2019)
-* (woodstox) https://github.com/FasterXML/woodstox/issues/84 -- test fail on Windows (28-Sep-2019)
-* (woodstox) https://github.com/FasterXML/woodstox/pull/88 -- missing trailing quote? (01-Nov-2019)
-* (woodstox) https://github.com/FasterXML/woodstox/issues/97 -- ArrayIndexOutOfBounds with copyEvent
