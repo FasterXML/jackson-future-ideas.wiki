@@ -57,6 +57,7 @@ But, currently I think that:
 * (PR / 2.11 / rebase / CSV) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/572 -- configurable filtering
     * ^^^ PR https://github.com/FasterXML/jackson-core/pull/573
+* (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])`
 
 ## To evaluate
 
