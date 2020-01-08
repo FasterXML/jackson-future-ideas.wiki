@@ -48,6 +48,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind / 2.11) https://github.com/FasterXML/jackson-databind/issues/2587 -- Add `MapperFeature` for safer Polymorphic deser
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/70 -- `ReaderWriterModifier`
    * Needed for: (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
