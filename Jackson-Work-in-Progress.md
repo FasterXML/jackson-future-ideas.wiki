@@ -243,6 +243,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 
 ### 2.11
 
+* (databind / 2.11) https://github.com/FasterXML/jackson-databind/issues/2365 -- `declaringClass` of "enum-as-POJO" not removed for `ObjectMapper` with a naming strategy (08-Jan-2020)
 * (databind / 2.11) https://github.com/FasterXML/jackson-databind/issues/2587 -- Add `MapperFeature` for safer Polymorphic deser (08-Jan-2020)
 
 ### 3.0
