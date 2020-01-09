@@ -49,6 +49,7 @@ But, currently I think that:
 ## Work-in-progress
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/592 -- DataFormatMatcher, null
+    * ^^^ PR https://github.com/FasterXML/jackson-core/pull/591
 * (databind/xml/2.10) https://github.com/FasterXML/jackson-databind/issues/2589 -- DOM reading settings
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/587 -- `writeNumber(char[])`
     * ^^^ PR https://github.com/FasterXML/jackson-core/pull/589
