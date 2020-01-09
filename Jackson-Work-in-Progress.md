@@ -48,6 +48,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind/xml/2.10) https://github.com/FasterXML/jackson-databind/issues/2589 -- DOM reading settings
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/587 -- `writeNumber(char[])`
     * ^^^ PR https://github.com/FasterXML/jackson-core/pull/589
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/70 -- `ReaderWriterModifier`
