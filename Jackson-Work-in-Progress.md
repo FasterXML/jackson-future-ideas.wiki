@@ -233,6 +233,7 @@ Another dimension of things to work is... documentation.
     3. Using "Config Overrides"
     4. How are `JsonSerializer`s located, initialized
     5. How are `JsonDeserializer`s located, initialized
+    6. Null handling with XML (esp. `String`, `List`/`Map`)
 
 -----
 
