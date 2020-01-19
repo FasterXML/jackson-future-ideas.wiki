@@ -59,6 +59,7 @@ But, currently I think that:
 
 ## To evaluate
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2599 -- Android, 2.10, `Objects.requireNonNull()`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2592 -- `@JsonAnyGetter`, filtering
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2593 -- Java 9, `StackTraceElement`
