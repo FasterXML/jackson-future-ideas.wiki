@@ -77,29 +77,18 @@ But, currently I think that:
 
 ### 2.11
 
-* (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
+* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
+* (databind) `JsonNodeFeature`?
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Max lengths for things
-
-## Waiting....
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2572: `JsonSetter`, no-default-ctor -- not sure if bug or not; 2.9 vs 2.10 behavior
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2509 -- `AnnotatedMethod.setValue()`, exception unwrapping (need Test)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array (Need Test)
-* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN` (need test case)
-* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values (waiting for possible PR)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2545 -- ClassCast via Spring, polymorphic typing -- need Test Case
-
-## 2.10, next
-
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws)
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
         * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
 
-## 2.10, later
-
-### 2.10
+### 2.12?
 
 * Avro
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
@@ -115,7 +104,17 @@ But, currently I think that:
 * Databind
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
-    * https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+
+
+## Waiting....
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2572: `JsonSetter`, no-default-ctor -- not sure if bug or not; 2.9 vs 2.10 behavior
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2509 -- `AnnotatedMethod.setValue()`, exception unwrapping (need Test)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array (Need Test)
+* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN` (need test case)
+* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values (waiting for possible PR)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2545 -- ClassCast via Spring, polymorphic typing -- need Test Case
+
 
 ### Other/Misc
 
