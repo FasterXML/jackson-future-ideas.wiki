@@ -60,7 +60,6 @@ But, currently I think that:
 ## To evaluate
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2596 -- `@StdConverter` problem
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2599 -- Android, 2.10, `Objects.requireNonNull()`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2592 -- `@JsonAnyGetter`, filtering
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2593 -- Java 9, `StackTraceElement`
@@ -245,6 +244,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 ## 2.10
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/592 -- DataFormatMatcher, null (09-Jan-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2599 -- Android, 2.10, `Objects.requireNonNull()` (20-Jan-2020)
 
 ### 2.11
 
