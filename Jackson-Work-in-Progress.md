@@ -60,6 +60,7 @@ But, currently I think that:
 ## To evaluate
 
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/36 -- Add `Clock` abstraction
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2596 -- `@StdConverter` problem
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2592 -- `@JsonAnyGetter`, filtering
