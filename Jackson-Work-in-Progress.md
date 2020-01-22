@@ -56,6 +56,7 @@ But, currently I think that:
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/572 -- configurable filtering
     * ^^^ PR https://github.com/FasterXML/jackson-core/pull/573
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])`
+* (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
 
 ## To evaluate
 
@@ -69,7 +70,6 @@ But, currently I think that:
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
-* (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone
 
 ## To work on
 
