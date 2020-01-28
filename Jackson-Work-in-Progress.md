@@ -48,6 +48,8 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (streaming) https://github.com/FasterXML/jackson-databind/issues/2602 -- ByteBuffer
+    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2603
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
