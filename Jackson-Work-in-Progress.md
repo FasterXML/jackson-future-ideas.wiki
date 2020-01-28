@@ -48,8 +48,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (streaming) https://github.com/FasterXML/jackson-databind/issues/2602 -- ByteBuffer
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2603
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
@@ -248,6 +246,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/592 -- DataFormatMatcher, null (09-Jan-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2599 -- Android, 2.10, `Objects.requireNonNull()` (20-Jan-2020)
+* (streaming) https://github.com/FasterXML/jackson-databind/issues/2602 -- ByteBuffer serialization (27-Jan-2020)
 
 ### 2.11
 
