@@ -48,7 +48,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (streaming) https://github.com/FasterXML/jackson-core/issues/594 -- LICENSE info in pom.xml
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location info for exception wrong
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])`
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/36 -- Add `Clock` abstraction
