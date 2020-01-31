@@ -49,6 +49,9 @@ But, currently I think that:
 ## Work-in-progress
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location info for exception wrong
+    * PR https://github.com/FasterXML/jackson-databind/pull/2612
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2610 -- EXTERNAL_PROPERTY, ignoral
+    * PR https://github.com/FasterXML/jackson-databind/pull/2611
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])`
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/36 -- Add `Clock` abstraction
@@ -62,7 +65,6 @@ But, currently I think that:
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2610 -- EXTERNAL_PROPERTY, ignoral
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2592 -- `@JsonAnyGetter`, filtering
