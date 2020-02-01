@@ -50,8 +50,6 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location info for exception wrong
     * PR https://github.com/FasterXML/jackson-databind/pull/2612
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2610 -- EXTERNAL_PROPERTY, ignoral
-    * PR https://github.com/FasterXML/jackson-databind/pull/2611
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])`
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/36 -- Add `Clock` abstraction
@@ -251,6 +249,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/592 -- DataFormatMatcher, null (09-Jan-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2599 -- Android, 2.10, `Objects.requireNonNull()` (20-Jan-2020)
 * (streaming) https://github.com/FasterXML/jackson-databind/issues/2602 -- ByteBuffer serialization (27-Jan-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2610 -- EXTERNAL_PROPERTY, ignoral (31-Jan-2020)
 
 ### 2.11
 
