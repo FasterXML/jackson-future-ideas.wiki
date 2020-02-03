@@ -48,6 +48,8 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2592 -- `@JsonAnyGetter`, filtering
+    * PR ^^^ https://github.com/FasterXML/jackson-databind/pull/2615
 * Reported CVE?
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])`
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
@@ -64,7 +66,6 @@ But, currently I think that:
 
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2592 -- `@JsonAnyGetter`, filtering
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
