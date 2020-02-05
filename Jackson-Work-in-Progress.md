@@ -48,8 +48,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2592 -- `@JsonAnyGetter`, filtering
-    * PR ^^^ https://github.com/FasterXML/jackson-databind/pull/2615
 * Reported CVE?
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])`
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
@@ -259,6 +257,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2587 -- Add `MapperFeature` for safer Polymorphic deser (08-Jan-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2589 -- DOM reading settings (09-Jan-2020)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/587 -- `writeNumber(char[])` (10-Jan-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2592 -- `@JsonAnyGetter`, filtering (04-Feb-2020)
 
 ### 3.0
 
