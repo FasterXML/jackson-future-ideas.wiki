@@ -48,6 +48,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (streaming/2.10) https://github.com/FasterXML/jackson-core/issues/597 -- Byte offset
 * Reported CVE?
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])`
 * (streaming/doc) https://github.com/FasterXML/jackson-core/issues/596
