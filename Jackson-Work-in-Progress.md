@@ -63,6 +63,7 @@ But, currently I think that:
 
 ## To evaluate
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2591 -- `@JsonProperty`, `required` not checked with `@JsonCreator`
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
