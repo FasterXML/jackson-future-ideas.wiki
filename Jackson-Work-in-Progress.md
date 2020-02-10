@@ -49,7 +49,6 @@ But, currently I think that:
 ## Work-in-progress
 
 * (streaming/2.10) https://github.com/FasterXML/jackson-core/issues/597 -- Byte offset
-* Reported CVE?
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])`
 * (streaming/doc) https://github.com/FasterXML/jackson-core/issues/596
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1983 -- Case-insensitive type id
@@ -254,6 +253,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 * (streaming) https://github.com/FasterXML/jackson-databind/issues/2602 -- ByteBuffer serialization (27-Jan-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2610 -- EXTERNAL_PROPERTY, ignoral (31-Jan-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location info for exception wrong (31-Jan-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2620 -- Another CVE (backported in 2.8, 2.9)
 
 ### 2.11
 
