@@ -50,7 +50,6 @@ But, currently I think that:
 
 * (streaming/2.10) https://github.com/FasterXML/jackson-core/issues/597 -- Byte offset
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])`
-* (streaming/doc) https://github.com/FasterXML/jackson-core/issues/596
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1983 -- Case-insensitive type id
     * PR ^^^ https://github.com/FasterXML/jackson-databind/pull/2619
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
