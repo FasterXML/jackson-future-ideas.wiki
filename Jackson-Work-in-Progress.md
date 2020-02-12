@@ -48,6 +48,8 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (JUG) https://github.com/cowtowncoder/java-uuid-generator/issues/32 -- slf4j
+    * ^^^ PR https://github.com/cowtowncoder/java-uuid-generator/pull/33
 * (streaming/2.10) https://github.com/FasterXML/jackson-core/issues/597 -- Byte offset
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])`
     * PR ^^^ https://github.com/FasterXML/jackson-core/pull/598
