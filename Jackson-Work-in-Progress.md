@@ -64,6 +64,7 @@ But, currently I think that:
 
 ## To evaluate
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2605 -- something with Enum, 2.10
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2591 -- `@JsonProperty`, `required` not checked with `@JsonCreator`
