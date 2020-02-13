@@ -48,6 +48,9 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
+* (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
+
 * (JUG) https://github.com/cowtowncoder/java-uuid-generator/issues/32 -- slf4j
     * ^^^ PR https://github.com/cowtowncoder/java-uuid-generator/pull/33
 * (streaming/2.10) https://github.com/FasterXML/jackson-core/issues/597 -- Byte offset
@@ -64,14 +67,13 @@ But, currently I think that:
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/572 -- configurable filtering
     * ^^^ PR https://github.com/FasterXML/jackson-core/pull/573
 
+
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
-* (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
