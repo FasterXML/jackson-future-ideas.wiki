@@ -66,7 +66,6 @@ But, currently I think that:
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2605 -- something with Enum, 2.10
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2591 -- `@JsonProperty`, `required` not checked with `@JsonCreator`
@@ -258,6 +257,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2610 -- EXTERNAL_PROPERTY, ignoral (31-Jan-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location info for exception wrong (31-Jan-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2620 -- Another CVE (backported in 2.8, 2.9)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2605 -- Polymorphic Enum type
 
 ### 2.11
 
