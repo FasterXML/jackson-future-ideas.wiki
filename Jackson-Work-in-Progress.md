@@ -53,8 +53,6 @@ But, currently I think that:
 * (JUG) https://github.com/cowtowncoder/java-uuid-generator/issues/32 -- slf4j
     * ^^^ PR https://github.com/cowtowncoder/java-uuid-generator/pull/33
 * (streaming/2.10) https://github.com/FasterXML/jackson-core/issues/597 -- Byte offset
-* (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])`
-    * PR ^^^ https://github.com/FasterXML/jackson-core/pull/598
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1983 -- Case-insensitive type id
     * PR ^^^ https://github.com/FasterXML/jackson-databind/pull/2619
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
@@ -266,6 +264,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/587 -- `writeNumber(char[])` (10-Jan-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2592 -- `@JsonAnyGetter`, filtering (04-Feb-2020)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al) (14-Feb-2020)
+* (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])` (17-Feb-2020)
 
 ### 3.0
 
