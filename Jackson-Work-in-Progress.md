@@ -77,6 +77,10 @@ But, currently I think that:
 
 ### 3.0
 
+### 2.12
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
+
 ### 2.11
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
