@@ -46,7 +46,11 @@ But, currently I think that:
 
 * Document process for verifying PGP keys used for signing
 
-## Work-in-progress
+## Work-in-progress, 2.11
+
+* https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator detection
+
+### Possibly to add in 2.11
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
