@@ -48,10 +48,9 @@ But, currently I think that:
 
 ### Possibly to add in 2.11
 
+* (joda money) https://github.com/FasterXML/jackson-datatype-joda/pull/114 -- Support for Joda Money library
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
-* (JUG) https://github.com/cowtowncoder/java-uuid-generator/issues/32 -- slf4j
-    * ^^^ PR https://github.com/cowtowncoder/java-uuid-generator/pull/33
 * (streaming/2.10) https://github.com/FasterXML/jackson-core/issues/597 -- Byte offset
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
@@ -276,4 +275,5 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 ### Other
 
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/36 -- Add `Clock` abstraction (06-Feb-2020)
+* (UUID) https://github.com/cowtowncoder/java-uuid-generator/issues/32 -- slf4j (21-Feb-2020)
 
