@@ -71,6 +71,7 @@ But, currently I think that:
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
+* (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 
 ## To work on
 
