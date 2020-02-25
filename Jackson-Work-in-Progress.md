@@ -48,6 +48,8 @@ But, currently I think that:
 
 ## Work-in-progress, misc
 
+* (core) https://github.com/FasterXML/jackson-core/issues/603 -- Offsets wrong
+    * ^^^ PR https://github.com/FasterXML/jackson-core/pull/604
 * (woodstox) https://github.com/FasterXML/woodstox/pull/102 -- improve MSV shading
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
