@@ -48,8 +48,6 @@ But, currently I think that:
 
 ## Work-in-progress, misc
 
-* (core) https://github.com/FasterXML/jackson-core/issues/603 -- Offsets wrong
-    * ^^^ PR https://github.com/FasterXML/jackson-core/pull/604
 * (woodstox) https://github.com/FasterXML/woodstox/pull/102 -- improve MSV shading
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
@@ -264,6 +262,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location info for exception wrong (31-Jan-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2620 -- Another CVE (backported in 2.8, 2.9)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2605 -- Polymorphic Enum type
+* (core) https://github.com/FasterXML/jackson-core/issues/603 -- Offsets wrong (25-Feb-2020)
 
 ### 2.11
 
