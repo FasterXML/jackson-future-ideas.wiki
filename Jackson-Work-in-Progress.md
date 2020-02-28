@@ -49,7 +49,6 @@ But, currently I think that:
 ## Work-in-progress, misc
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2631 -- another CVE
-* (woodstox) https://github.com/FasterXML/woodstox/pull/102 -- improve MSV shading
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
@@ -276,6 +275,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al) (14-Feb-2020)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])` (17-Feb-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1983 -- Case-insensitive type id (17-Feb-2020)
+* (woodstox) https://github.com/FasterXML/woodstox/issues/96 - improve MSV shading (27-Feb-2020)
 
 ### 3.0
 
