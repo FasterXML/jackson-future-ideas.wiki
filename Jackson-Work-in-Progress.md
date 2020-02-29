@@ -48,6 +48,7 @@ But, currently I think that:
 
 ## Work-in-progress, misc
 
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/195/files -- first patch
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2631 -- another CVE
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
@@ -209,7 +210,6 @@ These entries have been evaluated but not solved (either worked without full sol
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
     * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 -- Apache Avro lib 1.8/1.9 problem
 
 ### Deferred - unlikely to revisit
 
