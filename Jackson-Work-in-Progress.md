@@ -48,7 +48,7 @@ But, currently I think that:
 
 ## Work-in-progress, misc
 
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/195/files -- first patch
+* (uuid) https://github.com/cowtowncoder/java-uuid-generator/issues/37 -- OSGi version stuff
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2631 -- another CVE
 * (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
