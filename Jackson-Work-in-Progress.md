@@ -68,6 +68,7 @@ But, currently I think that:
 
 ## To evaluate
 
+* (jsr-353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/16 -- null handling
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
