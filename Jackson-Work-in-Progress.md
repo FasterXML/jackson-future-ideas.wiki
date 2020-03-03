@@ -75,7 +75,9 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
+* (xml)
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
 * (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 
 ## To work on
