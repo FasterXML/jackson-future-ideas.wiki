@@ -57,6 +57,7 @@ But, currently I think that:
 
 ## Possibly to add in 2.11
 
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/176 -- Allow skipping first line of input file
 * (joda money) https://github.com/FasterXML/jackson-datatype-joda/pull/114 -- Support for Joda Money library
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
