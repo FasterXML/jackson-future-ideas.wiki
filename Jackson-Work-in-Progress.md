@@ -131,7 +131,6 @@ But, currently I think that:
 
 ### Other/Misc
 
-* (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/33 -- switch to `slf4j` API
 
 ## Important Things
 
@@ -285,4 +284,5 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/36 -- Add `Clock` abstraction (06-Feb-2020)
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/issues/32 -- slf4j (21-Feb-2020)
+* (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/33 -- switch to `slf4j` API (02-Mar-2020)
 
