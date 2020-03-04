@@ -69,7 +69,6 @@ But, currently I think that:
 ## To evaluate
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2640 -- JsonRootName
-* (jsr-353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/16 -- null handling
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
@@ -267,6 +266,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2620 -- Another CVE (backported in 2.8, 2.9)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2605 -- Polymorphic Enum type
 * (core) https://github.com/FasterXML/jackson-core/issues/603 -- Offsets wrong (25-Feb-2020)
+* (jsr-353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/16 -- null handling (03-Mar-2020)
 
 ### 2.11
 
