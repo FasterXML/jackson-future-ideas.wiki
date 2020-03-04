@@ -1,0 +1,50 @@
+Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time
+
+Related implementation issues:
+
+## Author
+
+Tatu Saloranta (@cowtowncoder)
+
+## Version history
+
+2020-03-03: first skeletal revision
+
+## Background
+
+Both implementation and configuration aspects of 3 main date/time libraries/implementations:
+
+* "Classic" JDKL `java.util.Date`, `java.util.Calendar` (and formatting helpers)
+* Joda date/time
+* Java 8 date/time (`java.time`) types
+
+differ in many ways, especially regarding default handling, but also with respect to features supported.
+
+It would be important to try to unify default configuration settings and configurability options, features supported. 
+
+## Proposal
+
+No concrete proposal yet.
+
+## Preliminary thoughts
+
+### `@JsonFormat` extension?
+
+Since one concrete problem is that of unit of timestamp:
+
+* Java "classic": milliseconds since epoch (1970-01-01T00:00Z)
+* Unix seconds since epoch
+* Java 8 nanoseconds since... something?
+
+would it make sense to add `unit` (or `timeUnit`) property for `@JsonFormat`?
+
+On one hand, it is bit datatype-specific, but there is one big benefit: ability to set format defaults, and overrides (both programmatically and via annotations) would make implementation relatively easy
+
+### `DateTimeConfig`
+
+With 2.10 and later, `ObjectMapper` configuration is vastly improved by "Builder" style construction.
+This would make it easier to add richer configuration options: specifically, while `[De]SerializationFeature` on/off options are simple, their use does not work well with multiple-options/choices case.
+
+So maybe we should consider datatype-specific Config object like `DateTimeConfig`?
+
+
