@@ -11,7 +11,7 @@ Name tentatively chosen is "JSTEP" (Jackson STrategic Enhancement Proposal").
 2. Jackson 3 default setting, behavior changes: [JSTEP-2](JSTEP-2)
 3. `JsonNode` improvements for Jackson 3: [JSTEP-3](JSTEP-3)
 4. Replace checked `JsonProcessingException` with unchecked `JacksonException: [JSTEP-4](JSTEP-4)
-5. Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time
+5. Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time: [JSTEP-5](JSTEP-5)
 6. Add proper Tree Model for `jackson-dataformat-xml`
 7. More modular on/off "Feature"s beyond existing mapper/ser/deser, token-factory/parser/generator
      * Note that [JSTEP-3](JSTEP-3) above contains one for `JsonNode` configuration
