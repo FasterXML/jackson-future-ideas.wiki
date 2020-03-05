@@ -20,7 +20,14 @@ Both implementation and configuration aspects of 3 main date/time libraries/impl
 
 differ in many ways, especially regarding default handling, but also with respect to features supported.
 
-It would be important to try to unify default configuration settings and configurability options, features supported. 
+It would be important to try to unify default configuration settings and configurability options, features supported.
+
+## Challenges
+
+In no particular order:
+
+* `Mapper/Serialization/DeserializationFeature` settings both too simple (on/off) and meant as datatype-agnostic to be sufficient for all configuration needs
+* Format strings used for JDK-Classic/Joda/Java8-DateTime may differ (i.e. same format string not applicable to all), but `@JsonFormat` (and related Config Overrides) used interchangeably (can use per-type overrides, but global default would be same; documentation gets tricky)
 
 ## Proposal
 
