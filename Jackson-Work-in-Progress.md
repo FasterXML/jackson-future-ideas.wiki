@@ -48,9 +48,7 @@ But, currently I think that:
 
 ## Work-in-progress, misc
 
-* (uuid) https://github.com/cowtowncoder/java-uuid-generator/issues/37 -- OSGi version stuff
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2631 -- another CVE
-* (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/1624 -- ISO-8601 formatting, colon in timezone -- waiting for feedback
+* (databind / java8 datetime) https://github.com/FasterXML/jackson-databind/issues/2643 -- Change default textual serialization of `java.util.Date`/`Calendar` to include colon in timezone offset
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
