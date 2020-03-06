@@ -65,6 +65,7 @@ But, currently I think that:
 
 ## To evaluate
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2644 -- BigDecimal coercion
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2640 -- JsonRootName
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
