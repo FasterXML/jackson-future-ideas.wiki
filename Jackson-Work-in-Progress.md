@@ -65,7 +65,6 @@ But, currently I think that:
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2644 -- BigDecimal coercion
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2640 -- JsonRootName
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
@@ -210,6 +209,11 @@ These entries have been evaluated but not solved (either worked without full sol
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
     * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2644 -- BigDecimal coercion due to buffering
+    * Would be great to resolve, perhaps by keeping numbers as Strings if coming from String source -- but not sure how to abstract that logic out, or, how to even link eventual decoding (validation has occurred already)
+    * At least 3 parts: (1) does it come from textual input, (2) has number been decoded already, (3) how to decode later on (buffer has no linkage to parser)
+    * Note: heuristic for using `BigDecimal` for certain length of decimal part might work... or maybe not. If not, probably worse than never working (more complicated, still not reliable)
+
 
 ### Deferred - unlikely to revisit
 
