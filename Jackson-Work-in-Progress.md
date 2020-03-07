@@ -65,6 +65,9 @@ But, currently I think that:
 
 ## To evaluate
 
+* (xml)
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
@@ -72,9 +75,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
-* (xml)
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
 * (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 
 ## To work on
