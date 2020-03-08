@@ -48,6 +48,7 @@ But, currently I think that:
 
 ## Work-in-progress, misc
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2647 -- add `createParser()`, `createGenerator()` in `ObjectMapper`
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
