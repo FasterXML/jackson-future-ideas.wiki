@@ -65,7 +65,6 @@ But, currently I think that:
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2635 -- location
 * (xml)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
@@ -282,6 +281,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1983 -- Case-insensitive type id (17-Feb-2020)
 * (woodstox) https://github.com/FasterXML/woodstox/issues/96 - improve MSV shading (27-Feb-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2643 -- Change default textual serialization of `java.util.Date`/`Calendar` to include colon in timezone offset
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2635 -- location (07-Mar-2020)
 
 ### 3.0
 
