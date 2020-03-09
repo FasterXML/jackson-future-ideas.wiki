@@ -44,7 +44,8 @@ But, currently I think that:
 
 ## Urgent things
 
-* Document process for verifying PGP keys used for signing
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/302 -- New owner(s) for Kotlin Module
+    * 2 candidates, would be great to find 3rd (but not abs requirement)
 
 ## Work-in-progress, misc
 
