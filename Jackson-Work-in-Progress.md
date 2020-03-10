@@ -49,7 +49,7 @@ But, currently I think that:
 
 ## Work-in-progress, misc
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2647 -- add `createParser()`, `createGenerator()` in `ObjectMapper`
+* (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
@@ -284,6 +284,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 * (woodstox) https://github.com/FasterXML/woodstox/issues/96 - improve MSV shading (27-Feb-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2643 -- Change default textual serialization of `java.util.Date`/`Calendar` to include colon in timezone offset
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2635 -- location (07-Mar-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2647 -- add `createParser()`, `createGenerator()` in `ObjectMapper` (08-Mar-2020)
 
 ### 3.0
 
