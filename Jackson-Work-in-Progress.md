@@ -49,7 +49,6 @@ But, currently I think that:
 
 ## Work-in-progress, misc
 
-* (properties) https://github.com/FasterXML/jackson-dataformats-text/issues/179 -- not closing URL backed stream
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
@@ -286,6 +285,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2643 -- Change default textual serialization of `java.util.Date`/`Calendar` to include colon in timezone offset
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2635 -- location (07-Mar-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2647 -- add `createParser()`, `createGenerator()` in `ObjectMapper` (08-Mar-2020)
+* (properties) https://github.com/FasterXML/jackson-dataformats-text/issues/179 -- not closing URL backed stream (11-Mar-2020)
 
 ### 3.0
 
