@@ -44,12 +44,13 @@ But, currently I think that:
 
 ## Urgent things
 
+* (general) https://github.com/FasterXML/jackson-databind/issues/2479 -- pre-release versioning
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/302 -- New owner(s) for Kotlin Module
     * 2 candidates, would be great to find 3rd (but not abs requirement)
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
 
 ## Work-in-progress, misc
 
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/180 -- escaping of colons etc in names
     * PR ^^^ https://github.com/FasterXML/jackson-dataformats-text/pull/181
