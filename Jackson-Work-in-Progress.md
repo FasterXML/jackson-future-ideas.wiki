@@ -49,6 +49,8 @@ But, currently I think that:
 
 ## Work-in-progress, misc
 
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/180 -- escaping of colons etc in names
+    * PR ^^^ https://github.com/FasterXML/jackson-dataformats-text/pull/181
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
