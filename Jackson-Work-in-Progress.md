@@ -49,10 +49,11 @@ But, currently I think that:
 
 ## Work-in-progress, misc
 
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/180 -- escaping of colons etc in names
     * PR ^^^ https://github.com/FasterXML/jackson-dataformats-text/pull/181
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
 
