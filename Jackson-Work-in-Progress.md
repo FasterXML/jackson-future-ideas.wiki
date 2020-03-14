@@ -93,6 +93,7 @@ But, currently I think that:
 
 ### 2.11
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2657 -- Serializing `Properties` with non-String values
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
 * (databind) `JsonNodeFeature`?
