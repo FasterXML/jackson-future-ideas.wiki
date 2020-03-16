@@ -74,6 +74,7 @@ But, currently I think that:
 
 ## To evaluate
 
+* (core) https://github.com/FasterXML/jackson-core/issues/609 - TokenFilter
 * (xml)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
