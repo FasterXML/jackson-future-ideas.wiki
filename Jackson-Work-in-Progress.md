@@ -39,7 +39,7 @@ While patch releases occur somewhat frequently -- after initial minor version, u
 
 But, currently I think that:
 
-* First pre-release candidate of 2.11 could be out by early March 2020, with release in late-Mar.
+* First pre-release candidate of 2.11 could be out by mid March 2020, with release in early April.
 * 3.0 is UNLIKELY to be released BEFORE early 2020, but work on it will continue concurrently with 2.11 release.
 
 ## Urgent things
@@ -48,7 +48,9 @@ But, currently I think that:
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/302 -- New owner(s) for Kotlin Module
     * 2 candidates, would be great to find 3rd (but not abs requirement)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2658 -- Another CVE, `ignite-jta` -- need CVE via Tidelift
+* CVE process:
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2658 -- Another CVE, `ignite-jta` -- need CVE via Tidelift
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2659 -- Another CVE, `aries.transaction.jms` -- need CVE id
 
 ## Work-in-progress, misc
 
