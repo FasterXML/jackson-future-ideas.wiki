@@ -48,6 +48,7 @@ But, currently I think that:
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/302 -- New owner(s) for Kotlin Module
     * 2 candidates, would be great to find 3rd (but not abs requirement)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2658 -- Another CVE, `ignite-jta` -- need CVE via Tidelift
 
 ## Work-in-progress, misc
 
