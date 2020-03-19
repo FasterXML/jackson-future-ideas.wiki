@@ -55,8 +55,6 @@ But, currently I think that:
 ## Work-in-progress, misc
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/180 -- escaping of colons etc in names
-    * PR ^^^ https://github.com/FasterXML/jackson-dataformats-text/pull/181
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
@@ -295,6 +293,7 @@ Here are things since January 05, 2020 (time of 2.10.2 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2635 -- location (07-Mar-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2647 -- add `createParser()`, `createGenerator()` in `ObjectMapper` (08-Mar-2020)
 * (properties) https://github.com/FasterXML/jackson-dataformats-text/issues/179 -- not closing URL backed stream (11-Mar-2020)
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/180 -- escaping of colons etc in names (15-Mar-2020)
 
 ### 3.0
 
