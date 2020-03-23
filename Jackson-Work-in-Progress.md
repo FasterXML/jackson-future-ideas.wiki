@@ -44,6 +44,7 @@ But, currently I think that:
 
 ## Urgent things
 
+* (databind, CVE): https://github.com/FasterXML/jackson-databind/issues/2662 -- report wrt `bus-proxy`, polymorphic deser
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/302 -- New owner(s) for Kotlin Module
     * 2 candidates, would be great to find 3rd (but not abs requirement)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
