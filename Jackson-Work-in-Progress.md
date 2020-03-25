@@ -54,6 +54,7 @@ But, currently I think that:
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
+* (POSSIBLY for 2.11) (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
 
 ## Possibly to add in 2.11
 
@@ -87,7 +88,6 @@ But, currently I think that:
 
 ### 2.12
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
 
 ### 2.11
 
