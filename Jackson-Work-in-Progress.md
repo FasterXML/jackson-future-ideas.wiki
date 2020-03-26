@@ -90,14 +90,15 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2667 -- Enum naming convention
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
+* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Max lengths for things
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 
 ### 2.x
 
-* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Max lengths for things
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
@@ -107,7 +108,6 @@ But, currently I think that:
 * Avro
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
@@ -118,9 +118,7 @@ But, currently I think that:
 
 ## Waiting....
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2596 -- `@StdConverter` problem -- not an actual bug, will close
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2572: `JsonSetter`, no-default-ctor -- not sure if bug or not; 2.9 vs 2.10 behavior
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2509 -- `AnnotatedMethod.setValue()`, exception unwrapping (need Test)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2486 -- Builder Deserialization with JsonCreator Value vs Array (Need Test)
 * (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/158 -- `BigDecimal`, `NaN` (need test case)
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values (waiting for possible PR)
