@@ -5,7 +5,7 @@ This page is a "living document" of on-going work, mostly by `@cowtowncoder` (Ta
 Note that there is also a complementary set of things core developers may eventually work on but that may be better tackled by other contributors:
 
 [New Contributor Friendly Issues](https://github.com/FasterXML/jackson/wiki/Issues-For-New-Contributors)
-
+https://github.com/FasterXML/jackson-databind/issues/2667
 Contents are divided in multiple sections, first in a few kinds of actionable (*) things:
 
 * Things to evaluate -- haven't yet had a chance to fully grok
@@ -54,7 +54,7 @@ But, currently I think that:
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
-* (POSSIBLY for 2.11) (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2657 -- Serializing `Properties` with non-String values
 
 ## Possibly to add in 2.11
 
@@ -88,13 +88,17 @@ But, currently I think that:
 
 ### 2.12
 
-
-### 2.11
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2657 -- Serializing `Properties` with non-String values
-* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
 * (databind) `JsonNodeFeature`?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2667 -- Enum naming convention
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
+* Lenient deserialization
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
+
+### 2.x
+
+* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Max lengths for things
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws)
@@ -102,9 +106,6 @@ But, currently I think that:
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
         * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
-
-### 2.12?
-
 * Avro
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
@@ -113,13 +114,9 @@ But, currently I think that:
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
-* Lenient deserialization
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 * Databind
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
     * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
-
 
 ## Waiting....
 
