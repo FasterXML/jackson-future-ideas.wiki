@@ -91,6 +91,11 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+* Jackson-jr
+    * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names
+    * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/51 -- Dup detection for trees
+* Dataformats, binary
+    * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Avro
    * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/164 -- reader/writer schema, union
 * CBOR
@@ -103,22 +108,23 @@ But, currently I think that:
 
 ### 2.x
 
-* XML
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws)
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
-        * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
+* Databind
+    * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
+    * https://github.com/FasterXML/jackson-databind/issues/1850: Enum, `@JsonValue`, `int`/`long`
+    * https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
+    * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
 * Avro
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 * XML
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
-* Databind
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
-    * https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws)
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
+        * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
 
 ## Waiting....
 
@@ -157,17 +163,6 @@ But, currently I think that:
     * https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
     * https://github.com/FasterXML/jackson-databind/issues/1687: JsonView with JsonNode (convenience method)
     * https://github.com/FasterXML/jackson-databind/issues/2496: "null key" and "null value" serializers via `MapperBuilder`, not module?
-
-### 2.11
-
-* Jackson-jr
-    * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names
-    * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/51 -- Dup detection for trees
-* Databind
-    * https://github.com/FasterXML/jackson-databind/issues/2253: support multiple properties with `@JsonRootName`, unwap;
-    * https://github.com/FasterXML/jackson-databind/issues/1850: Enum, `@JsonValue`, `int`/`long`
-* Dataformats, binary
-    * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 
 ## Deferred
 
