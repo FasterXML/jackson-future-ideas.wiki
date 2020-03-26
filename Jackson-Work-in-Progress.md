@@ -91,8 +91,12 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Max lengths for things
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
+* Avro
+   * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/164 -- reader/writer schema, union
+* CBOR
+    * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Max lengths for things
+* CSV
+    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
@@ -131,8 +135,6 @@ But, currently I think that:
 
 ### 3.0
 
-* https://github.com/FasterXML/jackson-databind/issues/2548: default `SubTypeValidator` in 3.0 for `@JsonTypeInfo`
-    * and likely new annotation? (`@JsonSubTypeValidator`?)
 * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
 * https://github.com/FasterXML/jackson-databind/issues/2550: Rewrite Enum introspection via `AnnotationIntrospector`
 * https://github.com/FasterXML/jackson-databind/issues/2246: "Iterable" `JavaType` for `Stream`, `Iterator` etc
@@ -140,16 +142,6 @@ But, currently I think that:
     * f.ex. one with no `PrettyPrinter`, using standard quoting
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/359 -- Test fail wrt String `null` vs ""
 * (databind) Introspection callbacks ("json schema"): simplify String-type callbacks etc
-
-### 2.11
-
-Databind/annotations:
-
-* https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties`
-
-Other
-
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/164 -- reader/writer schema, union
 
 ## Simple Things
 
