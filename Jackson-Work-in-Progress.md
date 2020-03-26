@@ -49,6 +49,7 @@ But, currently I think that:
 
 ## Work-in-progress, misc
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1770 -- BigDecimalNode
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
