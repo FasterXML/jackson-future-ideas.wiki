@@ -5,6 +5,7 @@ This page is a "living document" of on-going work, mostly by `@cowtowncoder` (Ta
 Note that there is also a complementary set of things core developers may eventually work on but that may be better tackled by other contributors:
 
 [New Contributor Friendly Issues](https://github.com/FasterXML/jackson/wiki/Issues-For-New-Contributors)
+
 Contents are divided in multiple sections, first in a few kinds of actionable (*) things:
 
 * Things to evaluate -- haven't yet had a chance to fully grok
