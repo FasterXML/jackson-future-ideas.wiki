@@ -54,7 +54,6 @@ But, currently I think that:
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2657 -- Serializing `Properties` with non-String values
 
 ## Possibly to add in 2.11
 
@@ -257,36 +256,13 @@ Another dimension of things to work is... documentation.
 
 ## Recently completed
 
-Here are things since January 05, 2020 (time of 2.10.2 release)
+Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 
 ## 2.10
 
-* (streaming) https://github.com/FasterXML/jackson-core/issues/592 -- DataFormatMatcher, null (09-Jan-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2599 -- Android, 2.10, `Objects.requireNonNull()` (20-Jan-2020)
-* (streaming) https://github.com/FasterXML/jackson-databind/issues/2602 -- ByteBuffer serialization (27-Jan-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2610 -- EXTERNAL_PROPERTY, ignoral (31-Jan-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2482 -- Location info for exception wrong (31-Jan-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2620 -- Another CVE (backported in 2.8, 2.9)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2605 -- Polymorphic Enum type
-* (core) https://github.com/FasterXML/jackson-core/issues/603 -- Offsets wrong (25-Feb-2020)
-* (jsr-353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/16 -- null handling (03-Mar-2020)
-
 ### 2.11
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2365 -- `declaringClass` of "enum-as-POJO" not removed for `ObjectMapper` with a naming strategy (08-Jan-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2587 -- Add `MapperFeature` for safer Polymorphic deser (08-Jan-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2589 -- DOM reading settings (09-Jan-2020)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/587 -- `writeNumber(char[])` (10-Jan-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2592 -- `@JsonAnyGetter`, filtering (04-Feb-2020)
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/32: Support subset of Jackson annotations (`@JsonProperty` et al) (14-Feb-2020)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/504 -- `writeArray(String[])` (17-Feb-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1983 -- Case-insensitive type id (17-Feb-2020)
-* (woodstox) https://github.com/FasterXML/woodstox/issues/96 - improve MSV shading (27-Feb-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2643 -- Change default textual serialization of `java.util.Date`/`Calendar` to include colon in timezone offset
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2635 -- location (07-Mar-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2647 -- add `createParser()`, `createGenerator()` in `ObjectMapper` (08-Mar-2020)
-* (properties) https://github.com/FasterXML/jackson-dataformats-text/issues/179 -- not closing URL backed stream (11-Mar-2020)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/180 -- escaping of colons etc in names (15-Mar-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2657 -- Serializing `Properties` with non-String values (25-Mar-2020)
 
 ### 3.0
 
