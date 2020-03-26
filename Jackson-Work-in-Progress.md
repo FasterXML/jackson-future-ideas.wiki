@@ -49,7 +49,6 @@ But, currently I think that:
 
 ## Work-in-progress, misc
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1770 -- BigDecimalNode
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
@@ -87,11 +86,14 @@ But, currently I think that:
 
 ### 2.12
 
-* (databind) `JsonNodeFeature`?
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2667 -- Enum naming convention
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
-* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+* Streaming
+    * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+* Databind
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1770 -- BigDecimalNode
+    * (databind) `JsonNodeFeature`?
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2667 -- Enum naming convention
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
 * Jackson-jr
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/51 -- Dup detection for trees
