@@ -52,7 +52,7 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/283 -- `Either`, type resolution
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- serialization with bad generics typing
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
 
 ## Possibly to add in 2.11
