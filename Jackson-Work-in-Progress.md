@@ -89,7 +89,7 @@ But, currently I think that:
 * Databind
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1770 -- BigDecimalNode
     * (databind) `JsonNodeFeature`?
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2667 -- Enum naming convention
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2667 -- Enum naming strategy?
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2091 -- ReferenceType, TypeBindings, containedType(0)
@@ -254,6 +254,7 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2657 -- Serializing `Properties` with non-String values (25-Mar-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2632 -- serialization with bad generics typing (28-Mar-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2668 -- `IllegalArgumentException` for bad subtype
 
 ### 3.0
 
