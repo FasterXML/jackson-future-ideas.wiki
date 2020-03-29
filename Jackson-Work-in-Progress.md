@@ -52,7 +52,6 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- serialization with bad generics typing
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
 
 ## Possibly to add in 2.11
@@ -252,6 +251,7 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 ### 2.11
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2657 -- Serializing `Properties` with non-String values (25-Mar-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2632 -- serialization with bad generics typing (28-Mar-2020)
 
 ### 3.0
 
