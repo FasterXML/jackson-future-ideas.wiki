@@ -48,9 +48,8 @@ But, currently I think that:
     * 2 candidates, would be great to find 3rd (but not abs requirement)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/281 -- Singleton, deserialization
 
-## Work-in-progress, misc
+## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/201 -- Minimal ints
 * (kotlin/databind) https://github.com/FasterXML/jackson-module-kotlin/issues/314 -- `Void`/`Nothing`?
@@ -254,7 +253,8 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2657 -- Serializing `Properties` with non-String values (25-Mar-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2632 -- serialization with bad generics typing (28-Mar-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2668 -- `IllegalArgumentException` for bad subtype
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2668 -- `IllegalArgumentException` for bad subtype (29-Mar-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level (30-Mar-2020)
 
 ### 3.0
 
