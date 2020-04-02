@@ -58,6 +58,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1921 -- Merge with `@JsonCreator`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2118 -- `JsonProperty.Access.READ_ONLY` still not work
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2121 -- `JsonUnwrapped` with Lombok
 
 ## Possibly to add in 2.11
 
