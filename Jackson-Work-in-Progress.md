@@ -50,9 +50,9 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/201 -- Minimal ints
-* (kotlin/databind) https://github.com/FasterXML/jackson-module-kotlin/issues/314 -- `Void`/`Nothing`?
+* (core) https://github.com/FasterXML/jackson-core/issues/609
+* (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
 
 ## Possibly to add in 2.11
@@ -67,7 +67,6 @@ But, currently I think that:
 
 ## To evaluate
 
-* (core) https://github.com/FasterXML/jackson-core/issues/609 - TokenFilter
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
@@ -87,6 +86,7 @@ But, currently I think that:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * Databind
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2675 -- `Void` properties
+        * (kotlin/databind) https://github.com/FasterXML/jackson-module-kotlin/issues/314 -- `Void`/`Nothing`?
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1770 -- BigDecimalNode
     * (databind) `JsonNodeFeature`?
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2667 -- Enum naming strategy?
