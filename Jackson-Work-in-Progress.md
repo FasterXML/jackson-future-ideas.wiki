@@ -52,7 +52,6 @@ But, currently I think that:
 
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/201 -- Minimal ints
 * (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2610 -- External type id
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1921 -- Merge with `@JsonCreator`
