@@ -50,6 +50,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2608 -- Builder with unwrapped single element array
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/201 -- Minimal ints
 * (protobuf, 2.10) https://github.com/FasterXML/jackson-dataformats-binary/issues/202 -- skipping of unknown field
 * (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter
@@ -57,6 +58,7 @@ But, currently I think that:
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1921 -- Merge with `@JsonCreator`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 
 ## Possibly to add in 2.11
 
@@ -70,7 +72,6 @@ But, currently I think that:
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
