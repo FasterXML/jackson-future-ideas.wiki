@@ -50,7 +50,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2608 -- Builder with unwrapped single element array
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/201 -- Minimal ints
 * (protobuf, 2.10) https://github.com/FasterXML/jackson-dataformats-binary/issues/202 -- skipping of unknown field
 * (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter
@@ -260,6 +259,7 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2632 -- serialization with bad generics typing (28-Mar-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2668 -- `IllegalArgumentException` for bad subtype (29-Mar-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level (30-Mar-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2608 -- Builder with unwrapped single element array (04-Apr-2020)
 
 ### 3.0
 
