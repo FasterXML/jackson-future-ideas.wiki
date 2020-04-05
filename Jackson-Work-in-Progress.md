@@ -59,6 +59,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2679 -- Return `null` for `Void.TYPE`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2678 -- `@JacksonInject`, overrides
 
 ## Possibly to add in 2.11
 
