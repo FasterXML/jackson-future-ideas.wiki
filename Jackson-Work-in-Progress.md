@@ -57,6 +57,7 @@ But, currently I think that:
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1921 -- Merge with `@JsonCreator`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2679 -- Return `null` for `Void.TYPE`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 
 ## Possibly to add in 2.11
