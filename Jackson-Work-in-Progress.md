@@ -89,6 +89,7 @@ But, currently I think that:
 * Streaming
     * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * Databind
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2683 -- catch `java.time` (de)ser access
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2675 -- `Void` properties
         * (kotlin/databind) https://github.com/FasterXML/jackson-module-kotlin/issues/314 -- `Void`/`Nothing`?
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1770 -- BigDecimalNode
