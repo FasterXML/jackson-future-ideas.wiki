@@ -62,8 +62,6 @@ But, currently I think that:
 
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/176 -- Allow skipping first line of input file
 * (joda money) https://github.com/FasterXML/jackson-datatype-joda/pull/114 -- Support for Joda Money library
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
-* (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
 * (PR / 2.11 / rebase / CSV) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 * (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/572 -- configurable filtering
     * ^^^ PR https://github.com/FasterXML/jackson-core/pull/573
@@ -87,6 +85,7 @@ But, currently I think that:
 ### 2.12
 
 * Streaming
+    * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * Databind
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
@@ -99,6 +98,7 @@ But, currently I think that:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2091 -- ReferenceType, TypeBindings, containedType(0)
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
 * Jackson-jr
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/51 -- Dup detection for trees
