@@ -51,6 +51,7 @@ But, currently I think that:
 ## Work-in-progress
 
 * (protobuf, 2.10) https://github.com/FasterXML/jackson-dataformats-binary/issues/202 -- skipping of unknown field
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/191 -- ArrayIndexOutOfBounds
 * (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
