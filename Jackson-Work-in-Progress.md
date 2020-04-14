@@ -51,6 +51,7 @@ But, currently I think that:
 ## Work-in-progress
 
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/191 -- ArrayIndexOutOfBounds
+* (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
 * (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2678 -- `@JacksonInject`, overrides
