@@ -55,8 +55,8 @@ But, currently I think that:
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/167 (f.ex) -- Avro 1.8 vs 1.9
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1921 -- Merge with `@JsonCreator`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2678 -- `@JacksonInject`, overrides
+* (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 
 ## Possibly to add in 2.11
 
@@ -69,11 +69,11 @@ But, currently I think that:
 ## To evaluate
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2686 -- `@JsonBackReference`, Builder
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
-* (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
 * (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 
