@@ -50,7 +50,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (protobuf, 2.10) https://github.com/FasterXML/jackson-dataformats-binary/issues/202 -- skipping of unknown field
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/191 -- ArrayIndexOutOfBounds
 * (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
@@ -259,6 +258,7 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 ### 2.10
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2679 -- Return `null` for `Void.TYPE` (04-Apr-2020)
+* (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/issues/202 -- skipping of unknown field (13-Apr-2020)
 
 ### 2.11
 
