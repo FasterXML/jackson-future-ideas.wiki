@@ -50,7 +50,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/191 -- ArrayIndexOutOfBounds
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
 * (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
@@ -268,6 +267,7 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level (30-Mar-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2608 -- Builder with unwrapped single element array (04-Apr-2020)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/201 -- Minimal ints (08-Apr-2020)
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/191 -- ArrayIndexOutOfBounds (14-Apr-2020)
 
 ### 3.0
 
