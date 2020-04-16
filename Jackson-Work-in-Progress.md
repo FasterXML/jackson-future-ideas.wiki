@@ -53,7 +53,6 @@ But, currently I think that:
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
 * (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2678 -- `@JacksonInject`, overrides
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 
 ## Possibly to add in 2.11
@@ -88,6 +87,7 @@ But, currently I think that:
 * Databind
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1172 -- Json View not working with JsonCreator
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2678 -- `@JacksonInject`, overrides (skip `private` fields if constructor)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2683 -- catch `java.time` (de)ser access
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2675 -- `Void` properties
