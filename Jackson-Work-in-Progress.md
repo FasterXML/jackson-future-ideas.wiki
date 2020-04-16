@@ -39,8 +39,8 @@ While patch releases occur somewhat frequently -- after initial minor version, u
 
 But, currently I think that:
 
-* First pre-release candidate of 2.11 could be out by mid March 2020, with release in early April.
-* 3.0 is UNLIKELY to be released BEFORE early 2020, but work on it will continue concurrently with 2.11 release.
+* 2.11.0 planned for late April 2020.
+* 3.0 is UNLIKELY at earliest towards end of 2020.
 
 ## Urgent things
 
