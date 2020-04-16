@@ -50,6 +50,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/113 -- NPE with Format
 * (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
