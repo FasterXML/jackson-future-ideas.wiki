@@ -52,20 +52,21 @@ But, currently I think that:
 
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
+* (core) https://github.com/FasterXML/jackson-core/issues/572 -- configurable filtering
+    * ^^^ PR https://github.com/FasterXML/jackson-core/pull/573
+* (joda money) https://github.com/FasterXML/jackson-datatype-joda/pull/114 -- Support for Joda Money library
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 
-## Possibly to add in 2.11
+## Possible to still maybe add in 2.11
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
     * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/176 -- Allow skipping first line of input file
-* (joda money) https://github.com/FasterXML/jackson-datatype-joda/pull/114 -- Support for Joda Money library
 * (PR / 2.11 / rebase / CSV) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
-* (streaming/2.11) https://github.com/FasterXML/jackson-core/issues/572 -- configurable filtering
-    * ^^^ PR https://github.com/FasterXML/jackson-core/pull/573
 
 ## To evaluate
 
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/194 -- SequenceWriter state
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2686 -- `@JsonBackReference`, Builder
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
