@@ -50,8 +50,10 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/113 -- NPE with Format
-* (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/98 -- pattern something or other
+* Joda:
+    * (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/113 -- NPE with Format
+    * (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/98 -- pattern something or other
+    * (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/112 -- Midnight, timezone
 * (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
