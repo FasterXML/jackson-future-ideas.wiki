@@ -51,7 +51,6 @@ But, currently I think that:
 ## Work-in-progress
 
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
-* (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 
@@ -269,6 +268,7 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/201 -- Minimal ints (08-Apr-2020)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/191 -- ArrayIndexOutOfBounds (14-Apr-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/962 -- `@JacksonInject`, inject-only (15-Apr-2020)
+* (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter (15-Apr-2020)
 
 ### 3.0
 
