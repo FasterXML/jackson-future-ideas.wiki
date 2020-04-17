@@ -52,9 +52,6 @@ But, currently I think that:
 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
-* (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
-* (core) https://github.com/FasterXML/jackson-core/issues/572 -- configurable filtering
-    * ^^^ PR https://github.com/FasterXML/jackson-core/pull/573
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 
 ## Possible to still maybe add in 2.11
@@ -84,6 +81,8 @@ But, currently I think that:
 * Misc:
     * (joda money) https://github.com/FasterXML/jackson-datatype-joda/pull/114 -- Support for Joda Money library
 * Streaming
+    * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
+    * (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
     * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * Databind
