@@ -51,19 +51,16 @@ But, currently I think that:
 ## Work-in-progress
 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/194 -- SequenceWriter state
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 
 ## Possible to still maybe add in 2.11
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
-    * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/176 -- Allow skipping first line of input file
 * (PR / 2.11 / rebase / CSV) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 
 ## To evaluate
 
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/194 -- SequenceWriter state
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2686 -- `@JsonBackReference`, Builder
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2588 -- '@JsonCreator`, type id resolver, external type
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
@@ -86,6 +83,8 @@ But, currently I think that:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * Databind
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
+        * (Java8) https://github.com/FasterXML/jackson-modules-java8/pull/162 -- single-arg Creator
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1172 -- Json View not working with JsonCreator
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2678 -- `@JacksonInject`, overrides (skip `private` fields if constructor)
@@ -110,6 +109,7 @@ But, currently I think that:
 * CBOR
     * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Max lengths for things
 * CSV
+    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/176 -- Allow skipping first line of input file
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
