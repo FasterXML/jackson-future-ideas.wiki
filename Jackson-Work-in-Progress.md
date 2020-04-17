@@ -50,10 +50,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* Joda:
-    * (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/113 -- NPE with Format
-    * (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/98 -- pattern something or other
-    * (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/112 -- Midnight, timezone
 * (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
 * (core) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
@@ -264,6 +260,7 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2679 -- Return `null` for `Void.TYPE` (04-Apr-2020)
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/issues/202 -- skipping of unknown field (13-Apr-2020)
+* (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/113 -- NPE with Format (16-Apr-2020)
 
 ### 2.11
 
