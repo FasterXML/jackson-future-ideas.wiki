@@ -52,7 +52,6 @@ But, currently I think that:
 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 
 ## To evaluate
@@ -268,6 +267,7 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/191 -- ArrayIndexOutOfBounds (14-Apr-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/962 -- `@JacksonInject`, inject-only (15-Apr-2020)
 * (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter (15-Apr-2020)
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
 
 ### 3.0
 
