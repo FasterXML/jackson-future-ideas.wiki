@@ -50,6 +50,8 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
+    * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
 * (jsr353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/13 -- support `JsonPatch`, `JsonMerge`
 * (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
@@ -57,7 +59,6 @@ But, currently I think that:
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
@@ -78,8 +79,7 @@ But, currently I think that:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * Databind
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
-        * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2091 -- ReferenceType, TypeBindings, containedType(0)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1172 -- Json View not working with JsonCreator
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2678 -- `@JacksonInject`, overrides (skip `private` fields if constructor)
@@ -92,8 +92,8 @@ But, currently I think that:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2667 -- Enum naming strategy?
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2091 -- ReferenceType, TypeBindings, containedType(0)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
 * Jackson-jr
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/51 -- Dup detection for trees
