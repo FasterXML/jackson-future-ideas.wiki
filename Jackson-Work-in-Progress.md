@@ -50,9 +50,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
-    * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
-* (jsr353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/13 -- support `JsonPatch`, `JsonMerge`
 * (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
@@ -78,6 +75,8 @@ But, currently I think that:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * Databind
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
+        * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2091 -- ReferenceType, TypeBindings, containedType(0)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1172 -- Json View not working with JsonCreator
@@ -268,6 +267,7 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/962 -- `@JacksonInject`, inject-only (15-Apr-2020)
 * (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter (15-Apr-2020)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
+* (jsr353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/13 -- support `JsonPatch`, `JsonMerge` (18-Apr-2020)
 
 ### 3.0
 
