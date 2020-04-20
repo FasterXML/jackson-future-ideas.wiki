@@ -50,10 +50,17 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
-* (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
+Jackson
+
+* (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers -- Start with unit tests
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2692 -- Should never call `set()` on setterless property during deserialization
+* Move JSR-353 under `jackson-datatypes-misc`
+
+Misc non-Jackson:
+
+* (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
+* (woodstox) https://github.com/FasterXML/woodstox/issues/104 -- NPE on DTD validation
 
 ## To evaluate
 
