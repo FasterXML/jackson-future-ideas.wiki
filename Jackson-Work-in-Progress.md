@@ -52,13 +52,12 @@ But, currently I think that:
 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2692 -- Should never call `set()` on setterless property during deserialization
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 
 ## To evaluate
 
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
 * (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 
 ## To work on
@@ -93,6 +92,8 @@ But, currently I think that:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
 * Jackson-jr
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/51 -- Dup detection for trees
