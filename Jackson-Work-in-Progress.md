@@ -53,8 +53,8 @@ But, currently I think that:
 Jackson
 
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers -- Start with unit tests
+* (JAX-RS) https://github.com/FasterXML/jackson-jaxrs-providers/issues/123: Change jackson-module-jaxb-annotations dependency to optional for JSON
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2692 -- Should never call `set()` on setterless property during deserialization
-* Move JSR-353 under `jackson-datatypes-misc`
 
 Misc non-Jackson:
 
