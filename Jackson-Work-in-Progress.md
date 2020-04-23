@@ -60,7 +60,6 @@ Misc non-Jackson:
 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
-* (woodstox) https://github.com/FasterXML/woodstox/issues/104 -- NPE on DTD validation
 
 ## To evaluate
 
@@ -284,4 +283,4 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/36 -- Add `Clock` abstraction (06-Feb-2020)
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/issues/32 -- slf4j (21-Feb-2020)
 * (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/33 -- switch to `slf4j` API (02-Mar-2020)
-
+* (woodstox) https://github.com/FasterXML/woodstox/issues/104 -- NPE on DTD validation ( 22-Apr-2020)
