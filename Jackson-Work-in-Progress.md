@@ -99,7 +99,6 @@ Misc non-Jackson:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2692 -- Should never call `set()` on setterless property during deserialization
 * Jackson-jr
-    * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/51 -- Dup detection for trees
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
@@ -274,6 +273,7 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
 * (jsr353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/13 -- support `JsonPatch`, `JsonMerge` (18-Apr-2020)
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers -- Start with unit tests (22-Apr-2020)
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names (23-Apr-2020)
 
 ### 3.0
 
