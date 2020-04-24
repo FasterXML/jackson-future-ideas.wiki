@@ -98,8 +98,6 @@ Misc non-Jackson:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2692 -- Should never call `set()` on setterless property during deserialization
-* Jackson-jr
-    * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/51 -- Dup detection for trees
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Avro
