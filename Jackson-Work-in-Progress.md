@@ -52,10 +52,7 @@ But, currently I think that:
 
 Jackson
 
-* (databind) Add `readerForListOf()`, `readerForArrayOf()`, `readerForMapOf()` convenience methods?
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/pull/195 -- View-enabled Schema?
-* (JAX-RS) https://github.com/FasterXML/jackson-jaxrs-providers/issues/123: Change jackson-module-jaxb-annotations dependency to optional for JSON
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2692 -- Should never call `set()` on setterless property during deserialization
 
 Misc non-Jackson:
 
@@ -73,8 +70,6 @@ Misc non-Jackson:
 
 ### 2.12
 
-* Misc:
-    * (joda money) https://github.com/FasterXML/jackson-datatype-joda/pull/114 -- Support for Joda Money library
 * Streaming
     * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
     * (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
@@ -102,6 +97,7 @@ Misc non-Jackson:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2692 -- Should never call `set()` on setterless property during deserialization
 * Jackson-jr
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/51 -- Dup detection for trees
