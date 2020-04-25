@@ -76,22 +76,28 @@ Misc non-Jackson:
     * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
     * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
-* Databind
+* Databind, important:
+    * (databind) `JsonNodeFeature`?
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
         * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
+    * Lenient deserialization
+        * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
+        * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
+* Databind, easy:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2091 -- ReferenceType, TypeBindings, containedType(0)
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1172 -- Json View not working with JsonCreator
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2678 -- `@JacksonInject`, overrides (skip `private` fields if constructor)
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1919 -- Skip type ids of abstract types in exception message
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2683 -- catch `java.time` (de)ser access
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2675 -- `Void` properties
         * (kotlin/databind) https://github.com/FasterXML/jackson-module-kotlin/issues/314 -- `Void`/`Nothing`?
+* Databind, other:
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1172 -- Json View not working with JsonCreator
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2678 -- `@JacksonInject`, overrides (skip `private` fields if constructor)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1770 -- BigDecimalNode
-    * (databind) `JsonNodeFeature`?
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2667 -- Enum naming strategy?
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2354 -- Builder, static builder creation method?
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2465 -- `@JacksonInject`, `@JsonCreator`
@@ -117,9 +123,6 @@ Misc non-Jackson:
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
-* Lenient deserialization
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 
 ### 2.x
 
