@@ -84,7 +84,7 @@ Misc non-Jackson:
     * Lenient deserialization
         * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
         * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
-* Databind, easy:
+* Databind, simple:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2091 -- ReferenceType, TypeBindings, containedType(0)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1919 -- Skip type ids of abstract types in exception message
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
@@ -92,6 +92,7 @@ Misc non-Jackson:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1886
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2675 -- `Void` properties
         * (kotlin/databind) https://github.com/FasterXML/jackson-module-kotlin/issues/314 -- `Void`/`Nothing`?
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2215 -- `BigDecimal` with `StdValueInstantiator`
 * Databind, other:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1172 -- Json View not working with JsonCreator
