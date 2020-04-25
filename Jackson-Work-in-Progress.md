@@ -52,8 +52,6 @@ But, currently I think that:
 
 Jackson
 
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/pull/195 -- View-enabled Schema?
-
 Misc non-Jackson:
 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
@@ -276,6 +274,7 @@ Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
 * (jsr353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/13 -- support `JsonPatch`, `JsonMerge` (18-Apr-2020)
 * (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers -- Start with unit tests (22-Apr-2020)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names (23-Apr-2020)
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/pull/195 -- View-enabled Schema (25-Apr-2020)
 
 ### 3.0
 
