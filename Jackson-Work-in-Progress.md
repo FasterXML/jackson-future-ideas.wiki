@@ -33,14 +33,15 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 * 16-May-2019, tatu: Move now obsolete "recently completed" after 2.9.9 release, to make room
 * 29-Oct-2018, tatu: Create the initial version
 
-## When will 2.11 and 3.0 be out?
+## When will 2.12 and 3.0 be out?
 
-While patch releases occur somewhat frequently -- after initial minor version, usually once per month for 2 or 3, then 2-3 months after that -- minor versions have gone from "every 3 months" (with 1.x) to "every 6 months" (later 2.x) to "I don't quite know". And with 2.x -> 3.0 work being ambitious, that is even less predictable.
+While patch releases occur somewhat frequently -- after initial minor version, usually once per month for 2 or 3, then 2-3 months after that -- minor versions have gone from "every 3 months" (with 1.x) to "every 6 months" (later 2.x) to "hard to say" (with 2.10 taking 2 years!).
+And with 2.x -> 3.0 work being ambitious, that is even less predictable.
 
 But, currently I think that:
 
-* 2.11.0 planned for late April 2020.
-* 3.0 is UNLIKELY at earliest towards end of 2020.
+* 2.11.0 was released in April 202, 2.12 by end of 2020
+* 3.0 could get close to release candidates towards end of 2020.
 
 ## Urgent things
 
@@ -54,7 +55,6 @@ Jackson
 
 Misc non-Jackson:
 
-* (woodstox) https://github.com/FasterXML/woodstox/issues/103 -- Shading of MSV
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 
 ## To evaluate
@@ -75,13 +75,14 @@ Misc non-Jackson:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 * Databind, important:
-    * (databind) `JsonNodeFeature`?
+    * (databind) `JsonNodeFeature`? [JSTEP-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
         * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
     * Lenient deserialization
         * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
         * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
 * Databind, simple:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2091 -- ReferenceType, TypeBindings, containedType(0)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1919 -- Skip type ids of abstract types in exception message
@@ -94,7 +95,6 @@ Misc non-Jackson:
 * Databind, other:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1172 -- Json View not working with JsonCreator
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2678 -- `@JacksonInject`, overrides (skip `private` fields if constructor)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1770 -- BigDecimalNode
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2667 -- Enum naming strategy?
