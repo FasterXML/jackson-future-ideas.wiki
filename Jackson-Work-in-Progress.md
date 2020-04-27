@@ -28,7 +28,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ## Last updates
 
-* 25-Mar-2020, tatu: Clean up after `2.11.0.rc1` release
+* 26-Apr-2020, tatu: Clean up after `2.11.0` release
 * 26-Sep-2019, tatu: `2.10.0` (final) released: clear up "recently completed" entries
 * 16-May-2019, tatu: Move now obsolete "recently completed" after 2.9.9 release, to make room
 * 29-Oct-2018, tatu: Create the initial version
@@ -59,6 +59,7 @@ Misc non-Jackson:
 
 ## To evaluate
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/393 -- `MismatchedInputException`: Cannot deserialize instance of java.lang.String out of START_OBJECT token
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 * (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 
@@ -251,36 +252,10 @@ Another dimension of things to work is... documentation.
 
 ## Recently completed
 
-Here are things since March 25, 2020 (time of 2.11.0.rc1 release)
-
-### 2.10
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2679 -- Return `null` for `Void.TYPE` (04-Apr-2020)
-* (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/issues/202 -- skipping of unknown field (13-Apr-2020)
-* (joda) https://github.com/FasterXML/jackson-datatype-joda/issues/113 -- NPE with Format (16-Apr-2020)
+Here are things since April 26, 2020 (time of 2.11.0 release)
 
 ### 2.11
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2657 -- Serializing `Properties` with non-String values (25-Mar-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2632 -- serialization with bad generics typing (28-Mar-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2668 -- `IllegalArgumentException` for bad subtype (29-Mar-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2627 -- JsonIgnoreProperties(ignoreUnknown = true) does not work on field and method level (30-Mar-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2608 -- Builder with unwrapped single element array (04-Apr-2020)
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/201 -- Minimal ints (08-Apr-2020)
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/191 -- ArrayIndexOutOfBounds (14-Apr-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/962 -- `@JacksonInject`, inject-only (15-Apr-2020)
-* (core) https://github.com/FasterXML/jackson-core/issues/609 -- Token filter (15-Apr-2020)
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/174 -- CsvParser.Feature.SKIP_EMPTY_LINES results in a mapping error
-* (jsr353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/13 -- support `JsonPatch`, `JsonMerge` (18-Apr-2020)
-* (core) https://github.com/FasterXML/jackson-core/pull/611 -- leading `.` for floating-point numbers -- Start with unit tests (22-Apr-2020)
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/64 -- error message, property names (23-Apr-2020)
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/pull/195 -- View-enabled Schema (25-Apr-2020)
 
 ### 3.0
 
 ### Other
-
-* (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/36 -- Add `Clock` abstraction (06-Feb-2020)
-* (UUID) https://github.com/cowtowncoder/java-uuid-generator/issues/32 -- slf4j (21-Feb-2020)
-* (UUID) https://github.com/cowtowncoder/java-uuid-generator/pull/33 -- switch to `slf4j` API (02-Mar-2020)
-* (woodstox) https://github.com/FasterXML/woodstox/issues/104 -- NPE on DTD validation ( 22-Apr-2020)
