@@ -119,6 +119,7 @@ Misc non-Jackson:
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
     * (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 * XML
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/273: case-insensitive names
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
         * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
