@@ -85,10 +85,11 @@ Misc non-Jackson:
         * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
 * Databind, simple:
+    * https://github.com/FasterXML/jackson-databind/issues/2689 -- wrong "value type" for `BuilderBasedDeserializer`
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2683 -- catch `java.time` (de)ser access
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2091 -- ReferenceType, TypeBindings, containedType(0)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1919 -- Skip type ids of abstract types in exception message
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2683 -- catch `java.time` (de)ser access
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1886
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2675 -- `Void` properties
         * (kotlin/databind) https://github.com/FasterXML/jackson-module-kotlin/issues/314 -- `Void`/`Nothing`?
@@ -182,7 +183,6 @@ These entries have been evaluated but not solved (either worked without full sol
 ### Deferred - hope to revisit (when time permits)
 
 * Databind
-    * https://github.com/FasterXML/jackson-databind/issues/2689 -- wrong "value type" for `BuilderBasedDeserializer`
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2686 -- `@JsonBackReference`, Builder
     * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
     * https://github.com/FasterXML/jackson-databind/issues/2382: Support `AutoClosable` (NOTE: not as trivial to implement as I thought)
