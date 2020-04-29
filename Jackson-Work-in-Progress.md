@@ -53,6 +53,7 @@ But, currently I think that:
 
 Jackson
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244: Map names invalid
 
 Misc non-Jackson:
 
@@ -125,7 +126,6 @@ Important
 
 Other
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244: Map support
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
      * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
