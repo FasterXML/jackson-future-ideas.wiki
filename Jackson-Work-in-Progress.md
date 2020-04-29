@@ -70,12 +70,16 @@ Misc non-Jackson:
 
 ### 2.12
 
-* Streaming
+#### 2.12 / streaming
+
     * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
     * (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
     * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
     * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+
+#### 2.12 / databind
+
 * Databind, important:
     * (databind) `JsonNodeFeature`? [JSTEP-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties
@@ -107,6 +111,27 @@ Misc non-Jackson:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2692 -- Should never call `set()` on setterless property during deserialization
+
+#### 2.12, XML
+
+Easyish?
+
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/273: case-insensitive names
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
+
+Other
+
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244: Map support
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
+     * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
+
+#### 2.12, other dataformats
+
 * Dataformats, binary
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
 * Avro
@@ -117,16 +142,6 @@ Misc non-Jackson:
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/176 -- Allow skipping first line of input file
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
     * (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
-* XML
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/273: case-insensitive names
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
-        * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
 
 ### 2.x
 
