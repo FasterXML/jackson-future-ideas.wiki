@@ -119,6 +119,10 @@ Easyish?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/273: case-insensitive names
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
 
+Important
+
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws)
+
 Other
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244: Map support
@@ -153,7 +157,6 @@ Other
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail
 
 ## Waiting....
