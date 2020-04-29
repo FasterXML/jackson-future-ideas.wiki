@@ -53,7 +53,6 @@ But, currently I think that:
 
 Jackson
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/921 -- Builder, generic types: backport 3.0 -> 2.12
 
 Misc non-Jackson:
 
@@ -258,6 +257,10 @@ Another dimension of things to work is... documentation.
 Here are things since April 26, 2020 (time of 2.11.0 release)
 
 ### 2.11
+
+### 2.12
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/921 -- Builder, generic types: backport 3.0 -> 2.12 (28-Apr-2020)
 
 ### 3.0
 
