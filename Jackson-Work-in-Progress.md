@@ -70,11 +70,11 @@ Misc non-Jackson:
 
 #### 2.12 / streaming
 
-    * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
-    * (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
-    * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
-    * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
-    * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+* (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
+* (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
+* (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
+* (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
+* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 
 #### 2.12 / databind
 
