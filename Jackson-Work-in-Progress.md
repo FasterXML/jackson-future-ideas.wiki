@@ -49,6 +49,7 @@ But, currently I think that:
 
 Jackson
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/396: Snapshot build
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244: Map names invalid
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/302 -- New owner(s) for Kotlin Module
 
