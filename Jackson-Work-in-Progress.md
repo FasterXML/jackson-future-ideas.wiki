@@ -120,7 +120,6 @@ Easyish?
 
 Important
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
 
 Other
@@ -278,6 +277,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 ### 2.12
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/921 -- Builder, generic types: backport 3.0 -> 2.12 (28-Apr-2020)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws) (30-Apr-2020)
 
 ### 3.0
 
