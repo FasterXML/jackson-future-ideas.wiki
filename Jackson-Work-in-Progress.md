@@ -81,7 +81,7 @@ Misc non-Jackson:
 
 * Databind, important:
     * (databind) `JsonNodeFeature`? [JSTEP-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3)
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties`
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
         * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
     * Lenient deserialization
