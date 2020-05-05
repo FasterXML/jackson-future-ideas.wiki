@@ -89,7 +89,6 @@ Misc non-Jackson:
         * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
 * Databind, simple:
-    * https://github.com/FasterXML/jackson-databind/issues/2689 -- wrong "value type" for `BuilderBasedDeserializer`
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2683 -- catch `java.time` (de)ser access
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2091 -- ReferenceType, TypeBindings, containedType(0)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1919 -- Skip type ids of abstract types in exception message
