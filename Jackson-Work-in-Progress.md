@@ -94,7 +94,7 @@ Misc non-Jackson:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2091 -- ReferenceType, TypeBindings, containedType(0)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1919 -- Skip type ids of abstract types in exception message
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1886
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1886 -- Allow use of `@JsonFormat(with=JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES)`
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2675 -- `Void` properties
         * (kotlin/databind) https://github.com/FasterXML/jackson-module-kotlin/issues/314 -- `Void`/`Nothing`?
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2215 -- `BigDecimal` with `StdValueInstantiator`
