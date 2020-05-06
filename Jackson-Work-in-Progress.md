@@ -40,7 +40,7 @@ And with 2.x -> 3.0 work being ambitious, that is even less predictable.
 
 But, currently I think that:
 
-* 2.11.0 was released in April 202, 2.12 by end of 2020
+* 2.11.0 was released in April 202, 2.12 should be released by end of 2020
 * 3.0 could get close to release candidates towards end of 2020.
 
 ## Urgent things
@@ -49,6 +49,7 @@ But, currently I think that:
 
 Jackson
 
+* https://github.com/FasterXML/jackson-dataformats-binary/pull/204
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244: Map names invalid
 
 Misc non-Jackson:
