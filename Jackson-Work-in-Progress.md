@@ -83,6 +83,7 @@ Misc non-Jackson:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties`
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
         * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
+    * (databind) `@JsonNaming` on value class not applied to use via Builder -- Builder, `@JsonNaming` on value class
     * Lenient deserialization
         * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
         * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
