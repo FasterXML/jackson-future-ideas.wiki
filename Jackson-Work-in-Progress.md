@@ -90,7 +90,6 @@ Misc non-Jackson:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
 * Databind, simple:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1886 -- Allow use of `@JsonFormat(with=JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES)`
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2215 -- `BigDecimal` with `StdValueInstantiator`
 * Databind, other:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
@@ -276,6 +275,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2091 -- ReferenceType, TypeBindings, containedType(0) (05-May-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1919 -- Skip type ids of abstract types in exception message (05-May-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2675 -- `Void` properties (06-May-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1886 -- Allow use of `@JsonFormat(with=JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES)` (07-May-2020)
 
 ### 3.0
 
