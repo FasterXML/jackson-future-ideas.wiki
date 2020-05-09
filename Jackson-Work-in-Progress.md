@@ -86,11 +86,11 @@ Misc non-Jackson:
     * Lenient deserialization
         * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
         * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
-* Databind, simple: (marked as "good first issue")
+* Databind, simple: (many marked as "good first issue")
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1864 -- Snake case strategy should consider numerics as capital letters
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2215 -- `BigDecimal` with `StdValueInstantiator`
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
 * Databind, other:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1172 -- Json View not working with JsonCreator
