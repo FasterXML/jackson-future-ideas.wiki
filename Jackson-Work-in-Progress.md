@@ -45,6 +45,8 @@ But, currently I think that:
 
 ## Urgent things
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
+
 ## Work-in-progress
 
 Jackson
