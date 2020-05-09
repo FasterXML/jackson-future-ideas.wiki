@@ -49,6 +49,7 @@ But, currently I think that:
 
 Jackson
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/393 -- `MismatchedInputException`: Cannot deserialize instance of java.lang.String out of START_OBJECT token
 
 Misc non-Jackson:
 
@@ -57,7 +58,6 @@ Misc non-Jackson:
 ## To evaluate
 
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/393 -- `MismatchedInputException`: Cannot deserialize instance of java.lang.String out of START_OBJECT token
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 * (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 
