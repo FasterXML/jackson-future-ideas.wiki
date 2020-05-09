@@ -49,8 +49,6 @@ But, currently I think that:
 
 Jackson
 
-* https://github.com/FasterXML/jackson-dataformats-binary/pull/204
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244: Map names invalid
 
 Misc non-Jackson:
 
@@ -122,6 +120,7 @@ Important
 
 Other
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244: Map names invalid
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324: use of `xsi:type` for writing
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
      * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
