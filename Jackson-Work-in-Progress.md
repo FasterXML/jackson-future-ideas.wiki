@@ -60,6 +60,7 @@ Misc non-Jackson:
 ## To evaluate
 
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
+* (java 8 / databind) https://github.com/FasterXML/jackson-modules-java8/ -- Date/Time, allow teimstamp
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 * (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 
