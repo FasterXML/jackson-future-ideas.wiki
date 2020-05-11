@@ -67,6 +67,12 @@ Misc non-Jackson:
 
 ### 3.0
 
+### 2.10
+
+* (core) https://github.com/FasterXML/jackson-core/issues/616 -- Infinite loop with `ALLOW_MISSING_VALUE`
+
+### 2.11
+
 ### 2.12
 
 #### 2.12 / streaming
