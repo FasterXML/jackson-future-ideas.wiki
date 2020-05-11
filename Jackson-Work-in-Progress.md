@@ -46,12 +46,12 @@ But, currently I think that:
 ## Urgent things
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
+* (core) https://github.com/FasterXML/jackson-core/issues/616 -- Infinite loop with `ALLOW_MISSING_VALUE`
 
 ## Work-in-progress
 
 Jackson
 
-* (core) https://github.com/FasterXML/jackson-core/issues/616 -- Infinite loop with `ALLOW_MISSING_VALUE`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (java 8 / databind) https://github.com/FasterXML/jackson-modules-java8/ -- Date/Time, allow timestamp
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/393 -- `MismatchedInputException`: Cannot deserialize instance of java.lang.String out of START_OBJECT token
@@ -65,12 +65,6 @@ Misc non-Jackson:
 * (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 
 ## To work on
-
-### 3.0
-
-### 2.10
-
-### 2.11
 
 ### 2.12
 
