@@ -46,7 +46,6 @@ But, currently I think that:
 ## Urgent things
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
-* (core) https://github.com/FasterXML/jackson-core/issues/616 -- Infinite loop with `ALLOW_MISSING_VALUE`
 
 ## Work-in-progress
 
@@ -267,7 +266,9 @@ Another dimension of things to work is... documentation.
 
 Here are things since April 26, 2020 (time of 2.11.0 release)
 
-### 2.11
+### 2.10
+
+* (core) https://github.com/FasterXML/jackson-core/issues/616 -- Infinite loop with `ALLOW_MISSING_VALUE`
 
 ### 2.12
 
