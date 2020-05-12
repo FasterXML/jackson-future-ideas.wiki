@@ -113,6 +113,10 @@ Easyish?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/273: case-insensitive names
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
 
+Regression in 3.0
+
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws) (30-Apr-2020)
+
 Important
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
