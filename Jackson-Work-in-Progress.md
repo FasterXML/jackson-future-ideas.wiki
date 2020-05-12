@@ -108,9 +108,9 @@ Misc non-Jackson:
 
 Easyish?
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail -- NOTE! Works in 3.x already
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/273: case-insensitive names
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
 
 Important
