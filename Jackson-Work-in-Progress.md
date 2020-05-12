@@ -109,8 +109,8 @@ Misc non-Jackson:
 Easyish?
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/86 -- Can not deserialize unwrapped list when `@JacksonXmlProperty` localName matches `@JacksonXmlRootElement` localName
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor (element plus attribute)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
 
 Regression/Partial fixes
