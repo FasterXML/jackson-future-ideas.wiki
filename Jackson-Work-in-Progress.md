@@ -51,6 +51,7 @@ But, currently I think that:
 
 Jackson
 
+* (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (java 8 / databind) https://github.com/FasterXML/jackson-modules-java8/ -- Date/Time, allow timestamp
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/393 -- `MismatchedInputException`: Cannot deserialize instance of java.lang.String out of START_OBJECT token
@@ -71,7 +72,6 @@ Misc non-Jackson:
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
 * (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
-* (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
 
