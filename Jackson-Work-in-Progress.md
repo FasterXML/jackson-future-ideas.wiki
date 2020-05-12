@@ -54,7 +54,6 @@ Jackson
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (java 8 / databind) https://github.com/FasterXML/jackson-modules-java8/ -- Date/Time, allow timestamp
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/393 -- `MismatchedInputException`: Cannot deserialize instance of java.lang.String out of START_OBJECT token
 
 Misc non-Jackson:
 
@@ -268,6 +267,10 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 ### 2.10
 
 * (core) https://github.com/FasterXML/jackson-core/issues/616 -- Infinite loop with `ALLOW_MISSING_VALUE`
+
+### 2.11
+
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/393 -- `MismatchedInputException`: Cannot deserialize instance of java.lang.String out of START_OBJECT token (11-May-2020)
 
 ### 2.12
 
