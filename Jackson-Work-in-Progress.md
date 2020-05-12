@@ -109,14 +109,14 @@ Misc non-Jackson:
 Easyish?
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail -- NOTE! Works in 3.x already
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/273: case-insensitive names
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
 
-Regression in 3.0
+Regression/Partial fixes
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws) (30-Apr-2020)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail -- NOTE! Works in 3.x already
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws) -- works in 2.12 but NOT in 3.x (which forces `null`)
 
 Important
 
