@@ -135,6 +135,7 @@ Other
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/398 -- extra whitespace characters for "is blank" checks
 
 #### 2.12, other dataformats
 
