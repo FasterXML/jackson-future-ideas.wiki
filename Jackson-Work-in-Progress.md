@@ -108,7 +108,6 @@ Misc non-Jackson:
 
 Easyish?
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/86 -- Can not deserialize unwrapped list when `@JacksonXmlProperty` localName matches `@JacksonXmlRootElement` localName
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor (element plus attribute)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
@@ -288,6 +287,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2675 -- `Void` properties (06-May-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1886 -- Allow use of `@JsonFormat(with=JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES)` (07-May-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/273: case-insensitive names (11-May-2020)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/86 -- Can not deserialize unwrapped list when `@JacksonXmlProperty` localName matches `@JacksonXmlRootElement` localName (12-May-2020)
 
 ### 3.0
 
