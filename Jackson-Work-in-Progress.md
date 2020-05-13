@@ -112,6 +112,7 @@ Easyish?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/219 -- String-argument constructor (element plus attribute)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
+* (xmll) https://github.com/FasterXML/jackson-dataformat-xml/issues/397 -- `XmlReadContext` not updating array index properly
 
 Regression/Partial fixes
 
