@@ -113,7 +113,6 @@ Misc non-Jackson:
 Easyish?
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
 * (xmll) https://github.com/FasterXML/jackson-dataformat-xml/issues/397 -- `XmlReadContext` not updating array index properly
 
 Regression/Partial fixes
@@ -138,6 +137,11 @@ Other
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/398 -- extra whitespace characters for "is blank" checks
+
+Deferred:
+
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
+    * possibly invalid, weird semantics wrt `xsi:nil`
 
 #### 2.12, other dataformats
 
