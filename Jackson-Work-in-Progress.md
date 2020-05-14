@@ -112,7 +112,6 @@ Misc non-Jackson:
 
 Easyish?
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant
 
 Regression/Partial fixes
 
@@ -297,6 +296,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/273: case-insensitive names (11-May-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/86 -- Can not deserialize unwrapped list when `@JacksonXmlProperty` localName matches `@JacksonXmlRootElement` localName (12-May-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/397 -- `XmlReadContext` does not keep track of array index (13-May-2020)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/377 -- Base64Variant (13-May-2020)
 
 ### 3.0
 
