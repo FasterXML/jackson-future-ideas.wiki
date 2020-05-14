@@ -112,6 +112,7 @@ Misc non-Jackson:
 
 Easyish?
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/395 -- incorrect binding of `xml` namespace
 
 Regression/Partial fixes
 
