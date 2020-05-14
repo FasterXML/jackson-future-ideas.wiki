@@ -51,7 +51,6 @@ But, currently I think that:
 
 Jackson
 
-
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2719 -- FAIL_ON_IGNORED_PROPERTIES does not throw on READONLY properties with an explicit name
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2720
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
@@ -127,6 +126,7 @@ Important
 
 Other
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- Skip `xsi` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/254 -- `@JsonCreator`, delegating, `int` (from "String")
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244 -- Map names invalid
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324 -- use of `xsi:type` for writing
