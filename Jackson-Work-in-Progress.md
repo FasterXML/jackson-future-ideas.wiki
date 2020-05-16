@@ -46,7 +46,6 @@ But, currently I think that:
 ## Urgent things
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2721 -- Type Id for `long` via Default Typing
 
 ## Work-in-progress
 
