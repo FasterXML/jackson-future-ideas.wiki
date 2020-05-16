@@ -54,6 +54,7 @@ Jackson
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2719 -- FAIL_ON_IGNORED_PROPERTIES does not throw on READONLY properties with an explicit name
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2720
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/199 -- `List` from empty String
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (java 8 / databind) https://github.com/FasterXML/jackson-modules-java8/ -- Date/Time, allow timestamp
