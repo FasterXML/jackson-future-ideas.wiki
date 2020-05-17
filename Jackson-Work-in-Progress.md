@@ -54,8 +54,6 @@ Jackson
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (java 8 / databind) https://github.com/FasterXML/jackson-modules-java8/ -- Date/Time, allow timestamp
-* RE-CONSIDER: (databind) https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
-    * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
 
 Misc non-Jackson:
 
@@ -297,6 +295,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/199 -- `List` from empty String (16-May-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2719 -- FAIL_ON_IGNORED_PROPERTIES does not throw on READONLY properties with an explicit name (16-May-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2118 -- `JsonProperty.Access.READ_ONLY` does not work with setterless Collections (16-May-2020)
+* RE-CONSIDER: (databind) https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s (16-May-2020)
 
 ### 3.0
 
