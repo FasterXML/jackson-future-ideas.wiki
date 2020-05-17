@@ -51,8 +51,6 @@ But, currently I think that:
 
 Jackson
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2719 -- FAIL_ON_IGNORED_PROPERTIES does not throw on READONLY properties with an explicit name
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2720
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (java 8 / databind) https://github.com/FasterXML/jackson-modules-java8/ -- Date/Time, allow timestamp
@@ -298,6 +296,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/395 -- Namespace-repairing mode, `xml` URI (13-May-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/399 -- Can not deserialize unwrapped list when `@JacksonXmlProperty` localName matches parent localName (14-May-2020)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/199 -- `List` from empty String (16-May-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2719 -- FAIL_ON_IGNORED_PROPERTIES does not throw on READONLY properties with an explicit name (16-May-2020)
 
 ### 3.0
 
