@@ -51,9 +51,12 @@ But, currently I think that:
 
 Jackson
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2118 -- `JsonProperty.Access.READ_ONLY` does not work with setterless Collections
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (java 8 / databind) https://github.com/FasterXML/jackson-modules-java8/ -- Date/Time, allow timestamp
+* RE-CONSIDER: (databind) https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
+    * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
 
 Misc non-Jackson:
 
@@ -103,7 +106,6 @@ Misc non-Jackson:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2536 -- Need a Feature like "READ_ENUM_KEYS_USING_INDEX" 0
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2563 -- Turkish I, part 2
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2692 -- Should never call `set()` on setterless property during deserialization
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2118 -- `JsonProperty.Access.READ_ONLY` does not work with setterless Collections
 
 #### 2.12, XML
 
@@ -221,8 +223,6 @@ These entries have been evaluated but not solved (either worked without full sol
 
 ### Deferred - for now
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s
-    * PR: https://github.com/FasterXML/jackson-databind/pull/2284 -- sizable changes, not sure what to think
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2644 -- BigDecimal coercion due to buffering
     * Would be great to resolve, perhaps by keeping numbers as Strings if coming from String source -- but not sure how to abstract that logic out, or, how to even link eventual decoding (validation has occurred already)
     * At least 3 parts: (1) does it come from textual input, (2) has number been decoded already, (3) how to decode later on (buffer has no linkage to parser)
