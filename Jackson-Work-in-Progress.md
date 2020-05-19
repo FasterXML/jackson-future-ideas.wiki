@@ -51,6 +51,7 @@ But, currently I think that:
 
 Jackson
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2725 -- Enum as Map key, `@JsonCreator`
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (java 8 / databind) https://github.com/FasterXML/jackson-modules-java8/ -- Date/Time, allow timestamp
