@@ -61,6 +61,8 @@ Misc non-Jackson:
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 
 ## To evaluate
+
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 * (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 
