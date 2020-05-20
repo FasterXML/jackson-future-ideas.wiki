@@ -118,6 +118,7 @@ Easyish? (evaluate)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/264 -- Timestamp
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/279 -- Collection deser (probably fixed)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/289 -- BigDecimal, type info
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/301 -- Attribute deser
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/314 -- Deser, List
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/330 -- Deser, List
 
