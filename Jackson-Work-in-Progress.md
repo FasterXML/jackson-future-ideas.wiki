@@ -125,6 +125,7 @@ Important
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
     * similarly, different XML declaration (`standalone`) -- closure/function of "write document beginning"
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/75 -- Support `CharacterEscapes` using Stax (Woodstox/Aalto) functionality
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/152 -- Untyped Object deser, repeated elements (entry -> array)?
 
 Other
 
