@@ -113,11 +113,12 @@ Misc non-Jackson:
 
 #### 2.12, XML
 
-Easyish?
+Easyish? (evaluate)
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/264 -- Timestamp
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/279 -- Collection deser (probably fixed)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/289 -- BigDecimal, type info
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/330 -- Deser, List
 
 Regression/Partial fixes
 
