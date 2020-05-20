@@ -51,6 +51,7 @@ But, currently I think that:
 
 Jackson
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
