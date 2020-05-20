@@ -121,6 +121,7 @@ Easyish? (evaluate)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/301 -- Attribute deser
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/314 -- Deser, List
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/330 -- Deser, List
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/389 -- ???
 
 Regression/Partial fixes
 
