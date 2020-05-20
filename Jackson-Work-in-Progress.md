@@ -116,6 +116,7 @@ Misc non-Jackson:
 Easyish?
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/264 -- Timestamp
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/279 -- Collection deser (probably fixed)
 
 Regression/Partial fixes
 
