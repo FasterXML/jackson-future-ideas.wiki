@@ -115,6 +115,8 @@ Misc non-Jackson:
 
 Easyish?
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/264 -- Timestamp
+
 Regression/Partial fixes
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail -- NOTE! Works in 3.x already
