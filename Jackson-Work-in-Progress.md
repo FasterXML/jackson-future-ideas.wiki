@@ -51,7 +51,11 @@ But, currently I think that:
 
 Jackson
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2722 -- Allow construction of "format-bending" `ObjectMapper.Builder`s?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
+* (databind Lenient deserialization
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: `CoercionConfig` (coercions, leniency)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
@@ -90,9 +94,6 @@ Misc non-Jackson:
     * (databind) `JsonNodeFeature`? [JSTEP-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3)
 * Databind, important, other:
     * (databind) `@JsonNaming` on value class not applied to use via Builder -- Builder, `@JsonNaming` on value class
-    * Lenient deserialization
-        * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
-        * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: Leniency vs scalars (Boolean)
 * Databind, simple: (many marked as "good first issue")
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2215 -- `BigDecimal` with `StdValueInstantiator`
