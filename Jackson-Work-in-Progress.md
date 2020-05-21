@@ -132,16 +132,17 @@ Evaluated, other:
 
 Important
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/152 -- Untyped Object deser, repeated elements (entry -> array)?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
     * similarly, different XML declaration (`standalone`) -- closure/function of "write document beginning"
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/75 -- Support `CharacterEscapes` using Stax (Woodstox/Aalto) functionality
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/152 -- Untyped Object deser, repeated elements (entry -> array)?
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244 -- Map names invalid
 
 Other
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/114 -- XML, `JsonParser.Feature.STRICT_DUPLICATE_DETECTION` not implemented
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- Skip `xsi` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/254 -- `@JsonCreator`, delegating, `int` (from "String")
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244 -- Map names invalid
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324 -- use of `xsi:type` for writing
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
      * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
