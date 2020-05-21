@@ -120,7 +120,6 @@ Easyish? (evaluate)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/279 -- Collection deser (probably fixed)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/289 -- BigDecimal, type info
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/301 -- Attribute deser
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/330 -- Deser, List
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/389 -- ???
 
 Regression/Partial fixes
@@ -131,6 +130,7 @@ Regression/Partial fixes
 Evaluated, other:
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/314 -- Deser, List
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/330 -- Deser, List, Kotlin, BigXML -- waiting for test case
 
 Important
 
