@@ -51,7 +51,6 @@ But, currently I think that:
 
 Jackson
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2732 -- `JsonNode`, XML, arrays
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
@@ -315,6 +314,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * RE-CONSIDER: (databind) https://github.com/FasterXML/jackson-databind/issues/2283: problem with `READ_ONLY`, `List`s (16-May-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2725 -- Enum as Map key, `@JsonCreator` (19-May-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/403 -- Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements (20-May-2020)
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2732 -- `JsonNode`, XML, arrays
 
 ### 3.0
 
