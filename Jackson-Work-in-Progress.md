@@ -120,7 +120,6 @@ Easyish? (evaluate)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/279 -- Collection deser (probably fixed)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/289 -- BigDecimal, type info
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/301 -- Attribute deser
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/314 -- Deser, List
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/330 -- Deser, List
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/389 -- ???
 
@@ -128,6 +127,10 @@ Regression/Partial fixes
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail -- NOTE! Works in 3.x already
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws) -- works in 2.12 but NOT in 3.x (which forces `null`)
+
+Evaluated, other:
+
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/314 -- Deser, List
 
 Important
 
