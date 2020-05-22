@@ -120,6 +120,7 @@ Easyish? (evaluate)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/185 -- Mixins, unwrapped List
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/256 -- deser, list?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/269 -- Convert POJO which contains the xml of another unspecified POJO, but the result is not expected 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/304 -- Woodstox, no automatic empty elements?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/390 -- Unexpected attribute at string fields causes extra objects to be created in parent list
 
 Regression/Partial fixes
