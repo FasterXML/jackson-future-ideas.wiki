@@ -121,7 +121,6 @@ Easyish? (evaluate)
 
 Regression/Partial fixes
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/262 -- Make `ToXmlGenerator` not final (in 2.12)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319 -- Empty List fail -- NOTE! Works in 3.x already
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws) -- works in 2.12 but NOT in 3.x (which forces `null`)
 
@@ -320,6 +319,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/403 -- Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements (20-May-2020)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2732 -- `JsonNode`, XML, arrays
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/389 -- Polymorphic serialize with `ObjectWriter` (21-May-2020)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/262 -- Make `ToXmlGenerator` not final (in 2.12) (21-May-2020)
 
 ### 3.0
 
