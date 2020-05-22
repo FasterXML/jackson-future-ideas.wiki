@@ -2,7 +2,7 @@
 
 This page is a "living document" of on-going work, mostly by `@cowtowncoder` (Tatu), although other committers are welcome to update it as well.
 
-Note that there is also a complementary set of things core developers may eventually work on but that may be better tackled by other contributors:
+Note that there is also a complementary set of things core developers may eventually work on but that may be better tackled by other contributors:https://github.com/FasterXML/jackson-dataformat-xml/issues/390
 
 [New Contributor Friendly Issues](https://github.com/FasterXML/jackson/wiki/Issues-For-New-Contributors)
 
@@ -117,6 +117,7 @@ Misc non-Jackson:
 Easyish? (evaluate)
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/256 -- deser, list?
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/390 -- Unexpected attribute at string fields causes extra objects to be created in parent list
 
 Regression/Partial fixes
 
