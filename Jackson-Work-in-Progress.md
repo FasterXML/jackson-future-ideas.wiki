@@ -118,7 +118,6 @@ Easyish? (evaluate)
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/264 -- Timestamp
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/289 -- BigDecimal, type info
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/389 -- ???
 
 Regression/Partial fixes
 
@@ -318,6 +317,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2725 -- Enum as Map key, `@JsonCreator` (19-May-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/403 -- Make `JsonNode` implicitly create `ArrayNode`s for repeated XML Elements (20-May-2020)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2732 -- `JsonNode`, XML, arrays
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/389 -- Polymorphic serialize with `ObjectWriter` (21-May-2020)
 
 ### 3.0
 
