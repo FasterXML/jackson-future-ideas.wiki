@@ -116,7 +116,7 @@ Misc non-Jackson:
 
 Easyish? (evaluate)
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/289 -- BigDecimal, type info
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/256 -- deser, list?
 
 Regression/Partial fixes
 
@@ -153,6 +153,7 @@ Deferred:
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
     * possibly invalid, weird semantics wrt `xsi:nil`
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/289 -- BigDecimal, type info
 
 #### 2.12, other dataformats
 
