@@ -120,7 +120,8 @@ Easyish? (evaluate)
 
 Regression/Partial fixes
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319: Empty List fail -- NOTE! Works in 3.x already
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/262 -- Make `ToXmlGenerator` not final (in 2.12)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319 -- Empty List fail -- NOTE! Works in 3.x already
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws) -- works in 2.12 but NOT in 3.x (which forces `null`)
 
 Evaluated, other:
