@@ -116,9 +116,10 @@ Misc non-Jackson:
 
 Easyish? (evaluate)
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/128 -- Using XmlAttribute for property with object type breaks serialization of next properties 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/185 -- Mixins, unwrapped List
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/256 -- deser, list?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/390 -- Unexpected attribute at string fields causes extra objects to be created in parent list
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/128 -- Using XmlAttribute for property with object type breaks serialization of next properties 
 
 Regression/Partial fixes
 
