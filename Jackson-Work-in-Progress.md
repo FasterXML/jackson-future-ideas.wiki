@@ -43,16 +43,17 @@ But, currently I think that:
 * 2.11.0 was released in April 202, 2.12 should be released by end of 2020
 * 3.0 could get close to release candidates towards end of 2020.
 
-## Urgent things
+## Urgent/in-flight things
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
+* (databind https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
 
 ## Work-in-progress
 
 Jackson
 
-* (databind Lenient deserialization
+* (databind) Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: `CoercionConfig` (coercions, leniency)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
