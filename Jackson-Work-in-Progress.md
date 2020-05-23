@@ -116,8 +116,6 @@ Misc non-Jackson:
 
 Easyish / evaluate
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/390 -- Unexpected attribute at string fields causes extra objects to be created in parent list
-
 Regression/Partial fixes
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319 -- Empty List fail -- NOTE! Works in 3.x already
@@ -128,6 +126,7 @@ Evaluated, other:
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- @JacksonXmlText, creator, "" does not map to creator argument
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/314 -- Deser, List
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/330 -- Deser, List, Kotlin, BigXML -- waiting for test case
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/390 -- Unexpected attribute at string fields causes extra objects to be created in parent list
 
 Important
 
