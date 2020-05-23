@@ -151,8 +151,8 @@ Other
 
 Deferred:
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil`, multiple attributes
-    * possibly invalid, weird semantics wrt `xsi:nil`
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil` skips other attributes
+    * possibly invalid, misunderstood semantics wrt `xsi:nil`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/289 -- BigDecimal, type info
 
 #### 2.12, other dataformats
