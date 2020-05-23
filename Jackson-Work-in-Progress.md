@@ -116,7 +116,6 @@ Misc non-Jackson:
 
 Easyish? (evaluate)
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/304 -- Woodstox, no automatic empty elements?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- Unmarshalling a @JacksonXmlText property fails if there is a all-args-constructor (even a private one) 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/390 -- Unexpected attribute at string fields causes extra objects to be created in parent list
 
