@@ -2,7 +2,7 @@
 
 This page is a "living document" of on-going work, mostly by `@cowtowncoder` (Tatu), although other committers are welcome to update it as well.
 
-Note that there is also a complementary set of things core developers may eventually work on but that may be better tackled by other contributors:https://github.com/FasterXML/jackson-dataformat-xml/issues/390
+Note that there is also a complementary set of things core developers may eventually work on but that may be better tackled by other contributors:
 
 [New Contributor Friendly Issues](https://github.com/FasterXML/jackson/wiki/Issues-For-New-Contributors)
 
