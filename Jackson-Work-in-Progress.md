@@ -114,9 +114,8 @@ Misc non-Jackson:
 
 #### 2.12, XML
 
-Easyish? (evaluate)
+Easyish / evaluate
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- Unmarshalling a @JacksonXmlText property fails if there is a all-args-constructor (even a private one) 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/390 -- Unexpected attribute at string fields causes extra objects to be created in parent list
 
 Regression/Partial fixes
@@ -126,6 +125,7 @@ Regression/Partial fixes
 
 Evaluated, other:
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- @JacksonXmlText, creator, "" does not map to creator argument
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/314 -- Deser, List
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/330 -- Deser, List, Kotlin, BigXML -- waiting for test case
 
