@@ -115,7 +115,9 @@ Misc non-Jackson:
 
 #### 2.12, XML
 
-Easyish / evaluate
+To evaluate
+
+* https://github.com/FasterXML/jackson-dataformat-xml/issues/148 -- `@JacksonXmlElementWrapper` not respected when serializing `Iterator`s / `Iterable`s
 
 Regression/Partial fixes
 
