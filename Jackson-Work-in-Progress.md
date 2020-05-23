@@ -46,12 +46,12 @@ But, currently I think that:
 ## Urgent things
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 
 ## Work-in-progress
 
 Jackson
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 * (databind Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: `CoercionConfig` (coercions, leniency)
