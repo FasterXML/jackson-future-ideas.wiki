@@ -47,7 +47,8 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
-* (databind https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
+* (databind) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
+* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/97 -- Afterburner module not `java.io.Serializable` in 2.11
 
 ## Work-in-progress
 
