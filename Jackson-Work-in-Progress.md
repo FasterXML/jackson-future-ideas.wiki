@@ -53,7 +53,7 @@ But, currently I think that:
 ## Work-in-progress
 
 Jackson
-
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2737 -- 2.11, Enum, `@JsonCreator`
 * (databind) Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: `CoercionConfig` (coercions, leniency)
