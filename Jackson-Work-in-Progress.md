@@ -48,7 +48,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 * (databind) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
-* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/97 -- Afterburner module not `java.io.Serializable` in 2.11
 
 ## Work-in-progress
 
@@ -324,6 +323,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/389 -- Polymorphic serialize with `ObjectWriter` (21-May-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/262 -- Make `ToXmlGenerator` not final (in 2.12) (21-May-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/205 -- Untyped Object deser, repeated elements (22-May-2020)
+* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/97 -- Afterburner module not `java.io.Serializable` in 2.11 (25-May-2020)
 
 ### 3.0
 
