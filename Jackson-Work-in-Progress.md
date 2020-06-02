@@ -50,6 +50,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
 * (java 8 datetime) https://github.com/FasterXML/jackson-modules-java8/issues/166: Cannot deserialize OffsetDateTime.MIN
     * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/173
+* (jsr-353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/18 -- Breakage in 2.10.4, `Null` value
 
 ## Work-in-progress
 
