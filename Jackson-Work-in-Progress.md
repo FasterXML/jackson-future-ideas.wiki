@@ -122,9 +122,7 @@ To evaluate
 Evaluated, other:
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- @JacksonXmlText, creator, "" does not map to creator argument
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/314 -- Deser, List
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/330 -- Deser, List, Kotlin, BigXML -- waiting for test case
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/390 -- Unexpected attribute at string fields causes extra objects to be created in parent list
 
 Important
 
@@ -318,6 +316,8 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/262 -- Make `ToXmlGenerator` not final (in 2.12) (21-May-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/205 -- Untyped Object deser, repeated elements (22-May-2020)
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/97 -- Afterburner module not `java.io.Serializable` in 2.11 (25-May-2020)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/314 -- Deser, List (06-Jun-2020)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/390 -- Unexpected attribute at string fields causes extra objects to be created in parent list (06-Jun-2020)
 
 ### 3.0
 
