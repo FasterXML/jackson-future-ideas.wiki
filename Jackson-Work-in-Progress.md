@@ -119,11 +119,6 @@ To evaluate
 
 * https://github.com/FasterXML/jackson-dataformat-xml/issues/148 -- `@JacksonXmlElementWrapper` not respected when serializing `Iterator`s / `Iterable`s
 
-Regression/Partial fixes
-
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/319 -- Empty List fail -- NOTE! Works in 3.x already
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/318 -- "Empty" POJO from "blank" (all-ws) -- works in 2.12 but NOT in 3.x (which forces `null`)
-
 Evaluated, other:
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- @JacksonXmlText, creator, "" does not map to creator argument
@@ -133,7 +128,6 @@ Evaluated, other:
 
 Important
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/405 -- Mixed content not exposed through `FromXmlParser`, lost by `JsonNode`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
     * similarly, different XML declaration (`standalone`) -- closure/function of "write document beginning"
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/75 -- Support `CharacterEscapes` using Stax (Woodstox/Aalto) functionality
@@ -142,12 +136,11 @@ Important
 Other
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/114 -- XML, `JsonParser.Feature.STRICT_DUPLICATE_DETECTION` not implemented
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- Skip `xsi` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/254 -- `@JsonCreator`, delegating, `int` (from "String")
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324 -- use of `xsi:type` for writing
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- Skip `xsi` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
      * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- XSI namespace in general
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
 
