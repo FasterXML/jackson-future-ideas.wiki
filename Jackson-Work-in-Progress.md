@@ -159,6 +159,8 @@ Deferred:
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/176 -- Allow skipping first line of input file
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
     * (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
+* Protobuf
+    * Consider changing Schem-reading to use `Wire-schema` library: https://github.com/square/wire/tree/master/wire-library/wire-schema
 
 ### 2.x
 
