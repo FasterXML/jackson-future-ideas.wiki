@@ -55,7 +55,6 @@ But, currently I think that:
 
 * (databind) Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: `CoercionConfig` (coercions, leniency)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2066 -- Strict `java.lang.UUID` parsing (no "")
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
@@ -318,6 +317,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/97 -- Afterburner module not `java.io.Serializable` in 2.11 (25-May-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/314 -- Deser, List (06-Jun-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/390 -- Unexpected attribute at string fields causes extra objects to be created in parent list (06-Jun-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2113: `CoercionConfig` (coercions, leniency) (07-Jun-2020)
 
 ### 3.0
 
