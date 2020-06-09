@@ -45,6 +45,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/72 -- shading includes `jr-objects` classes for other jars
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 * (databind) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
