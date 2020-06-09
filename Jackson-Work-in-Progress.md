@@ -45,7 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/72 -- shading includes `jr-objects` classes for other jars
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 * (databind) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
@@ -291,6 +290,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/393 -- `MismatchedInputException`: Cannot deserialize instance of java.lang.String out of START_OBJECT token (11-May-2020)
 * (jsr-353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/18 -- Breakage in 2.10.4, `Null` value (02-Jun-2020)
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/72 -- shading includes `jr-objects` classes for other jars (09-Jun-2020)
 
 ### 2.12
 
