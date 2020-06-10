@@ -60,7 +60,6 @@ But, currently I think that:
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (java 8 / databind) https://github.com/FasterXML/jackson-modules-java8/ -- Date/Time, allow timestamp
-* (core / 3.0) https://github.com/FasterXML/jackson-core/issues/620 -- format read features to `ParserMinimalBase`
 
 Misc non-Jackson:
 
