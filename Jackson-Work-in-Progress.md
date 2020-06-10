@@ -48,8 +48,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 * (databind) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
-* (java 8 datetime) https://github.com/FasterXML/jackson-modules-java8/issues/166: Cannot deserialize OffsetDateTime.MIN
-    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/173
 
 ## Work-in-progress
 
@@ -318,6 +316,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/314 -- Deser, List (06-Jun-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/390 -- Unexpected attribute at string fields causes extra objects to be created in parent list (06-Jun-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: `CoercionConfig` (coercions, leniency) (07-Jun-2020)
+* (java 8 datetime) https://github.com/FasterXML/jackson-modules-java8/issues/166: Cannot deserialize OffsetDateTime.MIN (09-Jun-2020)
 
 ### 3.0
 
