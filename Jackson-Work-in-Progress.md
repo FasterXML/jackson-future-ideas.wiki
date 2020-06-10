@@ -47,7 +47,8 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
-* (databind) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
+* (woodstox) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2755 -- `StdSubtypeResolver` isn't thread safe (possibly due to copy not being made with `ObjectMapper.copy()`)
 
 ## Work-in-progress
 
