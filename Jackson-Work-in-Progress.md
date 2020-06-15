@@ -66,6 +66,7 @@ Misc non-Jackson:
 
 ## To evaluate
 
+* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/208 -- Java 8 date/time
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 * (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
