@@ -54,6 +54,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2767 -- `Map` field from `[ ]` (UNWRAP_SINGLE_VALUE_ARRAYS)
 * (databind) Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
