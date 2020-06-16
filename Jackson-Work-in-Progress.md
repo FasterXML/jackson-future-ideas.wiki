@@ -45,6 +45,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2757 -- "canDeserialize()", Map <-> POJO, 2.10 -> 2.11
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2759 -- Dup property with `@JsonIdentityInfo`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2758 -- Problem with local Struct types
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
