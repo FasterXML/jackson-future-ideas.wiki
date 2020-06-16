@@ -9,6 +9,7 @@ Tatu Saloranta (@cowtowncoder)
 ## Version history
 
 2020-06-16: adding a few additional notes from bug reports
+
 2020-03-03: first skeletal revision
 
 
