@@ -46,7 +46,6 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2757 -- "canDeserialize()", Map <-> POJO, 2.10 -> 2.11
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2759 -- Dup property with `@JsonIdentityInfo`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2758 -- Problem with local Struct types
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
@@ -296,6 +295,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (jsr-353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/18 -- Breakage in 2.10.4, `Null` value (02-Jun-2020)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/72 -- shading includes `jr-objects` classes for other jars (09-Jun-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2755 -- `StdSubtypeResolver` isn't thread safe (possibly due to copy not being made with `ObjectMapper.copy()`) (11-Jun-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2759 -- Dup property with `@JsonIdentityInfo` (16-Jun-2020)
 
 ### 2.12
 
