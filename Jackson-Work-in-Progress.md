@@ -55,7 +55,6 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2767 -- `Map` field from `[ ]` (UNWRAP_SINGLE_VALUE_ARRAYS)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2753 -- Polymorphic typing, `Long` field
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2760 -- Trying to make accessible field, shouldn't
 * (databind) Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
@@ -298,6 +297,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/72 -- shading includes `jr-objects` classes for other jars (09-Jun-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2755 -- `StdSubtypeResolver` isn't thread safe (possibly due to copy not being made with `ObjectMapper.copy()`) (11-Jun-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2759 -- Dup property with `@JsonIdentityInfo` (16-Jun-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2760 -- Trying to make accessible field, shouldn't (17-Jun-2020)
 
 ### 2.12
 
