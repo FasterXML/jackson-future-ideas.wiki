@@ -52,6 +52,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/413 -- Add null check in `ToXmlGenerator.writString()`
 * (databind) Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
