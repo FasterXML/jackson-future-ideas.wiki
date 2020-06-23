@@ -52,7 +52,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/413 -- Add null check in `ToXmlGenerator.writString()`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- underscores in ints
     * ^^^ PR https://github.com/FasterXML/jackson-dataformats-text/pull/203
 * (databind) Lenient deserialization
@@ -290,6 +289,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 ### 2.10
 
 * (core) https://github.com/FasterXML/jackson-core/issues/616 -- Infinite loop with `ALLOW_MISSING_VALUE`
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/413 -- Add null check in `ToXmlGenerator.writString()` (23-Jun-2020)
 
 ### 2.11
 
