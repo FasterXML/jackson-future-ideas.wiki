@@ -52,6 +52,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/208 -- Java 8 date/time -- Jackson 2.12/Java8
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- underscores in ints
     * ^^^ PR https://github.com/FasterXML/jackson-dataformats-text/pull/203
 * (databind) Lenient deserialization
@@ -68,7 +69,6 @@ Misc non-Jackson:
 
 ## To evaluate
 
-* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/208 -- Java 8 date/time
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 
