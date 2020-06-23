@@ -45,6 +45,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/413 -- Add null check in `ToXmlGenerator.writString()`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2758 -- Problem with local Struct types
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
@@ -52,7 +53,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/413 -- Add null check in `ToXmlGenerator.writString()`
 * (databind) Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
@@ -63,6 +63,7 @@ But, currently I think that:
 Misc non-Jackson:
 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
+* (woodstox) https://github.com/FasterXML/woodstox/issues/112 -- MAX-ATTRIBUTES setting only loosely enforced
 
 ## To evaluate
 
