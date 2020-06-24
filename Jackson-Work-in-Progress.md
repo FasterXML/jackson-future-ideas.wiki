@@ -59,7 +59,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2774 -- Enum, `@JsonValue`
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/208 -- Java 8 date/time -- Jackson 2.12/Java8
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- underscores in ints
     * ^^^ PR https://github.com/FasterXML/jackson-dataformats-text/pull/203
