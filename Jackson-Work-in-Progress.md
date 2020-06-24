@@ -46,6 +46,10 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2758 -- Problem with local Struct types
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2761 -- Multiple values for
+    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2762
+    * ^^^ PR https://github.com/FasterXML/jackson-annotations/pull/172
+    * (annotations) https://github.com/FasterXML/jackson-annotations/issues/171
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 * (woodstox) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
