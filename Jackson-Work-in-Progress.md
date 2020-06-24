@@ -49,6 +49,8 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 * (woodstox) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties`
+    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2771
 
 ## Work-in-progress
 
@@ -91,7 +93,6 @@ Misc non-Jackson:
 #### 2.12 / databind
 
 * Databind, important, "most wanted":
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties`
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
         * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2045 -- `@PreSerialize` / `@PostDeserialize` method annotations
