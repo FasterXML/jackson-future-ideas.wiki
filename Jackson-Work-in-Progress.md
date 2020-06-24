@@ -51,6 +51,7 @@ But, currently I think that:
 * (woodstox) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties`
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2771
+    * ^^^ PR https://github.com/FasterXML/jackson-annotations/issues/133
 
 ## Work-in-progress
 
