@@ -45,7 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2758 -- Problem with local Struct types
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2761 -- Multiple values for
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2762
     * ^^^ PR https://github.com/FasterXML/jackson-annotations/pull/172
@@ -308,6 +307,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2767 -- `Map` field from `[ ]` (UNWRAP_SINGLE_VALUE_ARRAYS) (18-Jun-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2753 -- Polymorphic typing, `Long` field (19-Jun-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2757 -- "canDeserialize()", Map <-> POJO, 2.10 -> 2.11 (20-Jun-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2758 -- Problem with local Struct types (23-Jun-2020)
 
 ### 2.12
 
