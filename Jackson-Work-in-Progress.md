@@ -45,6 +45,10 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- underscores in ints
+    * ^^^ PR https://github.com/FasterXML/jackson-dataformats-text/pull/203
+    * Need CLA
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2761 -- Multiple values for
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2762
     * ^^^ PR https://github.com/FasterXML/jackson-annotations/pull/172
@@ -59,8 +63,6 @@ But, currently I think that:
 ## Work-in-progress
 
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/208 -- Java 8 date/time -- Jackson 2.12/Java8
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- underscores in ints
-    * ^^^ PR https://github.com/FasterXML/jackson-dataformats-text/pull/203
 * (databind) Lenient deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
@@ -75,7 +77,6 @@ Misc non-Jackson:
 
 ## To evaluate
 
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 
 ### To evaluate, non Jackson
