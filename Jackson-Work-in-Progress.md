@@ -60,8 +60,6 @@ But, currently I think that:
 ## Work-in-progress
 
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/208 -- Java 8 date/time -- Jackson 2.12/Java8
-* (databind) Lenient deserialization
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1852: Case-insensitive Booleans
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
