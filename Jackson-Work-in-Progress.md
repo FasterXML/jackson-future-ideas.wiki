@@ -45,9 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- underscores in ints
-    * ^^^ PR https://github.com/FasterXML/jackson-dataformats-text/pull/203
-    * Need CLA
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2761 -- Multiple values for
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2762
@@ -296,6 +293,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 
 * (core) https://github.com/FasterXML/jackson-core/issues/616 -- Infinite loop with `ALLOW_MISSING_VALUE`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/413 -- Add null check in `ToXmlGenerator.writString()` (23-Jun-2020)
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- underscores in ints (24-Jun-2020)
 
 ### 2.11
 
