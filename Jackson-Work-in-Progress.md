@@ -71,15 +71,11 @@ Misc non-Jackson:
 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 * (woodstox) https://github.com/FasterXML/woodstox/issues/112 -- MAX-ATTRIBUTES setting only loosely enforced
+* (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 
 ## To evaluate
 
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
-
-### To evaluate, non Jackson
-
-* (woodstox) https://github.com/FasterXML/woodstox/issues/112 -- max attribute limit check
-* (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 
 ## To work on
 
