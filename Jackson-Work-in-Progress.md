@@ -116,10 +116,6 @@ Misc non-Jackson:
 
 #### 2.12, XML
 
-To evaluate
-
-* https://github.com/FasterXML/jackson-dataformat-xml/issues/148 -- `@JacksonXmlElementWrapper` not respected when serializing `Iterator`s / `Iterable`s
-
 Evaluated, other:
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- @JacksonXmlText, creator, "" does not map to creator argument
