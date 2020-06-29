@@ -59,6 +59,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/208 -- Java 8 date/time -- Jackson 2.12/Java8
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
