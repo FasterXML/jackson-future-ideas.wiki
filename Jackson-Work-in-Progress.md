@@ -121,10 +121,6 @@ In-progress
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- @JacksonXmlText, creator, "" does not map to creator argument
 
-Evaluated, other:
-
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/330 -- Deser, List, Kotlin, BigXML -- waiting for test case
-
 Important
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
@@ -144,9 +140,11 @@ Other
 
 Deferred:
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/289 -- BigDecimal, type info
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/299 -- `@JsonUnwrapped`, unwrapped List
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/330 -- Deser, List, Kotlin, BigXML -- waiting for test case
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil` skips other attributes
     * possibly invalid, misunderstood semantics wrt `xsi:nil`
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/289 -- BigDecimal, type info
 
 #### 2.12, other dataformats
 
