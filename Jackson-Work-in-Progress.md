@@ -120,11 +120,12 @@ Misc non-Jackson:
 In-progress
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- @JacksonXmlText, creator, "" does not map to creator argument
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
+    * similarly, different XML declaration (`standalone`) -- closure/function of "write document beginning"
 
 Important
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
-    * similarly, different XML declaration (`standalone`) -- closure/function of "write document beginning"
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/75 -- Support `CharacterEscapes` using Stax (Woodstox/Aalto) functionality
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244 -- Map names invalid
 
@@ -136,7 +137,6 @@ Other
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
      * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML
 
 Deferred:
 
