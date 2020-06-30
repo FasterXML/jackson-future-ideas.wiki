@@ -120,7 +120,6 @@ Misc non-Jackson:
 In-progress
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- @JacksonXmlText, creator, "" does not map to creator argument
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/254 -- `@JsonCreator`, delegating, `int` (from "String")
 
 Evaluated, other:
 
@@ -333,6 +332,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/390 -- Unexpected attribute at string fields causes extra objects to be created in parent list (06-Jun-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2113: `CoercionConfig` (coercions, leniency) (07-Jun-2020)
 * (java 8 datetime) https://github.com/FasterXML/jackson-modules-java8/issues/166: Cannot deserialize OffsetDateTime.MIN (09-Jun-2020)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/254 -- `@JsonCreator`, delegating, `int` (from "String") (29-Jun-2020)
 
 ### 3.0
 
