@@ -59,6 +59,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2683 -- Block `org.joda.time` if no explicit (de)serializers
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
@@ -73,7 +74,6 @@ Misc non-Jackson:
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2683 -- Block `org.joda.time` if no explicit (de)serializers
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 
 ## To work on
