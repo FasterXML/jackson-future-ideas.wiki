@@ -125,6 +125,7 @@ In-progress
 
 Important
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/414 -- Root name validation on deserialization
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/75 -- Support `CharacterEscapes` using Stax (Woodstox/Aalto) functionality
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244 -- Map names invalid
 
