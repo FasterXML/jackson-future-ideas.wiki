@@ -74,6 +74,7 @@ Misc non-Jackson:
 
 ## To evaluate
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 
 ## To work on
