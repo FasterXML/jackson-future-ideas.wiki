@@ -51,8 +51,6 @@ But, currently I think that:
     * ^^^ PR https://github.com/FasterXML/jackson-annotations/pull/172
     * (annotations) https://github.com/FasterXML/jackson-annotations/issues/171
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
-* (woodstox) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties`
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2771
     * ^^^ PR https://github.com/FasterXML/jackson-annotations/issues/133
@@ -60,7 +58,9 @@ But, currently I think that:
 ## Work-in-progress
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2683 -- Block `org.joda.time` if no explicit (de)serializers
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
@@ -71,10 +71,10 @@ Misc non-Jackson:
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 * (woodstox) https://github.com/FasterXML/woodstox/issues/112 -- MAX-ATTRIBUTES setting only loosely enforced
 * (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
+* (woodstox) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 
 ## To work on
