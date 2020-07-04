@@ -59,6 +59,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/67 -- Guava immutable list/map, empty value
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2683 -- Block `org.joda.time` if no explicit (de)serializers
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
