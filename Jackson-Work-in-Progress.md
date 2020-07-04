@@ -59,7 +59,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/67 -- Guava immutable list/map, empty value
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2683 -- Block `org.joda.time` if no explicit (de)serializers
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
@@ -302,6 +301,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2753 -- Polymorphic typing, `Long` field (19-Jun-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2757 -- "canDeserialize()", Map <-> POJO, 2.10 -> 2.11 (20-Jun-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2758 -- Problem with local Struct types (23-Jun-2020)
+* (collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/67 -- Guava immutable list/map, empty value (04-Jul-2020)
 
 ### 2.12
 
