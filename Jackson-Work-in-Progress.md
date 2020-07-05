@@ -57,7 +57,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2683 -- Block `org.joda.time` if no explicit (de)serializers
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2776 -- Block `org.joda.time` if no explicit (de)serializers
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
