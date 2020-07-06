@@ -58,7 +58,6 @@ But, currently I think that:
 ## Work-in-progress
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
@@ -335,6 +334,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/254 -- `@JsonCreator`, delegating, `int` (from "String") (29-Jun-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML (01-Jul-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2776 -- Block `org.joda.time` if no explicit (de)serializers (05-Jul-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata (05-Jul-2020)
 
 ### 3.0
 
