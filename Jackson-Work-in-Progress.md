@@ -57,7 +57,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2776 -- Block `org.joda.time` if no explicit (de)serializers
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
@@ -335,6 +334,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (java 8 datetime) https://github.com/FasterXML/jackson-modules-java8/issues/166: Cannot deserialize OffsetDateTime.MIN (09-Jun-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/254 -- `@JsonCreator`, delegating, `int` (from "String") (29-Jun-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML (01-Jul-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2776 -- Block `org.joda.time` if no explicit (de)serializers (05-Jul-2020)
 
 ### 3.0
 
