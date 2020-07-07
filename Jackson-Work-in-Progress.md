@@ -74,6 +74,7 @@ Misc non-Jackson:
 
 ## To evaluate
 
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/204 -- CSV feature ALLOW_TRAILING_COMMA doesn't work with header columns
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 
 ## To work on
