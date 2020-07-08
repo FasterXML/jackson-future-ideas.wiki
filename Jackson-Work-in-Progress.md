@@ -61,6 +61,7 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2787 -- Enum, mix-in, NPE
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2789 -- Field access failure
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
