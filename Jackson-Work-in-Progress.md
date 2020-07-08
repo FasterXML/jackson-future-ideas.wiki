@@ -59,7 +59,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2787 -- Enum, mix-in, NPE
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2789 -- Field access failure
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
@@ -237,11 +236,13 @@ These entries have been evaluated but not solved (either worked without full sol
 
 ### Deferred - for now
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2644 -- BigDecimal coercion due to buffering
+* `BigDecimal` handling:
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped`
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2644 -- BigDecimal coercion due to buffering
     * Would be great to resolve, perhaps by keeping numbers as Strings if coming from String source -- but not sure how to abstract that logic out, or, how to even link eventual decoding (validation has occurred already)
     * At least 3 parts: (1) does it come from textual input, (2) has number been decoded already, (3) how to decode later on (buffer has no linkage to parser)
     * Note: heuristic for using `BigDecimal` for certain length of decimal part might work... or maybe not. If not, probably worse than never working (more complicated, still not reliable)
-
+   * Alternate idea: force parsing into safe format -- for binary formats this may be `float` or `double`, but for textual always `BigDecimal` (if typed at all; String for XML, CSV, Properties)
 
 ### Deferred - unlikely to revisit
 
