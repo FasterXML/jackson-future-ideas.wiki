@@ -45,6 +45,8 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/issues/136 -- Feature SERIALIZE_IDENTIFIER_FOR_LAZY_NOT_LOADED_OBJECTS wraps "id" attribute
+    * ^^^ PR https://github.com/FasterXML/jackson-datatype-hibernate/pull/137
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2761 -- Multiple values for
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2762
