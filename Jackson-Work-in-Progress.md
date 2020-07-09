@@ -63,6 +63,7 @@ But, currently I think that:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1770 -- BigDecimalNode (NaN due to `Double` 
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2644 -- BigDecimal coercion due to buffering
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped` truncating)
+    * (core) https://github.com/FasterXML/jackson-core/issues/631 -- Add `JsonParser.getNumberValueExact()`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2787 -- Enum, mix-in, NPE
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2789 -- Field access failure
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
