@@ -59,11 +59,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* `BigDecimal` buffering:
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/1770 -- BigDecimalNode (NaN due to `Double` 
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2644 -- BigDecimal coercion due to buffering
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped` truncating)
-    * (core) https://github.com/FasterXML/jackson-core/issues/631 -- Add `JsonParser.getNumberValueExact()`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2787 -- Enum, mix-in, NPE
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2789 -- Field access failure
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
@@ -109,6 +104,7 @@ Misc non-Jackson:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1281 -- `@JsonIgnoreProperties` for serialization via "any getter"
 * Databind, other:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2722 -- Allow construction of "format-bending" `ObjectMapper.Builder`s?
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1770 -- BigDecimalNode (NaN due to `Double`) 
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2438 -- Duplicate property value Creator vs field/setter
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1172 -- Json View not working with JsonCreator
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2678 -- `@JacksonInject`, overrides (skip `private` fields if constructor)
@@ -337,6 +333,9 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/374 -- DeserializationFeature.UNWRAP_ROOT_VALUE in XML (01-Jul-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2776 -- Block `org.joda.time` if no explicit (de)serializers (05-Jul-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2726 -- Gradle Module metadata (05-Jul-2020)
+* (core) https://github.com/FasterXML/jackson-core/issues/631 -- Add `JsonParser.getNumberValueExact()` (09-Jul-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2644 -- BigDecimal coercion due to buffering (09-Jul-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped` truncating) (09-Jul-2020)
 
 ### 3.0
 
