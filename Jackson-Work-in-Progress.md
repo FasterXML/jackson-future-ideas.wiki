@@ -48,10 +48,6 @@ But, currently I think that:
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/issues/136 -- Feature SERIALIZE_IDENTIFIER_FOR_LAZY_NOT_LOADED_OBJECTS wraps "id" attribute
     * ^^^ PR https://github.com/FasterXML/jackson-datatype-hibernate/pull/137
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2761 -- Multiple values for
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2762
-    * ^^^ PR https://github.com/FasterXML/jackson-annotations/pull/172
-    * (annotations) https://github.com/FasterXML/jackson-annotations/issues/171
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties`
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2771
@@ -337,6 +333,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (core) https://github.com/FasterXML/jackson-core/issues/631 -- Add `JsonParser.getNumberValueExact()` (09-Jul-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2644 -- BigDecimal coercion due to buffering (09-Jul-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2784 -- BigDecimal, `@JsonUnwrapped` truncating) (09-Jul-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2761 -- Multiple values for (10-Jul-2020)
 
 ### 3.0
 
