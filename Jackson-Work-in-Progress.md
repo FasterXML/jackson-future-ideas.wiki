@@ -69,7 +69,6 @@ Misc non-Jackson:
 
 ## To evaluate
 
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/204 -- CSV feature ALLOW_TRAILING_COMMA doesn't work with header columns
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 
@@ -295,6 +294,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2757 -- "canDeserialize()", Map <-> POJO, 2.10 -> 2.11 (20-Jun-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2758 -- Problem with local Struct types (23-Jun-2020)
 * (collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/67 -- Guava immutable list/map, empty value (04-Jul-2020)
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/204 -- CSV feature ALLOW_TRAILING_COMMA doesn't work with header columns (11-Jul-2020)
 
 ### 2.12
 
