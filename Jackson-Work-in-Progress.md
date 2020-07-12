@@ -53,8 +53,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/issues/97 -- `@JsonUnwrapped`
-    * ^^^ PR https://github.com/FasterXML/jackson-datatype-hibernate/pull/138
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2789 -- Field access failure
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
@@ -297,6 +295,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2758 -- Problem with local Struct types (23-Jun-2020)
 * (collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/67 -- Guava immutable list/map, empty value (04-Jul-2020)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/204 -- CSV feature ALLOW_TRAILING_COMMA doesn't work with header columns (11-Jul-2020)
+* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/issues/97 -- `@JsonUnwrapped` (12-Jul-2020)
 
 ### 2.12
 
