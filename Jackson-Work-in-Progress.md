@@ -70,6 +70,7 @@ Misc non-Jackson:
 ## To evaluate
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2796 -- TypeFactory, `Optional`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 
