@@ -53,6 +53,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (CVE) https://github.com/FasterXML/jackson-databind/issues/2798 -- reported via Tidelift
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2789 -- Field access failure
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
