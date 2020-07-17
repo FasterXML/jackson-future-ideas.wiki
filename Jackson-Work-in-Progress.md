@@ -49,7 +49,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties`
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2771
-    * ^^^ PR https://github.com/FasterXML/jackson-annotations/issues/133
+    * ^^^ PR https://github.com/FasterXML/jackson-annotations/issues/174
 
 ## Work-in-progress
 
