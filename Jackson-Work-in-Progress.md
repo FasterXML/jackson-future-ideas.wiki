@@ -70,7 +70,6 @@ Misc non-Jackson:
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2796 -- TypeFactory, `Optional`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
@@ -299,6 +298,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/67 -- Guava immutable list/map, empty value (04-Jul-2020)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/204 -- CSV feature ALLOW_TRAILING_COMMA doesn't work with header columns (11-Jul-2020)
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/issues/97 -- `@JsonUnwrapped` (12-Jul-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2796 -- TypeFactory, `Optional` (16-Jul-2020)
 
 ### 2.12
 
