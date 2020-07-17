@@ -72,7 +72,6 @@ Misc non-Jackson:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
 
 ## To work on
 
@@ -245,6 +244,10 @@ These entries have been evaluated but not solved (either worked without full sol
 * (Java8) https://github.com/FasterXML/jackson-modules-java8/issues/111: Java8 module(s), serializability 
     * `java.time.format.DateTimeFormatter` NOT being `java.io.Serializable`. Failing test added.
     * Unfortunately, while fixed for 3.0, difficult to fix for `2.10` due to 
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/173 -- yaml doc from empty input
+    * Not clear we should do anything different: empty content is not parsed as valid Document by SnakeYAML
+    * But technically we probably could induce empty Object if that made sense
+
 ## Big Ideas
 
 Note: many Big Ideas now included on [JSTEP](JSTEP) page.
