@@ -54,7 +54,6 @@ But, currently I think that:
 ## Work-in-progress
 
 * (CVE) https://github.com/FasterXML/jackson-databind/issues/2798 -- reported via Tidelift
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2789 -- Field access failure
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
@@ -304,6 +303,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/204 -- CSV feature ALLOW_TRAILING_COMMA doesn't work with header columns (11-Jul-2020)
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/issues/97 -- `@JsonUnwrapped` (12-Jul-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2796 -- TypeFactory, `Optional` (16-Jul-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2789 -- Field access failure (18-Jul-2020)
 
 ### 2.12
 
