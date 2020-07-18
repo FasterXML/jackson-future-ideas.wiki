@@ -53,6 +53,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2800 - Make `BeanUtil` functionality pluggable
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2215 -- `BigDecimal` with `StdValueInstantiator`
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2793
 * (CVE) https://github.com/FasterXML/jackson-databind/issues/2798 -- reported via Tidelift
