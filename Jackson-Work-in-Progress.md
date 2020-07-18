@@ -53,6 +53,8 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2215 -- `BigDecimal` with `StdValueInstantiator`
+    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2793
 * (CVE) https://github.com/FasterXML/jackson-databind/issues/2798 -- reported via Tidelift
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
@@ -69,8 +71,6 @@ Misc non-Jackson:
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2215 -- `BigDecimal` with `StdValueInstantiator`
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2793
 * (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/180 -- `@JsonFormat`, timezone
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
