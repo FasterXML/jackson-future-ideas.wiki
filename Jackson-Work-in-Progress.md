@@ -72,6 +72,7 @@ Misc non-Jackson:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2215 -- `BigDecimal` with `StdValueInstantiator`
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2793
+* (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/180 -- `@JsonFormat`, timezone
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
 
