@@ -71,6 +71,7 @@ Misc non-Jackson:
 
 ## To evaluate
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2790 -- Jackson deserialising with static method argument
 * (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/180 -- `@JsonFormat`, timezone
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
