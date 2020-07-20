@@ -306,6 +306,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/issues/97 -- `@JsonUnwrapped` (12-Jul-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2796 -- TypeFactory, `Optional` (16-Jul-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2789 -- Field access failure (18-Jul-2020)
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/74 -- Missing `util` classes
 
 ### 2.12
 
