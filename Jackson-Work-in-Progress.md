@@ -47,7 +47,6 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2215 -- `BigDecimal` with `StdValueInstantiator`
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2793
-* (CVE) https://github.com/FasterXML/jackson-databind/issues/2798 -- reported via Tidelift
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties`
@@ -282,6 +281,10 @@ Another dimension of things to work is... documentation.
 ## Recently completed
 
 Here are things since April 26, 2020 (time of 2.11.0 release)
+
+### 2.9
+
+* (CVE) https://github.com/FasterXML/jackson-databind/issues/2798 -- reported via Tidelift (20-Jul-2020)
 
 ### 2.10
 
