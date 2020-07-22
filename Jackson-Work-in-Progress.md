@@ -45,6 +45,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (mrbean) https://github.com/FasterXML/jackson-modules-base/issues/100 -- Prevent "double prefixing"
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2215 -- `BigDecimal` with `StdValueInstantiator`
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2793
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
