@@ -66,6 +66,7 @@ Misc non-Jackson:
 
 ## To evaluate
 
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/210 -- Quote surrounding space?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2790 -- Jackson deserialising with static method argument
 * (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/180 -- `@JsonFormat`, timezone
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
