@@ -66,6 +66,7 @@ Misc non-Jackson:
 
 ## To evaluate
 
+* (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/68 -- Allow Guava v29
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/210 -- Quote surrounding space?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2790 -- Jackson deserialising with static method argument
 * (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/180 -- `@JsonFormat`, timezone
