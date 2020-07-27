@@ -51,6 +51,7 @@ But, currently I think that:
 ## Work-in-progress
 
 * (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/68 -- Allow Guava v29
+* (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2800 - Make `BeanUtil` functionality pluggable
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
