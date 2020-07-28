@@ -68,6 +68,7 @@ Misc non-Jackson:
 
 ## To evaluate
 
+* (streaming) https://github.com/FasterXML/jackson-core/issues/633 -- parser accepting RS Control Character (`0x30`) (RFC7464)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/210 -- Quote surrounding space?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2790 -- Jackson deserialising with static method argument
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2804 -- error reporting, float-to-int
