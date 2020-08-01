@@ -50,8 +50,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/68 -- Allow Guava v29
-* (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- 
+* (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2800 - Make `BeanUtil` functionality pluggable
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
@@ -311,7 +310,8 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2796 -- TypeFactory, `Optional` (16-Jul-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2789 -- Field access failure (18-Jul-2020)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/74 -- Missing `util` classes
-* (general) https://github.com/FasterXML/jackson-databind/issues/2806 -- Maven Bundle plugin 4.2.0 -> 5.1.1 for JDK15 builds
+* (general) https://github.com/FasterXML/jackson-databind/issues/2806 -- Maven Bundle plugin 4.2.0 -> 5.1.1 for JDK15 builds (31-Jul-2020)
+* (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/68 -- Allow Guava v29 (31-Jul-2020)
 
 ### 2.12
 
