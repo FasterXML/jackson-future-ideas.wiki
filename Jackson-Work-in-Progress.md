@@ -45,7 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* https://github.com/FasterXML/jackson-databind/issues/2806 -- Maven Bundle plugin 4.2.0 -> 5.1.1
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 
@@ -312,6 +311,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2796 -- TypeFactory, `Optional` (16-Jul-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2789 -- Field access failure (18-Jul-2020)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/74 -- Missing `util` classes
+* (general) https://github.com/FasterXML/jackson-databind/issues/2806 -- Maven Bundle plugin 4.2.0 -> 5.1.1 for JDK15 builds
 
 ### 2.12
 
