@@ -46,6 +46,7 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * 2.9.10.6 release by mid-August, to include at least: https://github.com/FasterXML/jackson-databind/issues/2798
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
 
