@@ -69,6 +69,7 @@ Misc non-Jackson:
 
 ## To evaluate
 
+* (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2287 - FAIL_ON_MISSING_CREATOR_PROPERTIES, `required = false`
 * (streaming) https://github.com/FasterXML/jackson-core/issues/633 -- parser accepting RS Control Character (`0x30`) (RFC7464)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/210 -- Quote surrounding space?
