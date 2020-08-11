@@ -46,6 +46,9 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * 2.9.10.6 release by mid-August, to include at least: https://github.com/FasterXML/jackson-databind/issues/2798
+* (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2813 -- Field-existence infering polymorphic deserialization
+    * Original issue: https://github.com/FasterXML/jackson-databind/issues/43
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
@@ -70,9 +73,7 @@ Misc non-Jackson:
 
 ## To evaluate
 
-* (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2813 -- Field-existence infering polymorphic deserialization
-    * Original issue: https://github.com/FasterXML/jackson-databind/issues/43
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2287 - FAIL_ON_MISSING_CREATOR_PROPERTIES, `required = false`
 * (streaming) https://github.com/FasterXML/jackson-core/issues/633 -- parser accepting RS Control Character (`0x30`) (RFC7464)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/210 -- Quote surrounding space?
