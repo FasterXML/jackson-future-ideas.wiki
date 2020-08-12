@@ -55,7 +55,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2815 -- `UUIDSerializer`, shape overrides
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2800 - Make `BeanUtil` functionality pluggable
 * (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
@@ -294,30 +293,9 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 
 ### 2.10
 
-* (core) https://github.com/FasterXML/jackson-core/issues/616 -- Infinite loop with `ALLOW_MISSING_VALUE`
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/413 -- Add null check in `ToXmlGenerator.writString()` (23-Jun-2020)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/146 -- underscores in ints (24-Jun-2020)
-
 ### 2.11
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/393 -- `MismatchedInputException`: Cannot deserialize instance of java.lang.String out of START_OBJECT token (11-May-2020)
-* (jsr-353) https://github.com/FasterXML/jackson-datatype-jsr353/issues/18 -- Breakage in 2.10.4, `Null` value (02-Jun-2020)
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/72 -- shading includes `jr-objects` classes for other jars (09-Jun-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2755 -- `StdSubtypeResolver` isn't thread safe (possibly due to copy not being made with `ObjectMapper.copy()`) (11-Jun-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2759 -- Dup property with `@JsonIdentityInfo` (16-Jun-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2760 -- Trying to make accessible field, shouldn't (17-Jun-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2767 -- `Map` field from `[ ]` (UNWRAP_SINGLE_VALUE_ARRAYS) (18-Jun-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2753 -- Polymorphic typing, `Long` field (19-Jun-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2757 -- "canDeserialize()", Map <-> POJO, 2.10 -> 2.11 (20-Jun-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2758 -- Problem with local Struct types (23-Jun-2020)
-* (collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/67 -- Guava immutable list/map, empty value (04-Jul-2020)
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/204 -- CSV feature ALLOW_TRAILING_COMMA doesn't work with header columns (11-Jul-2020)
-* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/issues/97 -- `@JsonUnwrapped` (12-Jul-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2796 -- TypeFactory, `Optional` (16-Jul-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2789 -- Field access failure (18-Jul-2020)
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/74 -- Missing `util` classes
-* (general) https://github.com/FasterXML/jackson-databind/issues/2806 -- Maven Bundle plugin 4.2.0 -> 5.1.1 for JDK15 builds (31-Jul-2020)
-* (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/68 -- Allow Guava v29 (31-Jul-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2815 -- `UUIDSerializer`, shape overrides (11-Aug-2020)
 
 ### 2.12
 
