@@ -72,6 +72,7 @@ Misc non-Jackson:
 
 ## To evaluate
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2287 - FAIL_ON_MISSING_CREATOR_PROPERTIES, `required = false`
 * (streaming) https://github.com/FasterXML/jackson-core/issues/633 -- parser accepting RS Control Character (`0x30`) (RFC7464)
