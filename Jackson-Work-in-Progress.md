@@ -72,6 +72,7 @@ Misc non-Jackson:
 
 ## To evaluate
 
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2287 - FAIL_ON_MISSING_CREATOR_PROPERTIES, `required = false`
