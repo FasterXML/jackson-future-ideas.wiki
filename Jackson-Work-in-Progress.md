@@ -49,6 +49,7 @@ But, currently I think that:
 * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2813 -- Field-existence infering polymorphic deserialization
     * Original issue: https://github.com/FasterXML/jackson-databind/issues/43
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2714 -- JDK 14, Record
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
