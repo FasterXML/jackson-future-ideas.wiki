@@ -56,6 +56,7 @@ But, currently I think that:
 ## Work-in-progress
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2800 - Make `BeanUtil` functionality pluggable
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
 * (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
@@ -73,7 +74,6 @@ Misc non-Jackson:
 ## To evaluate
 
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2287 - FAIL_ON_MISSING_CREATOR_PROPERTIES, `required = false`
