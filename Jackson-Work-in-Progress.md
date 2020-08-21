@@ -49,7 +49,6 @@ But, currently I think that:
 * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2813 -- Field-existence infering polymorphic deserialization
     * Original issue: https://github.com/FasterXML/jackson-databind/issues/43
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2714 -- JDK 14, Record
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy`
@@ -343,6 +342,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (mrbean) https://github.com/FasterXML/jackson-modules-base/issues/100 -- Prevent "double prefixing" (21-Jul-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2215 -- `BigDecimal` with `StdValueInstantiator` (23-Jul-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1296 -- `@JsonIncludeProperties` (24-Jul-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2714 -- JDK 14, Record
 
 ### 3.0
 
