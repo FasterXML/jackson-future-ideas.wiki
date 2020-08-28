@@ -50,6 +50,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
     * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
+* (modules-base) https://github.com/FasterXML/jackson-modules-base/pull/101 -- Travis build, `ppc64le` support
 
 ## Work-in-progress
 
