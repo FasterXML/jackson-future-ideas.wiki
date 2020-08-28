@@ -64,7 +64,6 @@ But, currently I think that:
 Misc non-Jackson:
 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
-* (woodstox) https://github.com/FasterXML/woodstox/issues/112 -- MAX-ATTRIBUTES setting only loosely enforced
 * (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 * (woodstox) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
 
@@ -345,3 +344,5 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 ### 3.0
 
 ### Other
+
+* (woodstox) https://github.com/FasterXML/woodstox/issues/112 -- MAX-ATTRIBUTES setting only loosely enforced (28-Aug-2020)
