@@ -69,6 +69,8 @@ Misc non-Jackson:
 
 ## To evaluate
 
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/217 -- CSV: should quote strings with line separator under STRICT_CHECK_FOR_QUOTING mode
+    * ^^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/220
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types
