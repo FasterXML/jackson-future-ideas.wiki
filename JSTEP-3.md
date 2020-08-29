@@ -72,7 +72,7 @@ This exception type should retain and expose information like:
 
 * For `ContainerNode` (`JsonObject`, `JsonArray`):
     * `removeNullValues()` (or: separate for object ("removeNullProperties()") vs array ("removeNullElements")?)
-    * `clear()` (remove all entries)
+    * `clear()` / `removeAll()` (remove all entries)
 
 ### Traversal
 
