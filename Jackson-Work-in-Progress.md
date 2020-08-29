@@ -52,6 +52,9 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/217 -- CSV: should quote strings with line separator under STRICT_CHECK_FOR_QUOTING mode
+    * ^^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/220
+* (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
 * (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization
@@ -69,9 +72,6 @@ Misc non-Jackson:
 
 ## To evaluate
 
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/217 -- CSV: should quote strings with line separator under STRICT_CHECK_FOR_QUOTING mode
-    * ^^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/220
-* (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2287 - FAIL_ON_MISSING_CREATOR_PROPERTIES, `required = false`
