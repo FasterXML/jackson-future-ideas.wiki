@@ -16,10 +16,13 @@ Name tentatively chosen is "JSTEP" (Jackson STrategic Enhancement Proposal").
      * Note that [JSTEP-3](JSTEP-3) above contains one for `JsonNode` configuration
      * First other one: contain `Enum`-specific definitions? (`toString()` vs `name()` vs `index()`
 7. Add some kind of processing limits for accepted input (max depth of nesting, number of keys per Object), to protected against DoS attacks. Similar to (for example), Woodstox' limits.
+     * Main issue for streaming: [jackson-core#637](https://github.com/FasterXML/jackson-core/issues/637)
+     * Related issue(s) for databind: [jackson-databind#2816](https://github.com/FasterXML/jackson-databind/issues/2816)
 
 Initially proposed, but discarded:
 
 * Add proper Tree Model for `jackson-dataformat-xml` (instead, minor improvements to existing `JsonNode`, like auto-conversion of `ObjectNode` to `ArrayNode`
+    * Made obsolete (or at least less necessary) by 2.12 work to support implicit coercion of sequences into `ArrayNode` ([dataformat-xml#403](https://github.com/FasterXML/jackson-dataformat-xml/issues/403))
 
 ## Sources for new JSTEPs
 
