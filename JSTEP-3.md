@@ -1,4 +1,4 @@
-(Back to [JSTEP] page)
+(Back to [JSTEP](JSTEP) page)
 
 # `JsonNode` improvements for Jackson 3
 
