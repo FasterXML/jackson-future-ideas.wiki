@@ -64,6 +64,7 @@ But, currently I think that:
     * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1627 -- Inferred Polymorphic Type, possible dup of `databind#43`
 
 Misc non-Jackson:
 
