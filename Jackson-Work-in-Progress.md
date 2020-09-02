@@ -45,7 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2840 -- Should use passed `PolymorphicTypeValidator`
 * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
     * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
@@ -298,6 +297,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 ### 2.11
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2815 -- `UUIDSerializer`, shape overrides (11-Aug-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2840 -- Should use passed `PolymorphicTypeValidator` (01-Sep-2020)
 
 ### 2.12
 
