@@ -48,6 +48,7 @@ But, currently I think that:
 * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
     * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
+* (mr-bean) https://github.com/FasterXML/jackson-modules-base/pull/102 -- PR for non-getters with default method impl
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 
 ## Work-in-progress
