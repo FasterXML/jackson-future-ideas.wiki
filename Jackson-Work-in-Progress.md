@@ -85,6 +85,7 @@ Misc non-Jackson:
 * (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/180 -- `@JsonFormat`, timezone
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2795 -- Annotations not collected for JDK types with 2.11; mix-ins not working.
 
 ## To work on
 
