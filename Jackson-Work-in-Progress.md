@@ -68,6 +68,7 @@ But, currently I think that:
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1627 -- Inferred Polymorphic Type, possible dup of `databind#43`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2819 -- Enums, `READ_UNKNOWN_ENUM_VALUES_AS_NULL` from Number, other unrecognized tokens
 
 Misc non-Jackson:
 
