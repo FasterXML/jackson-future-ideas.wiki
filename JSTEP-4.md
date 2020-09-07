@@ -4,6 +4,7 @@
 
 Related implementation issues:
 
+* Streaming: https://github.com/FasterXML/jackson-core/issues/640
 * Databind: https://github.com/FasterXML/jackson-databind/issues/2177
 
 ## Author
