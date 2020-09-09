@@ -351,6 +351,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2813 -- Field-existence inferring polymorphic deserialization (21-Aug-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy` (24-Aug-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2800 - Make `BeanUtil` functionality pluggable (28-Aug-2020)
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/222 -- `JsonParser.Feature.EMPTY_STRING_AS_NULL` does not work when text is parsed as `String[]`
 
 ### 3.0
 
