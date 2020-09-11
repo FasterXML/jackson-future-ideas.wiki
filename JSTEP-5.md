@@ -76,17 +76,16 @@ Coercion settings would be one such feature/aspect. See the `date-time-config` l
 
 ### Adding a new `Serializer`/`Deserializer`
 
-Perhaps a guiding principle should be "Use the right type for you data", i.e. 
-
-(To quote from [Cowtowncoder](https://github.com/FasterXML/jackson-modules-java8/issues/94#issuecomment-549611056))
+Perhaps a guiding principle should be "Use the right type for your data", i.e. 
 
 > If timezone information is to be used, proper type -- "zoned" date/time -- needs to be used
+ _[Cowtowncoder](https://github.com/FasterXML/jackson-modules-java8/issues/94#issuecomment-549611056))_
 
 #### Advantages
-This idea was sparked by a [solution](https://github.com/FasterXML/jackson-modules-java8/issues/116#issuecomment-688857433) to [Allow Instant to be serialized as epochSecond without the fraction part](https://github.com/FasterXML/jackson-modules-java8/issues/116) where, instead of requiring a new `[De]SerializationFeature` or an annotation, a new serializer was added by extending `JsonSerializer`. This helps address issue #3 above, i.e. using the proper type helps keep the classes consistent and avoids unnecessary complexity, and even bugs, as in the case where one change inadvertently causes something else to break. As an example, see [Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time](https://github.com/FasterXML/jackson-modules-java8/issues/94#issuecomment-684516680) where @erwich explains a particular test case to illustrate how a previous fix can, in certain cases, cause incorrect values to be parsed.
+This idea was sparked by a [solution](https://github.com/FasterXML/jackson-modules-java8/issues/116#issuecomment-688857433) to [Allow Instant to be serialized as epochSecond without the fraction part](https://github.com/FasterXML/jackson-modules-java8/issues/116) where, instead of requiring a new `[De]SerializationFeature` or an annotation, a _new _serializer was added by extending `JsonSerializer`. This helps address issue #3 above, i.e. using the proper type helps keep the classes consistent and avoids unnecessary complexity, and even bugs, as in the case where one change inadvertently causes something else to break. As an example, see [Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time](https://github.com/FasterXML/jackson-modules-java8/issues/94#issuecomment-684516680) where @erwich explains a particular test case to illustrate how a previous fix can, in certain cases, cause incorrect values to be parsed.
 
 #### Disadvantages
-Of course, the Java 8 Date/Time library was designed to be extended so this solution is already there and available, but requires some work on the part of the implementer to add the class, and then additional work if the interface changes in a later Jackson release. 
+Of course, the Java 8 Date/Time library was designed to be extended so this solution is already there and available, but (unless included in the date time module) requires some work on the part of the implementer to add the class, and then additional work if the interface changes in a later Jackson release. 
 
 This solution should be used with care as right now, the Date/Time module is mostly aligned with the [existing Java classes](https://docs.oracle.com/javase/8/docs/api/java/time/package-summary.html) and this could fall into the trap of a proliferation / explosion of new serializers/deserializers, and further run into the issue of consistency, i.e. do I solve this via an annotation, a `[De]SerializationFeature` on/off switch, or am I using the wrong type completely? 
 
