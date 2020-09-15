@@ -1,6 +1,6 @@
 (Back to [JSTEP](JSTEP) page)
 
-# `JsonNode` improvements for Jackson 3
+# `JsonNode` improvements (for Jackson 3, some in 2.x)
 
 Related change issues: [none yet]
 
