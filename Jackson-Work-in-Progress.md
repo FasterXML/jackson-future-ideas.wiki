@@ -59,7 +59,6 @@ But, currently I think that:
 
 * CVEs:
     * (databind/cve) https://github.com/FasterXML/jackson-databind/issues/2845 -- WebSphere
-    * (databind/cve) https://github.com/FasterXML/jackson-databind/issues/2854 -- Swing thing
 * (Avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/219 -- Caching etc
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/217 -- CSV: should quote strings with line separator under STRICT_CHECK_FOR_QUOTING mode
     * ^^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/220
@@ -300,6 +299,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 ### 2.9
 
 * (CVE) https://github.com/FasterXML/jackson-databind/issues/2798 -- reported via Tidelift (20-Jul-2020)
+* (CVE) https://github.com/FasterXML/jackson-databind/issues/2854 -- Swing thing
 
 ### 2.10
 
