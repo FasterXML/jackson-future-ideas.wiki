@@ -51,6 +51,8 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
     * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
 * (mr-bean) https://github.com/FasterXML/jackson-modules-base/pull/102 -- PR for non-getters with default method impl
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
+    * Possible that `databind#2800` implementation is sufficient
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 
 ## Work-in-progress
@@ -63,8 +65,6 @@ But, currently I think that:
     * ^^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/220
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 * (streaming) https://github.com/FasterXML/jackson-core/issues/633 -- parser accepting RS Control Character (`0x30`) (RFC7464)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
-    * Possible that `databind#2800` implementation is sufficient
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
 * (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization
