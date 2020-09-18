@@ -59,7 +59,7 @@ But, currently I think that:
 
 * CVEs:
     * (databind/cve) https://github.com/FasterXML/jackson-databind/issues/2845 -- WebSphere
-    * (databind/cve) https://github.com/FasterXML/jackson-databind/issues/2845 -- Swing thing
+    * (databind/cve) https://github.com/FasterXML/jackson-databind/issues/2854 -- Swing thing
 * (Avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/219 -- Caching etc
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/217 -- CSV: should quote strings with line separator under STRICT_CHECK_FOR_QUOTING mode
     * ^^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/220
