@@ -46,7 +46,6 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
-* (Avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/219 -- Caching etc
 * (streaming)  https://github.com/FasterXML/jackson-core/issues/640 -- add `JacksonException` base exception
 * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
 * (mr-bean) https://github.com/FasterXML/jackson-modules-base/pull/102 -- PR for non-getters with default method impl
@@ -306,6 +305,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2815 -- `UUIDSerializer`, shape overrides (11-Aug-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2840 -- Should use passed `PolymorphicTypeValidator` (01-Sep-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2846 -- Type resolution problem in 2.11.2 (06-Sep-2020)
+* (Avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/219 -- Caching etc (19-Sep-2020)
 
 ### 2.12
 
