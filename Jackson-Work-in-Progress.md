@@ -48,8 +48,6 @@ But, currently I think that:
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
 * (streaming)  https://github.com/FasterXML/jackson-core/issues/640 -- add `JacksonException` base exception
 * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
-    * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
 * (mr-bean) https://github.com/FasterXML/jackson-modules-base/pull/102 -- PR for non-getters with default method impl
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
     * Possible that `databind#2800` implementation is sufficient
@@ -356,6 +354,8 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2715 -- Class loading deadlock, `PropertyNamingStrategy` (24-Aug-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2800 - Make `BeanUtil` functionality pluggable (28-Aug-2020)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/222 -- `JsonParser.Feature.EMPTY_STRING_AS_NULL` does not work when text is parsed as `String[]`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
+    * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
 
 ### 3.0
 
