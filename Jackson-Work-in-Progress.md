@@ -46,8 +46,6 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/217 -- CSV: should quote strings with line separator under STRICT_CHECK_FOR_QUOTING mode
-    * ^^^^ PR: https://github.com/FasterXML/jackson-dataformats-text/pull/220
 * (streaming)  https://github.com/FasterXML/jackson-core/issues/640 -- add `JacksonException` base exception
 * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
@@ -306,6 +304,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2846 -- Type resolution problem in 2.11.2 (06-Sep-2020)
 * (Avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/219 -- Caching etc (19-Sep-2020)
 * (mrbean) https://github.com/FasterXML/jackson-modules-base/pull/109 -- PR for non-getters with default method impl
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/217 -- CSV: should quote strings with line separator under STRICT_CHECK_FOR_QUOTING mode (23-Sep-2020)
 
 ### 2.12
 
