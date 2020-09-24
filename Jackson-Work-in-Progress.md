@@ -45,12 +45,15 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
 * (streaming)  https://github.com/FasterXML/jackson-core/issues/640 -- add `JacksonException` base exception
 * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
     * Possible that `databind#2800` implementation is sufficient
     * Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
+         * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 
 ## Work-in-progress
@@ -59,12 +62,9 @@ But, currently I think that:
     * (databind/cve) https://github.com/FasterXML/jackson-databind/issues/2845 -- WebSphere
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 * (streaming) https://github.com/FasterXML/jackson-core/issues/633 -- parser accepting RS Control Character (`0x30`) (RFC7464)
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
 * (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
-    * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1627 -- Inferred Polymorphic Type, possible dup of `databind#43`
