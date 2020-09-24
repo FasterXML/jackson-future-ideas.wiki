@@ -50,6 +50,7 @@ But, currently I think that:
 * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
     * Possible that `databind#2800` implementation is sufficient
+    * Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 
 ## Work-in-progress
