@@ -53,6 +53,8 @@ But, currently I think that:
     * Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
          * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/380 -- Deserialize root level `Instant`
+    * note: Joda types have this already
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 
 ## Work-in-progress
@@ -127,7 +129,6 @@ In-progress:
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/322 -- Should throw error for mismatched wrapper name
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- @JacksonXmlText, creator, "" does not map to creator argument
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/380 -- Deserialize root level `Instant`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
     * similarly, different XML declaration (`standalone`) -- closure/function of "write document beginning"
 
