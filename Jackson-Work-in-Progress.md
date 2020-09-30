@@ -58,6 +58,7 @@ But, currently I think that:
 
 ## Work-in-progress
 
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/380 -- Deserialize root level `Instant`
     * note: Joda types have this already
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
@@ -68,8 +69,6 @@ But, currently I think that:
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
 * (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1627 -- Inferred Polymorphic Type, possible dup of `databind#43`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2819 -- Enums, `READ_UNKNOWN_ENUM_VALUES_AS_NULL` from Number, other unrecognized tokens
 
 Misc non-Jackson:
