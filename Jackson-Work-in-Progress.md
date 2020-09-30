@@ -59,8 +59,6 @@ But, currently I think that:
 ## Work-in-progress
 
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/380 -- Deserialize root level `Instant`
-    * note: Joda types have this already
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * CVEs:
     * (databind/cve) https://github.com/FasterXML/jackson-databind/issues/2845 -- WebSphere
@@ -357,6 +355,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1498 -- Single-arg creator; properties/delegating
     * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
 * (streaming)  https://github.com/FasterXML/jackson-core/issues/640 -- add `JacksonException` base exception (25-Sep-2020)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/380 -- Deserialize root level `Instant` (30-Sep-2020)
 
 ### 3.0
 
