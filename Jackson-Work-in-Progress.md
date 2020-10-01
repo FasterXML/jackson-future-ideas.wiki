@@ -45,7 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2863 -- JsonInclude.Include.ALWAYS for Map.entry no longer works since version
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
     * Possible that `databind#2800` implementation is sufficient
     * Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
