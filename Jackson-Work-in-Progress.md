@@ -45,12 +45,12 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2867 -- Mix-ins, Java 8 date/time / Joda -- avoid Exception
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
     * Possible that `databind#2800` implementation is sufficient
     * Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
          * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2795 -- Annotations not collected for JDK types with 2.11; mix-ins not working.
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates
@@ -303,6 +303,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (Avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/219 -- Caching etc (19-Sep-2020)
 * (mrbean) https://github.com/FasterXML/jackson-modules-base/pull/109 -- PR for non-getters with default method impl
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/217 -- CSV: should quote strings with line separator under STRICT_CHECK_FOR_QUOTING mode (23-Sep-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2795 -- Annotations not collected for JDK types with 2.11; mix-ins not working. (30-Sep-2020)
 
 ### 2.12
 
