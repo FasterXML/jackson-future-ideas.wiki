@@ -58,6 +58,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/175 -- YAMLGenerator.Feature.INDENT_ARRAYS only indents with 1
     * ^^^ PR - https://github.com/FasterXML/jackson-dataformats-text/pull/227 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2819 -- Enums, `READ_UNKNOWN_ENUM_VALUES_AS_NULL` from Number, other unrecognized tokens
 
 ## Work-in-progress
 
@@ -70,7 +71,6 @@ But, currently I think that:
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
 * (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2819 -- Enums, `READ_UNKNOWN_ENUM_VALUES_AS_NULL` from Number, other unrecognized tokens
 
 Misc non-Jackson:
 
