@@ -45,9 +45,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
-    * Possible that `databind#2800` implementation is sufficient
-    * Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
+* (databind) Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
          * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
@@ -219,6 +217,7 @@ These entries have been evaluated but not solved (either worked without full sol
 ### Deferred - hope to revisit (when time permits)
 
 * Databind
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2787 -- Field mix-ins do not work for `Enum`s
         * Can be fixed but requires changes to `AnnotationIntrospector`
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2686 -- `@JsonBackReference`, Builder
