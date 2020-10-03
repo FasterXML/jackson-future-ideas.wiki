@@ -45,7 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/229 -- Configure quoted keys, values for YAML
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
     * Possible that `databind#2800` implementation is sufficient
     * Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
@@ -358,6 +357,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
     * (java 8) https://github.com/FasterXML/jackson-modules-java8/issues/50 -- Single-arg creator
 * (streaming)  https://github.com/FasterXML/jackson-core/issues/640 -- add `JacksonException` base exception (25-Sep-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/380 -- Deserialize root level `Instant` (30-Sep-2020)
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/229 -- Configure quoted keys, values for YAML
 
 ### 3.0
 
