@@ -58,6 +58,10 @@ But, currently I think that:
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/175 -- YAMLGenerator.Feature.INDENT_ARRAYS only indents with 1
     * ^^^ PR - https://github.com/FasterXML/jackson-dataformats-text/pull/227
 
+## Hacktoberfest/Eval
+
+* (core) https://github.com/FasterXML/jackson-core/pull/642 -- Filtering handling, missing processing (waiting for contributor response)
+
 ## Work-in-progress
 
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
