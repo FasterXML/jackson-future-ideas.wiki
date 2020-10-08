@@ -48,8 +48,6 @@ But, currently I think that:
 * (databind) Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
          * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
-    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/185
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates
@@ -362,6 +360,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (streaming)  https://github.com/FasterXML/jackson-core/issues/640 -- add `JacksonException` base exception (25-Sep-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/380 -- Deserialize root level `Instant` (30-Sep-2020)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/229 -- Configure quoted keys, values for YAML
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
 
 ### 3.0
 
