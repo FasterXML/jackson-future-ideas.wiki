@@ -59,6 +59,7 @@ But, currently I think that:
 ## Hacktoberfest/Eval
 
 * (core) https://github.com/FasterXML/jackson-core/pull/642 -- Filtering handling, missing processing (waiting for contributor response)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2872 -- Strict property ordering for serialization
 
 ## Work-in-progress
 
