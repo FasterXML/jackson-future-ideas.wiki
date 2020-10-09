@@ -60,6 +60,7 @@ But, currently I think that:
 
 * (core) https://github.com/FasterXML/jackson-core/pull/642 -- Filtering handling, missing processing (waiting for contributor response)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2872 -- Strict property ordering for serialization
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2775 -- Disabling FAIL_ON_INVALID_SUBTYPE breaks enum deserialization with interfaces
 
 ## Work-in-progress
 
