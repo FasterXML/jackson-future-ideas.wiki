@@ -45,8 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2873 -- Case-insensitive reads for Enums
-    * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2875
 * (databind) Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
          * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
@@ -368,6 +366,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/380 -- Deserialize root level `Instant` (30-Sep-2020)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/229 -- Configure quoted keys, values for YAML
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/175 -- TimeZone, `@JsonFormat`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2873 -- Case-insensitive reads for Enums (10-Oct-2020)
 
 ### 3.0
 
