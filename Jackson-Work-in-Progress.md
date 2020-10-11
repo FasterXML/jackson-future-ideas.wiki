@@ -63,7 +63,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2872 -- Strict property ordering for serialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2775 -- Disabling FAIL_ON_INVALID_SUBTYPE breaks enum deserialization with interfaces
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2804 -- Exception for "float to int" coercion fail
-
+* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/127
 
 ## Work-in-progress
 
