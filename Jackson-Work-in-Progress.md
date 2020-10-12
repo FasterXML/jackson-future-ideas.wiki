@@ -45,6 +45,8 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2878 -- source-incompatible `ObjectMapper.treeToValue()` change
+    * Revert? Orig issue: https://github.com/FasterXML/jackson-databind/issues/2805
 * (databind) Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
          * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
