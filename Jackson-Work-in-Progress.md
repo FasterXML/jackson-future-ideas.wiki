@@ -43,10 +43,14 @@ But, currently I think that:
 * 2.12 should be released during 2020, ideally by end of September.
 * 3.0 could get close to release candidates towards end of 2020.
 
-## Urgent/in-flight things
+## Urgent wrt 2.12.0-rc1
 
+* https://github.com/FasterXML/jackson-databind/issues/2880 -- PropertyNamingStrategy constant deprecated in 2.7
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2878 -- source-incompatible `ObjectMapper.treeToValue()` change
     * Revert? Orig issue: https://github.com/FasterXML/jackson-databind/issues/2805
+
+## Urgent/in-flight things
+
 * (databind) Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
          * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
