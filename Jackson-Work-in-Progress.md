@@ -49,9 +49,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (databind) Also consider support for requiring "isLand()" and not accepting "island()" (require 2nd char to be letter etc)
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2729 -- Bean naming convention, Scala
-         * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2731
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates
