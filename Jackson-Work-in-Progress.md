@@ -45,8 +45,6 @@ But, currently I think that:
 
 ## Urgent wrt 2.12.0-rc1
 
-* https://github.com/FasterXML/jackson-databind/issues/2880 -- PropertyNamingStrategy constant deprecated in 2.7
-
 ## Urgent/in-flight things
 
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
@@ -309,6 +307,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 ### 2.12 (since 2.12.0-rc1, 12-Oct-2020)
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2878 -- source-incompatible `ObjectMapper.treeToValue()` change (12-Oct-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2880 -- PropertyNamingStrategy constant deprecated in 2.7
 
 ### 3.0
 
