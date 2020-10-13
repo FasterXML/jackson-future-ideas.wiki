@@ -58,9 +58,13 @@ Since one concrete problem is that of unit of timestamp:
 * Unix seconds since epoch
 * Java 8 nanoseconds since... something?
 
-would it make sense to add `unit` (or `timeUnit`) property for `@JsonFormat`?
-
+Would it make sense to add `unit` (or `timeUnit`) property for `@JsonFormat`? 
+   
 On one hand, it is bit datatype-specific, but there is one big benefit: ability to set format defaults, and overrides (both programmatically and via annotations) would make implementation relatively easy
+
+Note that, related to this, for a proposed fix for `DurationDeserializer`, the plan is to add support for "pattern" in `JsonFormat`, so that support could be extended to other types. See [issue #184](https://github.com/FasterXML/jackson-modules-java8/issues/184). 
+
+    @JsonFormat(pattern = "h")
 
 ### `DateTimeConfig`
 
