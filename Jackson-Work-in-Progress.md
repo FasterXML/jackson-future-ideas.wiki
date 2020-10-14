@@ -65,6 +65,8 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1458 -- `@JsonAnyGetter` should be allowed on a field
     * ^^^ PR - https://github.com/FasterXML/jackson-databind/pull/2881
     * Need CLA
+* (integ-tests) https://github.com/FasterXML/jackson-integration-tests/pull/3 -- Add Gradle Metadata tests
+    * Issues wrt rc versioning?
 
 ## Hacktoberfest/Eval
 
