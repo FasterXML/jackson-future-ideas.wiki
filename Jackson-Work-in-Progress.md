@@ -54,7 +54,7 @@ But, currently I think that:
 ## Urgent/in-flight but waiting for something
 
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
-    * Changes needed
+    * Need tests, questions about API compatibility
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/175 -- YAMLGenerator.Feature.INDENT_ARRAYS only indents with 1
     * ^^^ PR - https://github.com/FasterXML/jackson-dataformats-text/pull/227
     * Need CLA, rebase to 2.12
