@@ -64,11 +64,11 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2876 -- 2.11.3 regression wrt subtypes
 * (core) https://github.com/FasterXML/jackson-core/pull/642 -- Filtering handling, missing processing (waiting for contributor response)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2872 -- Strict property ordering for serialization
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2775 -- Disabling FAIL_ON_INVALID_SUBTYPE breaks enum deserialization with interfaces
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2804 -- Exception for "float to int" coercion fail
 
 ## Work-in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2775 -- Disabling FAIL_ON_INVALID_SUBTYPE breaks enum deserialization with interfaces
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * CVEs:
     * (databind/cve) https://github.com/FasterXML/jackson-databind/issues/2845 -- WebSphere
