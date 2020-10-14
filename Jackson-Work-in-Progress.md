@@ -60,10 +60,11 @@ But, currently I think that:
     * Need CLA, rebase to 2.12
 * (core) https://github.com/FasterXML/jackson-core/pull/642 -- Filtering handling, missing processing
     * waiting for contributor response wrt change, testing
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2876 -- 2.11.3 regression wrt subtypes
+    * waiting for someone to submit more self-contained test
 
 ## Hacktoberfest/Eval
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2876 -- 2.11.3 regression wrt subtypes
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2872 -- Strict property ordering for serialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2804 -- Exception for "float to int" coercion fail
 
