@@ -40,8 +40,8 @@ And with 2.x -> 3.0 work being ambitious, that is even less predictable.
 
 But, currently I think that:
 
-* 2.12 should be released during 2020, ideally by end of September.
-* 3.0 could get close to release candidates towards end of 2020.
+* 2.12 should be released during 2020, most likely by early November
+* 3.0 could get close to release candidates during early 2020 (Q1?)
 
 ## Urgent/in-flight things
 
