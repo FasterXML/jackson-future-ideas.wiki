@@ -72,6 +72,7 @@ But, currently I think that:
 
 * PR -- (databind) https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
     * Need to figure out what to do wrt `MapperFeature` expansion
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2852 -- Creator auto-detection without annotations
 
 ## Work-in-progress
 
