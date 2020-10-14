@@ -63,6 +63,9 @@ But, currently I think that:
     * waiting for contributor response wrt change, testing
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2876 -- 2.11.3 regression wrt subtypes
     * waiting for someone to submit more self-contained test
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1458 -- `@JsonAnyGetter` should be allowed on a field
+    * ^^^ PR - https://github.com/FasterXML/jackson-databind/pull/2881
+    * Need CLA
 
 ## Hacktoberfest/Eval
 
