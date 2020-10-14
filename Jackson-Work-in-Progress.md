@@ -65,7 +65,7 @@ But, currently I think that:
 
 ## Hacktoberfest/Eval
 
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2872 -- Strict property ordering for serialization
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2804 -- Exception for "float to int" coercion fail
 
 ## Work-in-progress
