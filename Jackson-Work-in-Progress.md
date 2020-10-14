@@ -68,7 +68,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2775 -- Disabling FAIL_ON_INVALID_SUBTYPE breaks enum deserialization with interfaces
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * CVEs:
     * (databind/cve) https://github.com/FasterXML/jackson-databind/issues/2845 -- WebSphere
@@ -300,9 +299,6 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 
 ### 2.9
 
-* (CVE) https://github.com/FasterXML/jackson-databind/issues/2798 -- reported via Tidelift (20-Jul-2020)
-* (CVE) https://github.com/FasterXML/jackson-databind/issues/2854 -- Swing thing
-
 ### 2.10
 
 ### 2.11 (since 2.11.3)
@@ -310,7 +306,8 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 ### 2.12 (since 2.12.0-rc1, 12-Oct-2020)
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2878 -- source-incompatible `ObjectMapper.treeToValue()` change (12-Oct-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2880 -- PropertyNamingStrategy constant deprecated in 2.7
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2880 -- PropertyNamingStrategy constant deprecated in 2.7 (12-Oct-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2775 -- Disabling FAIL_ON_INVALID_SUBTYPE breaks enum deserialization with interfaces (13-Oct-2020)
 
 ### 3.0
 
