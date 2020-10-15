@@ -73,6 +73,7 @@ But, currently I think that:
 * PR -- (databind) https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
     * Need to figure out what to do wrt `MapperFeature` expansion
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2852 -- Creator auto-detection without annotations
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
 
 ## Work-in-progress
 
