@@ -66,6 +66,8 @@ But, currently I think that:
     * Need CLA
 * (integ-tests) https://github.com/FasterXML/jackson-integration-tests/pull/3 -- Add Gradle Metadata tests
     * Issues wrt rc versioning?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2852 -- Creator auto-detection without annotations
+    * Cannot reproduce the problem
 
 ## Hacktoberfest/Eval
 
@@ -74,7 +76,6 @@ But, currently I think that:
     * Need to figure out what to do wrt `MapperFeature` expansion
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- DurationDeserializer ignores `@JsonFormat.pattern` on property
     * ^^^ PR - https://github.com/FasterXML/jackson-modules-java8/pull/187
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2852 -- Creator auto-detection without annotations
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
 
 ## Work-in-progress
