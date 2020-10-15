@@ -45,6 +45,8 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* PR -- (databind) https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
+    * Need to figure out what to do wrt `MapperFeature` expansion
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
@@ -73,8 +75,6 @@ But, currently I think that:
 ## Hacktoberfest/Eval
 
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
-* PR -- (databind) https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
-    * Need to figure out what to do wrt `MapperFeature` expansion
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- DurationDeserializer ignores `@JsonFormat.pattern` on property
     * ^^^ PR - https://github.com/FasterXML/jackson-modules-java8/pull/187
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
