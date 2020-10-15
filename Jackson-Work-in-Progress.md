@@ -78,6 +78,7 @@ But, currently I think that:
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- DurationDeserializer ignores `@JsonFormat.pattern` on property
     * ^^^ PR - https://github.com/FasterXML/jackson-modules-java8/pull/187
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
+* (java 8 date/time https://github.com/FasterXML/jackson-modules-java8/issues/94 -- Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time
 
 ## Work-in-progress
 
