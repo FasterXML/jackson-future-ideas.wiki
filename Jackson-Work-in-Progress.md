@@ -69,13 +69,13 @@ But, currently I think that:
 
 ## Hacktoberfest/Eval
 
+* (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * PR -- (databind) https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
     * Need to figure out what to do wrt `MapperFeature` expansion
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2852 -- Creator auto-detection without annotations
 
 ## Work-in-progress
 
-* (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * CVEs:
     * (databind/cve) https://github.com/FasterXML/jackson-databind/issues/2845 -- WebSphere
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
