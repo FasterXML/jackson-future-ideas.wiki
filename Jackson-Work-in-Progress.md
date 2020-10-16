@@ -45,6 +45,9 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1458 -- `@JsonAnyGetter` should be allowed on a field
+    * ^^^ PR - https://github.com/FasterXML/jackson-databind/pull/2881
+    * CLA received
 * PR -- (databind) https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
     * Need to figure out what to do wrt `MapperFeature` expansion
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
@@ -62,9 +65,6 @@ But, currently I think that:
     * waiting for contributor response wrt change, testing
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2876 -- 2.11.3 regression wrt subtypes
     * waiting for someone to submit more self-contained test
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1458 -- `@JsonAnyGetter` should be allowed on a field
-    * ^^^ PR - https://github.com/FasterXML/jackson-databind/pull/2881
-    * Need CLA
 * (integ-tests) https://github.com/FasterXML/jackson-integration-tests/pull/3 -- Add Gradle Metadata tests
     * Issues wrt rc versioning?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2852 -- Creator auto-detection without annotations
