@@ -76,7 +76,8 @@ But, currently I think that:
 
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
-* (java 8 date/time https://github.com/FasterXML/jackson-modules-java8/issues/94 -- Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/94 -- Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/180-- specifying only timezone in @JsonFormat doesn't serialize ZonedDateTime in specified timezone
 
 ## Work-in-progress
 
