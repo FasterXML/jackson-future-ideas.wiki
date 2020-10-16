@@ -45,7 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/428 -- WINDOWS-1252 encoding
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- DurationDeserializer ignores `@JsonFormat.pattern` on property
     * ^^^ PR - https://github.com/FasterXML/jackson-modules-java8/pull/187
     * CLA received
@@ -314,6 +313,8 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 ### 2.10
 
 ### 2.11 (since 2.11.3)
+
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/428 -- WINDOWS-1252 encoding (16-Oct-2020)
 
 ### 2.12 (since 2.12.0-rc1, 12-Oct-2020)
 
