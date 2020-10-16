@@ -45,6 +45,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/428 -- WINDOWS-1252 encoding
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- DurationDeserializer ignores `@JsonFormat.pattern` on property
     * ^^^ PR - https://github.com/FasterXML/jackson-modules-java8/pull/187
     * CLA received
