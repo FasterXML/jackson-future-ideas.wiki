@@ -45,8 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
-    * ^^^ PR https://github.com/FasterXML/jackson-core/pull/646
 * (annotations, at first) https://github.com/FasterXML/jackson-annotations/pull/178 -- Maven build, LICENSE
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- DurationDeserializer ignores `@JsonFormat.pattern` on property
     * ^^^ PR - https://github.com/FasterXML/jackson-modules-java8/pull/187
@@ -73,6 +71,9 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2852 -- Creator auto-detection without annotations
     * Cannot reproduce the problem
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates
+    * Need CLA
+* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+    * ^^^ PR https://github.com/FasterXML/jackson-core/pull/646
     * Need CLA
 
 ## Hacktoberfest/Eval
