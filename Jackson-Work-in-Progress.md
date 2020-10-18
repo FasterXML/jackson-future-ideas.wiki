@@ -53,6 +53,7 @@ But, currently I think that:
 * PR -- (databind) https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
     * Need to figure out what to do wrt `MapperFeature` expansion
 * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
+    * Jackson issue: https://github.com/FasterXML/jackson-datatypes-misc/issues/5
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 
 ## Urgent/in-flight but waiting for something
