@@ -50,12 +50,12 @@ But, currently I think that:
     * ^^^ PR - https://github.com/FasterXML/jackson-modules-java8/pull/187
     * CLA received
     * Related, now: https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer`
-* PR -- (databind) https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
-    * Need to figure out what to do wrt `MapperFeature` expansion
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 
 ## Urgent/in-flight but waiting for something
 
+* (databind) PR - https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
+    * Waiting for CLA
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * ^^^ PR https://github.com/FasterXML/jackson-core/pull/646
     * Waiting for CLA
