@@ -45,6 +45,10 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
+    * Problem: global `TimeZone` overriding what instances have -- add `MapperConfig.hasExplicitTimeZone()`
+* (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
+    * got an old PR, need to rewrite
 * (annotations, at first) https://github.com/FasterXML/jackson-annotations/pull/178 -- Maven build, LICENSE
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- `DurationDeserializer` ignores `@JsonFormat.pattern` on property
     * ^^^ PR - https://github.com/FasterXML/jackson-modules-java8/pull/187
@@ -81,8 +85,6 @@ But, currently I think that:
 
 ## Hacktoberfest/Eval
 
-* (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/94 -- Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/180 -- specifying only timezone in @JsonFormat doesn't serialize `ZonedDateTime` in specified timezone
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
