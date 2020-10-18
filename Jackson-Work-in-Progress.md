@@ -46,9 +46,10 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (annotations, at first) https://github.com/FasterXML/jackson-annotations/pull/178 -- Maven build, LICENSE
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- DurationDeserializer ignores `@JsonFormat.pattern` on property
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- `DurationDeserializer` ignores `@JsonFormat.pattern` on property
     * ^^^ PR - https://github.com/FasterXML/jackson-modules-java8/pull/187
     * CLA received
+    * Related, now: https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer`
 * PR -- (databind) https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
     * Need to figure out what to do wrt `MapperFeature` expansion
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
