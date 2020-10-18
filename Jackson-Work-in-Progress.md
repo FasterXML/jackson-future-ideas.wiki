@@ -75,7 +75,9 @@ But, currently I think that:
     * Need CLA
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * ^^^ PR https://github.com/FasterXML/jackson-core/pull/646
-    * Need CLA
+    * Waiting for CLA
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/388 -- unit test
+    * Waiting for CLA
 
 ## Hacktoberfest/Eval
 
