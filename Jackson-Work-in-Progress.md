@@ -52,7 +52,6 @@ But, currently I think that:
     * Related, now: https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer`
 * PR -- (databind) https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
     * Need to figure out what to do wrt `MapperFeature` expansion
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 
@@ -78,16 +77,17 @@ But, currently I think that:
     * Waiting for CLA
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/388 -- unit test
     * Waiting for CLA
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.hasFractionalPart()`
+    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2891
+    * Waiting for CLA
 
 ## Hacktoberfest/Eval
 
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/94 -- Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/180-- specifying only timezone in @JsonFormat doesn't serialize ZonedDateTime in specified timezone
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.hasFractionalPart()`
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2891
-    * Waiting for CLA
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/180 -- specifying only timezone in @JsonFormat doesn't serialize `ZonedDateTime` in specified timezone
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 
 ## Work-in-progress
 
