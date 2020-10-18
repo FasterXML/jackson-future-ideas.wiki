@@ -56,6 +56,9 @@ But, currently I think that:
 
 ## Urgent/in-flight but waiting for something
 
+* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+    * ^^^ PR https://github.com/FasterXML/jackson-core/pull/646
+    * Waiting for CLA
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
     * Need tests, questions about API compatibility
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/175 -- YAMLGenerator.Feature.INDENT_ARRAYS only indents with 1
@@ -65,14 +68,7 @@ But, currently I think that:
     * waiting for contributor response wrt change, testing
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2876 -- 2.11.3 regression wrt subtypes
     * waiting for someone to submit more self-contained test
-* (integ-tests) https://github.com/FasterXML/jackson-integration-tests/pull/3 -- Add Gradle Metadata tests
-    * Issues wrt rc versioning?
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2852 -- Creator auto-detection without annotations
-    * Cannot reproduce the problem
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates
-    * Need CLA
-* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
-    * ^^^ PR https://github.com/FasterXML/jackson-core/pull/646
     * Waiting for CLA
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/388 -- unit test
     * Waiting for CLA
