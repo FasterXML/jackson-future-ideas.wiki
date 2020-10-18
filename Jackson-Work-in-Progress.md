@@ -52,8 +52,6 @@ But, currently I think that:
     * Related, now: https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer`
 * PR -- (databind) https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
     * Need to figure out what to do wrt `MapperFeature` expansion
-* (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
-    * Jackson issue: https://github.com/FasterXML/jackson-datatypes-misc/issues/5
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 
 ## Urgent/in-flight but waiting for something
@@ -81,6 +79,9 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.hasFractionalPart()`
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2891
     * Waiting for CLA
+* (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
+    * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
+    * Waiting for PR
 
 ## Hacktoberfest/Eval
 
