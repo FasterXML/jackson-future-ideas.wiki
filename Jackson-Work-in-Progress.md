@@ -88,6 +88,8 @@ But, currently I think that:
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/94 -- Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/180 -- specifying only timezone in @JsonFormat doesn't serialize `ZonedDateTime` in specified timezone
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
+* (classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Add a convenience method for the full set of types for a type
+    * ^^^ PR https://github.com/FasterXML/java-classmate/pull/56
 
 ## Work-in-progress
 
@@ -102,13 +104,10 @@ But, currently I think that:
 Misc non-Jackson:
 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
-* (Classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Convenience method(s) ("implemented types")
 * (woodstox) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
 
 ## To evaluate
 
-* (classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Add a convenience method for the full set of types for a type
-    * ^^^ PR https://github.com/FasterXML/java-classmate/pull/56
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1654 -- `@JsonTypeInfo` vs `@JsonDeserializer(using=...)`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types
