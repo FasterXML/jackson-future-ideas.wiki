@@ -45,6 +45,9 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.hasFractionalPart()`
+    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2891 by @siavashsoleymani
+    * CLA received
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
     * Problem: global `TimeZone` overriding what instances have
     * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/191
@@ -74,9 +77,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2876 -- 2.11.3 regression wrt subtypes
     * waiting for someone to submit more self-contained test
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates
-    * Waiting for CLA
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.hasFractionalPart()`
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2891
     * Waiting for CLA
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
