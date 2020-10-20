@@ -54,7 +54,6 @@ But, currently I think that:
     * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/191
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
     * got an old PR, need to rewrite
-* (annotations, at first) https://github.com/FasterXML/jackson-annotations/pull/178 -- Maven build, LICENSE
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- `DurationDeserializer` ignores `@JsonFormat.pattern` on property
     * ^^^ PR - https://github.com/FasterXML/jackson-modules-java8/pull/187
     * CLA received
@@ -328,6 +327,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 ### 2.11 (since 2.11.3)
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/428 -- WINDOWS-1252 encoding (16-Oct-2020)
+* (annotations, at first) https://github.com/FasterXML/jackson-annotations/pull/178 -- Maven build, LICENSE (20-Oct-2020)
 
 ### 2.12 (since 2.12.0-rc1, 12-Oct-2020)
 
