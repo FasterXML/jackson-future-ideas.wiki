@@ -47,9 +47,6 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2894 -- static factory methods, unbound `<T>` type variable
     * Another one: https://github.com/FasterXML/jackson-databind/pull/2895
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.hasFractionalPart()`
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2891 by @siavashsoleymani
-    * CLA received
 * (databind) PR by @siy - https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
     * CLA received
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
@@ -340,6 +337,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/127 -- Make JAX-RS impl optional for providers other than JSON too (14-Oct-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2804 -- Exception for "float to int" coercion fail (14-Oct-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1458 -- `@JsonAnyGetter` should be allowed on a field (15-Oct-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.canConvertToExactIntegral()` (20-Oct-2020)
 
 ### 3.0
 
