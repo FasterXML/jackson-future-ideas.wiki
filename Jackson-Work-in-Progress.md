@@ -46,6 +46,7 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2894 -- static factory methods, unbound `<T>` type variable
+    * Another one: https://github.com/FasterXML/jackson-databind/pull/2895
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.hasFractionalPart()`
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2891 by @siavashsoleymani
     * CLA received
