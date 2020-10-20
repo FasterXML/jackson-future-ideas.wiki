@@ -75,8 +75,6 @@ But, currently I think that:
     * waiting for someone to submit more self-contained test
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates
     * Waiting for CLA
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/pull/388 -- unit test
-    * Waiting for CLA
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.hasFractionalPart()`
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2891
     * Waiting for CLA
