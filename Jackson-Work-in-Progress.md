@@ -91,7 +91,6 @@ But, currently I think that:
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Add a convenience method for the full set of types for a type
     * ^^^ PR https://github.com/FasterXML/java-classmate/pull/56
-* (java 8 param names) https://github.com/FasterXML/jackson-modules-java8/issues/178 -- Name auto-detection for Creator, `@JsonDeserialize`
 * (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/79 -- NPE due to bad calls for `RangeSet`
 
 ## Work-in-progress
@@ -103,6 +102,9 @@ But, currently I think that:
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
 * (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
+* (java 8 param names) https://github.com/FasterXML/jackson-modules-java8/issues/178 -- Name auto-detection for Creator, `@JsonDeserialize`
+    * Needs a fix in `jackson-databind` to recognize bogus empty name for `@JsonDeserialize` in `BasicDeserializerFactory._addImplicitConstructorCreators()`
+
 
 Misc non-Jackson:
 
