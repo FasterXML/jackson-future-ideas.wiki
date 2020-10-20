@@ -48,6 +48,8 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.hasFractionalPart()`
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2891 by @siavashsoleymani
     * CLA received
+* (databind) PR by @siy - https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
+    * CLA received
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
     * Problem: global `TimeZone` overriding what instances have
     * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/191
@@ -62,8 +64,6 @@ But, currently I think that:
 
 ## Urgent/in-flight but waiting for something
 
-* (databind) PR - https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
-    * Waiting for CLA
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * ^^^ PR https://github.com/FasterXML/jackson-core/pull/646
     * Waiting for CLA
