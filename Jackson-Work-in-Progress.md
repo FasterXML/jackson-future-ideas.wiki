@@ -88,7 +88,6 @@ But, currently I think that:
 
 * (Afterburner) https://github.com/FasterXML/jackson-modules-base/pull/85 -- Blacbird!
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/94 -- Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/180 -- specifying only timezone in @JsonFormat doesn't serialize `ZonedDateTime` in specified timezone
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Add a convenience method for the full set of types for a type
     * ^^^ PR https://github.com/FasterXML/java-classmate/pull/56
