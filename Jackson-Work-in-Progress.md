@@ -46,7 +46,8 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
-    * Problem: global `TimeZone` overriding what instances have -- add `MapperConfig.hasExplicitTimeZone()`
+    * Problem: global `TimeZone` overriding what instances have
+    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/191
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
     * got an old PR, need to rewrite
 * (annotations, at first) https://github.com/FasterXML/jackson-annotations/pull/178 -- Maven build, LICENSE
