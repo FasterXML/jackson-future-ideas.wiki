@@ -52,8 +52,6 @@ But, currently I think that:
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
     * Problem: global `TimeZone` overriding what instances have
     * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/191
-* (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
-    * got an old PR, need to rewrite
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer` wrt Pattern
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 
