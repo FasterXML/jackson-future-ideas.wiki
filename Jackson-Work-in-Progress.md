@@ -54,10 +54,7 @@ But, currently I think that:
     * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/191
 * (streaming) https://github.com/FasterXML/jackson-core/pull/235 -- output values with single quote
     * got an old PR, need to rewrite
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- `DurationDeserializer` ignores `@JsonFormat.pattern` on property
-    * ^^^ PR - https://github.com/FasterXML/jackson-modules-java8/pull/187
-    * CLA received
-    * Related, now: https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer`
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer` wrt Pattern
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 
 ## Urgent/in-flight but waiting for something
@@ -338,6 +335,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2804 -- Exception for "float to int" coercion fail (14-Oct-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1458 -- `@JsonAnyGetter` should be allowed on a field (15-Oct-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.canConvertToExactIntegral()` (20-Oct-2020)
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- `DurationDeserializer` ignores `@JsonFormat.pattern` on property
 
 ### 3.0
 
