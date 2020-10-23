@@ -49,9 +49,6 @@ But, currently I think that:
     * Another one: https://github.com/FasterXML/jackson-databind/pull/2895
 * (databind) PR by @siy - https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
     * CLA received
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization
-    * Problem: global `TimeZone` overriding what instances have
-    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/191
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer` wrt Pattern
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (java 8 param names) https://github.com/FasterXML/jackson-modules-java8/issues/178 -- Name auto-detection for Creator, `@JsonDeserialize`
@@ -333,6 +330,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.canConvertToExactIntegral()` (20-Oct-2020)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- `DurationDeserializer` ignores `@JsonFormat.pattern` on property
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/94 -- Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time (21-Oct-2020)
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization (22-Oct-2020)
 
 ### 3.0
 
