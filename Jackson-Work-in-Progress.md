@@ -45,10 +45,13 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2894 -- static factory methods, unbound `<T>` type variable
-    * Another one: https://github.com/FasterXML/jackson-databind/pull/2895
 * (databind) PR by @siy - https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
     * CLA received
+* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
+    * ^^^ PR https://github.com/FasterXML/jackson-core/pull/646
+    * CLA received
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2894 -- static factory methods, unbound `<T>` type variable
+    * Another one: https://github.com/FasterXML/jackson-databind/pull/2895
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer` wrt Pattern
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (java 8 param names) https://github.com/FasterXML/jackson-modules-java8/issues/178 -- Name auto-detection for Creator, `@JsonDeserialize`
@@ -56,9 +59,6 @@ But, currently I think that:
 
 ## Urgent/in-flight but waiting for something
 
-* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
-    * ^^^ PR https://github.com/FasterXML/jackson-core/pull/646
-    * Waiting for CLA
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
     * Need tests, questions about API compatibility
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/175 -- YAMLGenerator.Feature.INDENT_ARRAYS only indents with 1
