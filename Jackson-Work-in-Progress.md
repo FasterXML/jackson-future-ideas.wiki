@@ -45,8 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (databind) PR by @siy - https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization
-    * CLA received
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * ^^^ PR https://github.com/FasterXML/jackson-core/pull/646
     * CLA received
@@ -331,6 +329,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/94 -- Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time (21-Oct-2020)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization (22-Oct-2020)
 * (Afterburner) https://github.com/FasterXML/jackson-modules-base/pull/85 -- Blackbird! (22-Oct-2020)
+* (databind) PR by @siy - https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization (23-Oct-2020)
 
 ### 3.0
 
