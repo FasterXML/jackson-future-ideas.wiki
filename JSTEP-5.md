@@ -16,6 +16,8 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+2020-10-13: add idea about JsonFormat pattern. 
+
 2020-09-11: added a note about the possibility of adding serializers/deserializers
 
 2020-06-16: adding a few additional notes from bug reports
