@@ -45,8 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (streaming) https://github.com/FasterXML/jackson-core/pull/647 -- fix an NPE
-    * PR, evaluate, ask for CLA
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * ^^^ PR https://github.com/FasterXML/jackson-core/pull/646
     * CLA received
@@ -59,6 +57,8 @@ But, currently I think that:
 
 ## Urgent/in-flight but waiting for something
 
+* (streaming) https://github.com/FasterXML/jackson-core/pull/647 -- fix an NPE
+    * Waiting for CLA
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
     * Need tests, questions about API compatibility
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/175 -- YAMLGenerator.Feature.INDENT_ARRAYS only indents with 1
