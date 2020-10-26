@@ -45,6 +45,8 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (streaming) https://github.com/FasterXML/jackson-core/pull/647 -- fix an NPE
+    * PR, evaluate, ask for CLA
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices)
     * ^^^ PR https://github.com/FasterXML/jackson-core/pull/646
     * CLA received
