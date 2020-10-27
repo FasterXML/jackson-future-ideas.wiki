@@ -55,8 +55,6 @@ But, currently I think that:
 
 ## Urgent/in-flight but waiting for something
 
-* (streaming) https://github.com/FasterXML/jackson-core/pull/647 -- fix an NPE
-    * Waiting for CLA
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
     * Need tests, questions about API compatibility
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates
@@ -305,6 +303,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/428 -- WINDOWS-1252 encoding (16-Oct-2020)
 * (annotations, at first) https://github.com/FasterXML/jackson-annotations/pull/178 -- Maven build, LICENSE (20-Oct-2020)
+* (streaming) https://github.com/FasterXML/jackson-core/pull/647 -- fix an NPE (27-Oct-2020)
 
 ### 2.12 (since 2.12.0-rc1, 12-Oct-2020)
 
