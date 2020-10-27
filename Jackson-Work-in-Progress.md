@@ -58,15 +58,13 @@ But, currently I think that:
     * Waiting for CLA
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
     * Need tests, questions about API compatibility
-* (core) https://github.com/FasterXML/jackson-core/pull/642 -- Filtering handling, missing processing
-    * waiting for contributor response wrt change, testing
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2876 -- 2.11.3 regression wrt subtypes
-    * waiting for someone to submit more self-contained test
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates
     * Waiting for CLA
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
+* (core) https://github.com/FasterXML/jackson-core/pull/642 -- Filtering handling, missing processing
+    * waiting for contributor response wrt change, testing
 
 ## Hacktoberfest/Eval
 
