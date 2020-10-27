@@ -58,9 +58,6 @@ But, currently I think that:
     * Waiting for CLA
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
     * Need tests, questions about API compatibility
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/175 -- YAMLGenerator.Feature.INDENT_ARRAYS only indents with 1
-    * ^^^ PR - https://github.com/FasterXML/jackson-dataformats-text/pull/227
-    * Need CLA, rebase to 2.12
 * (core) https://github.com/FasterXML/jackson-core/pull/642 -- Filtering handling, missing processing
     * waiting for contributor response wrt change, testing
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2876 -- 2.11.3 regression wrt subtypes
@@ -258,7 +255,6 @@ These entries have been evaluated but not solved (either worked without full sol
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/62: Support `at` with `JsonPointer` (but what abstraction? `JSON` probably, otherwise too many overloads) - problem, no `ObjectWriter` equivalent for jackson-jr
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1196: Collect multiple errors
 
-
 ### Deferred - unlikely to revisit
 
 * Databind
@@ -331,6 +327,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) PR by @siy - https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization (23-Oct-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2903 -- `CoercionConfig` for Enums (23-Oct-2020)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices) (26-Oct-2020)
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/175 -- YAMLGenerator.Feature.INDENT_ARRAYS only indents with 1 (26-Oct-2020)
 
 ### 3.0
 
