@@ -81,7 +81,6 @@ But, currently I think that:
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
 * (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
 
 Misc non-Jackson:
 
