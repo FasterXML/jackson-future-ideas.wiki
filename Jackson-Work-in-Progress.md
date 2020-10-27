@@ -79,7 +79,6 @@ But, currently I think that:
 * CVEs:
     * (databind/cve) https://github.com/FasterXML/jackson-databind/issues/2845 -- WebSphere
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
-* (streaming) https://github.com/FasterXML/jackson-core/issues/633 -- parser accepting RS Control Character (`0x30`) (RFC7464)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
 * (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2777 -- Enum, creator, 2.11 -- Can this be fixed?
