@@ -45,6 +45,8 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates
+    * CLA received
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config -- by @Anusien
     * PR/annotattions: https://github.com/FasterXML/jackson-annotations/pull/179
     * PR/databind: https://github.com/FasterXML/jackson-databind/pull/2905
@@ -65,8 +67,6 @@ But, currently I think that:
 
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
     * Need tests, questions about API compatibility
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates
-    * Waiting for CLA
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
