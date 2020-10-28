@@ -45,6 +45,10 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config -- by @Anusien
+    * PR/annotattions: https://github.com/FasterXML/jackson-annotations/pull/179
+    * PR/databind: https://github.com/FasterXML/jackson-databind/pull/2905
+    * Waiting for CLA
 * (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
     * PR exists, but for 2.11, asked author to rebase if possible
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
