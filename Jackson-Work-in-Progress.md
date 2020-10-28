@@ -45,6 +45,10 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
+    * PR exists, but for 2.11, asked author to rebase if possible
+* (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
+    * State?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2894 -- static factory methods, unbound `<T>` type variable
     * Another one: https://github.com/FasterXML/jackson-databind/pull/2895
@@ -101,8 +105,6 @@ Misc non-Jackson:
 #### 2.12 / streaming
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
-* (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
-* (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
 
 #### 2.12 / databind
 
