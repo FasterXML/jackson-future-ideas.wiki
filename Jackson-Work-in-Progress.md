@@ -45,8 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer` wrt Pattern
-    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/194
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config -- by @Anusien
     * PR/annotattions: https://github.com/FasterXML/jackson-annotations/pull/179
     * PR/databind: https://github.com/FasterXML/jackson-databind/pull/2905
@@ -328,6 +326,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices) (26-Oct-2020)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/175 -- YAMLGenerator.Feature.INDENT_ARRAYS only indents with 1 (26-Oct-2020)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates (28-Oct-2020)
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer` wrt Pattern (28-Oct-2020)
 
 ### 3.0
 
