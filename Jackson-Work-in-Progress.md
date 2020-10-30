@@ -54,8 +54,7 @@ But, currently I think that:
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * State?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2894 -- static factory methods, unbound `<T>` type variable
-    * Another one: https://github.com/FasterXML/jackson-databind/pull/2895
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (java 8 param names) https://github.com/FasterXML/jackson-modules-java8/issues/178 -- Name auto-detection for Creator, `@JsonDeserialize`
     * Needs a fix in `jackson-databind` to recognize bogus empty name for `@JsonDeserialize` in `BasicDeserializerFactory._addImplicitConstructorCreators()`
