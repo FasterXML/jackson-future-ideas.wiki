@@ -71,7 +71,6 @@ But, currently I think that:
 
 ## Hacktoberfest/Eval
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2909 -- `@JsonValue` + Map + include non-empty
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1654 -- `@JsonTypeInfo` vs `@JsonDeserialize(using=...)`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Add a convenience method for the full set of types for a type
@@ -327,6 +326,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/175 -- YAMLGenerator.Feature.INDENT_ARRAYS only indents with 1 (26-Oct-2020)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates (28-Oct-2020)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer` wrt Pattern (28-Oct-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2909 -- `@JsonValue` + Map + include non-empty (31-Oct-2020)
 
 ### 3.0
 
