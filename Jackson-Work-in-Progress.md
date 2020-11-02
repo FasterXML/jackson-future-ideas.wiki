@@ -45,24 +45,26 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
-    * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/430
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config -- by @Anusien
-    * PR/annotattions: https://github.com/FasterXML/jackson-annotations/pull/179
-    * PR/databind: https://github.com/FasterXML/jackson-databind/pull/2905
-    * Waiting for CLA
-* (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
-    * PR exists, but for 2.11, asked author to rebase if possible
-* (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
-    * State?
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable
+    * ready to merge but want to give more read-over
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (java 8 param names) https://github.com/FasterXML/jackson-modules-java8/issues/178 -- Name auto-detection for Creator, `@JsonDeserialize`
     * Needs a fix in `jackson-databind` to recognize bogus empty name for `@JsonDeserialize` in `BasicDeserializerFactory._addImplicitConstructorCreators()`
 
 ## Urgent/in-flight but waiting for something
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config -- by @Anusien
+    * PR/annotattions: https://github.com/FasterXML/jackson-annotations/pull/179
+    * PR/databind: https://github.com/FasterXML/jackson-databind/pull/2905
+    * Waiting for CLA
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
+    * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/430
+    * Almost ready but need to handle pretty-printing case
+* (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
+    * State?
+* (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
+    * PR exists, but for 2.11, asked author to rebase if possible
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
     * Need tests, questions about API compatibility
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
