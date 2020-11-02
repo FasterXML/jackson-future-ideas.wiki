@@ -45,9 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config -- by @Anusien
-    * PR/annotattions: https://github.com/FasterXML/jackson-annotations/pull/179
-    * PR/databind: https://github.com/FasterXML/jackson-databind/pull/2905
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable
     * ready to merge but want to give more read-over
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
@@ -329,6 +326,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates (28-Oct-2020)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer` wrt Pattern (28-Oct-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2909 -- `@JsonValue` + Map + include non-empty (31-Oct-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config -- by @Anusien (02-Nov-2020)
 
 ### 3.0
 
