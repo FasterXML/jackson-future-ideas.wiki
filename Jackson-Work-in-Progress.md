@@ -45,6 +45,9 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config -- by @Anusien
+    * PR/annotattions: https://github.com/FasterXML/jackson-annotations/pull/179
+    * PR/databind: https://github.com/FasterXML/jackson-databind/pull/2905
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable
     * ready to merge but want to give more read-over
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
@@ -54,10 +57,6 @@ But, currently I think that:
 
 ## Urgent/in-flight but waiting for something
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config -- by @Anusien
-    * PR/annotattions: https://github.com/FasterXML/jackson-annotations/pull/179
-    * PR/databind: https://github.com/FasterXML/jackson-databind/pull/2905
-    * Waiting for CLA
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
     * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/430
     * Almost ready but need to handle pretty-printing case
