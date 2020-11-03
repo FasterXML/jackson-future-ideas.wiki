@@ -45,6 +45,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2913 -- module-info, Moditect, remove deps
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable
     * ready to merge but want to give more read-over
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
