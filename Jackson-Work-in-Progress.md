@@ -45,6 +45,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/385 -- Moditect module info for Kotlin
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable
     * ready to merge but want to give more read-over
 * (JAXB annotations) https://github.com/FasterXML/jackson-modules-base/issues/115 -- remove "java.bean.Introspector" dep.
