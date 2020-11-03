@@ -71,7 +71,6 @@ But, currently I think that:
 
 ## Hacktoberfest/Eval
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Add a convenience method for the full set of types for a type
     * ^^^ PR https://github.com/FasterXML/java-classmate/pull/56
