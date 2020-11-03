@@ -45,8 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/385 -- Moditect module info for Kotlin
-    * ^^^ PR https://github.com/FasterXML/jackson-module-kotlin/pull/393
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable
     * ready to merge but want to give more read-over
 * (JAXB annotations) https://github.com/FasterXML/jackson-modules-base/issues/115 -- remove "java.bean.Introspector" dep.
@@ -329,7 +327,8 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates (28-Oct-2020)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer` wrt Pattern (28-Oct-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2909 -- `@JsonValue` + Map + include non-empty (31-Oct-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config -- by @Anusien (02-Nov-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config (02-Nov-2020)
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/385 -- Moditect module info for Kotlin (03-Nov-2020)
 
 ### 3.0
 
