@@ -47,10 +47,10 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable
     * ready to merge but want to give more read-over
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (java 8 param names) https://github.com/FasterXML/jackson-modules-java8/issues/178 -- Name auto-detection for Creator, `@JsonDeserialize`
     * Needs a fix in `jackson-databind` to recognize bogus empty name for `@JsonDeserialize` in `BasicDeserializerFactory._addImplicitConstructorCreators()`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1654 -- `@JsonTypeInfo` vs `@JsonDeserialize(using=...)`
 
 ## Urgent/in-flight but waiting for something
 
@@ -71,7 +71,7 @@ But, currently I think that:
 
 ## Hacktoberfest/Eval
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1654 -- `@JsonTypeInfo` vs `@JsonDeserialize(using=...)`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2797 -- ObjectMapper.convertValue(), `FormatSchema`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
 * (classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Add a convenience method for the full set of types for a type
     * ^^^ PR https://github.com/FasterXML/java-classmate/pull/56
