@@ -69,6 +69,7 @@ But, currently I think that:
     * Waiting for PR
 * (core) https://github.com/FasterXML/jackson-core/pull/642 -- Filtering handling, missing processing
     * waiting for contributor response wrt change, testing
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2920 -- Release 2.10.5.1 (after 2.12.0)
 
 ## Hacktoberfest/Eval
 
