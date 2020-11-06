@@ -46,6 +46,7 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
+    * Merged but.... 2 test failures, may need to revert :-( :-( 
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2924 -- java.sql.Blob
     * Need CLA, minor changes
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable
