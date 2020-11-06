@@ -45,6 +45,8 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2922 -- PR for regression testing
+    * Need CLA
 * (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2924 -- java.sql.Blob
     * Need CLA, minor changes
