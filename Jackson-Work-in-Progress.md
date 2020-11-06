@@ -45,6 +45,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2924 -- java.sql.Blob
     * Need CLA, minor changes
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable
@@ -61,8 +62,6 @@ But, currently I think that:
     * Almost ready but need to handle pretty-printing case
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * State?
-* (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
-    * PR exists, but for 2.11, asked author to rebase if possible
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
     * Need tests, questions about API compatibility
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
