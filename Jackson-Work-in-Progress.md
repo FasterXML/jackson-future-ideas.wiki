@@ -49,8 +49,6 @@ But, currently I think that:
     * Merged but.... 2 test failures, may need to revert :-( :-( 
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2924 -- java.sql.Blob
     * Need CLA, minor changes
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable
-    * ready to merge but want to give more read-over
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (java 8 param names) https://github.com/FasterXML/jackson-modules-java8/issues/178 -- Name auto-detection for Creator, `@JsonDeserialize`
     * Needs a fix in `jackson-databind` to recognize bogus empty name for `@JsonDeserialize` in `BasicDeserializerFactory._addImplicitConstructorCreators()`
@@ -330,7 +328,8 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2909 -- `@JsonValue` + Map + include non-empty (31-Oct-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config (02-Nov-2020)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/385 -- Moditect module info for Kotlin (03-Nov-2020)
-* (JAXB annotations) https://github.com/FasterXML/jackson-modules-base/issues/115 -- remove "java.bean.Introspector" dep.
+* (JAXB annotations) https://github.com/FasterXML/jackson-modules-base/issues/115 -- remove "java.bean.Introspector" dep
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable (06-Nov-2020)
 
 ### 3.0
 
