@@ -46,9 +46,9 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering
-    * Merged but.... 2 test failures, may need to revert :-( :-( 
+    * New test failures being processed
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2924 -- java.sql.Blob
-    * Need CLA, minor changes
+    * Got CLA, need minor changes
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (java 8 param names) https://github.com/FasterXML/jackson-modules-java8/issues/178 -- Name auto-detection for Creator, `@JsonDeserialize`
     * Needs a fix in `jackson-databind` to recognize bogus empty name for `@JsonDeserialize` in `BasicDeserializerFactory._addImplicitConstructorCreators()`
