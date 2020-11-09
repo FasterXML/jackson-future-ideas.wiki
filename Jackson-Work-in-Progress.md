@@ -45,8 +45,11 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2924 -- java.sql.Blob
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2925 -- java.sql.Blob
     * Got CLA, need minor changes
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
+    * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/430
+    * Almost ready but need to handle pretty-printing case
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
 * (java 8 param names) https://github.com/FasterXML/jackson-modules-java8/issues/178 -- Name auto-detection for Creator, `@JsonDeserialize`
     * Needs a fix in `jackson-databind` to recognize bogus empty name for `@JsonDeserialize` in `BasicDeserializerFactory._addImplicitConstructorCreators()`
@@ -54,9 +57,6 @@ But, currently I think that:
 
 ## Urgent/in-flight but waiting for something
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
-    * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/430
-    * Almost ready but need to handle pretty-printing case
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * State?
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
