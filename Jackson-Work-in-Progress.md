@@ -45,6 +45,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/128 -- Module info changes
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
     * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/430
     * Almost ready but need to handle pretty-printing case
