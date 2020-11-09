@@ -49,10 +49,18 @@ But, currently I think that:
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
     * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/430
     * Almost ready but need to handle pretty-printing case
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
+
+## To Evaluate for 2.12.0-rc2?
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2900 -- Jackson does not support deserializing new Java 9 unmodifiable collections
 * (java 8 param names) https://github.com/FasterXML/jackson-modules-java8/issues/178 -- Name auto-detection for Creator, `@JsonDeserialize`
     * Needs a fix in `jackson-databind` to recognize bogus empty name for `@JsonDeserialize` in `BasicDeserializerFactory._addImplicitConstructorCreators()`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1654 -- `@JsonTypeInfo` vs `@JsonDeserialize(using=...)`
+* (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
+    * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
+    * Waiting for PR
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
+    * Nasty, but not easy to fix, may have to wait for 2.13+
 
 ## Urgent/in-flight but waiting for something
 
@@ -60,9 +68,6 @@ But, currently I think that:
     * State?
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
     * Need tests, questions about API compatibility
-* (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
-    * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
-    * Waiting for PR
 * (core) https://github.com/FasterXML/jackson-core/pull/642 -- Filtering handling, missing processing
     * waiting for contributor response wrt change, testing
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2920 -- Release 2.10.5.1 (after 2.12.0)
