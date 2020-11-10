@@ -52,7 +52,6 @@ But, currently I think that:
 
 ## To Evaluate for 2.12.0-rc2?
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2900 -- Jackson does not support deserializing new Java 9 unmodifiable collections
 * (java 8 param names) https://github.com/FasterXML/jackson-modules-java8/issues/178 -- Name auto-detection for Creator, `@JsonDeserialize`
     * Needs a fix in `jackson-databind` to recognize bogus empty name for `@JsonDeserialize` in `BasicDeserializerFactory._addImplicitConstructorCreators()`
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
