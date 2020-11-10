@@ -59,7 +59,6 @@ But, currently I think that:
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
-* (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/79 -- NPE due to bad calls for `RangeSet`
 
 ## Urgent/in-flight but waiting for something
 
@@ -335,6 +334,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable (06-Nov-2020)
 * (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering (08-Nov-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2925 -- java.sql.Blob (08-Nov-2020)
+* (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/79 -- NPE due to bad calls for `RangeSet` (09-Nov-2020)
 
 ### 3.0
 
