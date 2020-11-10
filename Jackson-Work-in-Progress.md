@@ -52,7 +52,6 @@ But, currently I think that:
 
 ## To Evaluate for 2.12.0-rc2?
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/431 -- Maps of Lists
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/231 -- Type and Object Id
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2933 -- FAIL_IN_INVALID_SUBTYPE
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
