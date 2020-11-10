@@ -45,7 +45,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/128 -- Module info changes
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
     * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/430
     * Almost ready but need to handle pretty-printing case
@@ -334,6 +333,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering (08-Nov-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2925 -- java.sql.Blob (08-Nov-2020)
 * (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/79 -- NPE due to bad calls for `RangeSet` (09-Nov-2020)
+* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/128 -- Module info changes (10-Nov-2020)
 
 ### 3.0
 
