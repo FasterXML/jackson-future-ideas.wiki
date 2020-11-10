@@ -54,7 +54,8 @@ But, currently I think that:
 
 ## To Evaluate for 2.12.0-rc2?
 
-`BasicDeserializerFactory._addImplicitConstructorCreators()`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2934 -- JsonPointer.at("/")
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- `BasicDeserializerFactory._addImplicitConstructorCreators()`
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
