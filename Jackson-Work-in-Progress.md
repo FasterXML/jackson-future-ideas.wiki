@@ -3,7 +3,7 @@
 This page is a "living document" of on-going work, mostly by `@cowtowncoder` (Tatu), although other committers are welcome to update it as well.
 
 Note that there is also a complementary set of things core developers may eventually work on but that may be better tackled by other contributors:
-
+https://github.com/FasterXML/jackson-dataformat-xml/issues/432
 [New Contributor Friendly Issues](https://github.com/FasterXML/jackson/wiki/Issues-For-New-Contributors)
 
 Contents are divided in multiple sections, first in a few kinds of actionable (*) things:
@@ -45,9 +45,8 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
-    * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/430
-    * Almost ready but need to handle pretty-printing case
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/432 -- write `xsi:nil` with pretty-printing too
+    * Follow-up for: https://github.com/FasterXML/jackson-dataformat-xml/issues/360
 
 ## To Evaluate for 2.12.0-rc2?
 
@@ -334,6 +333,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2925 -- java.sql.Blob (08-Nov-2020)
 * (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/79 -- NPE due to bad calls for `RangeSet` (09-Nov-2020)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/128 -- Module info changes (10-Nov-2020)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet)
 
 ### 3.0
 
