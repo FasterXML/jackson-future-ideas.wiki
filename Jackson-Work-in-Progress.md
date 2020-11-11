@@ -47,6 +47,7 @@ But, currently I think that:
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/432 -- write `xsi:nil` with pretty-printing too
     * Follow-up for: https://github.com/FasterXML/jackson-dataformat-xml/issues/360
+    * see PR https://github.com/FasterXML/jackson-dataformat-xml/pull/430/
 
 ## To Evaluate for 2.12.0-rc2?
 
