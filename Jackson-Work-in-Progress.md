@@ -72,8 +72,6 @@ But, currently I think that:
 
 ## Work-in-progress
 
-* CVEs:
-    * (databind/cve) https://github.com/FasterXML/jackson-databind/issues/2845 -- WebSphere
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
 Misc non-Jackson:
