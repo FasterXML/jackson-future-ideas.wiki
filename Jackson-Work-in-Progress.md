@@ -94,7 +94,7 @@ Misc non-Jackson:
 #### 2.13 / streaming
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
-* (streaming) https://github.com/FasterXML/jackson-databind/issues/2937 -- `JsonProcessingException` input source, `byte[]`, no offsets
+* (streaming) https://github.com/FasterXML/jackson-core/issues/652-- `JsonProcessingException` input source, `byte[]`, no offsets
 
 #### 2.13 / databind
 
