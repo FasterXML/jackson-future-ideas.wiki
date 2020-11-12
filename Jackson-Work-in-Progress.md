@@ -55,7 +55,6 @@ But, currently I think that:
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- `BasicDeserializerFactory._addImplicitConstructorCreators()`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
 ## Urgent/in-flight but waiting for something
@@ -329,6 +328,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/128 -- Module info changes (10-Nov-2020)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet) (10-Nov-2020)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/231 -- Type and Object Id (11-Nov-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types (11-Nov-2020)
 
 ### 3.0
 
