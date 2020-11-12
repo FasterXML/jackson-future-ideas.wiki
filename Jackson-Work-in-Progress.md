@@ -51,7 +51,6 @@ But, currently I think that:
 
 ## To Evaluate for 2.12.0-rc2?
 
-* (core) https://github.com/FasterXML/jackson-databind/issues/2937 -- `JsonProcessingException` input source, `byte[]`, no offsets
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/231 -- Type and Object Id
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
@@ -95,6 +94,7 @@ Misc non-Jackson:
 #### 2.13 / streaming
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
+* (streaming) https://github.com/FasterXML/jackson-databind/issues/2937 -- `JsonProcessingException` input source, `byte[]`, no offsets
 
 #### 2.13 / databind
 
