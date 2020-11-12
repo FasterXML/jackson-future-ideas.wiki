@@ -55,6 +55,9 @@ But, currently I think that:
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- `BasicDeserializerFactory._addImplicitConstructorCreators()`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2722 -- Allow construction of "format-bending" `ObjectMapper.Builder`s?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types
+* (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
 ## Urgent/in-flight but waiting for something
 
@@ -64,26 +67,18 @@ But, currently I think that:
     * Need tests, questions about API compatibility
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2920 -- Release 2.10.5.1 (after 2.12.0)
 
-## Hacktoberfest/Eval
-
-* (classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Add a convenience method for the full set of types for a type
-    * ^^^ PR https://github.com/FasterXML/java-classmate/pull/56
-
 ## Work-in-progress
-
-* (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
 Misc non-Jackson:
 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
 * (woodstox) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
+* (classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Add a convenience method for the full set of types for a type
+    * ^^^ PR https://github.com/FasterXML/java-classmate/pull/56
 
 ## To evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2722 -- Allow construction of "format-bending" `ObjectMapper.Builder`s?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2804 -- error reporting, float-to-int
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
 
 ## To work on
