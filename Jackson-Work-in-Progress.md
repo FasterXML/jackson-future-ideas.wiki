@@ -54,6 +54,7 @@ But, currently I think that:
     * Waiting for PR
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- `BasicDeserializerFactory._addImplicitConstructorCreators()`
 * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/247 -- Root name (local name) not validated
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/426 -- Polymorphic List deser problems again
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
 ## Urgent/in-flight but waiting for something
