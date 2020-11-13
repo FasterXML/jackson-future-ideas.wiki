@@ -53,6 +53,7 @@ But, currently I think that:
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- `BasicDeserializerFactory._addImplicitConstructorCreators()`
+* (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/247 -- Root name (local name) not validated
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
 ## Urgent/in-flight but waiting for something
