@@ -126,9 +126,9 @@ Next:
 
 Important
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/414 -- Root name validation on deserialization
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/75 -- Support `CharacterEscapes` using Stax (Woodstox/Aalto) functionality
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244 -- Map names invalid
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/247 -- Root name validation on deserialization
 
 Other
 
@@ -143,8 +143,6 @@ Deferred:
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/289 -- BigDecimal, type info
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/299 -- `@JsonUnwrapped`, unwrapped List
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/330 -- Deser, List, Kotlin, BigXML -- waiting for test case
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/385 -- `xsi:nil` skips other attributes
-    * possibly invalid, misunderstood semantics wrt `xsi:nil`
 
 #### 2.13, other dataformats
 
