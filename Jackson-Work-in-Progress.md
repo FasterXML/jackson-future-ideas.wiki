@@ -56,6 +56,7 @@ But, currently I think that:
 * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/247 -- Root name (local name) not validated
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/426 -- Polymorphic List deser problems again
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
 ## Urgent/in-flight but waiting for something
 
