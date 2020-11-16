@@ -46,7 +46,6 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/426 -- Polymorphic List deser problems again
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/433 -- `MismatchedInputException` when reading field with same name as class
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
 ## To Evaluate for 2.12.0-rc2?
