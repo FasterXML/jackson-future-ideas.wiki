@@ -40,12 +40,14 @@ And with 2.x -> 3.0 work being ambitious, that is even less predictable.
 
 But, currently I think that:
 
-* 2.12 should be released during 2020, most likely by early November
-* 3.0 could get close to release candidates during early 2020 (Q1?)
+* 2.12 should be released during 2020, before end of November
+* 3.0 could get close to release candidates during mid 2020 (Q2/Q3?)
 
 ## Urgent/in-flight things
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/426 -- Polymorphic List deser problems again
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/433 -- `MismatchedInputException` when reading field with same name as class
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
 ## To Evaluate for 2.12.0-rc2?
 
@@ -54,9 +56,7 @@ But, currently I think that:
     * Waiting for PR
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- `BasicDeserializerFactory._addImplicitConstructorCreators()`
 * (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/247 -- Root name (local name) not validated
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/426 -- Polymorphic List deser problems again
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
 ## Urgent/in-flight but waiting for something
 
