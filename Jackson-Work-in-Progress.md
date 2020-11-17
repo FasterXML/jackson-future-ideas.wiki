@@ -46,6 +46,7 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (Smile Spec) https://github.com/FasterXML/smile-format-specification/pull/9 -- is Tiny/Short Unicode length explained wrong?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- `BasicDeserializerFactory._addImplicitConstructorCreators()`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/426 -- Polymorphic List deser problems again
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
@@ -54,8 +55,6 @@ But, currently I think that:
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- `BasicDeserializerFactory._addImplicitConstructorCreators()`
-* (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/247 -- Root name (local name) not validated
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
 ## Urgent/in-flight but waiting for something
@@ -121,6 +120,7 @@ Misc non-Jackson:
 
 Next:
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/247 -- Root name (local name) not validated
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/322 -- Should throw error for mismatched wrapper name
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- @JacksonXmlText, creator, "" does not map to creator argument
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
@@ -130,7 +130,6 @@ Important
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/75 -- Support `CharacterEscapes` using Stax (Woodstox/Aalto) functionality
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244 -- Map names invalid
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/247 -- Root name validation on deserialization
 
 Other
 
