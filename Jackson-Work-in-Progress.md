@@ -46,6 +46,7 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (Smile Spec) https://github.com/FasterXML/smile-format-specification/pull/9 -- is Tiny/Short Unicode length explained wrong?
+* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/117 -- `int` vs `ToStringSerializer`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
 ## To Evaluate for 2.12.0-rc2?
