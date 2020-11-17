@@ -45,6 +45,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (Smile Spec) https://github.com/FasterXML/smile-format-specification/pull/9 -- is Tiny/Short Unicode length explained wrong?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/426 -- Polymorphic List deser problems again
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
