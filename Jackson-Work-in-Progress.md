@@ -45,6 +45,8 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2942 -- Coercion vs NaN/Infinity
+     * also: https://github.com/FasterXML/jackson-modules-java8/pull/195 (similar checks)
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/117 -- `int` vs `ToStringSerializer`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
