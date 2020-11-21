@@ -13,7 +13,7 @@ Contents are divided in multiple sections, first in a few kinds of actionable (*
 * Urgent to fix -- security problems, correctness (corruption), reliability (threading/concurrency)
 * Simple to fix -- low(er) hanging fruits that are likely relatively easily fixable (and important enough to include here)
 * Important to fix -- things that important strategically, or highly "voted", but that are more involved to fix/implement.
-
+https://github.com/FasterXML/jackson-modules-base/issues/118
 and then one other theoretically-actionable category:
 
 * Things to contemplate (not easy to fix and not even sure if behavior should change and/or if attempting to fix is worth the hassle or even possible), divided into
@@ -47,7 +47,7 @@ But, currently I think that:
 
 * (scala / jackson-bom) https://github.com/FasterXML/jackson-module-scala/issues/480 -- Drop Scala 2.10 support / jackson-bom entry
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2953 -- Polymorphic, EXISTING_PROPERTY, `@JsonAnyGetter`
-* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/117 -- `int` vs `ToStringSerializer`
+* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/118 -- `int` with `@JsonFormat(shape=String)` not working)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
 ## To Evaluate for 2.12.0-rc2?
@@ -330,6 +330,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/231 -- Type and Object Id (11-Nov-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types (11-Nov-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- `BasicDeserializerFactory._addImplicitConstructorCreators()` (16-Nov-2020)
+* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/117 -- `int` vs `ToStringSerializer` (20-Nov-2020)
 
 ### 3.0
 
