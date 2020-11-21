@@ -45,9 +45,8 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (scala / jackson-bom) https://github.com/FasterXML/jackson-module-scala/issues/480 -- Drop Scala 2.10 support / jackson-bom entry
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2953 -- Polymorphic, EXISTING_PROPERTY, `@JsonAnyGetter`
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2942 -- Coercion vs NaN/Infinity
-     * also: https://github.com/FasterXML/jackson-modules-java8/pull/195 (similar checks)
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/117 -- `int` vs `ToStringSerializer`
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
