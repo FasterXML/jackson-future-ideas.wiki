@@ -47,15 +47,16 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2953 -- Polymorphic, EXISTING_PROPERTY, `@JsonAnyGetter`
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/118 -- `int` with `@JsonFormat(shape=String)` not working)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
 ## To Evaluate for 2.12.0-rc2?
 
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/71 -- Int as hex?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2944 -- `@JsonIdentityInfo` and `@JsonCreator`
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
 ## Urgent/in-flight but waiting for something
 
