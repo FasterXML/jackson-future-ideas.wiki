@@ -50,7 +50,6 @@ But, currently I think that:
 
 ## To Evaluate for 2.12.0-rc2?
 
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/71 -- Int as hex?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2944 -- `@JsonIdentityInfo` and `@JsonCreator`
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
@@ -298,39 +297,11 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (annotations, at first) https://github.com/FasterXML/jackson-annotations/pull/178 -- Maven build, LICENSE (20-Oct-2020)
 * (streaming) https://github.com/FasterXML/jackson-core/pull/647 -- fix an NPE (27-Oct-2020)
 
-### 2.12 (since 2.12.0-rc1, 12-Oct-2020)
+### 2.12 (since 2.12.0-rc2, 15-Nov-2020)
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2878 -- source-incompatible `ObjectMapper.treeToValue()` change (12-Oct-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2880 -- PropertyNamingStrategy constant deprecated in 2.7 (12-Oct-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2775 -- Disabling FAIL_ON_INVALID_SUBTYPE breaks enum deserialization with interfaces (13-Oct-2020)
-* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/127 -- Make JAX-RS impl optional for providers other than JSON too (14-Oct-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2804 -- Exception for "float to int" coercion fail (14-Oct-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1458 -- `@JsonAnyGetter` should be allowed on a field (15-Oct-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2885 -- `JsonNode.canConvertToExactIntegral()` (20-Oct-2020)
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/184 -- `DurationDeserializer` ignores `@JsonFormat.pattern` on property
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/94 -- Deserialization of timestamps with UTC timezone to LocalDateTime doesn't yield correct time (21-Oct-2020)
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/188 -- TimeZone/offset for serialization (22-Oct-2020)
-* (Afterburner) https://github.com/FasterXML/jackson-modules-base/pull/85 -- Blackbird! (22-Oct-2020)
-* (databind) PR by @siy - https://github.com/FasterXML/jackson-databind/pull/2879 -- Strict property ordering for serialization (23-Oct-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2903 -- `CoercionConfig` for Enums (23-Oct-2020)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/500: allow "optional padding" for base64 (not just required/not-allowed choices) (26-Oct-2020)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/175 -- YAMLGenerator.Feature.INDENT_ARRAYS only indents with 1 (26-Oct-2020)
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/pull/222 -- Feature to allow invalid surrogates (28-Oct-2020)
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/189 -- `DurationSerializer` wrt Pattern (28-Oct-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2909 -- `@JsonValue` + Map + include non-empty (31-Oct-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2871 -- `@JsonKey` for Map key config (02-Nov-2020)
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/385 -- Moditect module info for Kotlin (03-Nov-2020)
-* (JAXB annotations) https://github.com/FasterXML/jackson-modules-base/issues/115 -- remove "java.bean.Introspector" dep
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2895 -- static factory methods, unbound `<T>` type variable (06-Nov-2020)
-* (streaming) https://github.com/FasterXML/jackson-core/pull/573 -- configurable filtering (08-Nov-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2925 -- java.sql.Blob (08-Nov-2020)
-* (guava) https://github.com/FasterXML/jackson-datatypes-collections/issues/79 -- NPE due to bad calls for `RangeSet` (09-Nov-2020)
-* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/128 -- Module info changes (10-Nov-2020)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/360 -- write `xsi:nil` (`ToXmlGenerator.Feature.WRITE_NULLS_AS_XSI_NIL` added, implementation not yet) (10-Nov-2020)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/231 -- Type and Object Id (11-Nov-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2811 -- Custom `TypeIdResolver`, generic types (11-Nov-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- `BasicDeserializerFactory._addImplicitConstructorCreators()` (16-Nov-2020)
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/117 -- `int` vs `ToStringSerializer` (20-Nov-2020)
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/71 -- Int as hex? (23-Nov-2020)
 
 ### 3.0
 
