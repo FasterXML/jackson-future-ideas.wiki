@@ -55,7 +55,6 @@ But, currently I think that:
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
 ## Urgent/in-flight but waiting for something
 
@@ -302,6 +301,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- `BasicDeserializerFactory._addImplicitConstructorCreators()` (16-Nov-2020)
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/117 -- `int` vs `ToStringSerializer` (20-Nov-2020)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/71 -- Int as hex? (23-Nov-2020)
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo
 
 ### 3.0
 
