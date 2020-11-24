@@ -45,6 +45,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/130 -- empty String becomes `null` (need to add `YAMLParser.Feature`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2953 -- Polymorphic, EXISTING_PROPERTY, `@JsonAnyGetter`
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/118 -- `int` with `@JsonFormat(shape=String)` not working)
 
