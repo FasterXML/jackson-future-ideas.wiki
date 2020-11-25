@@ -28,9 +28,11 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 ## Last updates
 
+(updated on daily basis so only some of major updates mentioned)
+
+* 16-Nov-2020, tatu: Clean up after `2.12.0-rc2` release
 * 26-Apr-2020, tatu: Clean up after `2.11.0` release
 * 26-Sep-2019, tatu: `2.10.0` (final) released: clear up "recently completed" entries
-* 16-May-2019, tatu: Move now obsolete "recently completed" after 2.9.9 release, to make room
 * 29-Oct-2018, tatu: Create the initial version
 
 ## When will 2.12 and 3.0 be out?
@@ -47,7 +49,6 @@ But, currently I think that:
 
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/228 -- Add support for Floating-Point Numbers and Values with No Content
     * PR? https://github.com/FasterXML/jackson-dataformats-binary/pull/229
-* (databind) PR https://github.com/FasterXML/jackson-databind/pull/2956 -- Add `buildWriter()`
 
 ## To Evaluate for 2.12.0-final?
 
