@@ -48,6 +48,7 @@ But, currently I think that:
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/119 -- PR, Joda 2.9 -> 2.10
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/228 -- Add support for Floating-Point Numbers and Values with No Content
     * PR? https://github.com/FasterXML/jackson-dataformats-binary/pull/229
+* (databind) PR https://github.com/FasterXML/jackson-databind/pull/2956 -- Add `buildWriter()`
 
 ## To Evaluate for 2.12.0-final?
 
