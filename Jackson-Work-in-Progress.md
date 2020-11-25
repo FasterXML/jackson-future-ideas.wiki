@@ -46,11 +46,12 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/119 -- PR, Joda 2.9 -> 2.10
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/228 -- Add support for Floating-Point Numbers and Values with No Content
+    * PR? https://github.com/FasterXML/jackson-dataformats-binary/pull/229
 
 ## To Evaluate for 2.12.0-final?
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2944 -- `@JsonIdentityInfo` and `@JsonCreator`
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/228 -- Add support for Floating-Point Numbers and Values with No Content
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
