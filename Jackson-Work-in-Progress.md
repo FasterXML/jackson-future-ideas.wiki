@@ -46,6 +46,7 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2953 -- Polymorphic, EXISTING_PROPERTY, `@JsonAnyGetter`
+* (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/119 -- PR, Joda 2.9 -> 2.10
 
 ## To Evaluate for 2.12.0-final?
 
