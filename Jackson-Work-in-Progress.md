@@ -50,6 +50,7 @@ But, currently I think that:
 ## To Evaluate for 2.12.0-final?
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2944 -- `@JsonIdentityInfo` and `@JsonCreator`
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/228 -- Add support for Floating-Point Numbers and Values with No Content
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
