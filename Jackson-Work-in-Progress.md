@@ -52,8 +52,6 @@ But, currently I think that:
 
 ## To Evaluate for 2.12.0-final?
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2944 -- `@JsonIdentityInfo` and `@JsonCreator`
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/2958
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
@@ -305,6 +303,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/130 -- empty String becomes `null` (need to add `YAMLParser.Feature` (23-Nov-2020)
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/118 -- `int` with `@JsonFormat(shape=String)` not working) (24-Nov-2020)
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/119 -- PR, Joda 2.9 -> 2.10 (25-Nov-2020)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2944 -- `@JsonIdentityInfo` and `@JsonCreator`
 
 ### 3.0
 
