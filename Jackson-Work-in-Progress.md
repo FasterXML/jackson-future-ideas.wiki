@@ -47,6 +47,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/50 -- SmileParser doesn't honor USE_THREAD_LOCAL_FOR_BUFFER_RECYCLING
 
 ## To Evaluate for 2.12.0-final?
 
