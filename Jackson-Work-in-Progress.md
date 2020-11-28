@@ -47,8 +47,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/228 -- Add support for Floating-Point Numbers and Values with No Content
-    * PR? https://github.com/FasterXML/jackson-dataformats-binary/pull/229
 
 ## To Evaluate for 2.12.0-final?
 
@@ -304,6 +302,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/118 -- `int` with `@JsonFormat(shape=String)` not working) (24-Nov-2020)
 * (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/119 -- PR, Joda 2.9 -> 2.10 (25-Nov-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2944 -- `@JsonIdentityInfo` and `@JsonCreator`
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/228 -- Add support for Floating-Point Numbers and Values with No Content (27-Nov-2020)
 
 ### 3.0
 
