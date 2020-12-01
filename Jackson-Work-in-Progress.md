@@ -30,7 +30,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 (updated on daily basis so only some of major updates mentioned)
 
-* 16-Nov-2020, tatu: Clean up after `2.12.0-rc2` release
+* 01-Dec-2020, tatu: Clean up after `2.12.0` release
 * 26-Apr-2020, tatu: Clean up after `2.11.0` release
 * 26-Sep-2019, tatu: `2.10.0` (final) released: clear up "recently completed" entries
 * 29-Oct-2018, tatu: Create the initial version
@@ -47,20 +47,23 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-## To Evaluate for 2.12.0-final?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2920 -- Release 2.10.5.1 (after 2.12.0)
+
+## For 2.12.1?
+
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Max lengths for things
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
+* (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
+
+## Missed 2.12, waiting for something
 
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
-* (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
-
-## Urgent/in-flight but waiting for something
-
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * State?
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
     * Need tests, questions about API compatibility
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2920 -- Release 2.10.5.1 (after 2.12.0)
 
 ## Work-in-progress
 
@@ -153,8 +156,6 @@ Deferred:
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/164 -- reader/writer schema, union
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 * CBOR
-    * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Max lengths for things
-    * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
 * CSV
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/176 -- Allow skipping first line of input file
@@ -281,27 +282,13 @@ Another dimension of things to work is... documentation.
 
 Here are things since April 26, 2020 (time of 2.11.0 release)
 
-### 2.9
-
-### 2.10
-
 ### 2.11 (since 2.11.3)
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/428 -- WINDOWS-1252 encoding (16-Oct-2020)
 * (annotations, at first) https://github.com/FasterXML/jackson-annotations/pull/178 -- Maven build, LICENSE (20-Oct-2020)
 * (streaming) https://github.com/FasterXML/jackson-core/pull/647 -- fix an NPE (27-Oct-2020)
 
-### 2.12 (since 2.12.0-rc2, 15-Nov-2020)
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- `BasicDeserializerFactory._addImplicitConstructorCreators()` (16-Nov-2020)
-* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/117 -- `int` vs `ToStringSerializer` (20-Nov-2020)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/71 -- Int as hex? (23-Nov-2020)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/232 -- YAML: Typed object throws "Missing type id" when annotated with @JsonIdentityInfo (23-Nov-2020)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/130 -- empty String becomes `null` (need to add `YAMLParser.Feature` (23-Nov-2020)
-* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/118 -- `int` with `@JsonFormat(shape=String)` not working) (24-Nov-2020)
-* (joda) https://github.com/FasterXML/jackson-datatype-joda/pull/119 -- PR, Joda 2.9 -> 2.10 (25-Nov-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2944 -- `@JsonIdentityInfo` and `@JsonCreator`
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/228 -- Add support for Floating-Point Numbers and Values with No Content (27-Nov-2020)
+### 2.12 (since 2.12.0, 29-Nov-2020)
 
 ### 3.0
 
