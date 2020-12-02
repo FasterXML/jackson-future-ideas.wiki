@@ -6,10 +6,10 @@ Note that there is also a complementary set of things core developers may eventu
 https://github.com/FasterXML/jackson-dataformat-xml/issues/432
 [New Contributor Friendly Issues](https://github.com/FasterXML/jackson/wiki/Issues-For-New-Contributors)
 
-Contents are divided in multiple sections, first in a few kinds of actionable (*) things:
+Contents are divided in multiple sections, first in a few kinds of actionable (*) things. Specific breakdown varies but is along lines of:
 
 * Things to evaluate -- haven't yet had a chance to fully grok
-* Next up -- items to start work on (or being worked on)
+* Actively worked on -- items to start work on (or being worked on)
 * Urgent to fix -- security problems, correctness (corruption), reliability (threading/concurrency)
 * Simple to fix -- low(er) hanging fruits that are likely relatively easily fixable (and important enough to include here)
 * Important to fix -- things that important strategically, or highly "voted", but that are more involved to fix/implement.
