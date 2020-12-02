@@ -54,12 +54,12 @@ But, currently I think that:
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new CoercionConfig
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2962 -- Deserializing a `Number` throws `MismatchedInputException` in Jackson 2.12.0 
 
-## For 2.12.1?
+## Possibly for 2.12.x?
 
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
-## Missed 2.12, waiting for something
+## Missed 2.12, re-evaluate
 
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
