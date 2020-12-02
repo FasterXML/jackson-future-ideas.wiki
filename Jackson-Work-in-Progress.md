@@ -47,7 +47,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (jaxrs) https://github.com/FasterXML/jackson-jaxrs-providers/pull/131 -- Dependabot, Jetty -> 2.11?
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
     * should probably go in 2.11.4
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Unchecked allocation of byte buffer can cause java.lang.OutOfMemoryError exception
