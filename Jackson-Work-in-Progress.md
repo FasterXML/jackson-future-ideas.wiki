@@ -50,6 +50,7 @@ But, currently I think that:
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
     * should probably go in 2.11.4
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Unchecked allocation of byte buffer can cause java.lang.OutOfMemoryError exception
+* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new CoercionConfi
 
 ## For 2.12.1?
 
