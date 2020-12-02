@@ -92,6 +92,9 @@ Misc non-Jackson:
 
 #### 2.13 / databind
 
+* PRs:
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2951 -- Inverse access of `@JsonProperty(access=)` so it can work differently on server side and client side
+        * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2966
 * Databind, important, "most wanted":
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2045 -- `@PreSerialize` / `@PostDeserialize` method annotations
     * (databind) `JsonNodeFeature`? [JSTEP-3](https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-3)
