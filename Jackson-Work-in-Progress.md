@@ -52,6 +52,7 @@ But, currently I think that:
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Unchecked allocation of byte buffer can cause java.lang.OutOfMemoryError exception
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new CoercionConfig
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2962 -- Deserializing a `Number` throws `MismatchedInputException` in Jackson 2.12.0 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2961 -- 2 creators (annotated factory method; public constructor); only annotated one discovered.
 
 ## Possibly for 2.12.x?
 
