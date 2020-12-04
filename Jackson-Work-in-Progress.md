@@ -48,9 +48,8 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
-    * should probably go in 2.11.4
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Unchecked allocation of byte buffer can cause java.lang.OutOfMemoryError exception
-* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new CoercionConfig
+* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2962 -- Deserializing a `Number` throws `MismatchedInputException` in Jackson 2.12.0 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2961 -- 2 creators (annotated factory method; public constructor); only annotated one discovered.
 
