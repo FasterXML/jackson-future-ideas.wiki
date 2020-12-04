@@ -55,6 +55,7 @@ But, currently I think that:
 
 ## Possibly for 2.12.x?
 
+* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/232 -- New Type ID handling
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
