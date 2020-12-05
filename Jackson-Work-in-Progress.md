@@ -48,7 +48,6 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Unchecked allocation of byte buffer can cause java.lang.OutOfMemoryError exception
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2962 -- Deserializing a `Number` throws `MismatchedInputException` in Jackson 2.12.0 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2961 -- 2 creators (annotated factory method; public constructor); only annotated one discovered.
@@ -296,6 +295,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/428 -- WINDOWS-1252 encoding (16-Oct-2020)
 * (annotations, at first) https://github.com/FasterXML/jackson-annotations/pull/178 -- Maven build, LICENSE (20-Oct-2020)
 * (streaming) https://github.com/FasterXML/jackson-core/pull/647 -- fix an NPE (27-Oct-2020)
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Unchecked allocation of byte buffer can cause java.lang.OutOfMemoryError exception (04-Dec-2020)
 
 ### 2.12 (since 2.12.0, 29-Nov-2020)
 
