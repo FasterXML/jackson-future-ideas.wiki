@@ -49,7 +49,6 @@ But, currently I think that:
 
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2962 -- Deserializing a `Number` throws `MismatchedInputException` in Jackson 2.12.0 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2961 -- 2 creators (annotated factory method; public constructor); only annotated one discovered.
 
 ## Possibly for 2.12.x?
@@ -301,6 +300,8 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Unchecked allocation of byte buffer can cause java.lang.OutOfMemoryError exception (04-Dec-2020)
 
 ### 2.12 (since 2.12.0, 29-Nov-2020)
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2962 -- Deserializing a `Number` throws `MismatchedInputException` in Jackson 2.12.0  (05-Dec-2020)
 
 ### 3.0
 
