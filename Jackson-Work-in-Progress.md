@@ -49,8 +49,6 @@ But, currently I think that:
 
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/232 -- New Type ID handling
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2961 -- 2 creators (annotated factory method; public constructor); only annotated one discovered.
-    * Original issue was same as #2962 (and fixed now), but looks like there is residual secondary issue
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2973 -- `StringDeserializer`, `DeserializationProblemHandler` not called for JSON Object
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2974 -- `java.lang.Record`, `@JsonSetter(nulls = ...)`
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
