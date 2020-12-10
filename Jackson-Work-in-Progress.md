@@ -53,6 +53,7 @@ But, currently I think that:
 
 ## Possibly for 2.12.x?
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
