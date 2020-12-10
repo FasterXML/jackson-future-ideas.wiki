@@ -47,7 +47,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/232 -- New Type ID handling
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2974 -- `java.lang.Record`, `@JsonSetter(nulls = ...)`
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
@@ -302,7 +301,8 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 ### 2.12 (since 2.12.0, 29-Nov-2020)
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2962 -- Deserializing a `Number` throws `MismatchedInputException` in Jackson 2.12.0  (05-Dec-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2973 -- `StringDeserializer`, `DeserializationProblemHandler` not called for JSON Object
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2973 -- `StringDeserializer`, `DeserializationProblemHandler` not called for JSON Object (08-Dec-2020)
+* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/232 -- New Type ID handling (09-Dec-2020)
 
 ### 3.0
 
