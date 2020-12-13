@@ -47,6 +47,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2983 -- Auto-detection of Java 8 date/time module.
 * (integ-test) https://github.com/FasterXML/jackson-integration-tests/pull/7 -- Kotlin/XML regression wrt 2.12.0
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2979 -- PR for property rename/trim ordering
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2978 -- `BigDecimal` creator
