@@ -49,12 +49,15 @@ But, currently I think that:
 
 * (CVE, databind) https://github.com/FasterXML/jackson-databind/issues/2986 -- polymorphic deser
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2983 -- Auto-detection of Java 8 date/time module.
+    * Can not yet reproduce. :-(
 * (integ-test) https://github.com/FasterXML/jackson-integration-tests/pull/7 -- Kotlin/XML regression wrt 2.12.0
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2979 -- PR for property rename/trim ordering
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2978 -- `BigDecimal` creator
      * Related PR: https://github.com/FasterXML/jackson-databind/pull/2982
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2974 -- `java.lang.Record`, `@JsonSetter(nulls = ...)`
+* Records:
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2974 -- `java.lang.Record`, `@JsonSetter(nulls = ...)`
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2980 -- Deserializing to single-value Record from scalar values
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/18 -- JAXB/XmlRootElement, namespace.
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/437 -- Root-level POJO, `null` handling
