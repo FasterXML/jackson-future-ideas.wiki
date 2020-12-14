@@ -57,7 +57,6 @@ But, currently I think that:
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig`
 * Records:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2974 -- `java.lang.Record`, `@JsonSetter(nulls = ...)`
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2980 -- Deserializing to single-value Record from scalar values
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/18 -- JAXB/XmlRootElement, namespace.
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/437 -- Root-level POJO, `null` handling
