@@ -48,6 +48,7 @@ But, currently I think that:
 ## Urgent/in-flight things
 
 * (CVE, databind) https://github.com/FasterXML/jackson-databind/issues/2986 -- polymorphic deser
+* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2983 -- Auto-detection of Java 8 date/time module.
     * Can not yet reproduce. :-(
 * (integ-test) https://github.com/FasterXML/jackson-integration-tests/pull/7 -- Kotlin/XML regression wrt 2.12.0
