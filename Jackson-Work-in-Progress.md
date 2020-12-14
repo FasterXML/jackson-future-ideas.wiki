@@ -56,6 +56,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2974 -- `java.lang.Record`, `@JsonSetter(nulls = ...)`
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/18 -- JAXB/XmlRootElement, namespace.
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/437 -- Root-level POJO, `null` handling
 
 ## Possibly for 2.12.x?
 
