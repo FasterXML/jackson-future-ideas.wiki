@@ -49,8 +49,6 @@ But, currently I think that:
 
 * (CVE, databind) https://github.com/FasterXML/jackson-databind/issues/2986 -- polymorphic deser
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2983 -- Auto-detection of Java 8 date/time module.
-    * Can not yet reproduce. :-(
 * (integ-test) https://github.com/FasterXML/jackson-integration-tests/pull/7 -- Kotlin/XML regression wrt 2.12.0
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2979 -- PR for property rename/trim ordering
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2978 -- `BigDecimal` creator
@@ -58,9 +56,15 @@ But, currently I think that:
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig`
 * Records:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2974 -- `java.lang.Record`, `@JsonSetter(nulls = ...)`
-* (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/18 -- JAXB/XmlRootElement, namespace.
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/437 -- Root-level POJO, `null` handling
+
+## Was urgent but waiting for something
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2983 -- Auto-detection of Java 8 date/time module.
+    * Can not yet reproduce. :-(
+* (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
+    * Anything more that can be done... ?
 
 ## Possibly for 2.12.x?
 
