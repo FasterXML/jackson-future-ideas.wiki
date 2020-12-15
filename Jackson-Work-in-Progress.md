@@ -54,8 +54,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2978 -- `BigDecimal` creator
      * Related PR: https://github.com/FasterXML/jackson-databind/pull/2982
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig`
-* Records:
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2974 -- `java.lang.Record`, `@JsonSetter(nulls = ...)`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/18 -- JAXB/XmlRootElement, namespace.
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/437 -- Root-level POJO, `null` handling
 
@@ -81,6 +79,8 @@ But, currently I think that:
     * State?
 * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
     * Need tests, questions about API compatibility
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2974 -- `java.lang.Record`, `@JsonSetter(nulls = ...)` (for 2.13?)
+
 
 ## Work-in-progress
 
