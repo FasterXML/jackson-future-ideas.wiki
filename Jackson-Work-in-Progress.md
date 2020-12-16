@@ -47,7 +47,6 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
-* (CVE, databind) https://github.com/FasterXML/jackson-databind/issues/2986 -- polymorphic deser
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
 * (integ-test) https://github.com/FasterXML/jackson-integration-tests/pull/7 -- Kotlin/XML regression wrt 2.12.0
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2979 -- PR for property rename/trim ordering
@@ -306,12 +305,9 @@ Another dimension of things to work is... documentation.
 
 Here are things since April 26, 2020 (time of 2.11.0 release)
 
-### 2.11 (since 2.11.3)
+### pre-2.12
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/428 -- WINDOWS-1252 encoding (16-Oct-2020)
-* (annotations, at first) https://github.com/FasterXML/jackson-annotations/pull/178 -- Maven build, LICENSE (20-Oct-2020)
-* (streaming) https://github.com/FasterXML/jackson-core/pull/647 -- fix an NPE (27-Oct-2020)
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/186 -- Unchecked allocation of byte buffer can cause java.lang.OutOfMemoryError exception (04-Dec-2020)
+* (CVE, databind) https://github.com/FasterXML/jackson-databind/issues/2986 -- polymorphic deser (15-Dec-2020)
 
 ### 2.12 (since 2.12.0, 29-Nov-2020)
 
