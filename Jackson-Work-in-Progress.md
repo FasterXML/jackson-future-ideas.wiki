@@ -51,7 +51,6 @@ But, currently I think that:
 * (integ-test) https://github.com/FasterXML/jackson-integration-tests/pull/7 -- Kotlin/XML regression wrt 2.12.0
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2979 -- PR for property rename/trim ordering
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig`
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/437 -- Root-level POJO, `null` handling
 
 ## Was urgent but waiting for something
 
