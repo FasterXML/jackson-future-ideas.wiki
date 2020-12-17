@@ -54,8 +54,6 @@ But, currently I think that:
 
 ## Was urgent but waiting for something
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2983 -- Auto-detection of Java 8 date/time module.
-    * Can not yet reproduce. :-(
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
     * Anything more that can be done... ?
 
