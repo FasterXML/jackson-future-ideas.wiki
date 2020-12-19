@@ -47,6 +47,7 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (joda) PR https://github.com/FasterXML/jackson-datatype-joda/pull/120 -- Cache with format offset parsed
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
 * (integ-test) https://github.com/FasterXML/jackson-integration-tests/pull/7 -- Kotlin/XML regression wrt 2.12.0
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2979 -- PR for property rename/trim ordering
