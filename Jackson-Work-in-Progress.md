@@ -54,7 +54,6 @@ But, currently I think that:
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
 * (integ-test) https://github.com/FasterXML/jackson-integration-tests/pull/7 -- Kotlin/XML regression wrt 2.12.0
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2979 -- PR for property rename/trim ordering
-* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
     * For 2.12.1, "dark launch"
 
@@ -315,6 +314,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/232 -- New Type ID handling (09-Dec-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2978 -- `BigDecimal` creator (15-Dec-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2990 -- BasicClassIntrospector changes (18-Dec-2020)
+* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig` (18-Dec-2020)
 
 ### 3.0
 
