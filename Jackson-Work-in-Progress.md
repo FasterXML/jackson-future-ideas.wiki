@@ -47,6 +47,8 @@ But, currently I think that:
 
 ## Urgent/in-flight things
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/437 -- something about nulls?
+    * Test case: https://github.com/ilgrosso/jackson-dataformat-xml-437
 * (joda) PR https://github.com/FasterXML/jackson-datatype-joda/pull/120 -- Cache with format offset parsed
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
