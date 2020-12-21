@@ -49,7 +49,6 @@ But, currently I think that:
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/437 -- something about nulls?
     * Test case: https://github.com/ilgrosso/jackson-dataformat-xml-437
-* (joda) PR https://github.com/FasterXML/jackson-datatype-joda/pull/120 -- Cache with format offset parsed
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
 * (integ-test) https://github.com/FasterXML/jackson-integration-tests/pull/7 -- Kotlin/XML regression wrt 2.12.0
@@ -320,6 +319,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2978 -- `BigDecimal` creator (15-Dec-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2990 -- BasicClassIntrospector changes (18-Dec-2020)
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig` (18-Dec-2020)
+* (joda) PR https://github.com/FasterXML/jackson-datatype-joda/pull/120 -- Cache with format offset parsed (20-Dec-2020)
 
 ### 3.0
 
