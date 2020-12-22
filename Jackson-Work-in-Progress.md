@@ -45,7 +45,7 @@ But, currently I think that:
 * 2.12 should be released during 2020, before end of November
 * 3.0 could get close to release candidates during mid 2020 (Q2/Q3?)
 
-## Fixed likely for 2.12
+## Fix likely for 2.12
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/437 -- something about nulls?
     * Test case: https://github.com/ilgrosso/jackson-dataformat-xml-437
@@ -55,6 +55,9 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2979 -- PR for property rename/trim ordering
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
     * For 2.12.1, "dark launch"
+
+
+## Misc other in 2.12 timeframe?
 
 * ND4j:
    * https://github.com/deeplearning4j/nd4j/issues/2871 -- Jackson 2.9.5 version upgrade
