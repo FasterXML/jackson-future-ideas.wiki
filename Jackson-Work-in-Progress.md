@@ -47,12 +47,10 @@ But, currently I think that:
 
 ## Fix likely for 2.12
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/437 -- something about nulls?
-    * Test case: https://github.com/ilgrosso/jackson-dataformat-xml-437
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
-* (integ-test) https://github.com/FasterXML/jackson-integration-tests/pull/7 -- Kotlin/XML regression wrt 2.12.0
+    * Need PR for transformer wrt OSGi metadata
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
     * For 2.12.1, "dark launch"
 
@@ -66,6 +64,8 @@ But, currently I think that:
 
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
     * Anything more that can be done... ?
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/437 -- something about nulls?
+    * Test case: https://github.com/ilgrosso/jackson-dataformat-xml-437 -- but no fails?
 
 ## Possibly for 2.12.x?
 
