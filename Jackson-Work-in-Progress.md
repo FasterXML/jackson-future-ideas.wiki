@@ -75,7 +75,13 @@ But, currently I think that:
 
 ## For 2.13 when we get there:
 
-## Missed 2.12, re-evaluate
+### Short-term improvements:
+
+* Databind usability improvements:
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3001 -- MapperBuilder.defaulAttributes(ContextAttributes)
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3002 -- DeserializationContext.treeToValue(JsonNode, Class/JavaType)
+
+### Missed 2.12, re-evaluate
 
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
