@@ -47,7 +47,7 @@ But, currently I think that:
 
 ## Fix likely for 2.12
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
+* (blackbird) https://github.com/FasterXML/jackson-modules-base/issues/123 -- Problem with non-void returning method
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
@@ -80,6 +80,9 @@ But, currently I think that:
 * Databind usability improvements:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3001 -- MapperBuilder.defaulAttributes(ContextAttributes)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3002 -- DeserializationContext.treeToValue(JsonNode, Class/JavaType)
+
+* Creator problems:
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
 
 ### Missed 2.12, re-evaluate
 
