@@ -47,7 +47,6 @@ But, currently I think that:
 
 ## Fix likely for 2.12
 
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/402 -- Java module system, remove `java.base`?
 * (blackbird) https://github.com/FasterXML/jackson-modules-base/issues/123 -- Problem with non-void returning method
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
@@ -337,6 +336,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig` (18-Dec-2020)
 * (joda) PR https://github.com/FasterXML/jackson-datatype-joda/pull/120 -- Cache with format offset parsed (20-Dec-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2979 -- PR for property rename/trim ordering (21-Dec-2020)
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/402 -- Java module system, remove `java.base` (30-Dec-2020)
 
 ### 3.0
 
