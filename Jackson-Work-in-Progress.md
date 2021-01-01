@@ -47,8 +47,6 @@ But, currently I think that:
 
 ## Fix likely for 2.12
 
-* (databind/cve) https://github.com/FasterXML/jackson-databind/issues/3003 -- (CVE) wrt Xalan-embedded
-* (databind/cve) https://github.com/FasterXML/jackson-databind/issues/3004 -- more potential DBCP class(es)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/402 -- Java module system, remove `java.base`?
 * (blackbird) https://github.com/FasterXML/jackson-modules-base/issues/123 -- Problem with non-void returning method
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
@@ -326,6 +324,8 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 ### pre-2.12
 
 * (CVE, databind) https://github.com/FasterXML/jackson-databind/issues/2986 -- polymorphic deser (15-Dec-2020)
+* (CVE, databind) https://github.com/FasterXML/jackson-databind/issues/3003 -- (CVE) wrt Xalan-embedded (31-Dec-2020)
+* (CVE, databind) https://github.com/FasterXML/jackson-databind/issues/3004 -- more potential DBCP class(es) (31-Dec-2020)
 
 ### 2.12 (since 2.12.0, 29-Nov-2020)
 
