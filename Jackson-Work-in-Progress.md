@@ -47,7 +47,8 @@ But, currently I think that:
 
 ## Fix likely for 2.12
 
-* (databind/cve) https://github.com/FasterXML/jackson-databind/issues/3003 -- (CVE)
+* (databind/cve) https://github.com/FasterXML/jackson-databind/issues/3003 -- (CVE) wrt Xalan-embedded
+* (databind/cve) https://github.com/FasterXML/jackson-databind/issues/3004 -- more potential DBCP class(es)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/402 -- Java module system, remove `java.base`?
 * (blackbird) https://github.com/FasterXML/jackson-modules-base/issues/123 -- Problem with non-void returning method
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
