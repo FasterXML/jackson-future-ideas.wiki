@@ -65,8 +65,6 @@ But, currently I think that:
 
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
     * Anything more that can be done... ?
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/437 -- something about nulls?
-    * Test case: https://github.com/ilgrosso/jackson-dataformat-xml-437 -- but no fails?
 
 ## Possibly for 2.12.x?
 
