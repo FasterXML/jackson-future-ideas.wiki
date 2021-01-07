@@ -47,7 +47,9 @@ But, currently I think that:
 
 ## Fix likely for 2.12
 
-* (blackbird) https://github.com/FasterXML/jackson-modules-base/issues/123 -- Problem with non-void returning method
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/196
+    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/197
+    * Need CLA
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
