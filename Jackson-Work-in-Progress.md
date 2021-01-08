@@ -47,7 +47,6 @@ But, currently I think that:
 
 ## Fix likely for 2.12
 
-* (json-p/jsr-353) https://github.com/FasterXML/jackson-datatypes-misc/issues/7 -- wrong module id
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/196
     * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/198
     * CLA received
@@ -344,6 +343,7 @@ Here are things since April 26, 2020 (time of 2.11.0 release)
 * (joda) PR https://github.com/FasterXML/jackson-datatype-joda/pull/120 -- Cache with format offset parsed (20-Dec-2020)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2979 -- PR for property rename/trim ordering (21-Dec-2020)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/402 -- Java module system, remove `java.base` (30-Dec-2020)
+* (json-p/jsr-353) https://github.com/FasterXML/jackson-datatypes-misc/issues/7 -- wrong module id (08-Jan-2020)
 
 ### 3.0
 
