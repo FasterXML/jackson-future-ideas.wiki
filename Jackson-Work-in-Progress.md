@@ -77,12 +77,18 @@ But, currently I think that:
 
 ### Short-term improvements:
 
-* Databind usability improvements:
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/3001 -- MapperBuilder.defaulAttributes(ContextAttributes)
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/3002 -- DeserializationContext.treeToValue(JsonNode, Class/JavaType)
+Databind usability improvements:
 
-* Creator problems:
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3001 -- MapperBuilder.defaulAttributes(ContextAttributes)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3002 -- DeserializationContext.treeToValue(JsonNode, Class/JavaType)
+
+Creator problems:
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
+
+Cleanup:
+
+* https://github.com/FasterXML/jackson-databind/issues/3011 -- "Collections.xxxMap()" etc 
 
 ### Missed 2.12, re-evaluate
 
