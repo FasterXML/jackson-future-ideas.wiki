@@ -49,7 +49,7 @@ But, currently I think that:
 
 * (json-p/jsr-353) https://github.com/FasterXML/jackson-datatypes-misc/issues/7 -- wrong module id
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/196
-    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/197
+    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/198
     * CLA received
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
