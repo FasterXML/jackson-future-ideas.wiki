@@ -101,7 +101,6 @@ Cleanup:
     * Need tests, questions about API compatibility
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2974 -- `java.lang.Record`, `@JsonSetter(nulls = ...)` (for 2.13?)
 
-
 ## Work-in-progress
 
 Misc non-Jackson:
@@ -202,6 +201,7 @@ Deferred:
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 * CBOR
 * CSV
+    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/238 -- JsonView for `CsvSchema`?
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/176 -- Allow skipping first line of input file
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
