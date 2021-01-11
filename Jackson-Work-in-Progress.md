@@ -198,7 +198,6 @@ Deferred:
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/165 -- missing default value for `Map`
 * CBOR
 * CSV
-    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/238 -- JsonView for `CsvSchema`?
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/176 -- Allow skipping first line of input file
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
