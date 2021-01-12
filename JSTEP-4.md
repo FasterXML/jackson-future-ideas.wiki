@@ -4,8 +4,11 @@
 
 Related implementation issues:
 
-* Streaming: https://github.com/FasterXML/jackson-core/issues/640
-* Databind: https://github.com/FasterXML/jackson-databind/issues/2177
+* Streaming:
+    * https://github.com/FasterXML/jackson-core/issues/640 -- Add `JacksonException` type (complete in 2.12)
+    * https://github.com/FasterXML/jackson-core/issues/661 -- Convert core to not throw `IOException`s (WIP, January 2021)    
+* Databind:
+    * https://github.com/FasterXML/jackson-databind/issues/2177 --
 
 ## Author
 
