@@ -47,6 +47,7 @@ But, currently I think that:
 
 ## Fix likely for 2.12
 
+* (datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/8 -- Avoid NPE with validation
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/409 -- Missing exports in `module-info`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/445 -- `java.lang.Object`, multiple unwrapped collections
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/236 -- ArrayIndexOutOfBounds for short String
