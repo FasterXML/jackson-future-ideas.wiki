@@ -10,7 +10,8 @@ Related implementation issues:
 * Databind:
     * https://github.com/FasterXML/jackson-databind/issues/2177 -- Change parent type of `JsonProcessingException` to be `RuntimeException` (branch `exp/jstep-4-for-3.0`)
 * Other modules:
-    * https://github.com/FasterXML/jackson-module-scala/issues/494
+    * Kotlin: https://github.com/FasterXML/jackson-module-kotlin/issues/410
+    * Scala: https://github.com/FasterXML/jackson-module-scala/issues/494
 
 ## Author
 
