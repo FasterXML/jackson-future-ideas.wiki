@@ -8,7 +8,7 @@ Related implementation issues:
     * https://github.com/FasterXML/jackson-core/issues/640 -- Add `JacksonException` type (complete in 2.12)
     * https://github.com/FasterXML/jackson-core/issues/661 -- Convert core to not throw `IOException`s (WIP, January 2021)    
 * Databind:
-    * https://github.com/FasterXML/jackson-databind/issues/2177 --
+    * https://github.com/FasterXML/jackson-databind/issues/2177 -- Change parent type of `JsonProcessingException` to be `RuntimeException`
 
 ## Author
 
