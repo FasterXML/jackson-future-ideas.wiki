@@ -38,10 +38,10 @@ An alternative would be for it to extend `UncheckedIOException` (an existing JDK
 
 One thing to consider when wrapping low-level `IOException` from `InputStream` and `OutputStream` is whether to:
 
-1. Throw a new type of subtype of `JacksonException` (`JacksonIOException`), OR
+1. Throw a new type of subtype of `JacksonException` (`WrappedIOException`), OR
 2. Wrap these as `UncheckedIOException`s and only make Jackson's "own" exception (thrown by it directly, not by wrapping) be subtypes of `JacksonException`
 
-Although both approaches would work,  our current thinking is to go with (1).
+Although both approaches would work, the plan is to go with (1).
 
 ### Mapping existing exception hierarchy to new hierarchy
 
@@ -55,11 +55,12 @@ We should probably do something in-between, to try to balance convenience of upg
 Here are currently proposed changes to naming:
 
 * Streaming:
-    * `JsonProcessingException` -> `StreamProcessingException`
+    * `JsonProcessingException` -> deprecate (or remove?)
     * `JsonParseException` -> `StreamReadException`
     * `JsonGenerationException` -> `StreamWriteException`
 * Databind:
-    * `JsonMappingException` -> `DatabindException`
+    * `JsonMappingException` -> deprecate (or remove?)
+    * replace with `DatabindException`
 
 ### Open Issues
 
