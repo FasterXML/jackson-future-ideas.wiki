@@ -6,12 +6,13 @@ Related implementation issues:
 
 * Streaming:
     * https://github.com/FasterXML/jackson-core/issues/640 -- Add `JacksonException` type (complete in 2.12) 
-    * https://github.com/FasterXML/jackson-core/issues/661 -- Convert core to not throw `IOException`s (branch `exp/jstep-4-for-3.0`)
+    * https://github.com/FasterXML/jackson-core/issues/661 -- Convert core to not throw `IOException`s
+    * https://github.com/FasterXML/jackson-core/issues/668 -- Add `JacksonException.Reference` (demote from `JsonMappingException`)
 * Databind:
-    * https://github.com/FasterXML/jackson-databind/issues/2177 -- Change parent type of `JsonProcessingException` to be `RuntimeException` (branch `exp/jstep-4-for-3.0`)
-* Other modules:
-    * Kotlin: https://github.com/FasterXML/jackson-module-kotlin/issues/410
-    * Scala: https://github.com/FasterXML/jackson-module-scala/issues/494
+    * https://github.com/FasterXML/jackson-databind/issues/2177 -- Change parent type of `JsonProcessingException` to be `RuntimeException`
+* Other modules: 
+    * Kotlin: https://github.com/FasterXML/jackson-module-kotlin/issues/410 -- no issues, fine as-is?
+    * Scala: https://github.com/FasterXML/jackson-module-scala/issues/494 -- no issues, fine as-is?
 
 ## Author
 
