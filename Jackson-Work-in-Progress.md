@@ -45,6 +45,10 @@ But, currently I think that:
 * 2.12 should be released during 2020, before end of November
 * 3.0 could get close to release candidates during mid 2020 (Q2/Q3?)
 
+## On-going 2.13/3.0 work:
+
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/240 -- refactor `CsvMappingException`
+
 ## Fix likely for 2.12
 
 * (jackson-databind) https://github.com/FasterXML/jackson-databind/issues/3022 -- Not copying "array delegate deserializer" / ignorable properties or something
