@@ -47,7 +47,7 @@ But, currently I think that:
 
 ## On-going 2.13/3.0 work:
 
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/240 -- refactor `CsvMappingException`
+* (core) https://github.com/FasterXML/jackson-core/issues/663 -- Rename `JsonEOFException` as `EndOfContentException`
 
 ## Fix likely for 2.12
 
@@ -332,29 +332,15 @@ Another dimension of things to work is... documentation.
 
 ## Recently completed
 
-Here are things since April 26, 2020 (time of 2.11.0 release)
+Here are things since ~January 2021.
 
-### pre-2.12
+### pre-2.12 (since 08-Jan-2021)
 
-* (CVE, databind) https://github.com/FasterXML/jackson-databind/issues/2986 -- polymorphic deser (15-Dec-2020)
-* (CVE, databind) https://github.com/FasterXML/jackson-databind/issues/3003 -- (CVE) wrt Xalan-embedded (31-Dec-2020)
-* (CVE, databind) https://github.com/FasterXML/jackson-databind/issues/3004 -- more potential DBCP class(es) (31-Dec-2020)
-
-### 2.12 (since 2.12.0, 29-Nov-2020)
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2962 -- Deserializing a `Number` throws `MismatchedInputException` in Jackson 2.12.0  (05-Dec-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2973 -- `StringDeserializer`, `DeserializationProblemHandler` not called for JSON Object (08-Dec-2020)
-* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/232 -- New Type ID handling (09-Dec-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2978 -- `BigDecimal` creator (15-Dec-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2990 -- BasicClassIntrospector changes (18-Dec-2020)
-* (afterburner) https://github.com/FasterXML/jackson-modules-base/issues/120 -- Afterburner does not support the new `CoercionConfig` (18-Dec-2020)
-* (joda) PR https://github.com/FasterXML/jackson-datatype-joda/pull/120 -- Cache with format offset parsed (20-Dec-2020)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2979 -- PR for property rename/trim ordering (21-Dec-2020)
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/402 -- Java module system, remove `java.base` (30-Dec-2020)
-* (json-p/jsr-353) https://github.com/FasterXML/jackson-datatypes-misc/issues/7 -- wrong module id (08-Jan-2020)
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/196 -- not applying overrides (08-Jan-2020)
+### 2.12 (since 2.12.1, 08-Jan-2021)
 
 ### 3.0
+
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/240 -- refactor `CsvMappingException` (23-Jan-2021)
 
 ### Other
 
