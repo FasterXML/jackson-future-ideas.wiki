@@ -48,6 +48,7 @@ But, currently I think that:
 ## On-going 2.13/3.0 work:
 
 * (core) https://github.com/FasterXML/jackson-core/issues/663 -- Rename `JsonEOFException` as `EndOfContentException`
+* (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
 
 ## Fix likely for 2.12
 
