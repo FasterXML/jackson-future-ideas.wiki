@@ -47,7 +47,6 @@ But, currently I think that:
 
 ## On-going 2.13/3.0 work:
 
-* (core) https://github.com/FasterXML/jackson-core/issues/663 -- Rename `JsonEOFException` as `EndOfContentException`
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
 
 ## Fix likely for 2.12
@@ -342,6 +341,7 @@ Here are things since ~January 2021.
 ### 3.0
 
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/240 -- refactor `CsvMappingException` (23-Jan-2021)
+* (core) https://github.com/FasterXML/jackson-core/issues/663 -- Rename `JsonEOFException` as `EndOfContentException` (26-Jan-2021)
 
 ### Other
 
