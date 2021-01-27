@@ -45,9 +45,16 @@ But, currently I think that:
 * 2.12 should be released during 2020, before end of November
 * 3.0 could get close to release candidates during mid 2020 (Q2/Q3?)
 
-## On-going 2.13/3.0 work:
+## On-going 2.13/3.0 work
 
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
+
+## On-going 2.12 work
+
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/445 -- `java.lang.Object`, multiple unwrapped collections
+    * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/447
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3025 -- actual issue on databind side
+    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3026
 
 ## Fix likely for 2.12
 
@@ -56,7 +63,6 @@ But, currently I think that:
     * PR for tests: https://github.com/FasterXML/jackson-modules-java8/pull/201
 * (datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/8 -- Avoid NPE with validation
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/409 -- Missing exports in `module-info`
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/445 -- `java.lang.Object`, multiple unwrapped collections
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/236 -- ArrayIndexOutOfBounds for short String
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
