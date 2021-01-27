@@ -51,10 +51,6 @@ But, currently I think that:
 
 ## On-going 2.12 work
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/445 -- `java.lang.Object`, multiple unwrapped collections
-    * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/447
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/3025 -- actual issue on databind side
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3026
 
 ## Fix likely for 2.12
 
@@ -344,6 +340,8 @@ Here are things since ~January 2021.
 ### 2.12 (since 2.12.1, 08-Jan-2021)
 
 * (jackson-databind) https://github.com/FasterXML/jackson-databind/issues/3022 -- Not copying "array delegate deserializer" on constructor (27-Jan-2021)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/445 -- `java.lang.Object`, multiple unwrapped collections (27-Jan-2021)
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3025 -- actual issue on databind side
 
 ### 3.0
 
