@@ -51,7 +51,6 @@ But, currently I think that:
 
 ## Fix likely for 2.12
 
-* (jackson-databind) https://github.com/FasterXML/jackson-databind/issues/3022 -- Not copying "array delegate deserializer" / ignorable properties or something
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/202 -- Unable to deserialize YearMonth when running as java9 module
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/199 -- `@JsonFormat`, `LocalDate`
     * PR for tests: https://github.com/FasterXML/jackson-modules-java8/pull/201
@@ -337,6 +336,8 @@ Here are things since ~January 2021.
 ### pre-2.12 (since 08-Jan-2021)
 
 ### 2.12 (since 2.12.1, 08-Jan-2021)
+
+* (jackson-databind) https://github.com/FasterXML/jackson-databind/issues/3022 -- Not copying "array delegate deserializer" on constructor (27-Jan-2021)
 
 ### 3.0
 
