@@ -57,6 +57,7 @@ But, currently I think that:
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/199 -- `@JsonFormat`, `LocalDate`
     * PR for tests: https://github.com/FasterXML/jackson-modules-java8/pull/201
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/202 -- Unable to deserialize YearMonth when running as java9 module
+    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/203
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/409 -- Missing exports in `module-info`
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/236 -- ArrayIndexOutOfBounds for short String
 
