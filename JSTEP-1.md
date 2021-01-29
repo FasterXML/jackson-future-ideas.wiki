@@ -10,12 +10,13 @@ Tatu Saloranta (@cowtowncoder)
 
 * 2019-01-26: first revision
 * 2019-02-09: minor touchup
+* 2021-01-29: small clarifications
 
 ## TL; DNR;
 
 The basic proposal is that for Jackson 3, we will change
 
-* Maven coordinates AND Java package names BUT NOT (most of) Java class names
+* Maven coordinates AND Java package names and SOME (but not all) Java class names
     * exception being `jackson-annotations`, for which none of above would be changed
 * Maven coordinate change (minus annotations) would be `com.fasterxml.jackson` to `com.fasterxml.jackson3`
 * Java package name change, similarly, would be `com.fasterxml.jackson` to `com.fasterxml.jackson3`
