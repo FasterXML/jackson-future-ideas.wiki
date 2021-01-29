@@ -49,7 +49,9 @@ But, currently I think that:
 
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
 
-## On-going 2.13 work
+## On-going/planned 2.13 work
+
+* https://github.com/FasterXML/jackson-databind/issues/3011 -- Clean up support for JDK "immutable" collections, maps etc.
 
 ## On-going 2.12 work
 
@@ -66,7 +68,6 @@ But, currently I think that:
     * Need PR for transformer wrt OSGi metadata
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
     * For 2.12.1, "dark launch"
-
 
 ## Misc other in 2.12 timeframe?
 
