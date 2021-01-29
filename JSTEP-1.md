@@ -1,6 +1,6 @@
 (Back to [JSTEP](JSTEP) page)
 
-# Major Version 3.x Upgrade Compatibility Details
+# Major Version 3.x High-level Upgrade Compatibility
 
 ## Author
 
