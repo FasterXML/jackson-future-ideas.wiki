@@ -55,7 +55,6 @@ But, currently I think that:
 
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/199 -- `@JsonFormat`, `LocalDate`
     * PR for tests: https://github.com/FasterXML/jackson-modules-java8/pull/201
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/409 -- Missing exports in `module-info`
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/236 -- ArrayIndexOutOfBounds for short String
 
 ## Fix considered for 2.12
@@ -344,6 +343,7 @@ Here are things since ~January 2021.
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/445 -- `java.lang.Object`, multiple unwrapped collections (27-Jan-2021)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3025 -- actual issue on databind side
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/202 -- Unable to deserialize YearMonth when running as java9 module (27-Jan-2021)
+* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/409 -- Missing exports in `module-info` (29-Jan-2021)
 
 ### 3.0
 
