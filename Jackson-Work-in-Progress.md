@@ -52,6 +52,7 @@ But, currently I think that:
 ## On-going/planned 2.13 work
 
 * https://github.com/FasterXML/jackson-databind/issues/3011 -- Clean up support for JDK "immutable" collections, maps etc.
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
 
 ## On-going 2.12 work
 
