@@ -87,10 +87,6 @@ Creator problems:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
 
-Cleanup:
-
-* https://github.com/FasterXML/jackson-databind/issues/3011 -- "Collections.xxxMap()" etc 
-
 ### Missed 2.12, re-evaluate
 
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
