@@ -49,26 +49,26 @@ But, currently I think that:
 
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
 
+## On-going/planned 2.12 work
+
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/199 -- `@JsonFormat`, `LocalDate`
+    * PR for tests: https://github.com/FasterXML/jackson-modules-java8/pull/201
+* (datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/8 -- Avoid NPE with validation
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
+    * For 2.12.2? ("dark launch")
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
+    * Need PR for transformer wrt OSGi metadata
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
+
 ## On-going/planned 2.13 work
 
 * https://github.com/FasterXML/jackson-databind/issues/3011 -- Clean up support for JDK "immutable" collections, maps etc.
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/239 -- Make sure UTF-8 code sequences always validated
-
-## On-going 2.12 work
-
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/199 -- `@JsonFormat`, `LocalDate`
-    * PR for tests: https://github.com/FasterXML/jackson-modules-java8/pull/201
-
-## Fix considered for 2.12
-
-* (datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/8 -- Avoid NPE with validation
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
-* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
-    * Need PR for transformer wrt OSGi metadata
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
-    * For 2.12.1, "dark launch"
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
+* (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3001 -- MapperBuilder.defaultAttributes(ContextAttributes)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3002 -- DeserializationContext.treeToValue(JsonNode, Class/JavaType)
 
 ## Misc other in 2.12 timeframe?
 
@@ -80,19 +80,9 @@ But, currently I think that:
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
     * Anything more that can be done... ?
 
-## Possibly for 2.12.x?
-
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
-* (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
-
 ## For 2.13 when we get there:
 
 ### Short-term improvements:
-
-Databind usability improvements:
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3001 -- MapperBuilder.defaulAttributes(ContextAttributes)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3002 -- DeserializationContext.treeToValue(JsonNode, Class/JavaType)
 
 Creator problems:
 
