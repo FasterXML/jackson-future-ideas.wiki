@@ -51,8 +51,6 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/199 -- `@JsonFormat`, `LocalDate`
-    * PR for tests: https://github.com/FasterXML/jackson-modules-java8/pull/201
 * (datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/8 -- Avoid NPE with validation
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
     * For 2.12.2? ("dark launch")
@@ -338,6 +336,10 @@ Here are things since ~January 2021.
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/202 -- Unable to deserialize YearMonth when running as java9 module (27-Jan-2021)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/409 -- Missing exports in `module-info` (29-Jan-2021)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/236 -- ArrayIndexOutOfBounds for short String (29-Jan-2021)
+
+### 2.13
+
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/201 -- tests for Era (`uuuu` vs `yyyy`)
 
 ### 3.0
 
