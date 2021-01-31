@@ -306,16 +306,18 @@ But a scratchpad for stuff can be retained...
 Another dimension of things to work is... documentation.
 
 * https://github.com/FasterXML/jackson-dataformats-text/issues/133: (YAML) Document multi-doc use case, differences
-* Rewrite `jackson-databind` `README` to make it plain that JSON is NOT the only supported format: add examples, links
-* Jackson 2.10 release documentation: (PolymorphicTypeValidator, JsonNode impr done)
-    1. Jackson-jr improvements: read value sequences, custom `ValueReader`s, `ValueWriter`s
 * Write blog entries about:
-    1. How does property introspection COMPLETELY work
-    2. Simple "untyped" serialization with Guava ImmutableMap/ImmutableList
-    3. Using "Config Overrides"
-    4. How are `JsonSerializer`s located, initialized
-    5. How are `JsonDeserializer`s located, initialized
-    6. Null handling with XML (esp. `String`, `List`/`Map`)
+    * How does property introspection COMPLETELY work
+    * Simple "untyped" serialization with Guava ImmutableMap/ImmutableList
+    * Using "Config Overrides"
+    * How are `JsonSerializer`s located, initialized
+    * How are `JsonDeserializer`s located, initialized
+    * Null handling with XML (esp. `String`, `List`/`Map`)
+    * Writing complete
+        * Scalar serializer
+        * Scalar deserializer
+        * Converting serializer
+        * Converting deserializer
 
 -----
 
