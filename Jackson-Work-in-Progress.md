@@ -51,7 +51,6 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
-* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/240 -- Catch issue with invalid array (1 byte doc)
 * (datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/8 -- Avoid NPE with validation
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
     * For 2.12.2? ("dark launch")
@@ -61,10 +60,10 @@ But, currently I think that:
 
 ## On-going/planned 2.13 work
 
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/239 -- Make sure UTF-8 code sequences always validated
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3011 -- Clean up support for JDK "immutable" collections, maps etc.
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3033 -- `MapperFeature` to use `long` internally
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/239 -- Make sure UTF-8 code sequences always validated
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3001 -- MapperBuilder.defaultAttributes(ContextAttributes)
@@ -333,6 +332,7 @@ Here are things since ~January 2021.
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/202 -- Unable to deserialize YearMonth when running as java9 module (27-Jan-2021)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/409 -- Missing exports in `module-info` (29-Jan-2021)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/236 -- ArrayIndexOutOfBounds for short String (29-Jan-2021)
+* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/240 -- Catch issue with invalid array (1 byte doc) (30-Jan-2013)
 
 ### 2.13
 
