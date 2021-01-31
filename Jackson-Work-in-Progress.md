@@ -61,6 +61,7 @@ But, currently I think that:
 ## On-going/planned 2.13 work
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3035 -- Add `MapperBuilder.removeMixIn()`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3036 -- lambda-requiring `MapperBuilder` methods in 2.13
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3011 -- Clean up support for JDK "immutable" collections, maps etc.
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3033 -- `MapperFeature` to use `long` internally
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
