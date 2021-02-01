@@ -16,6 +16,8 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+2021-02-01: add example of the kinds of things that need configuring. 
+
 2020-10-13: add idea about JsonFormat pattern. 
 
 2020-09-11: added a note about the possibility of adding serializers/deserializers
@@ -77,8 +79,13 @@ So maybe we should consider datatype-specific Config object like `DateTimeConfig
 
 The idea is to create subset of Date/Time-specific settings, possibly including simple on/off features (DateTimeConfig.Feature.xxx), but not limited to just on/off settings.
 
-What we probably should start doing is to collect kinds of things that need configuring.
-Coercion settings would be one such feature/aspect. See the `date-time-config` label for related bugs.
+What we probably should start doing is to collect kinds of things that need configuring. Coercion settings would be one such feature/aspect. 
+
+Examples:
+
+* Allow the [year format to be configurable](https://github.com/FasterXML/jackson-modules-java8/pull/201#issuecomment-770152248), for example setting the format to 'uuuu' ([year](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html)) instead of 'yyyy' (year-of-era). This would only affect cases where defaults are not overridden by annotation or config overrides for types.
+
+See the `date-time-config` label for related bugs.
 
 ### Adding a new `Serializer`/`Deserializer`
 
