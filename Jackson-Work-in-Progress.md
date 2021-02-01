@@ -52,7 +52,6 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
-* (datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/8 -- Avoid NPE with validation
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
     * For 2.12.2? ("dark launch")
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
@@ -343,6 +342,7 @@ Here are things since ~January 2021.
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/239 -- Make sure UTF-8 code sequences always validated (30-Jan-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3035 -- Add `MapperBuilder.removeMixIn()` (31-Jan-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3036 -- lambda-requiring `MapperBuilder` methods in 2.13 (01-Feb-2021)
+* (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/issues/8 -- Avoid NPE with validation (01-Feb-2021)
 
 ### 3.0
 
