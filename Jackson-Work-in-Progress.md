@@ -47,6 +47,7 @@ But, currently I think that:
 
 ## On-going 3.0 work
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3037 -- Rename `Module` -> `JacksonModule`
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
 
 ## On-going/planned 2.12 work
