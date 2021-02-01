@@ -61,7 +61,6 @@ But, currently I think that:
 
 ## On-going/planned 2.13 work
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3036 -- lambda-requiring `MapperBuilder` methods in 2.13
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3011 -- Clean up support for JDK "immutable" collections, maps etc.
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3001 -- MapperBuilder.defaultAttributes(ContextAttributes)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3002 -- DeserializationContext.treeToValue(JsonNode, Class/JavaType)
@@ -343,6 +342,7 @@ Here are things since ~January 2021.
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/201 -- tests for Era (`uuuu` vs `yyyy`) (30-Jan-2021)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/239 -- Make sure UTF-8 code sequences always validated (30-Jan-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3035 -- Add `MapperBuilder.removeMixIn()` (31-Jan-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3036 -- lambda-requiring `MapperBuilder` methods in 2.13 (01-Feb-2021)
 
 ### 3.0
 
