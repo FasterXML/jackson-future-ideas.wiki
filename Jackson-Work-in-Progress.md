@@ -49,6 +49,11 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3037 -- Rename `Module` -> `JacksonModule`
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2496: "null key" and "null value" serializers via `MapperBuilder`, not module?
+* Renaming, need issues:
+    * `SerializerProvider` -> `SerializationContext`
+    * `JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer`
 
 ## On-going/planned 2.12 work
 
@@ -240,12 +245,9 @@ Deferred:
     * https://github.com/FasterXML/jackson-annotations/pull/149: Use `@Repeated` on annotations like `JsonSubtypes.Type`
 * Streaming
     * Remove mutability of `JsonGenerator`: NOTE, `CharacterEscapes` hard (due to JSONP), max-non-escaped easy too? Features?
-    * Remove `JsonParser.setSchema()`
     * https://github.com/FasterXML/jackson-core/issues/507: Escape forward slash in Strings by default (but also allow change)
 * Databind
-    * https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
     * https://github.com/FasterXML/jackson-databind/issues/1687: JsonView with JsonNode (convenience method)
-    * https://github.com/FasterXML/jackson-databind/issues/2496: "null key" and "null value" serializers via `MapperBuilder`, not module?
 
 ## Deferred
 
