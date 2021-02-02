@@ -67,7 +67,6 @@ But, currently I think that:
 ## On-going/planned 2.13 work
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3011 -- Clean up support for JDK "immutable" collections, maps etc.
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3001 -- MapperBuilder.defaultAttributes(ContextAttributes)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3002 -- DeserializationContext.treeToValue(JsonNode, Class/JavaType)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3033 -- `MapperFeature` to use `long` internally
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
@@ -346,6 +345,7 @@ Here are things since ~January 2021.
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3035 -- Add `MapperBuilder.removeMixIn()` (31-Jan-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3036 -- lambda-requiring `MapperBuilder` methods in 2.13 (01-Feb-2021)
 * (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/issues/8 -- Avoid NPE with validation (01-Feb-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3001 -- MapperBuilder.defaultAttributes(ContextAttributes) (01-Feb-2021)
 
 ### 3.0
 
