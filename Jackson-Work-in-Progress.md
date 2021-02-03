@@ -47,7 +47,6 @@ But, currently I think that:
 
 ## On-going 3.0 work
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3037 -- Rename `Module` -> `JacksonModule`
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2496: "null key" and "null value" serializers via `MapperBuilder`, not module?
@@ -353,6 +352,7 @@ Here are things since ~January 2021.
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/240 -- refactor `CsvMappingException` (23-Jan-2021)
 * (core) https://github.com/FasterXML/jackson-core/issues/663 -- Rename `JsonEOFException` as `EndOfContentException` (26-Jan-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3028 -- Use `StreamWriteCapability` for `UUIDSerializer` (29-Jan-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3037 -- Rename `Module` -> `JacksonModule` (03-Feb-2021)
 
 ### Other
 
