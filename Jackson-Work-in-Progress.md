@@ -66,7 +66,6 @@ But, currently I think that:
 
 ## On-going/planned 2.13 work
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3011 -- Clean up support for JDK "immutable" collections, maps etc.
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3033 -- `MapperFeature` to use `long` internally
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
 * (core) https://github.com/FasterXML/jackson-core/issues/658 -- `JsonLocation` work wrt Source
@@ -346,6 +345,7 @@ Here are things since ~January 2021.
 * (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/issues/8 -- Avoid NPE with validation (01-Feb-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3001 -- MapperBuilder.defaultAttributes(ContextAttributes) (01-Feb-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3002 -- DeserializationContext.readTreeAsValue(JsonNode, Class/JavaType)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3011 -- Clean up support for JDK "immutable" collections, maps etc. (02-Feb-2021)
 
 ### 3.0
 
