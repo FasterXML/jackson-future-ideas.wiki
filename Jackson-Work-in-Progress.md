@@ -50,9 +50,10 @@ But, currently I think that:
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2496: "null key" and "null value" serializers via `MapperBuilder`, not module?
-* Renaming, need issues:
+* Renaming:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3043 --  `SerializerProvider` -> `SerializationContext`
-    * (databind) `JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer`
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3044 -- `JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer`
+    * `JsonLocation` -> `TokenStreamLocation` (core)
 
 ## On-going/planned 2.12 work
 
