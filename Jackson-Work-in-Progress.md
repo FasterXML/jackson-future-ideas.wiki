@@ -57,8 +57,7 @@ But, currently I think that:
 ## On-going/planned 2.12 work
 
 * (annotations) https://github.com/FasterXML/jackson-annotations/issues/184 -- Improve Javadocs wrt `@JsonUnwrapped` etc
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
-    * For 2.12.2? ("dark launch")
+* (databind/parameter-names) https://github.com/FasterXML/jackson-databind/issues/3029 -- Problems with `@JsonKey` for Hibernate, Parameter-names module
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
     * Need PR for transformer wrt OSGi metadata
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
@@ -71,6 +70,7 @@ But, currently I think that:
 * (core) https://github.com/FasterXML/jackson-core/issues/658 -- `JsonLocation` work wrt Source
 * (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
 ## Misc other in 2.12 timeframe?
