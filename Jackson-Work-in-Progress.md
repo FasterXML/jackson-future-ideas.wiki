@@ -65,7 +65,9 @@ But, currently I think that:
 
 ## On-going/planned 2.13 work
 
-* PR (core) https://github.com/FasterXML/jackson-core/pull/677 -- `BigDecimal` perf improvement
+* PRs from other devs:
+    * (core) https://github.com/FasterXML/jackson-core/pull/677 -- `BigDecimal` perf improvement
+    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add FlowStyleResolver to enable custom YAML node style resolution
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3033 -- `MapperFeature` to use `long` internally
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
 * (core) https://github.com/FasterXML/jackson-core/issues/658 -- `JsonLocation` work wrt Source
