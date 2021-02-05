@@ -12,12 +12,13 @@ Name tentatively chosen is "JSTEP" (Jackson STrategic Enhancement Proposal").
 3. `JsonNode` improvements for Jackson 3: [JSTEP-3](JSTEP-3)
 4. Replace checked `JsonProcessingException` with unchecked `JacksonException`: [JSTEP-4](JSTEP-4)
 5. Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time: [JSTEP-5](JSTEP-5)
-6. More modular on/off "Feature"s beyond existing mapper/ser/deser, token-factory/parser/generator
+6. Jackson 3 Big Renaming of Core Entities: [JSTEP-6](JSTEP-6)
+7. More modular on/off "Feature"s beyond existing mapper/ser/deser, token-factory/parser/generator
      * Note that [JSTEP-3](JSTEP-3) above contains one for `JsonNode` configuration
      * Date/Time settings?
      * Introspection settings? (getting close to maximum `int` expressed `MapperFeature`s)
      * First other one: contain `Enum`-specific definitions? (`toString()` vs `name()` vs `index()`
-7. Add some kind of processing limits for accepted input (max depth of nesting, number of keys per Object), to protected against DoS attacks. Similar to (for example), Woodstox' limits.
+8. Add some kind of processing limits for accepted input (max depth of nesting, number of keys per Object), to protected against DoS attacks. Similar to (for example), Woodstox' limits.
      * Main issue for streaming: [jackson-core#637](https://github.com/FasterXML/jackson-core/issues/637)
      * Related issue(s) for databind: [jackson-databind#2816](https://github.com/FasterXML/jackson-databind/issues/2816)
 
