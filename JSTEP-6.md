@@ -89,7 +89,7 @@ Method/field name changes:
 * `JsonGenerator`
     * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
     * replace `JsonGenerator.writeObject()` (and related) with `writePOJO()` [core#673](../../jackson-core/issues/673)
-    * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../.. /jackson-core/issues/674)
+    * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../../jackson-core/issues/674)
 * `JsonToken`: `JsonToken.FIELD_NAME` -> `JsonToken.PROPERTY_NAME` [core#670](../../jackson-core/issues/670)
 
 Entity renaming work considered:
