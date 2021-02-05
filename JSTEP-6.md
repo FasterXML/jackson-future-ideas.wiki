@@ -132,9 +132,13 @@ Entities considered for renaming:
 
 * `JsonDeserializer`/`JsonSerializer` -> `ValueDeserializer`/`ValueSerializer`
 * `SerializerProvider` -> `SerializationContext`
+* `JsonSerializable` -> `JacksonSerializable`?
 
 No plans to rename:
 
+* `ObjectMapper`/`ObjectReader`/`ObjectWriter`: while ambiguous wrt POJO/Bean, too intrusive for "regular" users
+* `JsonNode` (and related): similarly too intrusive
+* `JsonSchema` (and related visitors): specific to JSON Schema so valid -- although these types may get deprecated altogether
 
 
 
