@@ -62,11 +62,11 @@ But one user-visible change we will make is renaming of most exceptions (to remo
 
 ## Github Issues filed by component
 
-NOTE: includes both completed and in-progress ones.
-
 Also note that some changes to naming have been introduced earlier (methods added in 2.10, 2.11, 2.12; older version removed from 3.0 branch as part of general "remove deprecated methods" work).
 
 ### Streaming
+
+Completed:
 
 * [#411](../../jackson-core/issues/411): `JsonStreamContext` -> `TokenStreamContext`
 * [#640](../../jackson-core/issues/640): Add `JacksonException` as replacement for `JsonProcessingException`
@@ -79,6 +79,16 @@ Also note that some changes to naming have been introduced earlier (methods adde
 `currentValue()`/`assignCurrentValue()` in `JsonParser`/`JsonGenerator
 
 ### Databind
+
+Completed:
+
+* [#2828](../../jackson-databind/issues/2828): `JsonMappingException` -> `DatabindException`
+* [#3037](../../jackson-databind/issues/3037): `Module` -> `JacksonModule`
+
+TODO:
+
+* [#3043](../../jackson-databind/issues/3043): `SerializerProvider` -> `SerializationContext`
+* [#3044](../../jackson-databind/issues/3044): `JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer`
 
 -----
 
@@ -133,6 +143,8 @@ Entities considered for renaming:
 * `JsonDeserializer`/`JsonSerializer` -> `ValueDeserializer`/`ValueSerializer`
 * `SerializerProvider` -> `SerializationContext`
 * `JsonSerializable` -> `JacksonSerializable`?
+* `Bean[De]SerializerModifier`/`Value[De]SerializerModifier`
+* `Bean[De]SerializerBuilder`/`Value[De]SerializerBuilder`
 
 No plans to rename:
 
