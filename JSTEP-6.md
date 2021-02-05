@@ -14,6 +14,11 @@ Tatu Saloranta (@cowtowncoder)
 
 ### Remove use of "Json" in non-format-specific places
 
+Due to historical reasons, many entities have "Json" as a prefix or included in names. It would be good to remove 
+these in cases where handling is format-agnostic, and leave it for truly JSON-specific handlers.
+
+NOTE: for practical reasons, we will NOT change names of `jackson-annotations`; there `@JsonXxx` usage will continue.
+
 ### Reduce use of "get"/"set" for metadata/handler-property access
 
 * Retain "get"/"set" when needed by serialization (by Jackson itself)
@@ -38,4 +43,12 @@ NOTE: includes both completed and in-progress ones
 ### Streaming
 
 ### Databind
+
+## Changed entity names (and related) by component
+
+### Streaming
+
+### Databind
+
+
 
