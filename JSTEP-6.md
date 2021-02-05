@@ -56,11 +56,46 @@ Also note that some changes to naming have been introduced earlier (methods adde
 
 ### Databind
 
-## Changed entity names (and related) by component
+-----
+
+## Changed/planned-to-change entity names (and related) by component
+
+Here is a list of completed, planned, and decided-against renamings.
 
 ### Streaming
 
+Entities (in `com.fasterxml.jackson.core` unless otherwise stated):
+
+* `JsonFactory` -> `TokenStreamFactory` (base class; there is actual `JsonFactory` but now in `com.fasterxml.jackson.core.json`)
+* `JsonStreamContext` -> `TokenStreamContext`
+
+Exceptions
+
+* `JsonProcessingException` -> `JacksonException` (ultimate base exception)
+    * `JsonParseException` -> `StreamReadException`
+        * `JsonEOFException` -> `UnexpectedEndOfInputException`
+    * `JsonGenerationException` -> `StreamWriteException`
+
+Considered for renaming:
+
+* `JsonEncoding`: May want to change, but there are questions about whether it'd be necessary to extend choice of encodings
+* `JsonLocation`: likely to get rename as `TokenStreamLocation`
+* `JsonParser`: possibly want to rename as `TokenStreamReader`
+    * Related: `JsonParserDelegate`, `FilteringParserDelegate`, `JsonParserSequence` -- get renamed if main class does
+    * Also likely to rename: `ParserBase`, `ParserMinimalBase`
+* `JsonGenerator`: possibly want to rename as `TokenStreamWriter`
+    * Related: `JsonGeneratorDelegate`, `FilteringGeneratorDelegate` to be renamed if main class is
+    * Also likely to rename: `GeneratorBase`
+
+No plans to rename:
+
+* `JsonPointer`: named after [JSON Pointer](https://tools.ietf.org/html/rfc6901) expressions, not content
+* `JsonToken`/`JsonTokenId`: while it might make sense otherwise probably too intrusive at this point?
+* `JsonpCharacterEscapes`: related to JSONP escaping, format-specific
+* `JsonStringEncoder`: specific to escaping of characters for JSON String values
+
 ### Databind
+
 
 
 
