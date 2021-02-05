@@ -60,23 +60,56 @@ Another such use case is use of "Tree Model", and especially its base type `Json
 
 But one user-visible change we will make is renaming of most exceptions (to remove `Json` from names): this because as per [JSTEP-4](JSTEP-4), changes to method signatures are needed anyway now that `JacksonException` no longer extends `IOException`.
 
-## Github Issues filed by component
+-----
 
-Also note that some changes to naming have been introduced earlier (methods added in 2.10, 2.11, 2.12; older version removed from 3.0 branch as part of general "remove deprecated methods" work).
+## Changes by component
+
+Note that some changes to naming have been introduced earlier (methods added in 2.10, 2.11, 2.12; older version removed from 3.0 branch as part of general "remove deprecated methods" work).
 
 ### Streaming
 
-Completed:
+Renamed Entities (in `com.fasterxml.jackson.core` unless otherwise stated):
 
-* [#411](../../jackson-core/issues/411): `JsonStreamContext` -> `TokenStreamContext`
-* [#640](../../jackson-core/issues/640): Add `JacksonException` as replacement for `JsonProcessingException`
-* [#663](../../jackson-core/issues/663): Rename `JsonEOFException` as `UnexpectedEndOfInputException`
-* [#670](../../jackson-core/issues/670): Replace references to "field" with "property" in `JsonGenerator`, `JsonParser`, method names; `JsonToken` values (`JsonToken.FIELD_NAME` -> `JsonToken.PROPERTY_NAME`)
-* [#671](../../jackson-core/issues/671): Replace `getCurrentLocation()`/`getTokenLocation()` with
-  `currentLocation()`/`currentTokenLocation()` in `JsonParser
-* [#673](../../jackson-core/issues/673): Replace `JsonGenerator.writeObject()` (and related) with `writePOJO()`
-* [#674](../../jackson-core/issues/674): Replace `getCurrentValue()`/`setCurrentValue()` with
-`currentValue()`/`assignCurrentValue()` in `JsonParser`/`JsonGenerator
+* `JsonFactory` -> `TokenStreamFactory` (base class; there is actual `JsonFactory` but now in `com.fasterxml.jackson.core.json`)
+* `JsonStreamContext` -> `TokenStreamContext` [core#411](../../jackson-core/issues/411)
+
+Renamed Exceptions:
+
+* `JsonProcessingException` -> `JacksonException` (ultimate base exception) [core#640](../../jackson-core/issues/640)
+    * `JsonParseException` -> `StreamReadException`
+        * `JsonEOFException` -> `UnexpectedEndOfInputException` [core#663](../../jackson-core/issues/663)
+    * `JsonGenerationException` -> `StreamWriteException`
+
+Method/field name changes:
+
+* `JsonParser`
+    * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
+    * replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()` [core#671](../../jackson-core/issues/671)
+    * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../../jackson-core/issues/674)
+* `JsonGenerator`
+    * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
+    * replace `JsonGenerator.writeObject()` (and related) with `writePOJO()` [core#673](../../jackson-core/issues/673)
+    * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../.. /jackson-core/issues/674)
+* `JsonToken`: `JsonToken.FIELD_NAME` -> `JsonToken.PROPERTY_NAME` [core#670](../../jackson-core/issues/670)
+
+Entity renaming work considered:
+
+* `JsonEncoding`: May want to change, but there are questions about whether it'd be necessary to extend choice of encodings
+* `JsonLocation`: likely to get rename as `TokenStreamLocation`
+* `JsonParser`: possibly want to rename as `TokenStreamReader` OR `Token[Stream]Parser`
+    * Related: `JsonParserDelegate`, `FilteringParserDelegate`, `JsonParserSequence` -- get renamed if main class does
+    * Also likely to rename: `ParserBase`, `ParserMinimalBase`
+* `JsonGenerator`: possibly want to rename as `TokenStreamWriter` OR `Token[Stream]Generator`
+    * Related: `JsonGeneratorDelegate`, `FilteringGeneratorDelegate` to be renamed if main class is
+    * Also likely to rename: `GeneratorBase`
+
+No plans to rename:
+
+* `JsonPointer`: named after [JSON Pointer](https://tools.ietf.org/html/rfc6901) expressions, not content
+* `JsonToken`/`JsonTokenId`: while it might make sense otherwise probably too intrusive at this point?
+* `JsonpCharacterEscapes`: related to JSONP escaping, format-specific
+* `JsonStringEncoder`: specific to escaping of characters for JSON String values
+
 
 ### Databind
 
@@ -95,38 +128,6 @@ TODO:
 ## Changed/planned-to-change entity names (and related) by component
 
 Here is a list of completed, planned, and decided-against renamings.
-
-### Streaming
-
-Renamed Entities (in `com.fasterxml.jackson.core` unless otherwise stated):
-
-* `JsonFactory` -> `TokenStreamFactory` (base class; there is actual `JsonFactory` but now in `com.fasterxml.jackson.core.json`)
-* `JsonStreamContext` -> `TokenStreamContext`
-
-Renamed Exceptions:
-
-* `JsonProcessingException` -> `JacksonException` (ultimate base exception)
-    * `JsonParseException` -> `StreamReadException`
-        * `JsonEOFException` -> `UnexpectedEndOfInputException`
-    * `JsonGenerationException` -> `StreamWriteException`
-
-Entities considered for renaming:
-
-* `JsonEncoding`: May want to change, but there are questions about whether it'd be necessary to extend choice of encodings
-* `JsonLocation`: likely to get rename as `TokenStreamLocation`
-* `JsonParser`: possibly want to rename as `TokenStreamReader` OR `Token[Stream]Parser`
-    * Related: `JsonParserDelegate`, `FilteringParserDelegate`, `JsonParserSequence` -- get renamed if main class does
-    * Also likely to rename: `ParserBase`, `ParserMinimalBase`
-* `JsonGenerator`: possibly want to rename as `TokenStreamWriter` OR `Token[Stream]Generator`
-    * Related: `JsonGeneratorDelegate`, `FilteringGeneratorDelegate` to be renamed if main class is
-    * Also likely to rename: `GeneratorBase`
-
-No plans to rename:
-
-* `JsonPointer`: named after [JSON Pointer](https://tools.ietf.org/html/rfc6901) expressions, not content
-* `JsonToken`/`JsonTokenId`: while it might make sense otherwise probably too intrusive at this point?
-* `JsonpCharacterEscapes`: related to JSONP escaping, format-specific
-* `JsonStringEncoder`: specific to escaping of characters for JSON String values
 
 ### Databind
 
