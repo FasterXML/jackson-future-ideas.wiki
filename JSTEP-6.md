@@ -88,12 +88,12 @@ Here is a list of completed, planned, and decided-against renamings.
 
 ### Streaming
 
-Entities (in `com.fasterxml.jackson.core` unless otherwise stated):
+Renamed Entities (in `com.fasterxml.jackson.core` unless otherwise stated):
 
 * `JsonFactory` -> `TokenStreamFactory` (base class; there is actual `JsonFactory` but now in `com.fasterxml.jackson.core.json`)
 * `JsonStreamContext` -> `TokenStreamContext`
 
-Exceptions
+Renamed Exceptions:
 
 * `JsonProcessingException` -> `JacksonException` (ultimate base exception)
     * `JsonParseException` -> `StreamReadException`
@@ -119,6 +119,21 @@ No plans to rename:
 * `JsonStringEncoder`: specific to escaping of characters for JSON String values
 
 ### Databind
+
+Renamed Entities (in `com.fasterxml.jackson.databind` unless otherwise stated):
+
+* `Module` -> `JacksonModule`: one-off, conflict with `java.lang.Module` (added in Java 9)
+
+Renamed Exceptions:
+
+* `JsonMappingException` -> `DatabindException` (databind-level base exception)
+
+Entities considered for renaming:
+
+* `JsonDeserializer`/`JsonSerializer` -> `ValueDeserializer`/`ValueSerializer`
+* `SerializerProvider` -> `SerializationContext`
+
+No plans to rename:
 
 
 
