@@ -38,9 +38,21 @@ NOTE: for practical reasons, we will NOT change names of `jackson-annotations`; 
 
 ## Github Issues filed by component
 
-NOTE: includes both completed and in-progress ones
+NOTE: includes both completed and in-progress ones.
+
+Also note that some changes to naming have been introduced earlier (methods added in 2.10, 2.11, 2.12; older version removed from 3.0 branch as part of general "remove deprecated methods" work).
 
 ### Streaming
+
+* [#411](../../jackson-core/issues/411): `JsonStreamContext` -> `TokenStreamContext`
+* [#640](../../jackson-core/issues/640): Add `JacksonException` as replacement for `JsonProcessingException`
+* [#663](../../jackson-core/issues/663): Rename `JsonEOFException` as `UnexpectedEndOfInputException`
+* [#670](../../jackson-core/issues/670): Replace references to "field" with "property" in `JsonGenerator`, `JsonParser`, method names; `JsonToken` values (`JsonToken.FIELD_NAME` -> `JsonToken.PROPERTY_NAME`)
+* [#671](../../jackson-core/issues/671): Replace `getCurrentLocation()`/`getTokenLocation()` with
+  `currentLocation()`/`currentTokenLocation()` in `JsonParser
+* [#673](../../jackson-core/issues/673): Replace `JsonGenerator.writeObject()` (and related) with `writePOJO()`
+* [#674](../../jackson-core/issues/674): Replace `getCurrentValue()`/`setCurrentValue()` with
+`currentValue()`/`assignCurrentValue()` in `JsonParser`/`JsonGenerator
 
 ### Databind
 
