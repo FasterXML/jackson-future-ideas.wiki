@@ -18,6 +18,11 @@ Similarly there are things that are referred using different terms in places. Fo
 * Term "Object" may refer to content Object Values (JSON Objects) and its in-memory representations (`ObjectNode` of Tree Model); but also to Java Objects. But Java Objects also also known as "POJOs" and "Beans" in other cases (in databind, mostly).
 * For databind, there is `DeserializationContext` for deserialization (reading Java Values out of token streams): but serialization side has `SerializerProvider` for similar context object
 
+Although there has been progress over Jackson 2.x development cycle -- new abstractions, entities, methods, tend to be named with less issues -- backwards-compatibility prevents renaming in most cases.
+
+But now that we are planning a major version, it is possible to make compatibility-breaking changes.
+Benefits of such renaming need to be balanced with the added effort for developers; benefits of more consistent and less-misleading naming over drawbacks for more changes when making necessary changes (code will require some amount of changes for 3.x even without any renamings).
+
 ## General Goals
 
 ### Remove use of "Json" in non-format-specific places
@@ -43,6 +48,15 @@ NOTE: for practical reasons, we will NOT change names of `jackson-annotations`; 
     * Value and Type Serializers/Deserializers are handlers read from/write to Token Streams to convert Java Values to/from content like JSON
 * "Object" has been overloaded: with 3.x refers to values in Token Streams (like "JSON Object Values") and their representations in Tree Model -- but NOT to any Java values (like `java.lang.Object`)
     * Java Values are referred to as POJOs at core (streaming level), and as "Beans" at Databind level
+    * NOTE: while we can and should use POJO (or sometimes, Bean) for Java Values, there is one specific set of entities we should NOT touch: `ObjectMapper` / `ObjectReader` / `ObjectWriter` -- see next section
+
+### Minimize changes for some common usage patterns
+
+Since the vast majority of Jackson is through databinding -- and in particular using `ObjectMapper` (or its light-weight relatives, `ObjectReader` and `ObjectWriter`) -- we should not rename these entities. This despite the fact that "Object" in this case is misleading, and ideally these should probably be called `ValueMapper` / `ValueReader` / `ValueWriter`.
+
+Another such use case is use of "Tree Model", and especially its base type `JsonNode`. While reference to "Json" is misleading in this case -- it is used as general-purpose Tree Model regardless of underlying dataformat being read/written -- changing name of this type seems too intrusive for the user base.
+
+But one user-visible change we will make is renaming of most exceptions (to remove `Json` from names): this because as per [JSTEP-4](JSTEP-4), changes to method signatures are needed anyway now that `JacksonException` no longer extends `IOException`.
 
 ## Github Issues filed by component
 
