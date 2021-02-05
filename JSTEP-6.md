@@ -10,6 +10,14 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Overview
 
+Due to historical reasons, naming of entities, methods and fields in Jackson is in places inconsistent and/or misleading. For example: since the original Jackson 1.0 only worked on JSON, term "Json" is included in many entity names, and even if Databind package is completely format-agnostic, naming there would suggest that things are very Json-centric.
+
+Similarly there are things that are referred using different terms in places. For example:
+
+* Name used for key/value pairs of content Object Values (like JSON Objects in JSON input) are variously known as "properties" (mostly in databind) and "fields" (often in streaming core package).
+* Term "Object" may refer to content Object Values (JSON Objects) and its in-memory representations (`ObjectNode` of Tree Model); but also to Java Objects. But Java Objects also also known as "POJOs" and "Beans" in other cases (in databind, mostly).
+* For databind, there is `DeserializationContext` for deserialization (reading Java Values out of token streams): but serialization side has `SerializerProvider` for similar context object
+
 ## General Goals
 
 ### Remove use of "Json" in non-format-specific places
@@ -76,14 +84,14 @@ Exceptions
         * `JsonEOFException` -> `UnexpectedEndOfInputException`
     * `JsonGenerationException` -> `StreamWriteException`
 
-Considered for renaming:
+Entities considered for renaming:
 
 * `JsonEncoding`: May want to change, but there are questions about whether it'd be necessary to extend choice of encodings
 * `JsonLocation`: likely to get rename as `TokenStreamLocation`
-* `JsonParser`: possibly want to rename as `TokenStreamReader`
+* `JsonParser`: possibly want to rename as `TokenStreamReader` OR `Token[Stream]Parser`
     * Related: `JsonParserDelegate`, `FilteringParserDelegate`, `JsonParserSequence` -- get renamed if main class does
     * Also likely to rename: `ParserBase`, `ParserMinimalBase`
-* `JsonGenerator`: possibly want to rename as `TokenStreamWriter`
+* `JsonGenerator`: possibly want to rename as `TokenStreamWriter` OR `Token[Stream]Generator`
     * Related: `JsonGeneratorDelegate`, `FilteringGeneratorDelegate` to be renamed if main class is
     * Also likely to rename: `GeneratorBase`
 
