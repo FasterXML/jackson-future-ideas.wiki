@@ -110,39 +110,21 @@ No plans to rename:
 * `JsonpCharacterEscapes`: related to JSONP escaping, format-specific
 * `JsonStringEncoder`: specific to escaping of characters for JSON String values
 
-
-### Databind
-
-Completed:
-
-* [#2828](../../jackson-databind/issues/2828): `JsonMappingException` -> `DatabindException`
-* [#3037](../../jackson-databind/issues/3037): `Module` -> `JacksonModule`
-
-TODO:
-
-* [#3043](../../jackson-databind/issues/3043): `SerializerProvider` -> `SerializationContext`
-* [#3044](../../jackson-databind/issues/3044): `JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer`
-
------
-
-## Changed/planned-to-change entity names (and related) by component
-
-Here is a list of completed, planned, and decided-against renamings.
-
 ### Databind
 
 Renamed Entities (in `com.fasterxml.jackson.databind` unless otherwise stated):
 
-* `Module` -> `JacksonModule`: one-off, conflict with `java.lang.Module` (added in Java 9)
+* `Module` -> `JacksonModule` [#3037](../../jackson-databind/issues/3037)
+    * one-off, due to conflict with `java.lang.Module` (added in Java 9)
 
 Renamed Exceptions:
 
-* `JsonMappingException` -> `DatabindException` (databind-level base exception)
+* `JsonMappingException` -> `DatabindException` [#2828](../../jackson-databind/issues/2828)
 
-Entities considered for renaming:
+Entity renaming work considered:
 
-* `JsonDeserializer`/`JsonSerializer` -> `ValueDeserializer`/`ValueSerializer`
-* `SerializerProvider` -> `SerializationContext`
+* `SerializerProvider` -> `SerializationContext` [#3043](../../jackson-databind/issues/3043)
+* `JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer` [#3044](../../jackson-databind/issues/3044)
 * `JsonSerializable` -> `JacksonSerializable`?
 * `Bean[De]SerializerModifier`/`Value[De]SerializerModifier`
 * `Bean[De]SerializerBuilder`/`Value[De]SerializerBuilder`
@@ -152,6 +134,3 @@ No plans to rename:
 * `ObjectMapper`/`ObjectReader`/`ObjectWriter`: while ambiguous wrt POJO/Bean, too intrusive for "regular" users
 * `JsonNode` (and related): similarly too intrusive
 * `JsonSchema` (and related visitors): specific to JSON Schema so valid -- although these types may get deprecated altogether
-
-
-
