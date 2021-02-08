@@ -129,10 +129,11 @@ Entity renaming work considered:
 
 * `SerializerProvider` -> `SerializationContext` [#3043](../../jackson-databind/issues/3043)
 * `JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer` [#3044](../../jackson-databind/issues/3044)
-* `Bean[De]SerializerBuilder`/`Value[De]SerializerBuilder` [#3048](../../jackson-databind/issues/3048)
 
 No plans to rename:
 
 * `ObjectMapper`/`ObjectReader`/`ObjectWriter`: while ambiguous wrt POJO/Bean, too intrusive for "regular" users
 * `JsonNode` (and related): similarly too intrusive
 * `JsonSchema` (and related visitors): specific to JSON Schema so valid -- although these types may get deprecated altogether
+* `BeanDeserializerBuilder`/`BeanSerializerBuilder`: these are specific to Bean/POJO case and not just general value (de)serialization
+
