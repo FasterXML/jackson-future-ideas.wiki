@@ -114,12 +114,13 @@ No plans to rename:
 
 Renamed Entities (in `com.fasterxml.jackson.databind` unless otherwise stated):
 
-* `Module` -> `JacksonModule` [#3037](../../jackson-databind/issues/3037)
-    * one-off, due to conflict with `java.lang.Module` (added in Java 9)
-* `JsonSerializable` -> `JacksonSerializable`? [#3046](../../jackson-databind/issues/3046)
-    * not JSON-specific; also seems good for just this case to outline it's Jackson-specific, due to typical usage
 * `Bean[De]SerializerModifier`/`Value[De]SerializerModifier` [#3047](../../jackson-databind/issues/3047)
     * Although parts are Bean-specific, also handles non-Bean serializers/deserializers
+* `JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer` [#3044](../../jackson-databind/issues/3044)
+* `JsonSerializable` -> `JacksonSerializable`? [#3046](../../jackson-databind/issues/3046)
+    * not JSON-specific; also seems good for just this case to outline it's Jackson-specific, due to typical usage
+* `Module` -> `JacksonModule` [#3037](../../jackson-databind/issues/3037)
+    * one-off, due to conflict with `java.lang.Module` (added in Java 9)
 
 Renamed Exceptions:
 
@@ -128,7 +129,6 @@ Renamed Exceptions:
 Entity renaming work considered:
 
 * `SerializerProvider` -> `SerializationContext` [#3043](../../jackson-databind/issues/3043)
-* `JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer` [#3044](../../jackson-databind/issues/3044)
 
 No plans to rename:
 
@@ -136,4 +136,3 @@ No plans to rename:
 * `JsonNode` (and related): similarly too intrusive
 * `JsonSchema` (and related visitors): specific to JSON Schema so valid -- although these types may get deprecated altogether
 * `BeanDeserializerBuilder`/`BeanSerializerBuilder`: these are specific to Bean/POJO case and not just general value (de)serialization
-
