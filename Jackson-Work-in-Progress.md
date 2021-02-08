@@ -51,7 +51,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2496: "null key" and "null value" serializers via `MapperBuilder`, not module?
 * Renaming:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3043 --  `SerializerProvider` -> `SerializationContext`
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/3044 -- `JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer`
+    JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer`
     * `JsonLocation` -> `TokenStreamLocation` (core)
 
 ## On-going/planned 2.12 work
@@ -358,6 +358,7 @@ Here are things since ~January 2021.
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3028 -- Use `StreamWriteCapability` for `UUIDSerializer` (29-Jan-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3037 -- Rename `Module` -> `JacksonModule` (03-Feb-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3046 -- `JsonSerializable`->`JacksonSerializable` (08-Feb-2021)
 
 ### Other
 
