@@ -128,7 +128,7 @@ Entity renaming work considered:
 * `SerializerProvider` -> `SerializationContext` [#3043](../../jackson-databind/issues/3043)
 * `JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer` [#3044](../../jackson-databind/issues/3044)
 * `Bean[De]SerializerModifier`/`Value[De]SerializerModifier` [#3047](../../jackson-databind/issues/3047)
-* `Bean[De]SerializerBuilder`/`Value[De]SerializerBuilder` [#3047](../../jackson-databind/issues/3047)
+* `Bean[De]SerializerBuilder`/`Value[De]SerializerBuilder` [#3048](../../jackson-databind/issues/3048)
 
 No plans to rename:
 
