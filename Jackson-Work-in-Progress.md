@@ -359,6 +359,7 @@ Here are things since ~January 2021.
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3037 -- Rename `Module` -> `JacksonModule` (03-Feb-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3046 -- `JsonSerializable`->`JacksonSerializable` (08-Feb-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3047 -- `Bean[De]SerializerModifier`->`Value[De]SerializerModifier` (08-Feb-2021)
 
 ### Other
 
