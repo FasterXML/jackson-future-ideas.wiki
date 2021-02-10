@@ -53,6 +53,7 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/243 -- `@JsonAnyGetter`
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/241 -- PR
     * Need CLA
 * (core) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
