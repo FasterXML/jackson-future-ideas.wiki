@@ -33,15 +33,14 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 * 26-Sep-2019, tatu: `2.10.0` (final) released: clear up "recently completed" entries
 * 29-Oct-2018, tatu: Create the initial version
 
-## When will 2.12 and 3.0 be out?
+## When will 2.13 and 3.0 be out?
 
-While patch releases occur somewhat frequently -- after initial minor version, usually once per month for 2 or 3, then 2-3 months after that -- minor versions have gone from "every 3 months" (with 1.x) to "every 6 months" (later 2.x) to "hard to say" (with 2.10 taking 2 years!).
-And with 2.x -> 3.0 work being ambitious, that is even less predictable.
+Development of 2.x will slow down a bit after 2.12, as focus shifts back to 3.0.
 
 But, currently I think that:
 
-* 2.12 should be released during 2020, before end of November
-* 3.0 could get close to release candidates during mid 2020 (Q2/Q3?)
+* 2.13 should be released towards end of Q2/2021 (or early Q3), so June/July 2021
+* 3.0 could get close to release candidates during mid 2021 as well (July/August)
 
 ## On-going 3.0 work
 
@@ -57,7 +56,8 @@ But, currently I think that:
     * Need CLA
 * (core) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * (databind/parameter-names) https://github.com/FasterXML/jackson-databind/issues/3029 -- Problems with `@JsonKey` for Hibernate, Parameter-names module
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
+* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
     * Need PR for transformer wrt OSGi metadata
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
 
