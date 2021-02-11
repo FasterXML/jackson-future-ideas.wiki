@@ -74,6 +74,7 @@ But, currently I think that:
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
 
 ## Misc other in 2.12 timeframe?
 
