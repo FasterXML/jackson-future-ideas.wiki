@@ -54,7 +54,6 @@ But, currently I think that:
 
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/241 -- PR
     * Need CLA
-* (core) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * (databind/parameter-names) https://github.com/FasterXML/jackson-databind/issues/3029 -- Problems with `@JsonKey` for Hibernate, Parameter-names module
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
@@ -67,6 +66,7 @@ But, currently I think that:
 * PRs from other devs:
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add FlowStyleResolver to enable custom YAML node style resolution
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3033 -- `MapperFeature` to use `long` internally
+* (core) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
 * (core) https://github.com/FasterXML/jackson-core/issues/658 -- `JsonLocation` work wrt Source
 * (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
