@@ -52,6 +52,7 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/451 -- NPE with polymorphic
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/241 -- PR
     * Need CLA
 * (databind/parameter-names) https://github.com/FasterXML/jackson-databind/issues/3029 -- Problems with `@JsonKey` for Hibernate, Parameter-names module
