@@ -52,9 +52,9 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/242 -- WriteContext, sexp
+    * ^^^ PR have CLA, just need CR
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2976 -- Deduction failing
-* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/241 -- PR
-    * Need CLA
 * (databind/parameter-names) https://github.com/FasterXML/jackson-databind/issues/3029 -- Problems with `@JsonKey` for Hibernate, Parameter-names module
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
@@ -332,7 +332,8 @@ Here are things since ~January 2021.
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/236 -- ArrayIndexOutOfBounds for short String (29-Jan-2021)
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/240 -- Catch issue with invalid array (1 byte doc) (30-Jan-2013)
 * (annotations) https://github.com/FasterXML/jackson-annotations/issues/184 -- Improve Javadocs wrt `@JsonUnwrapped` etc (04-Feb-2021)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/451 -- NPE with polymorphic
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/451 -- NPE with polymorphic handling
+* (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/241 -- PR for enum/symbol handling (12-Feb-2021)
 
 ### 2.13
 
