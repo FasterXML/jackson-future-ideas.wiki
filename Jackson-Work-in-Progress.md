@@ -52,7 +52,7 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/451 -- NPE with polymorphic
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2976 -- Deduction failing
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/241 -- PR
     * Need CLA
 * (databind/parameter-names) https://github.com/FasterXML/jackson-databind/issues/3029 -- Problems with `@JsonKey` for Hibernate, Parameter-names module
@@ -63,18 +63,19 @@ But, currently I think that:
 
 ## On-going/planned 2.13 work
 
-* (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 * PRs from other devs:
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add FlowStyleResolver to enable custom YAML node style resolution
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3033 -- `MapperFeature` to use `long` internally
 * (core) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
 * (core) https://github.com/FasterXML/jackson-core/issues/658 -- `JsonLocation` work wrt Source
 * (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
+* (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 
 ## Misc other in 2.12 timeframe?
 
@@ -85,14 +86,6 @@ But, currently I think that:
 
 * (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
     * Anything more that can be done... ?
-
-## For 2.13 when we get there:
-
-### Short-term improvements:
-
-Creator problems:
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
 
 ### Missed 2.12, re-evaluate
 
@@ -339,6 +332,7 @@ Here are things since ~January 2021.
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/236 -- ArrayIndexOutOfBounds for short String (29-Jan-2021)
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/240 -- Catch issue with invalid array (1 byte doc) (30-Jan-2013)
 * (annotations) https://github.com/FasterXML/jackson-annotations/issues/184 -- Improve Javadocs wrt `@JsonUnwrapped` etc (04-Feb-2021)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/451 -- NPE with polymorphic
 
 ### 2.13
 
