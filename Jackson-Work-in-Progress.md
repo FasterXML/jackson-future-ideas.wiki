@@ -52,6 +52,7 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3056 -- `ObjectNode` with `NullNode` update
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/242 -- WriteContext, sexp
     * ^^^ PR have CLA, just need CR
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2976 -- Deduction failing
