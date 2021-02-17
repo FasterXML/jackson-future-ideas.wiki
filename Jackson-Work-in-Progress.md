@@ -52,7 +52,7 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3056 -- `ObjectNode` with `NullNode` update
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3045 -- Polymorphic deser, `@JsonAnySetter`
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/242 -- WriteContext, sexp
     * ^^^ PR have CLA, just need CR
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2976 -- Deduction failing
@@ -336,6 +336,7 @@ Here are things since ~January 2021.
 * (annotations) https://github.com/FasterXML/jackson-annotations/issues/184 -- Improve Javadocs wrt `@JsonUnwrapped` etc (04-Feb-2021)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/451 -- NPE with polymorphic handling
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/241 -- PR for enum/symbol handling (12-Feb-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3056 -- `ObjectNode` with `NullNode` update (15-Feb-2021)
 
 ### 2.13
 
