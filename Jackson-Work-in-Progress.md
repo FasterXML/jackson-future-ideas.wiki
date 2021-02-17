@@ -52,6 +52,8 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3055 -- Polymorphic deser, deducion
+    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3057
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3045 -- Polymorphic deser, `@JsonAnySetter`
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/242 -- WriteContext, sexp
     * ^^^ PR have CLA, just need CR
