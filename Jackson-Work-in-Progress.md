@@ -55,8 +55,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3055 -- Polymorphic deser, deducion
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3057
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3045 -- Polymorphic deser, `@JsonAnySetter`
-* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/242 -- WriteContext, sexp
-    * ^^^ PR have CLA, just need CR
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2976 -- Deduction failing
 * (databind/parameter-names) https://github.com/FasterXML/jackson-databind/issues/3029 -- Problems with `@JsonKey` for Hibernate, Parameter-names module
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
@@ -340,6 +338,7 @@ Here are things since ~January 2021.
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/451 -- NPE with polymorphic handling
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/241 -- PR for enum/symbol handling (12-Feb-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3056 -- `ObjectNode` with `NullNode` update (15-Feb-2021)
+* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/242 -- WriteContext, sexp (17-Feb-2021)
 
 ### 2.13
 
