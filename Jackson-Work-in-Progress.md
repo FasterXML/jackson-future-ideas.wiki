@@ -80,6 +80,7 @@ But, currently I think that:
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 * (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
+* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/246 -- Convenience Mapper-builder methods
 
 ## Misc other in 2.12 timeframe?
 
