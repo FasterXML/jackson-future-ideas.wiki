@@ -83,11 +83,6 @@ But, currently I think that:
 * ND4j:
    * https://github.com/deeplearning4j/nd4j/issues/2871 -- Jackson 2.9.5 version upgrade
 
-## Was urgent but waiting for something
-
-* (databind/android) https://github.com/FasterXML/jackson-databind/issues/2807: catch-and-rethrow to help debuggering?
-    * Anything more that can be done... ?
-
 ### Missed 2.12, re-evaluate
 
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
