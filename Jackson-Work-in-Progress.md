@@ -53,7 +53,6 @@ But, currently I think that:
 ## On-going/planned 2.12 work
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3045 -- Polymorphic deser, `@JsonAnySetter`
-* (databind/parameter-names) https://github.com/FasterXML/jackson-databind/issues/3029 -- Problems with `@JsonKey` for Hibernate, Parameter-names module
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
     * Need PR for transformer wrt OSGi metadata
@@ -331,7 +330,8 @@ Here are things since ~January 2021.
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/241 -- PR for enum/symbol handling (12-Feb-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3056 -- `ObjectNode` with `NullNode` update (15-Feb-2021)
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/242 -- WriteContext, sexp (17-Feb-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3055 -- Polymorphic deser, deduction
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3055 -- Polymorphic deser, deduction (17-Feb-2021)
+* (databind/parameter-names) https://github.com/FasterXML/jackson-databind/issues/3060 -- Problems with `@JsonKey` for Hibernate, Parameter-names module (18-Feb-2021)
 
 ### 2.13
 
