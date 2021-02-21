@@ -53,6 +53,7 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/754 -- external type id, `@JsonCreator`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
     * Need PR for transformer wrt OSGi metadata
