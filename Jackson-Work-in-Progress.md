@@ -49,6 +49,7 @@ But, currently I think that:
 * Renaming:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3043 --  `SerializerProvider` -> `SerializationContext`
     * `JsonLocation` -> `TokenStreamLocation` (core)
+* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/123 -- Remove JAXB dependency from all but XML provider
 
 ## On-going/planned 2.12 work
 
