@@ -53,9 +53,6 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/449 -- XML text?
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
-
 ## On-going/planned 2.13 work
 
 * PRs from other devs:
@@ -166,6 +163,8 @@ Next:
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
     * similarly, different XML declaration (`standalone`) -- closure/function of "write document beginning"
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/426 -- Polymorphic List deser problems again
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/449 -- XML text?
 
 Important
 
