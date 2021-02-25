@@ -53,6 +53,7 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (bom) https://github.com/FasterXML/jackson-bom/issues/40 -- jakarta versions
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 
 ## On-going/planned 2.13 work
