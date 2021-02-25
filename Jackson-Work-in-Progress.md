@@ -53,7 +53,7 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
-* (bom) https://github.com/FasterXML/jackson-bom/issues/40 -- jakarta versions
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/449 -- XML text?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 
 ## On-going/planned 2.13 work
@@ -338,6 +338,7 @@ Here are things since ~January 2021.
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3008 -- External property id (19-Feb-2021)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3062 -- single-arg ctor conflict for `double`
+* (bom) https://github.com/FasterXML/jackson-bom/issues/40 -- jakarta versions (24-Feb-2021)
 
 ### 2.13
 
