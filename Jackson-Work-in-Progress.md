@@ -61,7 +61,6 @@ But, currently I think that:
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add FlowStyleResolver to enable custom YAML node style resolution
     * (jsr-353 / misc): https://github.com/FasterXML/jackson-datatypes-misc/issues/6 -- Add Jakarta variant, "jackson-datatype-jsonp"?
 * (databind / MOST-WANTED) https://github.com/FasterXML/jackson-databind/issues/2411 -- `valueToTree()` during serialization
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3033 -- `MapperFeature` to use `long` internally
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
 * (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
@@ -349,6 +348,7 @@ Here are things since ~January 2021.
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3011 -- Clean up support for JDK "immutable" collections, maps etc. (02-Feb-2021)
 * (Ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/246 -- Convenience Mapper-builder methods (19-Feb-2021)
 * (hibernate3) https://github.com/FasterXML/jackson-datatype-hibernate/issues/139 -- Remove hibernate3 module (25-Feb-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3033 -- `MapperFeature` to use `long` internally (25-Feb-2021)
 
 ### 3.0
 
