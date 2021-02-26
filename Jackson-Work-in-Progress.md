@@ -55,8 +55,6 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
-* (scala) https://github.com/FasterXML/jackson-module-scala/issues/505 -- Creator introspection regression, 2.11 -> 2.12
-
 ## On-going/planned 2.13 work
 
 * PRs from other devs:
