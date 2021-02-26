@@ -63,11 +63,11 @@ But, currently I think that:
 * (databind / MOST-WANTED) https://github.com/FasterXML/jackson-databind/issues/2411 -- `valueToTree()` during serialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3033 -- `MapperFeature` to use `long` internally
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
+* (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
 * (core) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
 * (core) https://github.com/FasterXML/jackson-core/issues/658 -- `JsonLocation` work wrt Source
-* (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
