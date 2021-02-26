@@ -55,6 +55,8 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
+
 ## On-going/planned 2.13 work
 
 * PRs / work with other devs:
