@@ -55,13 +55,13 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
--
+* (jsr-353 / misc): https://github.com/FasterXML/jackson-datatypes-misc/issues/6 -- Add Jakarta variant, "jackson-datatype-jsonp"?
+    * ^^^ PR https://github.com/FasterXML/jackson-datatypes-misc/pull/11 -- waiting for CLA
 
 ## On-going/planned 2.13 work
 
 * PRs / work with other devs:
-    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add FlowStyleResolver to enable custom YAML node style resolution
-    * (jsr-353 / misc): https://github.com/FasterXML/jackson-datatypes-misc/issues/6 -- Add Jakarta variant, "jackson-datatype-jsonp"?
+    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
 * (databind / MOST-WANTED) https://github.com/FasterXML/jackson-databind/issues/2411 -- `valueToTree()` during serialization
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
