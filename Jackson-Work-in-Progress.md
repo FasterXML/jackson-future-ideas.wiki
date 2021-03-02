@@ -55,8 +55,6 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
-* (jsr-353 / misc): https://github.com/FasterXML/jackson-datatypes-misc/issues/6 -- Add Jakarta variant, "jackson-datatype-jsonp"?
-    * ^^^ PR https://github.com/FasterXML/jackson-datatypes-misc/pull/11 -- waiting for CLA
 
 ## On-going/planned 2.13 work
 
@@ -338,6 +336,7 @@ Here are things since ~January 2021.
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3062 -- single-arg ctor conflict for `double`
 * (bom) https://github.com/FasterXML/jackson-bom/issues/40 -- jakarta versions (24-Feb-2021)
+* (jsr-353 / misc): https://github.com/FasterXML/jackson-datatypes-misc/issues/6 -- Add Jakarta variant, "jackson-datatype-jsonp"? (02-Mar-2021)
 
 ### 2.13
 
