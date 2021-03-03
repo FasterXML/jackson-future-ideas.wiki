@@ -61,7 +61,6 @@ But, currently I think that:
 * PRs / work with other devs:
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
-* (databind / MOST-WANTED) https://github.com/FasterXML/jackson-databind/issues/2411 -- `valueToTree()` during serialization
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
 * (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
@@ -362,6 +361,7 @@ Here are things since ~January 2021.
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3046 -- `JsonSerializable`->`JacksonSerializable` (08-Feb-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3047 -- `Bean[De]SerializerModifier`->`Value[De]SerializerModifier` (08-Feb-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3044 - JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer` (08-Feb-2021)
+* (databind / MOST-WANTED) https://github.com/FasterXML/jackson-databind/issues/2411 -- `valueToTree()` during serialization (02-Mar-2021)
 
 ### Other
 
