@@ -310,59 +310,15 @@ Another dimension of things to work is... documentation.
 
 ## Recently completed
 
-Here are things since ~January 2021.
+Here are things since ~March, 2021
 
-### pre-2.12 (since 08-Jan-2021)
+### pre-2.12
 
-### 2.12 (since 2.12.1, 08-Jan-2021)
+### 2.12 (since 2.12.2, 03-Mar-2021)
 
-* (jackson-databind) https://github.com/FasterXML/jackson-databind/issues/3022 -- Not copying "array delegate deserializer" on constructor (27-Jan-2021)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/445 -- `java.lang.Object`, multiple unwrapped collections (27-Jan-2021)
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/3025 -- actual issue on databind side
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/202 -- Unable to deserialize YearMonth when running as java9 module (27-Jan-2021)
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/409 -- Missing exports in `module-info` (29-Jan-2021)
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/236 -- ArrayIndexOutOfBounds for short String (29-Jan-2021)
-* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/240 -- Catch issue with invalid array (1 byte doc) (30-Jan-2021)
-* (annotations) https://github.com/FasterXML/jackson-annotations/issues/184 -- Improve Javadocs wrt `@JsonUnwrapped` etc (04-Feb-2021)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/451 -- NPE with polymorphic handling
-* (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/241 -- PR for enum/symbol handling (12-Feb-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3056 -- `ObjectNode` with `NullNode` update (15-Feb-2021)
-* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/242 -- WriteContext, sexp (17-Feb-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3055 -- Polymorphic deser, deduction (17-Feb-2021)
-* (databind/parameter-names) https://github.com/FasterXML/jackson-databind/issues/3060 -- Problems with `@JsonKey` for Hibernate, Parameter-names module (18-Feb-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3045 -- Polymorphic deser, `@JsonAnySetter` (19-Feb-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3008 -- External property id (19-Feb-2021)
-* (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/132 -- OSGi version
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3062 -- single-arg ctor conflict for `double`
-* (bom) https://github.com/FasterXML/jackson-bom/issues/40 -- jakarta versions (24-Feb-2021)
-* (jsr-353 / misc): https://github.com/FasterXML/jackson-datatypes-misc/issues/6 -- Add Jakarta variant, "jackson-datatype-jsonp"? (02-Mar-2021)
+### 2.13 (since 03-Mar-2021)
 
-### 2.13
-
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/201 -- tests for Era (`uuuu` vs `yyyy`) (30-Jan-2021)
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/239 -- Make sure UTF-8 code sequences always validated (30-Jan-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3035 -- Add `MapperBuilder.removeMixIn()` (31-Jan-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3036 -- lambda-requiring `MapperBuilder` methods in 2.13 (01-Feb-2021)
-* (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/issues/8 -- Avoid NPE with validation (01-Feb-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3001 -- MapperBuilder.defaultAttributes(ContextAttributes) (01-Feb-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3002 -- DeserializationContext.readTreeAsValue(JsonNode, Class/JavaType)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3011 -- Clean up support for JDK "immutable" collections, maps etc. (02-Feb-2021)
-* (Ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/246 -- Convenience Mapper-builder methods (19-Feb-2021)
-* (hibernate3) https://github.com/FasterXML/jackson-datatype-hibernate/issues/139 -- Remove hibernate3 module (25-Feb-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3033 -- `MapperFeature` to use `long` internally (25-Feb-2021)
-
-### 3.0
-
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/240 -- refactor `CsvMappingException` (23-Jan-2021)
-* (core) https://github.com/FasterXML/jackson-core/issues/663 -- Rename `JsonEOFException` as `EndOfContentException` (26-Jan-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3028 -- Use `StreamWriteCapability` for `UUIDSerializer` (29-Jan-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3037 -- Rename `Module` -> `JacksonModule` (03-Feb-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2405: SQL date, default timezone
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3046 -- `JsonSerializable`->`JacksonSerializable` (08-Feb-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3047 -- `Bean[De]SerializerModifier`->`Value[De]SerializerModifier` (08-Feb-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3044 - JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer` (08-Feb-2021)
-* (databind / MOST-WANTED) https://github.com/FasterXML/jackson-databind/issues/2411 -- `valueToTree()` during serialization (02-Mar-2021)
+### 3.0 (since 03-Mar-2021)
 
 ### Other
 
-* (woodstox) https://github.com/FasterXML/woodstox/issues/112 -- MAX-ATTRIBUTES setting only loosely enforced (28-Aug-2020)
