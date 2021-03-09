@@ -61,7 +61,6 @@ But, currently I think that:
 * PRs / work with other devs:
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work
 * (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
 * (core) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
@@ -315,6 +314,8 @@ Here are things since ~March, 2021
 ### pre-2.12
 
 ### 2.12 (since 2.12.2, 03-Mar-2021)
+
+* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work (NOTE: no fixes, just unit tests additions to verify)
 
 ### 2.13 (since 03-Mar-2021)
 
