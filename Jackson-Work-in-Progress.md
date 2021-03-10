@@ -58,16 +58,18 @@ But, currently I think that:
 
 ## On-going/planned 2.13 work
 
-* PRs / work with other devs:
-    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
-* (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
-* (core) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
 * (core) https://github.com/FasterXML/jackson-core/issues/658 -- `JsonLocation` work wrt Source
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
+* PRs / work with other devs:
+    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
+        * Waits for CLA, some questions on interface definition
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
+    * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
+* (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
+* (core) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 * (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
