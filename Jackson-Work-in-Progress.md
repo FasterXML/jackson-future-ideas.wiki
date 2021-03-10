@@ -58,8 +58,11 @@ But, currently I think that:
 
 ## On-going/planned 2.13 work
 
+* Core:
+   * (streaming) https://github.com/FasterXML/jackson-core/issues/652-- `JsonProcessingException` input source, `byte[]`, no offsets
+   * (streaming) https://github.com/FasterXML/jackson-core/issues/658 -- `JsonLocation` work wrt Source
+   * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
-* (core) https://github.com/FasterXML/jackson-core/issues/658 -- `JsonLocation` work wrt Source
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
 * PRs / work with other devs:
@@ -68,7 +71,6 @@ But, currently I think that:
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
     * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
 * (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
-* (core) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 * (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
@@ -116,7 +118,6 @@ Misc non-Jackson:
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/355 -- Allow registering "string-converter hook", for low-level coercion or String mutation
 * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
-* (streaming) https://github.com/FasterXML/jackson-core/issues/652-- `JsonProcessingException` input source, `byte[]`, no offsets
 
 #### 2.13 / databind
 
