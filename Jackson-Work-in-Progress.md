@@ -60,7 +60,7 @@ But, currently I think that:
 
 * Core:
    * (streaming) https://github.com/FasterXML/jackson-core/issues/652-- `JsonProcessingException` input source, `byte[]`, no offsets
-   * (streaming) https://github.com/FasterXML/jackson-core/issues/658 -- `JsonLocation` work wrt Source
+   * (streaming) https://github.com/FasterXML/jackson-core/issues/658 -- Escape contents of source document for `JsonLocation._appendSourceDesc()`
    * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
