@@ -55,6 +55,8 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (xml) PR https://github.com/FasterXML/jackson-dataformat-xml/pull/456 -- Fix alias+unwrapped
+    * waiting for CLA
 
 ## On-going/planned 2.13 work
 
