@@ -55,6 +55,8 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/252 -- support "no canonicalization" feature with Smile
+* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/253 -- support "no canonicalization" feature with CBOR
 * (xml) PR https://github.com/FasterXML/jackson-dataformat-xml/pull/456 -- Fix alias+unwrapped
     * waiting for CLA
 
