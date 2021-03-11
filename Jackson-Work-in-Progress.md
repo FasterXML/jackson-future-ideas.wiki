@@ -45,8 +45,6 @@ But, currently I think that:
 
 ## On-going 3.0 work
 
-* (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization
-    * PR: waiting for CLA
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
 * Renaming:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3043 --  `SerializerProvider` -> `SerializationContext`
@@ -327,6 +325,8 @@ Here are things since ~March, 2021
 ### 2.13 (since 03-Mar-2021)
 
 ### 3.0 (since 03-Mar-2021)
+
+* (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization (10-Mar-2021)
 
 ### Other
 
