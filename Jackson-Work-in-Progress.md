@@ -53,8 +53,6 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
-* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/252 -- support "no canonicalization" feature with Smile
-* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/253 -- support "no canonicalization" feature with CBOR
 * (xml) PR https://github.com/FasterXML/jackson-dataformat-xml/pull/456 -- Fix alias+unwrapped
     * waiting for CLA
 
@@ -328,6 +326,9 @@ Here are things since ~March, 2021
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work (NOTE: no fixes, just unit tests additions to verify)
 
 ### 2.13 (since 03-Mar-2021)
+
+* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/252 -- support "no canonicalization" feature with Smile (13-Mar-2021)
+* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/253 -- support "no canonicalization" feature with CBOR (13-Mar-2021)
 
 ### 3.0 (since 03-Mar-2021)
 
