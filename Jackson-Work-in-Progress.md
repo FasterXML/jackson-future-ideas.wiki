@@ -66,6 +66,8 @@ PRs/contributions:
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
     * Waits for CLA, some questions on interface definition
 
+Planned
+
 * Core:
    * (streaming) https://github.com/FasterXML/jackson-core/issues/652-- `JsonProcessingException` input source, `byte[]`, no offsets
    * (streaming) https://github.com/FasterXML/jackson-core/issues/658 -- Escape contents of source document for `JsonLocation._appendSourceDesc()`
