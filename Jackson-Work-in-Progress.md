@@ -55,6 +55,8 @@ But, currently I think that:
 
 * (xml) PR https://github.com/FasterXML/jackson-dataformat-xml/pull/456 -- Fix alias+unwrapped
     * waiting for CLA
+* (databind) PR https://github.com/FasterXML/jackson-databind/pull/3082
+    * Optimize "ignore all" case
 
 ## On-going/planned 2.13 work
 
