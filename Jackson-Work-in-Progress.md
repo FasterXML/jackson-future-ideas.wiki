@@ -53,6 +53,7 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/458 -- List handling problems with 2.12
 * (xml) PR https://github.com/FasterXML/jackson-dataformat-xml/pull/456 -- Fix alias+unwrapped
     * waiting for CLA
 * (databind) PR https://github.com/FasterXML/jackson-databind/pull/3082
