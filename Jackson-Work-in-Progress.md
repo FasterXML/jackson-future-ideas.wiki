@@ -63,6 +63,8 @@ But, currently I think that:
 
 PRs/contributions:
 
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/131 -- Deserializing ZonedDateTime with basic TZ offset notation (0000)
+    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/208 -- need CLA, code review
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/246/files -- linefeed Strings, no quoting
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
     * Waits for CLA, some questions on interface definition
