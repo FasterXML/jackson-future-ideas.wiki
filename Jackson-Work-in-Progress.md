@@ -53,11 +53,11 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (xml) PR https://github.com/FasterXML/jackson-dataformat-xml/pull/456 -- Fix alias+unwrapped
+    * CLA received (westin m)
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/263 -- Fuzz, chunked binary
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/207 -- `TemporalAdjuster` fails to serialize
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/458 -- List handling problems with 2.12
-* (xml) PR https://github.com/FasterXML/jackson-dataformat-xml/pull/456 -- Fix alias+unwrapped
-    * waiting for CLA
 * (databind) PR https://github.com/FasterXML/jackson-databind/pull/3082
     * Optimize "ignore all" case
 
