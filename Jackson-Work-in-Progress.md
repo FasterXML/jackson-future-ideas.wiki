@@ -70,6 +70,7 @@ PRs/contributions:
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/246/files -- linefeed Strings, no quoting
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
     * Waits for CLA, some questions on interface definition
+* (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
 
 Planned
 
