@@ -53,6 +53,7 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
 * (xml) PR https://github.com/FasterXML/jackson-dataformat-xml/pull/456 -- Fix alias+unwrapped
     * CLA received (westin m)
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/263 -- Fuzz, chunked binary
@@ -70,7 +71,6 @@ PRs/contributions:
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/246/files -- linefeed Strings, no quoting
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
     * Waits for CLA, some questions on interface definition
-* (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
 
 Planned
 
