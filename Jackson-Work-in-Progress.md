@@ -53,7 +53,6 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
-* (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/266 -- ArrayIndex + Short unicode
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/458 -- List handling problems with 2.12
 * (databind) PR https://github.com/FasterXML/jackson-databind/pull/3082 -- Optimize "ignore all" case
@@ -331,6 +330,7 @@ Here are things since ~March, 2021
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work (NOTE: no fixes, just unit tests additions to verify)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/207 -- `TemporalAdjuster` fails to serialize (25-Mar-2021)
 * (xml) PR https://github.com/FasterXML/jackson-dataformat-xml/pull/456 -- Fix alias+unwrapped (25-Mar-2021)
+* (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/266 -- ArrayIndex + Short unicode
 
 ### 2.13 (since 03-Mar-2021)
 
