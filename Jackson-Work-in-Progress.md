@@ -62,6 +62,7 @@ But, currently I think that:
 
 PRs/contributions:
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3091 -- allow `java.time` with TOML module
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/131 -- Deserializing ZonedDateTime with basic TZ offset notation (0000)
     * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/208 -- CLA received
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/246 -- linefeed Strings, no quoting
