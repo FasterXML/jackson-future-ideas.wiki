@@ -56,7 +56,6 @@ But, currently I think that:
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
 * (xml) PR https://github.com/FasterXML/jackson-dataformat-xml/pull/456 -- Fix alias+unwrapped
     * CLA received (westin m)
-* (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/263 -- Fuzz, chunked binary
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/207 -- `TemporalAdjuster` fails to serialize
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/458 -- List handling problems with 2.12
 * (databind) PR https://github.com/FasterXML/jackson-databind/pull/3082
@@ -67,8 +66,8 @@ But, currently I think that:
 PRs/contributions:
 
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/131 -- Deserializing ZonedDateTime with basic TZ offset notation (0000)
-    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/208 -- need CLA, code review
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/246/files -- linefeed Strings, no quoting
+    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/208 -- CLA received
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/246 -- linefeed Strings, no quoting
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
     * Waits for CLA, some questions on interface definition
 
