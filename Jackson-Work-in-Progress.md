@@ -54,7 +54,6 @@ But, currently I think that:
 ## On-going/planned 2.12 work
 
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/458 -- List handling problems with 2.12
 * (databind) PR https://github.com/FasterXML/jackson-databind/pull/3082 -- Optimize "ignore all" case
     * Waiting for CLA
 
