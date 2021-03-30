@@ -54,14 +54,11 @@ But, currently I think that:
 ## On-going/planned 2.12 work
 
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
-* (databind) PR https://github.com/FasterXML/jackson-databind/pull/3082 -- Optimize "ignore all" case
-    * Waiting for CLA
 
 ## On-going/planned 2.13 work
 
 PRs/contributions:
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3093 -- [Jackson]AnnotationIntrospector, GC, references
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3091 -- allow `java.time` with TOML module
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/131 -- Deserializing ZonedDateTime with basic TZ offset notation (0000)
     * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/208 -- CLA received
