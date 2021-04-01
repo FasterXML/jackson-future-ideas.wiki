@@ -54,6 +54,8 @@ But, currently I think that:
 ## On-going/planned 2.12 work
 
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
+* (ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/270 -- problem with native ids
+    * ^^^ PR https://github.com/FasterXML/jackson-dataformats-binary/pull/271
 
 ## On-going/planned 2.13 work
 
