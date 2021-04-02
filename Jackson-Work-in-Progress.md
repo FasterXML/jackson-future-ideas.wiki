@@ -61,8 +61,6 @@ But, currently I think that:
 
 PRs/contributions:
 
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/131 -- Deserializing ZonedDateTime with basic TZ offset notation (0000)
-    * ^^^ PR https://github.com/FasterXML/jackson-modules-java8/pull/208 -- CLA received
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3091 -- allow `java.time` with TOML module
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/246 -- linefeed Strings, no quoting
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
@@ -337,6 +335,7 @@ Here are things since ~March, 2021
 
 * (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/252 -- support "no canonicalization" feature with Smile (13-Mar-2021)
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/253 -- support "no canonicalization" feature with CBOR (13-Mar-2021)
+* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/131 -- Deserializing ZonedDateTime with basic TZ offset notation (0000) (01-Apr-2021)
 
 ### 3.0 (since 03-Mar-2021)
 
