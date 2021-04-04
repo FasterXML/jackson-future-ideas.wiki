@@ -71,7 +71,6 @@ PRs/contributions:
 Planned
 
 * Core:
-   * (streaming) https://github.com/FasterXML/jackson-core/issues/652-- `JsonProcessingException` input source, `byte[]`, no offsets
    * (streaming) https://github.com/FasterXML/jackson-core/issues/658 -- Escape contents of source document for `JsonLocation._appendSourceDesc()`
    * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
@@ -338,6 +337,7 @@ Here are things since ~March, 2021
 * (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/252 -- support "no canonicalization" feature with Smile (13-Mar-2021)
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/253 -- support "no canonicalization" feature with CBOR (13-Mar-2021)
 * (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/131 -- Deserializing ZonedDateTime with basic TZ offset notation (0000) (01-Apr-2021)
+* (streaming) https://github.com/FasterXML/jackson-core/issues/652-- `JsonProcessingException` input source, `byte[]`, no offsets (04-Apr-2021)
 
 ### 3.0 (since 03-Mar-2021)
 
