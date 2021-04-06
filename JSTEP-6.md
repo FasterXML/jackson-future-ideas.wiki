@@ -107,6 +107,7 @@ No plans to rename:
 
 * `JsonPointer`: named after [JSON Pointer](https://tools.ietf.org/html/rfc6901) expressions, not content
 * `JsonToken`/`JsonTokenId`: while it might make sense otherwise probably too intrusive at this point?
+    * But note the somewhat intrusive change already made: `JsonToken.FIELD_NAME` -> `JsonToken.PROPERTY_NAME`
 * `JsonpCharacterEscapes`: related to JSONP escaping, format-specific
 * `JsonStringEncoder`: specific to escaping of characters for JSON String values
 
