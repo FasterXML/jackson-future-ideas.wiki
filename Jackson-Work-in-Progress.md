@@ -55,8 +55,6 @@ But, currently I think that:
 
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
     * Almost ready for merge (naming), waiting for CLA
-* (ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/270 -- problem with native ids
-    * ^^^ PR https://github.com/FasterXML/jackson-dataformats-binary/pull/271
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
 
 ## On-going/planned 2.13 work
@@ -331,6 +329,7 @@ Here are things since ~March, 2021
 * (xml) PR https://github.com/FasterXML/jackson-dataformat-xml/pull/456 -- Fix alias+unwrapped (25-Mar-2021)
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/266 -- ArrayIndex + Short unicode
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/269 -- Losing values with some long keys
+* (ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/270 -- problem with native ids
 
 ### 2.13 (since 03-Mar-2021)
 
