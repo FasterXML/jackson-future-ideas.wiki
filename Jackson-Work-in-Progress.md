@@ -84,10 +84,12 @@ Planned
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
     * probably requires Creator-introspection rewrite? (and/or gets fixed by it)
 
-## Misc other in 2.12 timeframe?
+## Misc other in 2.12/2.13 timeframe?
 
+* JUG:
+    * https://github.com/cowtowncoder/java-uuid-generator/issues/39 -- Suggestion to add a static method to generate a random based UUID using ThreadLocalRandom
 * ND4j:
-   * https://github.com/deeplearning4j/nd4j/issues/2871 -- Jackson 2.9.5 version upgrade
+    * https://github.com/deeplearning4j/nd4j/issues/2871 -- Jackson 2.9.5 version upgrade
 
 ### Missed 2.12, re-evaluate
 
