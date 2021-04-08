@@ -85,6 +85,9 @@ Planned
     * Likely requires JsonCreator introspection rewrite
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
     * probably requires Creator-introspection rewrite? (and/or gets fixed by it)
+* XML
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/467 -- `xsi:nil`, child content to be ignored
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/468 -- Feature to enable/disable `xsi:nil` processing
 
 ## Misc other in 2.12/2.13 timeframe?
 
