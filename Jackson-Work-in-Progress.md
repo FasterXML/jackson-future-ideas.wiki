@@ -64,7 +64,6 @@ But, currently I think that:
 PRs/contributions:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3091 -- allow `java.time` with TOML module
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/246 -- linefeed Strings, no quoting
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
     * Waits for CLA, some questions on interface definition
 
@@ -338,6 +337,7 @@ Here are things since ~March, 2021
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/266 -- ArrayIndex + Short unicode
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/269 -- Losing values with some long keys
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/270 -- problem with native ids
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/246 -- linefeed Strings, no quoting (08-Apr-2021)
 
 ### 2.13 (since 03-Mar-2021)
 
