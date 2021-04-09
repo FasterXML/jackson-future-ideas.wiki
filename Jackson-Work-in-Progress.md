@@ -64,31 +64,33 @@ But, currently I think that:
 PRs/contributions:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3091 -- allow `java.time` with TOML module
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
-    * Waits for CLA, some questions on interface definition
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
 
 Planned
 
 * Core:
    * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
     * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
 * (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 * (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
     * Likely requires JsonCreator introspection rewrite
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
     * probably requires Creator-introspection rewrite? (and/or gets fixed by it)
+* TOML
+    * (toml) https://github.com/FasterXML/jackson-dataformats-text/issues/253: Make `writeNull()` not fail
 * XML
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/467 -- `xsi:nil`, child content to be ignored
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/468 -- Feature to enable/disable `xsi:nil` processing
 * YAML
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/252 -- Redesign `StringQuotingChecker`
+    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
+    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
+        * Waits for CLA, some questions on interface definition
 
 ## Misc other in 2.12/2.13 timeframe?
 
