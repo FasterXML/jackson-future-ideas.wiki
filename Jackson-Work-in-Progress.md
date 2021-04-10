@@ -69,17 +69,16 @@ PRs/contributions:
 Planned
 
 * Core:
-   * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
+    * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
+* Databind
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3110 -- `SimpleModule`, no "type id"
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
+        * probably requires Creator-introspection rewrite? (and/or gets fixed by it)
+    * (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
+        * Likely requires JsonCreator introspection rewrite
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
-    * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
-* (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
-* (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 * (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
-    * Likely requires JsonCreator introspection rewrite
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
-    * probably requires Creator-introspection rewrite? (and/or gets fixed by it)
 * TOML
     * (toml) https://github.com/FasterXML/jackson-dataformats-text/issues/253: Make `writeNull()` not fail
 * XML
@@ -91,6 +90,9 @@ Planned
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
         * Waits for CLA, some questions on interface definition
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
+    * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
+* (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
 ## Misc other in 2.12/2.13 timeframe?
 
