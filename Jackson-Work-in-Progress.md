@@ -53,7 +53,6 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3108 -- TypeFactory, StringList
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3095 -- Polymorphic, Optional, Map, mix-ins
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
     * Almost ready for merge (naming), waiting for CLA
@@ -344,6 +343,7 @@ Here are things since ~March, 2021
 * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/269 -- Losing values with some long keys
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/270 -- problem with native ids
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/246 -- linefeed Strings, no quoting (08-Apr-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3108 -- TypeFactory, StringList (10-Apr-2021)
 
 ### 2.13 (since 03-Mar-2021)
 
