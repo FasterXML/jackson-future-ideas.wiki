@@ -59,10 +59,11 @@ But, currently I think that:
 
 ## On-going/planned 2.13 work
 
-PRs/contributions:
+Actively looked at:
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3091 -- allow `java.time` with TOML module
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3079 -- Record types, `ObjectMapper.updateValue()`
 
 Planned
 
