@@ -54,7 +54,7 @@ But, currently I think that:
 ## On-going/planned 2.12 work
 
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
-    * Almost ready for merge (naming), waiting for CLA
+    * CLA received
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
 * (woodstox) https://github.com/FasterXML/woodstox/issues/127 -- problem with validation, null attributes
 
