@@ -71,6 +71,7 @@ Planned
 * Core:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * Databind
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2158 -- `@JsonCreator` ignored for Map keys
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3110 -- `SimpleModule`, no "type id"
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
         * probably requires Creator-introspection rewrite? (and/or gets fixed by it)
@@ -225,12 +226,7 @@ Deferred:
 * YAML:
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
 
-## Waiting....
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2572: `JsonSetter`, no-default-ctor -- not sure if bug or not; 2.9 vs 2.10 behavior
-
 ### Other/Misc
-
 
 ## Important Things
 
