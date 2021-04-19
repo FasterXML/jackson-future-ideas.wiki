@@ -57,6 +57,7 @@ But, currently I think that:
     * CLA received
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
 * (woodstox) https://github.com/FasterXML/woodstox/issues/127 -- problem with validation, null attributes
+* (databind) https://github.com/FasterXML/jackson-modules-java8/issues/214 -- `Optional<List>`, merging.
 
 ## On-going/planned 2.13 work
 
