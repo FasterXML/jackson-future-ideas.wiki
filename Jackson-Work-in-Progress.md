@@ -56,8 +56,6 @@ But, currently I think that:
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
     * CLA received
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
-* (woodstox) https://github.com/FasterXML/woodstox/issues/127 -- problem with validation, null attributes
-    * PR https://github.com/FasterXML/woodstox/pull/128
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/214 -- `Optional<List>`, merging.
 
 ## On-going/planned 2.13 work
@@ -360,3 +358,4 @@ Here are things since ~March, 2021
 
 ### Other
 
+* (woodstox) https://github.com/FasterXML/woodstox/issues/127 -- problem with validation, null attributes (19-Apr-2021)
