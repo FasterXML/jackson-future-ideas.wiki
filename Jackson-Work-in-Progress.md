@@ -57,6 +57,7 @@ But, currently I think that:
     * CLA received
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/214 -- `Optional<List>`, merging.
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/469 -- Lists, attributes
 
 ## On-going/planned 2.13 work
 
