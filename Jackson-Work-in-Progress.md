@@ -334,28 +334,13 @@ Here are things since ~March, 2021
 
 ### pre-2.12
 
-### 2.12 (since 2.12.2, 03-Mar-2021)
+### 2.12 (since 2.12.3, 12-Apr-2021)
 
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/238 -- Check that "CBOR Sequences" work (NOTE: no fixes, just unit tests additions to verify)
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/207 -- `TemporalAdjuster` fails to serialize (25-Mar-2021)
-* (xml) PR https://github.com/FasterXML/jackson-dataformat-xml/pull/456 -- Fix alias+unwrapped (25-Mar-2021)
-* (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/266 -- ArrayIndex + Short unicode
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/269 -- Losing values with some long keys
-* (ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/270 -- problem with native ids
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/246 -- linefeed Strings, no quoting (08-Apr-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3108 -- TypeFactory, StringList (10-Apr-2021)
+* (modules-base) https://github.com/FasterXML/jackson-modules-base/issues/131 -- Fail to serializer `Thread.currentThread()` when Afterburner registered
 
-### 2.13 (since 03-Mar-2021)
+### 2.13 (since 12-Apr-2021)
 
-* (Smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/252 -- support "no canonicalization" feature with Smile (13-Mar-2021)
-* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/issues/253 -- support "no canonicalization" feature with CBOR (13-Mar-2021)
-* (java 8 date/time) https://github.com/FasterXML/jackson-modules-java8/issues/131 -- Deserializing ZonedDateTime with basic TZ offset notation (0000) (01-Apr-2021)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/652-- `JsonProcessingException` input source, `byte[]`, no offsets (04-Apr-2021)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/658 -- Escape contents of source document for `JsonLocation._appendSourceDesc()` (06-Apr-2021)
-
-### 3.0 (since 03-Mar-2021)
-
-* (guava/collections) https://github.com/FasterXML/jackson-datatypes-collections/pull/69 -- Add support for Guava primitives during deserialization (10-Mar-2021)
+### 3.0 (since 12-Apr-2021)
 
 ### Other
 
