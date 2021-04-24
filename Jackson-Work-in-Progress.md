@@ -53,6 +53,7 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3130 -- Serializing `java.lang.Thread` fails on JDK 11+
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
     * CLA received
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
