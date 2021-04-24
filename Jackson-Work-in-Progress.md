@@ -56,7 +56,6 @@ But, currently I think that:
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
     * CLA received
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/469 -- Lists, attributes
 
 ## On-going/planned 2.13 work
 
