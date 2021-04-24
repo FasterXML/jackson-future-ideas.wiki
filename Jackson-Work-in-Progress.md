@@ -56,7 +56,6 @@ But, currently I think that:
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
     * CLA received
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
-* (databind) https://github.com/FasterXML/jackson-modules-java8/issues/214 -- `Optional<List>`, merging.
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/469 -- Lists, attributes
 
 ## On-going/planned 2.13 work
@@ -338,7 +337,8 @@ Here are things since ~March, 2021
 
 ### 2.12 (since 2.12.3, 12-Apr-2021)
 
-* (modules-base) https://github.com/FasterXML/jackson-modules-base/issues/131 -- Fail to serializer `Thread.currentThread()` when Afterburner registered
+* (modules-base) https://github.com/FasterXML/jackson-modules-base/issues/131 -- Fail to serializer `Thread.currentThread()` when Afterburner registered (23-Apr-2021)
+* (databind) https://github.com/FasterXML/jackson-modules-java8/issues/214 -- `Optional<List>`, merging. (23-Apr-2021)
 
 ### 2.13 (since 12-Apr-2021)
 
