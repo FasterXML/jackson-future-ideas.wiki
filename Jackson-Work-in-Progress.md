@@ -54,13 +54,17 @@ But, currently I think that:
 ## On-going/planned 2.12 work
 
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
-    * CLA received
+    * Merged, but need to build
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
 
 ## On-going/planned 2.13 work
 
 Actively looked at:
 
+* (databind) https://github.com/FasterXML/jackson-databind/pull/3137 -- support "empty" class inference
+    * Need CLA
+* (Modules/base) https://github.com/FasterXML/jackson-modules-base/pull/133 -- allow deserialize no-constructor cases
+    * Need to review, get CLA
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3091 -- allow `java.time` with TOML module
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3079 -- Record types, `ObjectMapper.updateValue()`
