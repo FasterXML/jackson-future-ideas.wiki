@@ -61,6 +61,7 @@ But, currently I think that:
 
 Actively looked at:
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/473 -- "empty" number into `0` (2.11 -> 2.12 change)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3137 -- support "empty" class inference
     * Need CLA
 * (Modules/base) https://github.com/FasterXML/jackson-modules-base/pull/133 -- allow deserialize no-constructor cases
