@@ -92,7 +92,6 @@ Planned
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/264 -- Records, alphabetic ordering
     * (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
 * TOML
-    * (toml) https://github.com/FasterXML/jackson-dataformats-text/issues/253: Make `writeNull()` not fail
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Serialization of `JsonNode` adds unnecessary wrapper (`ObjectNode`)
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/467 -- `xsi:nil`, child content to be ignored
