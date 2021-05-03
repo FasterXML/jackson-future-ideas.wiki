@@ -53,15 +53,13 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3125 -- Setter conflict with more than 2 setters
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/469 -- Unwrapped Lists, again...
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
     * Merged, but need to build
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
 
 ## On-going/planned 2.13 work
-
-Working:
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3125 -- Setter conflict with more than 2 setters
 
 Actively looked at:
 
