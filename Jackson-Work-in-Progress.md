@@ -53,6 +53,7 @@ But, currently I think that:
 
 ## On-going/planned 2.12 work
 
+* (java 8 date/time): https://github.com/FasterXML/jackson-modules-java8/issues/217 -- `Instant`, number
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3125 -- Setter conflict with more than 2 setters
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/469 -- Unwrapped Lists, again...
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
