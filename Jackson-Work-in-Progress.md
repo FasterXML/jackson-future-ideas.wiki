@@ -59,6 +59,10 @@ But, currently I think that:
 
 ## On-going/planned 2.13 work
 
+Working:
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3125 -- Setter conflict with more than 2 setters
+
 Actively looked at:
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/473 -- "empty" number into `0` (2.11 -> 2.12 change)
@@ -183,7 +187,6 @@ Misc non-Jackson:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2692 -- Should never call `set()` on setterless property during deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2724 -- No Polymorphic Type Id for Object Ids, even if Default Typing enabled
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- Name auto-detection for Creator, `@JsonDeserialize`
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/3125 -- Setter conflict with more than 2 setters
 
 #### 2.13, XML
 
