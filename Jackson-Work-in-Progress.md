@@ -64,8 +64,6 @@ But, currently I think that:
 Actively looked at:
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/473 -- "empty" number into `0` (2.11 -> 2.12 change)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/3137 -- support "empty" class inference
-    * Need CLA
 * (Modules/base) https://github.com/FasterXML/jackson-modules-base/pull/133 -- allow deserialize no-constructor cases
     * Need to review, get CLA
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
@@ -345,6 +343,7 @@ Here are things since ~March, 2021
 * (modules-base) https://github.com/FasterXML/jackson-modules-base/issues/131 -- Fail to serializer `Thread.currentThread()` when Afterburner registered (23-Apr-2021)
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/214 -- `Optional<List>`, merging. (23-Apr-2021)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/469 -- Unwrapped Lists, empty element, deserialization (03-May-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3139 -- Deduction of "empty" subtype failed (03-May-2021)
 
 ### 2.13 (since 12-Apr-2021)
 
