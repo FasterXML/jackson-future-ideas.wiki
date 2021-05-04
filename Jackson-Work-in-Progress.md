@@ -75,7 +75,6 @@ Actively looked at:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/982 -- Integrate Java 8 value types (`Optional` etc) into databind
     * Cannot integrate datatype (`Optional`), alas, due to one silly legacy config setting (deprecated that for 2.13)
     * What about parameter names?
-    * (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
 
 Planned
 
