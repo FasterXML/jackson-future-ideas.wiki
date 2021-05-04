@@ -63,6 +63,9 @@ But, currently I think that:
 
 Actively looked at:
 
+* Databind
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2158 -- `@JsonCreator` ignored for Map keys
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3110 -- `SimpleModule`, no "type id"
 * (Modules/base) https://github.com/FasterXML/jackson-modules-base/pull/133 -- allow deserialize no-constructor cases
     * Need to review, get CLA
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
@@ -72,17 +75,15 @@ Actively looked at:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/982 -- Integrate Java 8 value types (`Optional` etc) into databind
     * Cannot integrate datatype (`Optional`), alas, due to one silly legacy config setting (deprecated that for 2.13)
     * What about parameter names?
+    * (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
 
 Planned
 
 * Core:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * Databind
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2158 -- `@JsonCreator` ignored for Map keys
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/3110 -- `SimpleModule`, no "type id"
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
         * probably requires Creator-introspection rewrite? (and/or gets fixed by it)
-    * (databind/java 8) https://github.com/FasterXML/jackson-databind/issues/3042 -- Embed `jackson-datatype-jdk8` (Optional etc) into `jackson-databind` (and deprecate separate module)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
         * Likely requires JsonCreator introspection rewrite
 * CBOR
