@@ -63,6 +63,7 @@ But, currently I think that:
 
 Actively looked at:
 
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/pull/82 -- Case-insensitive
 * Databind
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2158 -- `@JsonCreator` ignored for Map keys
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3110 -- `SimpleModule`, no "type id"
