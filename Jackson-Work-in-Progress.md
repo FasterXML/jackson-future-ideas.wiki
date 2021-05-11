@@ -54,8 +54,6 @@ But, currently I think that:
 ## On-going/planned 2.12 work
 
 * (java 8 date/time): https://github.com/FasterXML/jackson-modules-java8/issues/217 -- `Instant`, number
-* (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
-    * Merged, but need to build
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
 
 ## On-going/planned 2.13 work
@@ -359,3 +357,4 @@ Here are things since ~March, 2021
 ### Other
 
 * (woodstox) https://github.com/FasterXML/woodstox/issues/127 -- problem with validation, null attributes (19-Apr-2021)
+* (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when (11-May-2021)
