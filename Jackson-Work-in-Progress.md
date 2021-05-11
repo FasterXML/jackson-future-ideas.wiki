@@ -54,7 +54,6 @@ But, currently I think that:
 ## On-going/planned 2.12 work
 
 * (java 8 date/time): https://github.com/FasterXML/jackson-modules-java8/issues/217 -- `Instant`, number
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3125 -- Setter conflict with more than 2 setters
 * (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when
     * Merged, but need to build
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
@@ -353,6 +352,7 @@ Here are things since ~March, 2021
 ### 2.13 (since 12-Apr-2021)
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3130 -- Serializing `java.lang.Thread` fails on JDK 11+ (23-Apr-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3125 -- Setter conflict with more than 2 setters (11-May-2021)
 
 ### 3.0 (since 12-Apr-2021)
 
