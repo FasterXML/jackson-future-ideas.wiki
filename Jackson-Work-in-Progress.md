@@ -102,8 +102,10 @@ Planned
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
         * Waits for CLA, some questions on interface definition
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
-    * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
+* Jackson-jr
+    * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/81 -- JrsValue should implement `equals()`
+    * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
+        * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
 ## Misc other in 2.12/2.13 timeframe?
