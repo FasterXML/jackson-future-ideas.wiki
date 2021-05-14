@@ -351,6 +351,7 @@ Here are things since ~March, 2021
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3130 -- Serializing `java.lang.Thread` fails on JDK 11+ (23-Apr-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3125 -- Setter conflict with more than 2 setters (11-May-2021)
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/81 -- `JrsValue.equals()`
 
 ### 3.0 (since 12-Apr-2021)
 
