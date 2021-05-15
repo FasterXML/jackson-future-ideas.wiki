@@ -320,7 +320,6 @@ Another dimension of things to work is... documentation.
 * https://github.com/FasterXML/jackson-dataformats-text/issues/133: (YAML) Document multi-doc use case, differences
 * Write blog entries about:
     * How does property introspection COMPLETELY work
-    * Simple "untyped" serialization with Guava ImmutableMap/ImmutableList
     * Using "Config Overrides"
     * How are `JsonSerializer`s located, initialized
     * How are `JsonDeserializer`s located, initialized
@@ -330,6 +329,8 @@ Another dimension of things to work is... documentation.
         * Scalar deserializer
         * Converting serializer
         * Converting deserializer
+* Note: already blogged about
+    * Simple "untyped" serialization with Guava ImmutableMap/ImmutableList: https://cowtowncoder.medium.com/casual-json-generation-with-jackson-191abfa1f7dc
 
 -----
 
