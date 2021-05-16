@@ -59,7 +59,9 @@ But, currently I think that:
 
 ## On-going 2.13 work
 
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/278#issuecomment-841852567 -- Logical types for Date/Time
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3154 -- ArrayNode.set()
+    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3156
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/278 -- Logical types for Date/Time
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2158 -- `@JsonCreator` ignored for Map keys
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3110 -- `SimpleModule`, no "type id"
