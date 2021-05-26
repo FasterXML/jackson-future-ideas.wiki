@@ -59,6 +59,7 @@ But, currently I think that:
 
 ## On-going 2.13 work
 
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/281 -- Tests wrt "untyped map"
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3154 -- ArrayNode.set()
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3156
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/278 -- Logical types for Date/Time
