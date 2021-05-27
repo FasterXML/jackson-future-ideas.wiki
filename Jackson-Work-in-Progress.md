@@ -77,7 +77,6 @@ But, currently I think that:
 
 * (Modules/base) https://github.com/FasterXML/jackson-modules-base/pull/133 -- allow deserialize no-constructor cases
     * Need to review, get CLA
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3091 -- allow `java.time` with TOML module
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3079 -- Record types, `ObjectMapper.updateValue()`
     * Requires separate `RecordDeserializer`, subtype of `BeanDeserializerBase` (sibling of `BeanDeserializer`)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/982 -- Integrate Java 8 value types (`Optional` etc) into databind
@@ -361,6 +360,7 @@ Here are things since ~March, 2021
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3130 -- Serializing `java.lang.Thread` fails on JDK 11+ (23-Apr-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3125 -- Setter conflict with more than 2 setters (11-May-2021)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/81 -- `JrsValue.equals()`
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3091 -- allow `java.time` with TOML module (26-May-2021)
 
 ### 3.0 (since 12-Apr-2021)
 
