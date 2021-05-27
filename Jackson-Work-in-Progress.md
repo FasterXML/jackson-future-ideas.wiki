@@ -64,6 +64,8 @@ But, currently I think that:
     * Fix works but would prefer typed exception
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3154 -- ArrayNode.set()
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3156
+* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/270 -- Comments, quoting
+    * ^^^ PR https://github.com/FasterXML/jackson-dataformats-text/pull/271
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/278 -- Logical types for Date/Time
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2158 -- `@JsonCreator` ignored for Map keys
