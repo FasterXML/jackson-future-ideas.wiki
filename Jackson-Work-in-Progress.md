@@ -59,6 +59,7 @@ But, currently I think that:
 
 ## On-going 2.13 work
 
+* (core/databind) https://github.com/FasterXML/jackson-databind/issues/3160 -- Wrong "current value" wrt polymorphic types, serialization
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/270 -- Comments, quoting
     * ^^^ PR https://github.com/FasterXML/jackson-dataformats-text/pull/271
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/278 -- Logical types for Date/Time
