@@ -59,8 +59,6 @@ But, currently I think that:
 
 ## On-going 2.13 work
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3154 -- ArrayNode.set()
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3156
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/270 -- Comments, quoting
     * ^^^ PR https://github.com/FasterXML/jackson-dataformats-text/pull/271
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/278 -- Logical types for Date/Time
@@ -358,6 +356,7 @@ Here are things since ~March, 2021
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3125 -- Setter conflict with more than 2 setters (11-May-2021)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/81 -- `JrsValue.equals()`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3091 -- allow `java.time` with TOML module (26-May-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3154 -- ArrayNode.set() (27-May-2021)
 
 ### 3.0 (since 12-Apr-2021)
 
