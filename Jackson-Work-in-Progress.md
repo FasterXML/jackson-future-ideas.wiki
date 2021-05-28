@@ -59,9 +59,6 @@ But, currently I think that:
 
 ## On-going 2.13 work
 
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/281 -- Tests wrt "untyped map"
-    * PR https://github.com/FasterXML/jackson-dataformats-binary/pull/282
-    * Fix works but would prefer typed exception
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3154 -- ArrayNode.set()
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3156
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/270 -- Comments, quoting
