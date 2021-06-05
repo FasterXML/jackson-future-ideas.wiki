@@ -43,6 +43,8 @@ But, currently I think that:
 * 2.13 should be released towards end of Q2/2021 (or early Q3), so June/July 2021
 * 3.0 could get close to release candidates during mid 2021 as well (July/August)
 
+NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson/issues/83) has discussion related to details of pushing 2.13 release candidates and eventual release.
+
 ## On-going 3.0 work
 
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
