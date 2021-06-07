@@ -55,6 +55,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## On-going/planned 2.12 work
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3171 -- Enum, default from ""
 * (YAML) https://github.com/FasterXML/jackson-dataformats-text/issues/274 -- Need to quote Tilde
 * (java 8 date/time): https://github.com/FasterXML/jackson-modules-java8/issues/217 -- `Instant`, number
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
