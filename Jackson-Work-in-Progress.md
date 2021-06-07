@@ -67,7 +67,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (core/databind) https://github.com/FasterXML/jackson-databind/issues/3160 -- Wrong "current value" wrt polymorphic types, serialization
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/278 -- Logical types for Date/Time
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2158 -- `@JsonCreator` ignored for Map keys
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3110 -- `SimpleModule`, no "type id"
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/276 -- Unmatched first part of surrogate pair error during serialization
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
 
