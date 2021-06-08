@@ -55,7 +55,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## On-going/planned 2.12 work
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3171 -- Enum, default from ""
 * (YAML) https://github.com/FasterXML/jackson-dataformats-text/issues/274 -- Need to quote Tilde
 * (java 8 date/time): https://github.com/FasterXML/jackson-modules-java8/issues/217 -- `Instant`, number
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
@@ -346,11 +345,12 @@ Here are things since ~March, 2021
 
 ### 2.12 (since 2.12.3, 12-Apr-2021)
 
-* (modules-base) https://github.com/FasterXML/jackson-modules-base/issues/131 -- Fail to serializer `Thread.currentThread()` when Afterburner registered (23-Apr-2021)
+* (modules-base) https://github.com/FasterXML/jackson-modules-base/issues/131 -- Fail to serialize `Thread.currentThread()` when Afterburner registered (23-Apr-2021)
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/214 -- `Optional<List>`, merging. (23-Apr-2021)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/469 -- Unwrapped Lists, empty element, deserialization (03-May-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3139 -- Deduction of "empty" subtype failed (03-May-2021)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/473 -- "empty" number into `0` (2.11 -> 2.12 change) (03-May-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3171 -- Enum, default from "" (07-Jun-2021)
 
 ### 2.13 (since 12-Apr-2021)
 
