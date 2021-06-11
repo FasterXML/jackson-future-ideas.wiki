@@ -62,7 +62,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## On-going 2.13 work
 
-* (XML) https://github.com/FasterXML/jackson-databind/pull/3174 -- DOM, Java 15, namespaces
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/pull/284 -- Base64 decoding
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
 * (core/databind) https://github.com/FasterXML/jackson-databind/issues/3160 -- Wrong "current value" wrt polymorphic types, serialization
@@ -365,6 +364,7 @@ Here are things since ~March, 2021
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/270 -- Comments, quoting (28-May-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types) (28-May-2021)
 * (JAX-RS/Jakarta) https://github.com/FasterXML/jackson-jaxrs-providers/issues/146 -- Create a fork of `jackson-jaxrs-providers` (31-May-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/3174 -- DOM, Java 15, namespaces (10-Jun-2021)
 
 ### 3.0 (since 12-Apr-2021)
 
