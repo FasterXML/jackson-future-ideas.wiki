@@ -62,13 +62,12 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## On-going 2.13 work
 
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/283 -- Logical types for Date/Time
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/pull/284 -- Base64 decoding
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
 * (core/databind) https://github.com/FasterXML/jackson-databind/issues/3160 -- Wrong "current value" wrt polymorphic types, serialization
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2158 -- `@JsonCreator` ignored for Map keys
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/276 -- Unmatched first part of surrogate pair error during serialization
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/278 -- Logical types for Date/Time
-    * Waiting for new PR?
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
 
 ## Planned 2.13 work
