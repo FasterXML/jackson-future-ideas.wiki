@@ -55,6 +55,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## On-going/planned 2.12 work
 
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/276 -- Disable interpretation of Octal/Hex etc
 * (YAML) https://github.com/FasterXML/jackson-dataformats-text/issues/274 -- Need to quote Tilde
 * (java 8 date/time): https://github.com/FasterXML/jackson-modules-java8/issues/217 -- `Instant`, number
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
@@ -63,6 +64,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 ## On-going 2.13 work
 
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/283 -- Logical types for Date/Time
+    * PR ready, need cla
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/pull/284 -- Base64 decoding
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
 * (core/databind) https://github.com/FasterXML/jackson-databind/issues/3160 -- Wrong "current value" wrt polymorphic types, serialization
