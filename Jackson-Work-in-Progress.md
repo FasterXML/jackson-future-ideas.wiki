@@ -60,7 +60,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (YAML) https://github.com/FasterXML/jackson-dataformats-text/issues/274 -- Need to quote Tilde
 * (java 8 date/time): https://github.com/FasterXML/jackson-modules-java8/issues/217 -- `Instant`, number
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3143 -- String-based key deserializer is not deterministic when there is no single arg constructor
 
 ## On-going 2.13 work
 
@@ -367,6 +366,7 @@ Here are things since ~March, 2021
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types) (28-May-2021)
 * (JAX-RS/Jakarta) https://github.com/FasterXML/jackson-jaxrs-providers/issues/146 -- Create a fork of `jackson-jaxrs-providers` (31-May-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3174 -- DOM, Java 15, namespaces (10-Jun-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3143 -- String-based key deserializer is not deterministic when there is no single arg constructor (15-Jun-2021)
 
 ### 3.0 (since 12-Apr-2021)
 
