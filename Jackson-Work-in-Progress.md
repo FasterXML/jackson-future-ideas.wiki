@@ -45,6 +45,10 @@ But, currently I think that:
 
 NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson/issues/83) has discussion related to details of pushing 2.13 release candidates and eventual release.
 
+## Security
+
+* https://github.com/FasterXML/jackson-databind/pull/3176 -- Jackson 2.6.7.5, The Last Patch?
+
 ## On-going 3.0 work
 
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
