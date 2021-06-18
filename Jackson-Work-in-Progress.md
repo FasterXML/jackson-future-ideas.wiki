@@ -71,7 +71,9 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (Modules/base) https://github.com/FasterXML/jackson-modules-base/pull/133 -- allow deserialize no-constructor cases
     * Need to review, got CLA
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/283 -- Logical types for Date/Time
-    * PR ready, need cla
+    * PR ready, got CLA
+* (databind) https://github.com/FasterXML/jackson-databind/pull/3179 -- improved `ThrowableDeserializer`
+    * PR WIP, need CLA
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/pull/284 -- Base64 decoding
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
 * (core/databind) https://github.com/FasterXML/jackson-databind/issues/3160 -- Wrong "current value" wrt polymorphic types, serialization
