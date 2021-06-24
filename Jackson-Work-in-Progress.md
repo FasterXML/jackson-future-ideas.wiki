@@ -64,8 +64,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## On-going 2.13 work
 
-* (Modules/base) https://github.com/FasterXML/jackson-modules-base/pull/133 -- allow deserialize no-constructor cases
-    * Need to review, got CLA
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/283 -- Logical types for Date/Time
     * PR ready, got CLA
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3179 -- improved `ThrowableDeserializer`
@@ -370,6 +368,8 @@ Here are things since ~March, 2021
 * (JAX-RS/Jakarta) https://github.com/FasterXML/jackson-jaxrs-providers/issues/146 -- Create a fork of `jackson-jaxrs-providers` (31-May-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3174 -- DOM, Java 15, namespaces (10-Jun-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3143 -- String-based key deserializer is not deterministic when there is no single arg constructor (15-Jun-2021)
+* (Modules/base) https://github.com/FasterXML/jackson-modules-base/issues/140 -- allow deserialize no-constructor cases
+    * ^^^ PR: https://github.com/FasterXML/jackson-modules-base/pull/133
 
 ### 3.0 (since 12-Apr-2021)
 
