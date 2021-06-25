@@ -57,7 +57,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/702 -- `writeString(Reader)`, array offset
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/268 -- CSV, `@JsonProperty`, investigate?
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/276 -- Disable interpretation of Octal/Hex etc
+* (blackbird) https://github.com/FasterXML/jackson-modules-base/issues/141 -- A failure
 * (YAML) https://github.com/FasterXML/jackson-dataformats-text/issues/274 -- Need to quote Tilde
 * (java 8 date/time): https://github.com/FasterXML/jackson-modules-java8/issues/217 -- `Instant`, number
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
