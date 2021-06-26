@@ -69,7 +69,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/pull/284 -- Base64 decoding
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
 * (core/databind) https://github.com/FasterXML/jackson-databind/issues/3160 -- Wrong "current value" wrt polymorphic types, serialization
-* (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/276 -- Unmatched first part of surrogate pair error during serialization
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
 
 ## Planned 2.13 work
@@ -370,6 +369,7 @@ Here are things since ~March, 2021
 * (Modules/base) https://github.com/FasterXML/jackson-modules-base/issues/140 -- allow deserialize no-constructor cases
     * ^^^ PR: https://github.com/FasterXML/jackson-modules-base/pull/133
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2158 -- `@JsonCreator` ignored for Map keys (25-Jun-2021)
+* (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/276 -- Unmatched first part of surrogate pair error during serialization (26-Jun-2021)
 
 ### 3.0 (since 12-Apr-2021)
 
