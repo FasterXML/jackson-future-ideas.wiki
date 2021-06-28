@@ -62,6 +62,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## On-going 2.13 work
 
+* (scala) https://github.com/FasterXML/jackson-databind/pull/3193 -- add "APPLY_DEFAULTS" `MapperFeature`
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/283 -- Logical types for Date/Time
     * PR ready, got CLA
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3179 -- improved `ThrowableDeserializer`
