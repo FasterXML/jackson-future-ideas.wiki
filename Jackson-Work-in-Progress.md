@@ -63,8 +63,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 ## On-going 2.13 work
 
 * (scala) https://github.com/FasterXML/jackson-databind/pull/3193 -- add "APPLY_DEFAULTS" `MapperFeature`
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/283 -- Logical types for Date/Time
-    * PR ready, got CLA
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3179 -- improved `ThrowableDeserializer`
     * PR WIP, need CLA
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
@@ -372,6 +370,7 @@ Here are things since ~March, 2021
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2158 -- `@JsonCreator` ignored for Map keys (25-Jun-2021)
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/276 -- Unmatched first part of surrogate pair error during serialization (26-Jun-2021)
 * (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/pull/284 -- Base64 decoding (26-Jun-2021)
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/283 -- Logical types for Date/Time
 
 ### 3.0 (since 12-Apr-2021)
 
