@@ -55,9 +55,10 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## On-going/planned 2.12 work
 
+* (java 8 date/time): https://github.com/FasterXML/jackson-modules-java8/issues/217 -- `Instant`, number
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/268 -- CSV, `@JsonProperty`, investigate?
 * (blackbird) https://github.com/FasterXML/jackson-modules-base/issues/141 -- A failure
-* (java 8 date/time): https://github.com/FasterXML/jackson-modules-java8/issues/217 -- `Instant`, number
+    * Added a test, need Steven's help
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
 
 ## On-going 2.13 work
