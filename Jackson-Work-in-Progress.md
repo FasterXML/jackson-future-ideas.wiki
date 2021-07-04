@@ -63,6 +63,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## On-going 2.13 work
 
+* (XML) https://github.com/FasterXML/jackson-dataformat-xml/issues/483 -- Stax factories, Context CL vs CL for XML module
 * (JAXB) https://github.com/FasterXML/jackson-modules-base/issues/144 -- complicated Type ID handling thing
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
 * (core/databind) https://github.com/FasterXML/jackson-databind/issues/3160 -- Wrong "current value" wrt polymorphic types, serialization
