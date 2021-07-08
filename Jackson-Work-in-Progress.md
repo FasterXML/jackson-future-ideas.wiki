@@ -94,15 +94,18 @@ Planned
 * Protobuf
     * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
         * Need tests, questions about API compatibility
+    * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
+    * (protobuf) Consider changing Schema-reading to use `Wire-schema` library: https://github.com/square/wire/tree/master/wire-library/wire-schema
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
         * similarly, different XML declaration (`standalone`) -- closure/function of "write document beginning"
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/247 -- Root name (local name) not validated
 * YAML
-    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/252 -- Redesign `StringQuotingChecker`
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
+    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
         * Waits for CLA, some questions on interface definition
+    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/252 -- Redesign `StringQuotingChecker`
 * Jackson-jr
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
         * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
@@ -203,11 +206,6 @@ Deferred:
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/176 -- Allow skipping first line of input file
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/210 -- Quote surrounding space?
-* Protobuf
-    * https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
-    * Consider changing Schema-reading to use `Wire-schema` library: https://github.com/square/wire/tree/master/wire-library/wire-schema
-* YAML:
-    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
 
 ### Other/Misc
 
