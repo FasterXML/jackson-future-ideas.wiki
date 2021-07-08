@@ -56,8 +56,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 ## On-going/planned 2.12 work
 
 * (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/268 -- CSV, `@JsonProperty`, investigate?
-* (blackbird) https://github.com/FasterXML/jackson-modules-base/issues/141 -- A failure
-    * Added a test, need Steven's help
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
 
 ## On-going 2.13 work
@@ -375,6 +373,7 @@ Here are things since ~March, 2021
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3187 -- AnnotatedMember.equals() (02-Jul-2021)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/483 -- Stax factories, Context CL vs CL for XML module (05-Jul-2021)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Add `ToXmlGenerator.Feature.UNWRAP_ROOT_OBJECT_NODE` (to avoid root `ObjectNode` wrapper element) (05-Jul-2021)
+* (blackbird) https://github.com/FasterXML/jackson-modules-base/issues/141 -- A failure (07-Jul-2021)
 
 ### 3.0 (since 12-Apr-2021)
 
