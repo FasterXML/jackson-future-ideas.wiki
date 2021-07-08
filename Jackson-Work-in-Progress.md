@@ -63,7 +63,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/467 -- `xsi:nil`, child content to be ignored
-    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/468 -- Feature to enable/disable `xsi:nil` processing
 * (CSV)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/268 -- CSV, `@JsonProperty`, investigate?
 
@@ -359,6 +358,7 @@ Here are things since ~March, 2021
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/483 -- Stax factories, Context CL vs CL for XML module (05-Jul-2021)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Add `ToXmlGenerator.Feature.UNWRAP_ROOT_OBJECT_NODE` (to avoid root `ObjectNode` wrapper element) (05-Jul-2021)
 * (blackbird) https://github.com/FasterXML/jackson-modules-base/issues/141 -- A failure (07-Jul-2021)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/468 -- Feature to enable/disable `xsi:nil` processing (07-Jul-2021)
 
 ### 3.0 (since 12-Apr-2021)
 
