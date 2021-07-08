@@ -76,6 +76,8 @@ Planned
 
 * Core:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
+    * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
+        * State?
 * Databind
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
@@ -89,6 +91,9 @@ Planned
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/264 -- Records, alphabetic ordering
     * (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
+* Protobuf
+    * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
+        * Need tests, questions about API compatibility
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
         * similarly, different XML declaration (`standalone`) -- closure/function of "write document beginning"
@@ -103,19 +108,11 @@ Planned
         * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
-### Missed 2.12, re-evaluate
+## 2.13/On-going, Misc/other
 
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
-* (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
-    * State?
-* (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/pull/220 -- Schema generation
-    * Need tests, questions about API compatibility
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2974 -- `java.lang.Record`, `@JsonSetter(nulls = ...)` (for 2.13?)
-
-## 2.13/On-going, Misc/other
-
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
 * (classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Add a convenience method for the full set of types for a type
     * ^^^ PR https://github.com/FasterXML/java-classmate/pull/56
@@ -174,11 +171,7 @@ Planned
 
 Next:
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
-    * similarly, different XML declaration (`standalone`) -- closure/function of "write document beginning"
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/322 -- Should throw error for mismatched wrapper name
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/306 -- @JacksonXmlText, creator, "" does not map to creator argument
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/426 -- Polymorphic List deser problems again
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/114 -- XML, `JsonParser.Feature.STRICT_DUPLICATE_DETECTION` not implemented
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/449 -- XML text?
 
@@ -189,7 +182,6 @@ Important
 
 Other
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/114 -- XML, `JsonParser.Feature.STRICT_DUPLICATE_DETECTION` not implemented
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324 -- use of `xsi:type` for writing
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- Skip `xsi` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
