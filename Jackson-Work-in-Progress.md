@@ -53,11 +53,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
     * `JsonLocation` -> `TokenStreamLocation` (core)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/123 -- Remove JAXB dependency from all but XML provider
 
-## On-going/planned 2.12 work
-
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/268 -- CSV, `@JsonProperty`, investigate?
-* (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
-
 ## On-going 2.13 work
 
 * (java 8 date/time): https://github.com/FasterXML/jackson-modules-java8/issues/217 -- `Instant`, number
@@ -69,6 +64,8 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * XML
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/467 -- `xsi:nil`, child content to be ignored
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/468 -- Feature to enable/disable `xsi:nil` processing
+* (CSV)
+    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/268 -- CSV, `@JsonProperty`, investigate?
 
 ## Planned 2.13 work
 
@@ -83,17 +80,18 @@ Planned
 * Core:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * Databind
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
         * probably requires Creator-introspection rewrite? (and/or gets fixed by it)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
         * Likely requires JsonCreator introspection rewrite
 * CBOR
+    * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values  (waiting for possible PR)
     * (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/230 -- tagged types for `Date` etc
 * CSV:
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/264 -- Records, alphabetic ordering
     * (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
-* TOML
-* XML
+    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
 * YAML
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/252 -- Redesign `StringQuotingChecker`
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
@@ -103,13 +101,6 @@ Planned
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
         * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
-
-## Misc other in 2.12/2.13 timeframe?
-
-* JUG:
-    * https://github.com/cowtowncoder/java-uuid-generator/issues/39 -- Suggestion to add a static method to generate a random based UUID using ThreadLocalRandom
-* ND4j:
-    * https://github.com/deeplearning4j/nd4j/issues/2871 -- Jackson 2.9.5 version upgrade
 
 ### Missed 2.12, re-evaluate
 
@@ -122,20 +113,15 @@ Planned
     * Need tests, questions about API compatibility
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2974 -- `java.lang.Record`, `@JsonSetter(nulls = ...)` (for 2.13?)
 
-## Work-in-progress
+## 2.13/On-going, Misc/other
 
-Misc non-Jackson:
-
-* (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
-* (woodstox) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
+* (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
 * (classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Add a convenience method for the full set of types for a type
     * ^^^ PR https://github.com/FasterXML/java-classmate/pull/56
-
-## To evaluate
-
-* (cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/166 -- feature to force use of length-prefix for all String values (waiting for possible PR)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
+* JUG:
+    * https://github.com/cowtowncoder/java-uuid-generator/issues/39 -- Suggestion to add a static method to generate a random based UUID using ThreadLocalRandom
+* (woodstox) https://github.com/FasterXML/woodstox/issues/91 -- Location, external subsets (test added via PR 98)
+* (woodstox) https://github.com/FasterXML/woodstox/issues/110 -- Felix vs OSGi core dep
 
 ## To work on
 
