@@ -172,7 +172,6 @@ Planned
 Next:
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/114 -- XML, `JsonParser.Feature.STRICT_DUPLICATE_DETECTION` not implemented
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/442 -- Missing START_OBJECT token in complex element starting with text
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/449 -- XML text?
 
 Important
