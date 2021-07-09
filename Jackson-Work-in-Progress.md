@@ -107,6 +107,7 @@ Planned
     * (protobuf) https://github.com/FasterXML/jackson-dataformats-binary/issues/73: (`protobuf`) References to nested types
     * (protobuf) Consider changing Schema-reading to use `Wire-schema` library: https://github.com/square/wire/tree/master/wire-library/wire-schema
 * XML
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/114 -- XML, `JsonParser.Feature.STRICT_DUPLICATE_DETECTION` not implemented
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- Add DOCTYPE element
         * similarly, different XML declaration (`standalone`) -- closure/function of "write document beginning"
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/247 -- Root name (local name) not validated
@@ -176,11 +177,6 @@ Planned
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- Name auto-detection for Creator, `@JsonDeserialize`
 
 #### 2.13, XML
-
-Next:
-
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/114 -- XML, `JsonParser.Feature.STRICT_DUPLICATE_DETECTION` not implemented
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/449 -- XML text?
 
 Important
 
