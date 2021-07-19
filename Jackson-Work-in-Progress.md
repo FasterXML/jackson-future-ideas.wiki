@@ -45,6 +45,14 @@ But, currently I think that:
 
 NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson/issues/83) has discussion related to details of pushing 2.13 release candidates and eventual release.
 
+## Fixes really hoped for 2.13.0-FINAL
+
+* https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
+* (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
+* (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
+* (CSV)
+    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder`
+
 ## On-going 3.0 work
 
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
@@ -53,23 +61,16 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
     * `JsonLocation` -> `TokenStreamLocation` (core)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/123 -- Remove JAXB dependency from all but XML provider
 
-## On-going 2.13 work
+## Possible 2.13 work still (but not required for release)
 
 * (JAXB) https://github.com/FasterXML/jackson-modules-base/issues/144 -- complicated Type ID handling thing
-* (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
-* (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
-* (CSV)
-    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder`
-
-## Planned 2.13 work
-
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3079 -- Record types, `ObjectMapper.updateValue()`
     * Requires separate `RecordDeserializer`, subtype of `BeanDeserializerBase` (sibling of `BeanDeserializer`)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/982 -- Integrate Java 8 value types (`Optional` etc) into databind
     * Cannot integrate datatype (`Optional`), alas, due to one silly legacy config setting (deprecated that for 2.13)
     * What about parameter names?
 
-Planned
+## 2.13 work unlikely to make it
 
 * Core:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/355 -- Allow registering "string-converter hook", for low-level coercion or String mutation
@@ -119,7 +120,7 @@ Planned
         * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
-## 2.13/On-going, Misc/other
+## 2.13, Misc/non-Jackson
 
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
