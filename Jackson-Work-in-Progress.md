@@ -64,6 +64,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## Possible 2.13 work still (but not required for release)
 
+* (core) https://github.com/FasterXML/jackson-core/issues/708 -- Empty array/object filtering (need methods)
 * (JAXB) https://github.com/FasterXML/jackson-modules-base/issues/144 -- complicated Type ID handling thing
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3079 -- Record types, `ObjectMapper.updateValue()`
     * Requires separate `RecordDeserializer`, subtype of `BeanDeserializerBase` (sibling of `BeanDeserializer`)
