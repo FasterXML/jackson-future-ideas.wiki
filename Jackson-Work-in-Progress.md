@@ -48,7 +48,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 ## Fixes really hoped for 2.13.0-FINAL
 
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
-* (core) https://github.com/FasterXML/jackson-core/issues/700 -- simple filtering not working
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3217 -- (XML)GregorianCalendar, polymorphic
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
@@ -292,49 +291,13 @@ Another dimension of things to work is... documentation.
 
 Here are things since ~March, 2021
 
-### pre-2.12
+### 2.12 (since 2.12.4)
 
-### 2.12 (since 2.12.3, 12-Apr-2021)
+### 2.13 (since 2.13.0-rc1)
 
-* (modules-base) https://github.com/FasterXML/jackson-modules-base/issues/131 -- Fail to serialize `Thread.currentThread()` when Afterburner registered (23-Apr-2021)
-* (databind) https://github.com/FasterXML/jackson-modules-java8/issues/214 -- `Optional<List>`, merging. (23-Apr-2021)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/469 -- Unwrapped Lists, empty element, deserialization (03-May-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3139 -- Deduction of "empty" subtype failed (03-May-2021)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/473 -- "empty" number into `0` (2.11 -> 2.12 change) (03-May-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3171 -- Enum, default from "" (07-Jun-2021)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/702 -- `writeString(Reader)`, array offset (25-Jun-2021)
-* (YAML) https://github.com/FasterXML/jackson-dataformats-text/issues/274 -- Need to quote Tilde (25-Jun-2021)
+* (core) https://github.com/FasterXML/jackson-core/issues/700 -- simple filtering not working (19-Jul-2021)
 
-### 2.13 (since 12-Apr-2021)
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3130 -- Serializing `java.lang.Thread` fails on JDK 11+ (23-Apr-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3125 -- Setter conflict with more than 2 setters (11-May-2021)
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/81 -- `JrsValue.equals()`
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3091 -- allow `java.time` with TOML module (26-May-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3154 -- ArrayNode.set() (27-May-2021)
-* (CSV) https://github.com/FasterXML/jackson-dataformats-text/issues/270 -- Comments, quoting (28-May-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2989 -- Allocate `TokenBuffer` instance via context objects (to allow format-specific buffer types) (28-May-2021)
-* (JAX-RS/Jakarta) https://github.com/FasterXML/jackson-jaxrs-providers/issues/146 -- Create a fork of `jackson-jaxrs-providers` (31-May-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/3174 -- DOM, Java 15, namespaces (10-Jun-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3143 -- String-based key deserializer is not deterministic when there is no single arg constructor (15-Jun-2021)
-* (Modules/base) https://github.com/FasterXML/jackson-modules-base/issues/140 -- allow deserialize no-constructor cases
-    * ^^^ PR: https://github.com/FasterXML/jackson-modules-base/pull/133
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2158 -- `@JsonCreator` ignored for Map keys (25-Jun-2021)
-* (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/276 -- Unmatched first part of surrogate pair error during serialization (26-Jun-2021)
-* (CBOR) https://github.com/FasterXML/jackson-dataformats-binary/pull/284 -- Base64 decoding (26-Jun-2021)
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/283 -- Logical types for Date/Time (30-Jun-2021)
-* (scala) https://github.com/FasterXML/jackson-databind/pull/3193 -- add "APPLY_DEFAULTS" `MapperFeature` (01-Jul-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3177 -- improved `ThrowableDeserializer` (01-Jul-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3187 -- AnnotatedMember.equals() (02-Jul-2021)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/483 -- Stax factories, Context CL vs CL for XML module (05-Jul-2021)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/441 -- Add `ToXmlGenerator.Feature.UNWRAP_ROOT_OBJECT_NODE` (to avoid root `ObjectNode` wrapper element) (05-Jul-2021)
-* (blackbird) https://github.com/FasterXML/jackson-modules-base/issues/141 -- A failure (07-Jul-2021)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/468 -- Feature to enable/disable `xsi:nil` processing (07-Jul-2021)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/467 -- `xsi:nil`, child content to be ignored (08-Jul-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3160 -- Wrong "current value" wrt polymorphic types, serialization (08-Jul-2021)
-* (java 8 date/time): https://github.com/FasterXML/jackson-modules-java8/issues/221 -- Override (or not) Timezone/offset on serialization (13-Jul-2021)
-
-### 3.0 (since 12-Apr-2021)
+### 3.0 (since 19-Jul-2021)
 
 ### Other
 
