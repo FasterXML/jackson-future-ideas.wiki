@@ -58,6 +58,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3235 -- `MapperFeature.USE_BASE_TYPE_AS_DEFAULT_IMP`, abstract type mapping
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3214 -- `JsonNode`, absent value, `@JsonCreator`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3194 -- Deserialization of 2D arrays of final types, when using DefaultTyping.NON_FINAL
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/485 -- `UNWRAP_ROOT_VALUE` change with 2.12
 
 ## On-going 3.0 work
 
