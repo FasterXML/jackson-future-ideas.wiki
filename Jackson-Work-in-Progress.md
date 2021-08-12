@@ -47,6 +47,8 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## Fixes really hoped for 2.13.0-FINAL
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3230 -- `MismatchedInputException`
+    * PR https://github.com/FasterXML/jackson-databind/pull/3239
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3234 -- Coercion from blank String to `int` via delegating Creator
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3220 -- Static factory methods?
     * PR for tests https://github.com/FasterXML/jackson-databind/pull/3221
