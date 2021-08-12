@@ -47,6 +47,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## Fixes really hoped for 2.13.0-FINAL
 
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/281 -- Parsing of YAML content fails if value starts with special characters "+-" or "~"
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3217 -- (XML)GregorianCalendar, polymorphic
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
