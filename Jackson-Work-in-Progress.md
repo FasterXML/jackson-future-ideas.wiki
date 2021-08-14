@@ -47,7 +47,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## Fixes really hoped for 2.13.0-FINAL, in-progress
 
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/88 -- Make jr-objects optional dep for jr-strees
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3238 -- Upper Snake Case
    * PR - https://github.com/FasterXML/jackson-databind/pull/3243
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1850 -- Enum from `int`
@@ -317,6 +316,7 @@ Here are things since ~March, 2021
 ### 2.13 (since 2.13.0-rc1)
 
 * (core) https://github.com/FasterXML/jackson-core/issues/700 -- simple filtering not working (19-Jul-2021)
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/88 -- Make jr-objects optional dep for jr-strees (14-Aug-2021)
 
 ### 3.0 (since 19-Jul-2021)
 
