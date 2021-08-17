@@ -55,14 +55,14 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## Fixes really hoped for 2.13.0-FINAL, evalute
 
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/281 -- Parsing of YAML content fails if value starts with special characters "+-" or "~"
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3220 -- Static factory methods?
+    * PR for tests https://github.com/FasterXML/jackson-databind/pull/3221
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/485 -- `UNWRAP_ROOT_VALUE` change with 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3227 -- null handling, JsonSetter.Value, Map entries
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3230 -- `MismatchedInputException`
     * PR https://github.com/FasterXML/jackson-databind/pull/3239
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3234 -- Coercion from blank String to `int` via delegating Creator
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3220 -- Static factory methods?
-    * PR for tests https://github.com/FasterXML/jackson-databind/pull/3221
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/281 -- Parsing of YAML content fails if value starts with special characters "+-" or "~"
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
 * (CSV)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder`
