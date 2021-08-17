@@ -64,7 +64,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
     * PR for tests https://github.com/FasterXML/jackson-databind/pull/3221
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/281 -- Parsing of YAML content fails if value starts with special characters "+-" or "~"
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3217 -- (XML)GregorianCalendar, polymorphic
 * (CSV)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3235 -- `MapperFeature.USE_BASE_TYPE_AS_DEFAULT_IMP`, abstract type mapping
@@ -314,6 +313,7 @@ Here are things since ~March, 2021
 * (core) https://github.com/FasterXML/jackson-core/issues/700 -- simple filtering not working (19-Jul-2021)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/88 -- Make jr-objects optional dep for jr-strees (14-Aug-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3238 -- Upper Snake Case (16-Aug-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3217 -- (XML)GregorianCalendar, polymorphic (16-Aug-2021)
 
 ### 3.0 (since 19-Jul-2021)
 
