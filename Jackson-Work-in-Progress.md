@@ -57,6 +57,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3220 -- Static factory methods?
     * PR for tests https://github.com/FasterXML/jackson-databind/pull/3221
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3244 -- StackOverflow for `JsonProcessingException`?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/485 -- `UNWRAP_ROOT_VALUE` change with 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3227 -- null handling, JsonSetter.Value, Map entries
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3230 -- `MismatchedInputException`
