@@ -60,6 +60,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3244 -- StackOverflow for `JsonProcessingException`?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/485 -- `UNWRAP_ROOT_VALUE` change with 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3227 -- null handling, JsonSetter.Value, Map entries
+    * PR https://github.com/FasterXML/jackson-databind/pull/3248
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3230 -- `MismatchedInputException`
     * PR https://github.com/FasterXML/jackson-databind/pull/3239
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3234 -- Coercion from blank String to `int` via delegating Creator
