@@ -47,6 +47,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## Fixes really hoped for 2.13.0-FINAL, in-progress
 
+* (new module) https://github.com/FasterXML/jackson-datatypes-misc/pull/16 -- PR
 * (avro) PR https://github.com/FasterXML/jackson-dataformats-binary/pull/293 -- Logical types for Avro
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1850 -- Enum from `int`
    * PR -- https://github.com/FasterXML/jackson-databind/pull/3242 -- needs work
