@@ -53,13 +53,13 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3220 -- Static factory methods?
     * PR for tests https://github.com/FasterXML/jackson-databind/pull/3221
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3227 -- null handling, JsonSetter.Value, Map entries
+    * PR https://github.com/FasterXML/jackson-databind/pull/3248
 
 ## Fixes really hoped for 2.13.0-FINAL, evalute
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3244 -- StackOverflow for `JsonProcessingException`?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/485 -- `UNWRAP_ROOT_VALUE` change with 2.12
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3227 -- null handling, JsonSetter.Value, Map entries
-    * PR https://github.com/FasterXML/jackson-databind/pull/3248
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3230 -- `MismatchedInputException`
     * PR https://github.com/FasterXML/jackson-databind/pull/3239
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3234 -- Coercion from blank String to `int` via delegating Creator
