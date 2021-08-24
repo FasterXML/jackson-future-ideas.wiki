@@ -51,8 +51,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
    * PR -- https://github.com/FasterXML/jackson-databind/pull/3242 -- needs work
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3220 -- Static factory methods?
-    * PR for tests https://github.com/FasterXML/jackson-databind/pull/3221
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3227 -- null handling, JsonSetter.Value, Map entries
     * PR https://github.com/FasterXML/jackson-databind/pull/3248
 
@@ -307,6 +305,8 @@ Another dimension of things to work is... documentation.
 Here are things since ~March, 2021
 
 ### 2.12 (since 2.12.4)
+
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3220 -- Static factory methods? (23-Aug-2021)
 
 ### 2.13 (since 2.13.0-rc1)
 
