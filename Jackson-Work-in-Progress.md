@@ -52,6 +52,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3234 -- Coercion from blank String to `int` via delegating Creator
+    * PR -- https://github.com/FasterXML/jackson-databind/pull/3258
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3235 -- `MapperFeature.USE_BASE_TYPE_AS_DEFAULT_IMP`, abstract type mapping
     * https://github.com/FasterXML/jackson-databind/pull/3246 -- PR ^^^
 
