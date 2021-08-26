@@ -86,9 +86,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- constructorDetector seems to invalidate defaultSetterInfo for nullability
     * Has failing test case
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3259 -- Support for BCP 47 java.util.Locale Serialization / De-serialization
-* (databind) https://github.com/FasterXML/jackson-databind/issues/982 -- Integrate Java 8 value types (`Optional` etc) into databind
-    * Cannot integrate datatype (`Optional`), alas, due to one silly legacy config setting (deprecated that for 2.13)
-    * What about parameter names?
 
 ## 2.13 work unlikely to make it
 
@@ -104,6 +101,9 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
         * probably requires Creator-introspection rewrite? (and/or gets fixed by it)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
         * Likely requires JsonCreator introspection rewrite
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/982 -- Integrate Java 8 value types (`Optional` etc) into databind
+        * Cannot integrate datatype (`Optional`), alas, due to one silly legacy config setting (deprecated that for 2.13)
+        * What about parameter names?
 * Avro
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/164 -- reader/writer schema, union
