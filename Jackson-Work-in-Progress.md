@@ -60,6 +60,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 ## Fixes really hoped for 2.13.0-FINAL, evaluate
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3244 -- StackOverflow for `JsonProcessingException`?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3229 -- Existing object of local/anonymous class cannot be updated
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/485 -- `UNWRAP_ROOT_VALUE` change with 2.12
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3230 -- `MismatchedInputException`
     * PR https://github.com/FasterXML/jackson-databind/pull/3239
