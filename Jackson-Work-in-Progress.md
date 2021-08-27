@@ -311,9 +311,7 @@ Another dimension of things to work is... documentation.
 
 Here are things since ~March, 2021
 
-### 2.12 (since 2.12.4)
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3220 -- Static factory methods? (23-Aug-2021)
+### 2.12, earlier (since 2.12.5)
 
 ### 2.13 (since 2.13.0-rc1)
 
