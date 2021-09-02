@@ -47,7 +47,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## Fixes really hoped for 2.13.0-FINAL, in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3214 -- `null` vs `NullNode`
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1850 -- Enum from `int`
    * PR -- https://github.com/FasterXML/jackson-databind/pull/3242 -- needs work
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
@@ -316,16 +315,9 @@ Here are things since ~March, 2021
 
 ### 2.12, earlier (since 2.12.5)
 
-### 2.13 (since 2.13.0-rc1)
+### 2.13 (since 2.13.0-rc2)
 
-* (core) https://github.com/FasterXML/jackson-core/issues/700 -- simple filtering not working (19-Jul-2021)
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/88 -- Make jr-objects optional dep for jr-strees (14-Aug-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3238 -- Upper Snake Case (16-Aug-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3217 -- (XML)GregorianCalendar, polymorphic (16-Aug-2021)
-* (core) https://github.com/FasterXML/jackson-core/issues/712 -- `JsonStringEncoder` allocation (18-Aug-2021)
-* (new module) https://github.com/FasterXML/jackson-datatypes-misc/pull/16 -- PR (20-Aug-2021)
-* (avro) PR https://github.com/FasterXML/jackson-dataformats-binary/pull/293 -- Logical types for Avro (20-Aug-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3227 -- null handling, JsonSetter.Value, Map entries (24-Aug-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3214 -- `null` vs `NullNode`
 
 ### 3.0 (since 19-Jul-2021)
 
