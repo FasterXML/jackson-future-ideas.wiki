@@ -47,6 +47,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## Fixes really hoped for 2.13.0-FINAL, in-progress
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3244 -- StackOverflow for `JsonProcessingException`?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3259 -- Support for BCP 47 java.util.Locale Serialization / De-serialization
    * PR https://github.com/FasterXML/jackson-databind/pull/3265 -- now just need CLA
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1850 -- Enum from `int`
@@ -57,11 +58,10 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
     * PR -- https://github.com/FasterXML/jackson-databind/pull/3258
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3235 -- `MapperFeature.USE_BASE_TYPE_AS_DEFAULT_IMP`, abstract type mapping
     * https://github.com/FasterXML/jackson-databind/pull/3246 -- PR ^^^
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/491 -- 2.12.0 XmlMapper regression: no default no-arg ctor found 
 
 ## Fixes really hoped for 2.13.0-FINAL, evaluate
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/491 -- 2.12.0 XmlMapper regression: no default no-arg ctor found 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3244 -- StackOverflow for `JsonProcessingException`?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3229 -- Existing object of local/anonymous class cannot be updated
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/485 -- `UNWRAP_ROOT_VALUE` change with 2.12
     * Test case: https://github.com/ionel-sirbu-crunch/fasterxml-unwrap-test
