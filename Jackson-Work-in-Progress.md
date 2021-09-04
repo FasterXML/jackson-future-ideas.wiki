@@ -45,6 +45,10 @@ But, currently I think that:
 
 NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson/issues/83) has discussion related to details of pushing 2.13 release candidates and eventual release.
 
+## Security-related:
+
+* https://github.com/FasterXML/jackson-databind/issues/3270 -- Report by a sec team of a framework; fulfills the strict 2.9 inclusion criteria.
+
 ## Fixes really hoped for 2.13.0-FINAL, in-progress
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3259 -- Support for BCP 47 java.util.Locale Serialization / De-serialization
