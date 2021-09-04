@@ -68,8 +68,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/485 -- `UNWRAP_ROOT_VALUE` change with 2.12
     * Test case: https://github.com/ionel-sirbu-crunch/fasterxml-unwrap-test
     * Probably NOT a bug, but due to [dataformat#374]?
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3230 -- `MismatchedInputException`
-    * PR https://github.com/FasterXML/jackson-databind/pull/3239
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
 * (CSV)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder`
