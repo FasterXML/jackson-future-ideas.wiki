@@ -51,8 +51,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## Fixes really hoped for 2.13.0-FINAL, in-progress
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3259 -- Support for BCP 47 java.util.Locale Serialization / De-serialization
-   * PR https://github.com/FasterXML/jackson-databind/pull/3265 -- CLA received, final review
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1850 -- Enum from `int`
    * PR -- https://github.com/FasterXML/jackson-databind/pull/3242 -- needs work
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
@@ -320,6 +318,7 @@ Here are things since ~March, 2021
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3214 -- `null` vs `NullNode` (01-Sep-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3244 -- StackOverflow for `JsonProcessingException`? (02-Sep-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3259 -- Support for BCP 47 java.util.Locale Serialization / De-serialization (07-Sep-2021)
 
 ### 3.0 (since 19-Jul-2021)
 
