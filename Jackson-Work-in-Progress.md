@@ -51,6 +51,9 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## Fixes really hoped for 2.13.0-FINAL, in-progress
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/485 -- `UNWRAP_ROOT_VALUE` change with 2.12
+    * Test case: https://github.com/ionel-sirbu-crunch/fasterxml-unwrap-test
+    * Will likely revert, is due to [dataformat#374]?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3235 -- `MapperFeature.USE_BASE_TYPE_AS_DEFAULT_IMP`, abstract type mapping
     * https://github.com/FasterXML/jackson-databind/pull/3246 -- PR ^^^
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1850 -- Enum from `int`
@@ -63,9 +66,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## Fixes really hoped for 2.13.0-FINAL, evaluate
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/485 -- `UNWRAP_ROOT_VALUE` change with 2.12
-    * Test case: https://github.com/ionel-sirbu-crunch/fasterxml-unwrap-test
-    * Will likely revert, is due to [dataformat#374]?
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
 * (CSV)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder`
