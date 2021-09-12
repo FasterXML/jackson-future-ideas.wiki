@@ -62,7 +62,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3234 -- Coercion from blank String to `int` via delegating Creator
     * PR -- https://github.com/FasterXML/jackson-databind/pull/3258
-* (ion) PR https://github.com/FasterXML/jackson-dataformats-binary/pull/296 -- null value handling
 
 ## Fixes really hoped for 2.13.0-FINAL, evaluate
 
@@ -321,6 +320,7 @@ Here are things since ~March, 2021
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3244 -- StackOverflow for `JsonProcessingException`? (02-Sep-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3259 -- Support for BCP 47 java.util.Locale Serialization / De-serialization (07-Sep-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3271 -- String property deserializes null as "null" for JsonTypeInfo.As.EXISTING_PROPERTY
+* (ion) PR https://github.com/FasterXML/jackson-dataformats-binary/pull/296 -- null value handling
 
 ### 3.0 (since 19-Jul-2021)
 
