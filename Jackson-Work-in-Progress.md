@@ -62,6 +62,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3234 -- Coercion from blank String to `int` via delegating Creator
     * PR -- https://github.com/FasterXML/jackson-databind/pull/3258
+* (bom) https://github.com/FasterXML/jackson-bom/issues/43 -- Junit version
 
 ## Fixes really hoped for 2.13.0-FINAL, evaluate
 
