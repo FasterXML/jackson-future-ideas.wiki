@@ -57,7 +57,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3234 -- Coercion from blank String to `int` via delegating Creator
     * PR -- https://github.com/FasterXML/jackson-databind/pull/3258
-* (bom) https://github.com/FasterXML/jackson-bom/issues/43 -- Junit version
 
 ## Fixes really hoped for 2.13.0-FINAL, evaluate
 
@@ -317,6 +316,7 @@ Here are things since ~March, 2021
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3259 -- Support for BCP 47 java.util.Locale Serialization / De-serialization (07-Sep-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3271 -- String property deserializes null as "null" for JsonTypeInfo.As.EXISTING_PROPERTY
 * (ion) PR https://github.com/FasterXML/jackson-dataformats-binary/pull/296 -- null value handling
+* (bom) https://github.com/FasterXML/jackson-bom/issues/43 -- Junit version (17-Sep-2021)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/485 -- `UNWRAP_ROOT_VALUE` change with 2.12 (18-Sep-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3235 -- `MapperFeature.USE_BASE_TYPE_AS_DEFAULT_IMP`, abstract type mapping (18-Sep-2021)
 
