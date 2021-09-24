@@ -55,6 +55,7 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
    * PR -- https://github.com/FasterXML/jackson-databind/pull/3242 -- needs work
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
+* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/144 -- New module for Hibernate5.5
 
 ## Fixes really hoped for 2.13.0-FINAL, evaluate
 
@@ -64,7 +65,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3251 -- Generic class with generic field of runtime type Double is deserialized as BigDecimal when used with @JsonTypeInfo and JsonTypeInfo.As.EXISTING_PROPERTY
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3255 -- InvalidDefinitionException: Conflicting getter definitions for property "organization_guid"
-* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/144 -- JPMS for Hibernate5
 
 ## On-going 3.0 work
 
