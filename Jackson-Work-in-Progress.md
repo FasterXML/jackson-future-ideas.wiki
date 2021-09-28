@@ -56,7 +56,6 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 ## Fixes really hoped for 2.13.0-FINAL, evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3280 -- Enums ...
 * (CSV)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
@@ -319,6 +318,7 @@ Here are things since ~March, 2021
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3234 -- Coercion from blank String to `int` via delegating Creator (23-Sep-2021)
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/144 -- New module for Hibernate5.5 (26-Sep-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1850 -- Enum from `int` (26-Sep-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3280 -- Enum deserialization, `@JsonCreator`, Object/Array input (27-Sep-2021)
 
 ### 3.0 (since 19-Jul-2021)
 
