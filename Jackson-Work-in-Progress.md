@@ -34,27 +34,37 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 * 26-Sep-2019, tatu: `2.10.0` (final) released: clear up "recently completed" entries
 * 29-Oct-2018, tatu: Create the initial version
 
-## When will 2.13 and 3.0 be out?
+## When will 2.14 and 3.0 be out?
 
-Development of 2.x will slow down a bit after 2.12, as focus shifts back to 3.0.
+Jackson 2.13.0 was released on September 30th, 2021. After this initial 2.x focus will be on 2.13.x patches.
+Probably after 2.13.1 it may be time to create `2.14` branch.
+
+Question of priority between 3.0 and 2.14 is still open:
+
+* For 3.0, changing Java/Maven packages is probably the next big task, to prepare for "2.x vs 3.x" co-existence.
+* For 2.14 there are a few focus areas:
+    * Rewrite Property introspection (esp. to help with Creator properties) -- did not get into 2.13
+    * Specialized Feature sets for to replace use of `DeserializationFeature`/`SerializationFeature` for "too-specific" (not cross-cutting) features
+        * `NodeFeature` (`JsonNode` read/write variations)
+        * `DateTimeFeature` (or -`Config`) for general Date/Time configuration
+        * `EnumFeature`?
 
 But, currently I think that:
 
-* 2.13 should be released towards end of Q2/2021 (or early Q3), so June/July 2021
-* 3.0 could get close to release candidates during mid 2021 as well (July/August)
-
-NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson/issues/83) has discussion related to details of pushing 2.13 release candidates and eventual release.
+* 2.14: no estimate of completion -- unlikely before 2022/Q1
+* 3.0: limited progress during mid-2021, similarly, unlikely before 2022/Q1
 
 ## Security-related:
 
 * https://github.com/FasterXML/jackson-databind/issues/3270 -- Report by a sec team of a framework; fulfills the strict 2.9 inclusion criteria.
+* (core) https://github.com/FasterXML/jackson-core/issues/652 -- released, but need to file for CVE ID?
+
 
 ## Fixes really hoped for 2.13.1
 
 * (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
-* (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
 
-## Fixes possibly for 2.13.1, evalute
+## Fixes possibly for 2.13.1, evaluate
 
 * (CSV)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder`
