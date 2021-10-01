@@ -49,12 +49,13 @@ NOTE: [Jackson 2.13 Release Planning Issue](https://github.com/FasterXML/jackson
 
 * https://github.com/FasterXML/jackson-databind/issues/3270 -- Report by a sec team of a framework; fulfills the strict 2.9 inclusion criteria.
 
-## Fixes really hoped for 2.13.0-FINAL, in-progress
+## Fixes really hoped for 2.13.1
 
+* (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
 * (Jakarta-RS) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/1 -- Validate that the thing actually works
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- fixed, but need to file for CVE ID (see Josh email to fasterxml address)
 
-## Fixes really hoped for 2.13.0-FINAL, evaluate
+## Fixes possibly for 2.13.1, evalute
 
 * (CSV)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder`
