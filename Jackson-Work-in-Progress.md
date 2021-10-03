@@ -71,6 +71,10 @@ But, currently I think that:
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3251 -- Generic class with generic field of runtime type Double is deserialized as BigDecimal when used with @JsonTypeInfo and JsonTypeInfo.As.EXISTING_PROPERTY
 
+## For 2.14
+
+* (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/pull/17 -- Configurable representations
+
 ## On-going 3.0 work
 
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
