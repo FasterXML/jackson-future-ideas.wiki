@@ -83,9 +83,8 @@ But, currently I think that:
     * `JsonLocation` -> `TokenStreamLocation` (core)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/123 -- Remove JAXB dependency from all but XML provider
 
-## Possible 2.13 work still (but not required for release)
+## Possible 2.13.x work still
 
-* (core) https://github.com/FasterXML/jackson-core/issues/708 -- Empty array/object filtering (need methods)
 * (JAXB) https://github.com/FasterXML/jackson-modules-base/issues/144 -- complicated Type ID handling thing
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3079 -- Record types, `ObjectMapper.updateValue()`
     * Requires separate `RecordDeserializer`, subtype of `BeanDeserializerBase` (sibling of `BeanDeserializer`)
@@ -147,7 +146,7 @@ But, currently I think that:
         * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
-## 2.13, Misc/non-Jackson
+## 2.13/2.14, Misc/non-Jackson
 
 * (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` on `jackson-datatypes-misc` for 2.12
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
@@ -162,7 +161,11 @@ But, currently I think that:
 
 ## To work on
 
-### Past 2.13 / databind
+### 2.14 / core
+
+* (core) https://github.com/FasterXML/jackson-core/issues/708 -- Empty array/object filtering (need methods)
+
+### 2.14 / databind
 
 * PRs:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2951 -- Inverse access of `@JsonProperty(access=)` so it can work differently on server side and client side
@@ -199,7 +202,7 @@ But, currently I think that:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2724 -- No Polymorphic Type Id for Object Ids, even if Default Typing enabled
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2932 -- Name auto-detection for Creator, `@JsonDeserialize`
 
-#### 2.13, XML
+#### 2.14, XML
 
 Important
 
