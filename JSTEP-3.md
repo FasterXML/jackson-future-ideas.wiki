@@ -32,12 +32,16 @@ With that, I suggest addition of...
 
 This would be enumeration like `DeserializationFeature` with choices like:
 
-* READ_NULL_PROPERTIES (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped?
-* WRITE_NULL_PROPERTIES (default: true) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped?
-* SORT_KEYS_ALPHABETICALLY (default: false) -- Similar to `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY`, but for `ObjectNode`s
-    * Only on output (explicit sort) or using `TreeMap` as underlying type? Maybe latter
-* READ_NULL_ELEMENTS (default: true) -- are `null` elements in JSON arrays represented as `NullNode`s in resulting `ArrayNode` or skipped?
-* WRITE_NULL_ELEMENTS (default: true) -- are `null` elements in `ArrayNode` written out as JSON or skipped?
+* Null property skipping:
+    * READ_NULL_PROPERTIES (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped?
+    * WRITE_NULL_PROPERTIES (default: true) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped?
+* Property sorting (Similar to `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY`, but for `ObjectNode`s)
+    * SORT_KEYS_ON_READ (default: false) - use `TreeMap` for `ObjectNode` when reading
+    * SORT_KEYS_ON_WRITE (default: false) - dynamically check for `SortedMap`, construct intermediate `TreeMap`
+    * Could force use of `TreeMap` on reads; on writes probably need dynamically determine
+* Nulls in JSON Array
+    * READ_NULL_ELEMENTS (default: true) -- are `null` elements in JSON arrays represented as `NullNode`s in resulting `ArrayNode` or skipped?
+    * WRITE_NULL_ELEMENTS (default: true) -- are `null` elements in `ArrayNode` written out as JSON or skipped?
 * CONVERT_POJOS_FULLY (default: ?) -- when converting values (mapper.convertValue(), treeToValue()), are opaque values contained in `POJONode`:
      1. Serialized explicitly by matching serializer (true) -- which will essentially transform it into non-opaque value (like Map, List etc)
      2. Written out as "writePOJO", which in case of `TokenBuffer` will retain opaque value exactly as is
