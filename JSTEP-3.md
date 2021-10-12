@@ -45,10 +45,13 @@ This would be enumeration like `DeserializationFeature` with choices like:
 * CONVERT_POJOS_FULLY (default: ?) -- when converting values (mapper.convertValue(), treeToValue()), are opaque values contained in `POJONode`:
      1. Serialized explicitly by matching serializer (true) -- which will essentially transform it into non-opaque value (like Map, List etc)
      2. Written out as "writePOJO", which in case of `TokenBuffer` will retain opaque value exactly as is
-* LENIENT_SCALAR_CONVERSION (default: false?): do we allow more speculative coercion, like `boolean` from `int` (zero -> false, otherwise true)
-* TRIM_DECIMAL_TRAILING_ZEROES (default: true in 2.x; false for 3.x?): do we force dropping of trailing zeroes for `BigDecimal` valued nodes?
-    * Note: hard-coded in `JsonNodeFactory` currently, should not be
-* Something about forcing use of `BigDecimal`? There is `DeserializationFeature.USE_BIG_DECIMAL_FOR_FLOATS` already, but should we have something separate?
+* Coercion/Leniency: while 2.12 added "Coercion Config", it does not work well with `JsonNode`. So how about:
+    * LENIENT_SCALAR_CONVERSION (default: false?): do we allow more speculative coercion, like `boolean` from `int` (zero -> false, otherwise true)
+    * or, maybe better yet: `ALLOW_LENIENT_NUMBERS`, `ALLOW_LENIENT_BOOLEANS` etc? We can afford granularity
+* Numeric, floating-point/decimal
+    * TRIM_DECIMAL_TRAILING_ZEROES (default: true in 2.x; false for 3.x?): do we force dropping of trailing zeroes for `BigDecimal` valued nodes?
+        * Note: hard-coded in `JsonNodeFactory` currently, should not be
+    * Something about forcing use of `BigDecimal`? There is `DeserializationFeature.USE_BIG_DECIMAL_FOR_FLOATS` already, but should we have something separate?
 
 One thing to note is that while there could be `NodeReadFeature`/`NodeWriteFeature`, I think set of values we need is small enough, and things closely related so that it makes more sense to have just one set. It is also bit easier to implement.
 
