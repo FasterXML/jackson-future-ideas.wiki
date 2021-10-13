@@ -326,6 +326,7 @@ Here are things since 2.13.0 (30-Sep-2021)
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1988 -- MapperFeature.ACCEPT_CASE_INSENSITIVE_ENUM does not work for Enum keys of Map (12-Oct-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1988 -- Argument type mismatch for `enum` with `@JsonCreator` that takes String, gets JSON Number (12-Oct-2021)
+* (core) https://github.com/FasterXML/jackson-core/issues/721 -- Apos-quoted values with double-quotes
 
 ### 3.0 (since 30-Sep-2021)
 
