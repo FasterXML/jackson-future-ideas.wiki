@@ -318,26 +318,15 @@ Another dimension of things to work is... documentation.
 
 ## Recently completed
 
-Here are things since ~March, 2021
+Here are things since 2.13.0 (30-Sep-2021)
 
 ### 2.12, earlier (since 2.12.5)
 
-### 2.13 (since 2.13.0-rc2)
+### 2.13 (since 2.13.0)
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3214 -- `null` vs `NullNode` (01-Sep-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3244 -- StackOverflow for `JsonProcessingException`? (02-Sep-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3259 -- Support for BCP 47 java.util.Locale Serialization / De-serialization (07-Sep-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3271 -- String property deserializes null as "null" for JsonTypeInfo.As.EXISTING_PROPERTY
-* (ion) PR https://github.com/FasterXML/jackson-dataformats-binary/pull/296 -- null value handling
-* (bom) https://github.com/FasterXML/jackson-bom/issues/43 -- Junit version (17-Sep-2021)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/485 -- `UNWRAP_ROOT_VALUE` change with 2.12 (18-Sep-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3235 -- `MapperFeature.USE_BASE_TYPE_AS_DEFAULT_IMP`, abstract type mapping (18-Sep-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3234 -- Coercion from blank String to `int` via delegating Creator (23-Sep-2021)
-* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/144 -- New module for Hibernate5.5 (26-Sep-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1850 -- Enum from `int` (26-Sep-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3280 -- Enum deserialization, `@JsonCreator`, Object/Array input (27-Sep-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/1988 -- MapperFeature.ACCEPT_CASE_INSENSITIVE_ENUM does not work for Enum keys of Map (12-Oct-2021)
 
-### 3.0 (since 19-Jul-2021)
+### 3.0 (since 30-Sep-2021)
 
 ### Other
 
