@@ -59,6 +59,9 @@ But, currently I think that:
 * https://github.com/FasterXML/jackson-databind/issues/3270 -- Report by a sec team of a framework; fulfills the strict 2.9 inclusion criteria.
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- released, but need to file for CVE ID?
 
+### Work for 2.14, planned / on-going:
+
+* (core) https://github.com/FasterXML/jackson-core/pull/716 -- `TokenFilter`, empty Array / Object PR
 
 ## Fixes really hoped for 2.13.1
 
