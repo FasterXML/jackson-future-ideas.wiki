@@ -72,10 +72,16 @@ But, currently I think that:
 
 ### Possible work for 2.13.x/2.14, evaluate
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- constructorDetector seems to invalidate defaultSetterInfo for nullability
+    * Has failing test case
+* (databind) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
+    * Has failing test case
 * (CSV)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3251 -- Generic class with generic field of runtime type Double is deserialized as BigDecimal when used with @JsonTypeInfo and JsonTypeInfo.As.EXISTING_PROPERTY
+* (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
+    * State?
 
 ## For 2.14
 
@@ -94,10 +100,6 @@ But, currently I think that:
 * (JAXB) https://github.com/FasterXML/jackson-modules-base/issues/144 -- complicated Type ID handling thing
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3079 -- Record types, `ObjectMapper.updateValue()`
     * Requires separate `RecordDeserializer`, subtype of `BeanDeserializerBase` (sibling of `BeanDeserializer`)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- constructorDetector seems to invalidate defaultSetterInfo for nullability
-    * Has failing test case
-* (databind) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
-    * Has failing test case
 
 ## 2.13 that did not make it
 
@@ -105,8 +107,6 @@ But, currently I think that:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/355 -- Allow registering "string-converter hook", for low-level coercion or String mutation
     * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
     * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
-    * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
-        * State?
 * Databind
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
