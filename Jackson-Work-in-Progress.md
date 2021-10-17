@@ -63,6 +63,8 @@ But, currently I think that:
 
 * (core) https://github.com/FasterXML/jackson-core/pull/716 -- `TokenFilter`, empty Array / Object PR
 * (smile/cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/301 -- Add config methods
+* (core) https://github.com/FasterXML/jackson-core/issues/684 -- JsonPointer.appendProperty()/appendIndex()
+    * PR https://github.com/FasterXML/jackson-core/pull/722
 
 ## Work for 2.13(.1), planned / on-going
 
