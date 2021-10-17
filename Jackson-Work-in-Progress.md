@@ -62,6 +62,7 @@ But, currently I think that:
 ### Work for 2.14, planned / on-going:
 
 * (core) https://github.com/FasterXML/jackson-core/pull/716 -- `TokenFilter`, empty Array / Object PR
+* (smile/cbor) -- Add config methods
 
 ## Fixes really hoped for 2.13.1
 
@@ -96,7 +97,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
     * Has failing test case
 
-## 2.13 work unlikely to make it
+## 2.13 that did not make it
 
 * Core:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/355 -- Allow registering "string-converter hook", for low-level coercion or String mutation
