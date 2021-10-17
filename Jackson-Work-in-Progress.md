@@ -59,16 +59,18 @@ But, currently I think that:
 * https://github.com/FasterXML/jackson-databind/issues/3270 -- Report by a sec team of a framework; fulfills the strict 2.9 inclusion criteria.
 * (core) https://github.com/FasterXML/jackson-core/issues/652 -- released, but need to file for CVE ID?
 
-### Work for 2.14, planned / on-going:
+## Work for 2.14, planned / on-going:
 
 * (core) https://github.com/FasterXML/jackson-core/pull/716 -- `TokenFilter`, empty Array / Object PR
-* (smile/cbor) -- Add config methods
+* (smile/cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/301 -- Add config methods
 
-## Fixes really hoped for 2.13.1
+## Work for 2.13(.1), planned / on-going
 
 * (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3061 -- Enum/Creator
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern
 
-## Fixes possibly for 2.13.1, evaluate
+### Possible work for 2.13.x/2.14, evaluate
 
 * (CSV)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder`
