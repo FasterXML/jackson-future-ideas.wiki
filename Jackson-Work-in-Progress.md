@@ -74,7 +74,6 @@ But, currently I think that:
 
 ### Possible work for 2.13.x/2.14, evaluate
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/493 -- NPE for `SequenceWriter` (improve error messaging)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- constructorDetector seems to invalidate defaultSetterInfo for nullability
     * Has failing test case
 * (databind) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
@@ -339,7 +338,8 @@ Here are things since 2.13.0 (30-Sep-2021)
 
 ### 2.14
 
-* (smile/cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/301 -- Add config methods
+* (smile/cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/301 -- Add config methods (18-Oct-2021)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/493 -- NPE for `SequenceWriter` (18-Oct-2021)
 
 ### 3.0 (since 30-Sep-2021)
 
