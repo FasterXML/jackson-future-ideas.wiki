@@ -61,8 +61,6 @@ But, currently I think that:
 ## Work for 2.14, planned / on-going:
 
 * (core) https://github.com/FasterXML/jackson-core/pull/716 -- `TokenFilter`, empty Array / Object PR
-* (core) https://github.com/FasterXML/jackson-core/issues/684 -- JsonPointer.appendProperty()/appendIndex()
-    * PR https://github.com/FasterXML/jackson-core/pull/722
 
 ## Work for 2.13(.1), planned / on-going
 
@@ -340,6 +338,7 @@ Here are things since 2.13.0 (30-Sep-2021)
 
 * (smile/cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/301 -- Add config methods (18-Oct-2021)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/493 -- NPE for `SequenceWriter` (18-Oct-2021)
+* (core) https://github.com/FasterXML/jackson-core/issues/684 -- JsonPointer.appendProperty()/appendIndex() (19-Oct-2021)
 
 ### 3.0 (since 30-Sep-2021)
 
