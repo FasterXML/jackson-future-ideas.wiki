@@ -60,6 +60,7 @@ But, currently I think that:
 
 ## Work for 2.14, planned / on-going:
 
+* (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/pull/17 -- Configurable representations
 * (core) https://github.com/FasterXML/jackson-core/pull/716 -- `TokenFilter`, empty Array / Object PR
 
 ## Work for 2.13(.1), planned / on-going
@@ -82,10 +83,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3251 -- Generic class with generic field of runtime type Double is deserialized as BigDecimal when used with @JsonTypeInfo and JsonTypeInfo.As.EXISTING_PROPERTY
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
     * State?
-
-## For 2.14
-
-* (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/pull/17 -- Configurable representations
 
 ## On-going 3.0 work
 
