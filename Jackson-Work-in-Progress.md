@@ -70,7 +70,6 @@ But, currently I think that:
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
     * https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
 * (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3061 -- Enum/Creator
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern
 
 ### Possible work for 2.13.x/2.14, evaluate
@@ -332,6 +331,7 @@ Here are things since 2.13.0 (30-Sep-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1988 -- MapperFeature.ACCEPT_CASE_INSENSITIVE_ENUM does not work for Enum keys of Map (12-Oct-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1988 -- Argument type mismatch for `enum` with `@JsonCreator` that takes String, gets JSON Number (12-Oct-2021)
 * (core) https://github.com/FasterXML/jackson-core/issues/721 -- Apos-quoted values with double-quotes
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3061 -- Enum/Creator [DUPLICATE of 3006]
 
 ### 2.14
 
