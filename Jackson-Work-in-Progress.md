@@ -68,6 +68,7 @@ But, currently I think that:
 
 ## Work for 2.13(.1), planned / on-going
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3313 -- polymorphic type id, defaultImpl, 2.12/2.13
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/490 -- Problem when using defaultUseWrapper(false) in combination with polymorphic types
     * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/497
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
