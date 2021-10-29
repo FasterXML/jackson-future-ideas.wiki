@@ -68,13 +68,12 @@ But, currently I think that:
 
 ## Work for 2.13(.1), planned / on-going
 
-* (JAXB) https://github.com/FasterXML/jackson-modules-base/issues/152 -- Activation api dep.
+* (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3313 -- polymorphic type id, defaultImpl, 2.12/2.13
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/490 -- Problem when using defaultUseWrapper(false) in combination with polymorphic types
     * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/497
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
     * https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
-* (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern
 
 ### Possible work for 2.13.x/2.14, evaluate
