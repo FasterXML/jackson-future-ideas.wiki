@@ -56,7 +56,6 @@ But, currently I think that:
 
 ## Security-related:
 
-* https://github.com/FasterXML/jackson-databind/issues/3270 -- Report by a sec team of a framework; fulfills the strict 2.9 inclusion criteria.
 
 ## Work for 2.14, planned / on-going:
 
@@ -329,6 +328,8 @@ Another dimension of things to work is... documentation.
 Here are things since 2.13.0 (30-Sep-2021)
 
 ### 2.12, earlier (since 2.12.5)
+
+* https://github.com/FasterXML/jackson-databind/issues/3270 -- Report by a sec team of a framework -- not reproducible (30-Oct-2021)
 
 ### 2.13 (since 2.13.0)
 
