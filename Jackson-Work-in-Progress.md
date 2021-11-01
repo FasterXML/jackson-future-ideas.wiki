@@ -67,6 +67,9 @@ But, currently I think that:
 
 ## Work for 2.13(.1), planned / on-going
 
+* Ion:
+   * https://github.com/FasterXML/jackson-dataformats-binary/issues/302 -- NPE handling
+   * https://github.com/FasterXML/jackson-dataformats-binary/issues/303 -- NPE handling
 * (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3313 -- polymorphic type id, defaultImpl, 2.12/2.13
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/490 -- Problem when using defaultUseWrapper(false) in combination with polymorphic types
