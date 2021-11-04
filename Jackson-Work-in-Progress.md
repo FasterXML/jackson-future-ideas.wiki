@@ -77,6 +77,7 @@ But, currently I think that:
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
     * https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 
 ### Possible work for 2.13.x/2.14, evaluate
 
