@@ -56,9 +56,9 @@ But, currently I think that:
 
 ## Security-related:
 
-
 ## Work for 2.14, planned / on-going:
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/pull/499 -- Flaky tests
 * (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/pull/17 -- Configurable representations
 * (core) https://github.com/FasterXML/jackson-core/pull/716 -- `TokenFilter`, empty Array / Object PR
 * (woodstox) https://github.com/FasterXML/woodstox/issues/132 -- Processing Instruction events, copying
