@@ -58,7 +58,6 @@ But, currently I think that:
 
 ## Work for 2.14, planned / on-going:
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/pull/499 -- Flaky tests
 * (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/pull/17 -- Configurable representations
 * (core) https://github.com/FasterXML/jackson-core/pull/716 -- `TokenFilter`, empty Array / Object PR
 * (woodstox) https://github.com/FasterXML/woodstox/issues/132 -- Processing Instruction events, copying
@@ -341,6 +340,7 @@ Here are things since 2.13.0 (30-Sep-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/1988 -- Argument type mismatch for `enum` with `@JsonCreator` that takes String, gets JSON Number (12-Oct-2021)
 * (core) https://github.com/FasterXML/jackson-core/issues/721 -- Apos-quoted values with double-quotes
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3061 -- Enum/Creator [DUPLICATE of 3006]
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/pull/499 -- Flaky tests (06-Nov-2021)
 
 ### 2.14
 
