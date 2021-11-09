@@ -63,6 +63,7 @@ But, currently I think that:
 * (woodstox) https://github.com/FasterXML/woodstox/issues/132 -- Processing Instruction events, copying
 * Maybe? https://github.com/FasterXML/jackson-module-scala/issues/549 -- "Master" -> "3.0" branch
     * Send email to mailing lists
+* (JAXB) https://github.com/FasterXML/jackson-modules-base/pull/157 -- update `javax.activation` version
 
 ## Work for 2.13(.1), planned / on-going
 
