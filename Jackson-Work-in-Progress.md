@@ -66,7 +66,7 @@ But, currently I think that:
 
 ## Work for 2.13(.1), planned / on-going
 
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/90 -- USE_BIG_DECIMAL_FOR_FLOATS feature not working when using treeFrom
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3328 -- CVE for JsonNode handling
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * Ion:
@@ -78,6 +78,7 @@ But, currently I think that:
     * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/497
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
     * https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/90 -- USE_BIG_DECIMAL_FOR_FLOATS feature not working when using treeFrom
 
 ### Possible work for 2.13.x/2.14, evaluate
 
