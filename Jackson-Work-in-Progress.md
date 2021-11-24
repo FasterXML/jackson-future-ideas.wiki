@@ -60,7 +60,6 @@ But, currently I think that:
 
 * (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/pull/17 -- Configurable representations
 * (core) https://github.com/FasterXML/jackson-core/pull/716 -- `TokenFilter`, empty Array / Object PR
-* (woodstox) https://github.com/FasterXML/woodstox/issues/132 -- Processing Instruction events, copying
 * Maybe? https://github.com/FasterXML/jackson-module-scala/issues/549 -- "Master" -> "3.0" branch
     * Send email to mailing lists
 
@@ -355,5 +354,4 @@ Here are things since 2.13.0 (30-Sep-2021)
 
 ### Other
 
-* (woodstox) https://github.com/FasterXML/woodstox/issues/127 -- problem with validation, null attributes (19-Apr-2021)
-* (aalto) https://github.com/FasterXML/aalto-xml/pull/74 -- retain attribute entity references instead of choking when (11-May-2021)
+* (woodstox) https://github.com/FasterXML/woodstox/issues/132 -- Processing Instruction events, copying (20-Nov-2021)
