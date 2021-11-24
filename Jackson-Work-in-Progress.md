@@ -65,11 +65,12 @@ But, currently I think that:
 
 ## Work for 2.13(.1), planned / on-going
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3328 -- CVE for JsonNode handling
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern
 * (csv)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder` not followed?
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3328 -- CVE for JsonNode handling
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern
+    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/288 -- `CsvSchema` caching, active View
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * Ion:
    * https://github.com/FasterXML/jackson-dataformats-binary/issues/302 -- NPE handling
