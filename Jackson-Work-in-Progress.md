@@ -58,7 +58,6 @@ But, currently I think that:
 
 ## Work for 2.14, planned / on-going:
 
-* (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/pull/17 -- Configurable representations
 * (core) https://github.com/FasterXML/jackson-core/pull/716 -- `TokenFilter`, empty Array / Object PR
 * Maybe? https://github.com/FasterXML/jackson-module-scala/issues/549 -- "Master" -> "3.0" branch
     * Send email to mailing lists
@@ -351,6 +350,7 @@ Here are things since 2.13.0 (30-Sep-2021)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/493 -- NPE for `SequenceWriter` (18-Oct-2021)
 * (core) https://github.com/FasterXML/jackson-core/issues/684 -- JsonPointer.appendProperty()/appendIndex() (19-Oct-2021)
 * (JAXB) https://github.com/FasterXML/jackson-modules-base/pull/157 -- update `javax.activation` version (09-Nov-2021)
+* (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/pull/17 -- Configurable representations (30-Nov-2021)
 
 ### 3.0 (since 30-Sep-2021)
 
