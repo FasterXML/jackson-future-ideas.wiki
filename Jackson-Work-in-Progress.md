@@ -64,7 +64,6 @@ But, currently I think that:
 
 ## Work for 2.13(.1), planned / on-going
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3328 -- CVE for JsonNode handling
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern
 * (java 8 / param names) https://github.com/FasterXML/jackson-modules-java8/issues/231 -- Single-arg Creator case
 * (csv)
@@ -335,6 +334,7 @@ Here are things since 2.13.0 (30-Sep-2021)
 ### 2.12, earlier (since 2.12.5)
 
 * https://github.com/FasterXML/jackson-databind/issues/3270 -- Report by a sec team of a framework -- not reproducible (30-Oct-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3328 -- CVE for JsonNode handling (04-Dec-2021)
 
 ### 2.13 (since 2.13.0)
 
