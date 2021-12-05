@@ -64,7 +64,6 @@ But, currently I think that:
 
 ## Work for 2.13(.1), planned / on-going
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern
 * (java 8 / param names) https://github.com/FasterXML/jackson-modules-java8/issues/231 -- Single-arg Creator case
 * (csv)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
@@ -343,6 +342,7 @@ Here are things since 2.13.0 (30-Sep-2021)
 * (core) https://github.com/FasterXML/jackson-core/issues/721 -- Apos-quoted values with double-quotes
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3061 -- Enum/Creator [DUPLICATE of 3006]
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/pull/499 -- Flaky tests (06-Nov-2021)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern (04-Dec-2021)
 
 ### 2.14
 
