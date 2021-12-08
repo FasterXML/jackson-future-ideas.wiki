@@ -64,6 +64,7 @@ But, currently I think that:
 
 ## Work for 2.13(.1), planned / on-going
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3305 -- `CharSequence`, JDK 15+
 * (java 8 / param names) https://github.com/FasterXML/jackson-modules-java8/issues/231 -- Single-arg Creator case
 * (csv)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
