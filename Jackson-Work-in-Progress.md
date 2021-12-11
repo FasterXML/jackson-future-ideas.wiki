@@ -67,6 +67,7 @@ But, currently I think that:
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/490 -- Problem when using defaultUseWrapper(false) in combination with polymorphic types
     * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/497
 * (java 8 / param names) https://github.com/FasterXML/jackson-modules-java8/issues/231 -- Single-arg Creator case
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3344 -- `Set.of() cannot be deserialized with polymorphic handling`
 * (csv)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder` not followed?
