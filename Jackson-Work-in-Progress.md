@@ -64,8 +64,6 @@ But, currently I think that:
 
 ## Work for 2.13(.1), planned / on-going
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/490 -- Problem when using defaultUseWrapper(false) in combination with polymorphic types
-    * ^^^ PR https://github.com/FasterXML/jackson-dataformat-xml/pull/497
 * (java 8 / param names) https://github.com/FasterXML/jackson-modules-java8/issues/231 -- Single-arg Creator case
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3344 -- `Set.of() cannot be deserialized with polymorphic handling`
 * (csv)
@@ -345,6 +343,7 @@ Here are things since 2.13.0 (30-Sep-2021)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/pull/499 -- Flaky tests (06-Nov-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern (04-Dec-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3305 -- `CharSequence`, JDK 15+ (10-Dec-2021)
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/490 -- Problem when using defaultUseWrapper(false) in combination with polymorphic types (12-Dec-2021)
 
 ### 2.14
 
