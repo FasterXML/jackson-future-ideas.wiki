@@ -69,7 +69,6 @@ But, currently I think that:
 * (csv)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder` not followed?
-    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/288 -- `CsvSchema` caching, active View
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * Ion:
    * https://github.com/FasterXML/jackson-dataformats-binary/issues/302 -- NPE handling
@@ -344,6 +343,7 @@ Here are things since 2.13.0 (30-Sep-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern (04-Dec-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3305 -- `CharSequence`, JDK 15+ (10-Dec-2021)
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/490 -- Problem when using defaultUseWrapper(false) in combination with polymorphic types (12-Dec-2021)
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/288 -- `CsvSchema` caching, active View (15-Dec-2021)
 
 ### 2.14
 
