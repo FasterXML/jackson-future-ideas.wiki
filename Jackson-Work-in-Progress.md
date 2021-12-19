@@ -72,7 +72,6 @@ But, currently I think that:
    * https://github.com/FasterXML/jackson-dataformats-binary/issues/302 -- NPE handling
    * https://github.com/FasterXML/jackson-dataformats-binary/issues/303 -- NPE handling
 * (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3313 -- polymorphic type id, defaultImpl, 2.12/2.13
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
     * https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/90 -- USE_BIG_DECIMAL_FOR_FLOATS feature not working when using treeFrom
