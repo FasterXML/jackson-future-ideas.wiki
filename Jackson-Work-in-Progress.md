@@ -64,6 +64,8 @@ But, currently I think that:
 
 ## Work for 2.13(.1), planned / on-going
 
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/pull/297 -- Caching of `CsvSchema` + View
+    * ^^^ PR
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3344 -- `Set.of() cannot be deserialized with polymorphic handling`
 * (csv)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
