@@ -64,8 +64,6 @@ But, currently I think that:
 
 ## Work for 2.13(.1), planned / on-going
 
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/pull/297 -- Caching of `CsvSchema` + View
-    * ^^^ PR
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3344 -- `Set.of() cannot be deserialized with polymorphic handling`
 * (csv)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
@@ -329,34 +327,15 @@ Another dimension of things to work is... documentation.
 
 ## Recently completed
 
-Here are things since 2.13.0 (30-Sep-2021)
+Here are things since 2.13.1 (19-Dec-2021)
 
-### 2.12, earlier (since 2.12.5)
-
-* https://github.com/FasterXML/jackson-databind/issues/3270 -- Report by a sec team of a framework -- not reproducible (30-Oct-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3328 -- CVE for JsonNode handling (04-Dec-2021)
-
-### 2.13 (since 2.13.0)
-
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1988 -- MapperFeature.ACCEPT_CASE_INSENSITIVE_ENUM does not work for Enum keys of Map (12-Oct-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/1988 -- Argument type mismatch for `enum` with `@JsonCreator` that takes String, gets JSON Number (12-Oct-2021)
-* (core) https://github.com/FasterXML/jackson-core/issues/721 -- Apos-quoted values with double-quotes
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3061 -- Enum/Creator [DUPLICATE of 3006]
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/pull/499 -- Flaky tests (06-Nov-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3299 -- Trim + Regex.Pattern (04-Dec-2021)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3305 -- `CharSequence`, JDK 15+ (10-Dec-2021)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/490 -- Problem when using defaultUseWrapper(false) in combination with polymorphic types (12-Dec-2021)
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/288 -- `CsvSchema` caching, active View (15-Dec-2021)
+### 2.13
 
 ### 2.14
 
-* (smile/cbor) https://github.com/FasterXML/jackson-dataformats-binary/issues/301 -- Add config methods (18-Oct-2021)
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/493 -- NPE for `SequenceWriter` (18-Oct-2021)
-* (core) https://github.com/FasterXML/jackson-core/issues/684 -- JsonPointer.appendProperty()/appendIndex() (19-Oct-2021)
-* (JAXB) https://github.com/FasterXML/jackson-modules-base/pull/157 -- update `javax.activation` version (09-Nov-2021)
-* (joda-money) https://github.com/FasterXML/jackson-datatypes-misc/pull/17 -- Configurable representations (30-Nov-2021)
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/pull/297 -- Caching of `CsvSchema` + View (20-Dec-2021)
 
-### 3.0 (since 30-Sep-2021)
+### 3.0
 
 ### Other
 
