@@ -66,6 +66,7 @@ But, currently I think that:
 
 * (databind) https://github.com/FasterXML/jackson-d atabind/issues/3344 -- `Set.of() cannot be deserialized with polymorphic handling`
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
+* (core) https://github.com/FasterXML/jackson-core/pull/732 -- Maven wrapper for `jackson-core`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 
 ## Work for 2.13(.1), planned
