@@ -62,12 +62,16 @@ But, currently I think that:
 * Maybe? https://github.com/FasterXML/jackson-module-scala/issues/549 -- "Master" -> "3.0" branch
     * Send email to mailing lists
 
-## Work for 2.13(.1), planned / on-going
+## Work for 2.13(.1), on-going/immediate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3344 -- `Set.of() cannot be deserialized with polymorphic handling`
+* (databind) https://github.com/FasterXML/jackson-d atabind/issues/3344 -- `Set.of() cannot be deserialized with polymorphic handling`
+* (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
+
+## Work for 2.13(.1), planned
+
 * (csv)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3334 -- Polymorphic, `Double`, `NaN`.
 * (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
