@@ -86,13 +86,14 @@ But, currently I think that:
 
 ### Possible work for 2.13.x/2.14, evaluate
 
-* (databind) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
+* (Java 8) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
     * Has failing test case
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3251 -- Generic class with generic field of runtime type Double is deserialized as BigDecimal when used with @JsonTypeInfo and JsonTypeInfo.As.EXISTING_PROPERTY
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/90 -- USE_BIG_DECIMAL_FOR_FLOATS feature not working when using treeFrom
     * Difficult to address, Tree module has no access to `jackson-core` settings
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/279 -- `@JsonPropertyOrder` not followed?
     * Possibly Kotlin-specific: need a Java-only test case
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3355 -- Deserialization, order of `@JsonIgnoreProperties`
 
 ## On-going 3.0 work
 
