@@ -64,7 +64,6 @@ But, currently I think that:
 
 ## Work for 2.13(.1), on-going/immediate
 
-* (databind) https://github.com/FasterXML/jackson-d atabind/issues/3344 -- `Set.of() cannot be deserialized with polymorphic handling`
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
     * Need CLA
 * (core) https://github.com/FasterXML/jackson-core/pull/732 -- Maven wrapper for `jackson-core`
@@ -340,6 +339,8 @@ Another dimension of things to work is... documentation.
 Here are things since 2.13.1 (19-Dec-2021)
 
 ### 2.13
+
+* (databind) https://github.com/FasterXML/jackson-d atabind/issues/3344 -- `Set.of() cannot be deserialized with polymorphic handling` (26-Dec-2021)
 
 ### 2.14
 
