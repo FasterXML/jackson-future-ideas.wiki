@@ -69,6 +69,7 @@ But, currently I think that:
 * (core) https://github.com/FasterXML/jackson-core/pull/732 -- Maven wrapper for `jackson-core`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
+* (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
 
 ## Work for 2.13(.1), planned
 
