@@ -65,7 +65,7 @@ But, currently I think that:
 ## Work for 2.13(.1), on-going/immediate
 
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
-    * Need CLA
+    * Got CLA, need Code review
 * (core) https://github.com/FasterXML/jackson-core/pull/732 -- Maven wrapper for `jackson-core`
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
