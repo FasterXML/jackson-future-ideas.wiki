@@ -58,17 +58,18 @@ But, currently I think that:
 
 ## Work for 2.14, planned / on-going:
 
-* (core) https://github.com/FasterXML/jackson-core/pull/716 -- `TokenFilter`, empty Array / Object PR
+* (core) https://github.com/FasterXML/jackson-core/pull/729 -- `TokenFilter`, empty Array / Object PR
 * Maybe? https://github.com/FasterXML/jackson-module-scala/issues/549 -- "Master" -> "3.0" branch
     * Send email to mailing lists
+* (core) https://github.com/FasterXML/jackson-core/pull/733 -- Strict DOUBLE StreamReadFeature
 
 ## Work for 2.13(.1), on-going/immediate
 
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
     * Got CLA, need Code review
+* (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
-* (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
 
 ## Work for 2.13(.1), planned
 
