@@ -63,10 +63,10 @@ But, currently I think that:
 
 ## Work for 2.13(.1), on-going/immediate
 
-* (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
-    * Got CLA, need Code review
 * (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
+* (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
+    * Got CLA, need Code review
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
 
 ## Work for 2.13(.1), planned
