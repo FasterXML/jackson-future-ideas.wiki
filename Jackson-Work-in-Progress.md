@@ -346,7 +346,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 ### 2.14
 
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/pull/297 -- Caching of `CsvSchema` + View (20-Dec-2021)
-* (core) https://github.com/FasterXML/jackson-core/pull/729 -- `TokenFilter`, empty Array / Object PR (02-Jan-2022)
+* (core) https://github.com/FasterXML/jackson-core/issues/715 -- `TokenFilter`, empty Array / Object PR (02-Jan-2022)
 
 ### 3.0
 
