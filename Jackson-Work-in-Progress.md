@@ -58,7 +58,6 @@ But, currently I think that:
 
 ## Work for 2.14, planned / on-going:
 
-* (core) https://github.com/FasterXML/jackson-core/pull/729 -- `TokenFilter`, empty Array / Object PR
 * Maybe? https://github.com/FasterXML/jackson-module-scala/issues/549 -- "Master" -> "3.0" branch
     * Send email to mailing lists
 * (core) https://github.com/FasterXML/jackson-core/pull/733 -- Strict DOUBLE StreamReadFeature
@@ -347,6 +346,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 ### 2.14
 
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/pull/297 -- Caching of `CsvSchema` + View (20-Dec-2021)
+* (core) https://github.com/FasterXML/jackson-core/pull/729 -- `TokenFilter`, empty Array / Object PR (02-Jan-2022)
 
 ### 3.0
 
