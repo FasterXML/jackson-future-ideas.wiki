@@ -61,6 +61,8 @@ But, currently I think that:
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
 * Maybe? https://github.com/FasterXML/jackson-module-scala/issues/549 -- "Master" -> "3.0" branch
     * Send email to mailing lists
+* (Blackbird) https://github.com/FasterXML/jackson-modules-base/pull/162 -- to fix class access?
+    * For issue https://github.com/FasterXML/jackson-modules-base/issues/138
 
 ## Work for 2.13(.1), on-going/immediate
 
