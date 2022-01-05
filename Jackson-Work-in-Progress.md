@@ -63,6 +63,7 @@ But, currently I think that:
     * Send email to mailing lists
 * (Blackbird) https://github.com/FasterXML/jackson-modules-base/pull/162 -- to fix class access?
     * For issue https://github.com/FasterXML/jackson-modules-base/issues/138
+* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/91 -- Support `@JsonValue` (for enums)
 
 ## Work for 2.13(.1), on-going/immediate
 
