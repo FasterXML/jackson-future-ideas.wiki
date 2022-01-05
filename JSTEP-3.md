@@ -2,7 +2,7 @@
 
 # `JsonNode` improvements (for Jackson 3, some in 2.x)
 
-Related change issues: [none yet]
+Related change issues: [fill me in]
 
 ## Author
 
@@ -13,6 +13,7 @@ Tatu Saloranta (@cowtowncoder)
 * 2019-01-26: first skeletal revision
 * 2019-02-10: copy existing plan over from earlier wiki page, with minimal edits
 * 2019-09-10: Update wrt work on [databind#2237](https://github.com/FasterXML/jackson-databind/issues/2237)
+* 2021-10-11: Update potential `JsonNodeFeature`s
 
 ## Background
 
