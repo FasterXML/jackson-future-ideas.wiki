@@ -14,6 +14,7 @@ Tatu Saloranta (@cowtowncoder)
 * 2019-02-10: copy existing plan over from earlier wiki page, with minimal edits
 * 2019-09-10: Update wrt work on [databind#2237](https://github.com/FasterXML/jackson-databind/issues/2237)
 * 2021-10-11: Update potential `JsonNodeFeature`s
+* 2022-01-04: Add `ALLOW_ARRAY_MERGE`, `OBJECT_MERGE` `JsonNodeFeature`s.
 
 ## Background
 
@@ -54,6 +55,9 @@ This would be enumeration like `DeserializationFeature` with choices like:
     * TRIM_DECIMAL_TRAILING_ZEROES (default: true in 2.x; false for 3.x?): do we force dropping of trailing zeroes for `BigDecimal` valued nodes?
         * Note: hard-coded in `JsonNodeFactory` currently, should not be
     * Something about forcing use of `BigDecimal`? There is `DeserializationFeature.USE_BIG_DECIMAL_FOR_FLOATS` already, but should we have something separate?
+* Merging: instead of relying on `configOverrides`, allow preventing merging
+    * ALLOW_ARRAY_MERGE (default: true)
+    * ALLOW_OBJECT_MERGE (default: true)
 
 One thing to note is that while there could be `NodeReadFeature`/`NodeWriteFeature`, I think set of values we need is small enough, and things closely related so that it makes more sense to have just one set. It is also bit easier to implement.
 
