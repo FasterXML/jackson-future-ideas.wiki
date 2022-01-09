@@ -61,8 +61,6 @@ But, currently I think that:
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
 * Maybe? https://github.com/FasterXML/jackson-module-scala/issues/549 -- "Master" -> "3.0" branch
     * Send email to mailing lists
-* (Blackbird) https://github.com/FasterXML/jackson-modules-base/pull/162 -- to fix class access?
-    * For issue https://github.com/FasterXML/jackson-modules-base/issues/138
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/91 -- Support `@JsonValue` (for enums)
 
 ## Work for 2.13(.1), on-going/immediate
@@ -350,6 +348,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/pull/297 -- Caching of `CsvSchema` + View (20-Dec-2021)
 * (core) https://github.com/FasterXML/jackson-core/issues/715 -- `TokenFilter`, empty Array / Object PR (02-Jan-2022)
 * (core) https://github.com/FasterXML/jackson-core/pull/733 -- Strict DOUBLE StreamReadFeature (02-Jan-2022)
+* (Blackbird) https://github.com/FasterXML/jackson-modules-base/pull/162 -- to fix class access? (09-Jan-2022)
 
 ### 3.0
 
