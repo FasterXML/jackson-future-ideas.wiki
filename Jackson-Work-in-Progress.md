@@ -58,7 +58,8 @@ But, currently I think that:
 
 ## To Evaluate
 
-* https://github.com/FasterXML/jackson-module-jsonSchema/issues/147 -- Manifest version wrt "validation.constraints"?
+* (json-schema) https://github.com/FasterXML/jackson-module-jsonSchema/issues/147 -- Manifest version wrt "validation.constraints"?
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
 
 ## Work for 2.14, planned / on-going:
 
