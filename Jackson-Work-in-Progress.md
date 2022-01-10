@@ -58,33 +58,34 @@ But, currently I think that:
 
 ## Work for 2.14, planned / on-going:
 
+* (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
+    * Zombie issue? Suggestion exists for change but no progress for 2 years
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
 * Maybe? https://github.com/FasterXML/jackson-module-scala/issues/549 -- "Master" -> "3.0" branch
     * Send email to mailing lists
 
 ## Work for 2.13(.1), on-going/immediate
 
-* (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
-    * Got CLA, need Code review
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
-
-## Work for 2.13(.1), planned
-
-* (csv)
-    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- FAIL_ON_MISSING_COLUMNS doesn't work with column reordering
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false)
 * (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
     * https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- constructorDetector seems to invalidate defaultSetterInfo for nullability
     * Has a failing test case
+    * Got CLA, need Code review
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
+* (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
+    * Not sure how to proceed -- ideally would handle but... how?
+
+## Work for 2.13(.1), planned
+
+* (csv)
+    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false)
 * Ion:
    * https://github.com/FasterXML/jackson-dataformats-binary/issues/302 -- NPE handling
    * https://github.com/FasterXML/jackson-dataformats-binary/issues/303 -- NPE handling
-* (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
-    * Zombie issue? Suggestion exists for change but no progress for 2 years
 
 ### Possible work for 2.13.x/2.14, evaluate
 
