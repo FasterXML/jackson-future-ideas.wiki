@@ -56,6 +56,10 @@ But, currently I think that:
 
 ## Security-related:
 
+## To Evaluate
+
+* https://github.com/FasterXML/jackson-module-jsonSchema/issues/147 -- Manifest version wrt "validation.constraints"?
+
 ## Work for 2.14, planned / on-going:
 
 * (streaming) https://github.com/FasterXML/jackson-core/issues/584 -- Type Ids, allow skipping `null`
