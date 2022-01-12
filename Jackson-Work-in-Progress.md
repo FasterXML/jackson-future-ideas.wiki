@@ -71,6 +71,7 @@ But, currently I think that:
 
 ## Work for 2.13(.1), on-going/immediate
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3369 -- Enums?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
 * (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
