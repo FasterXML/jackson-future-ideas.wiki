@@ -348,6 +348,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 * (databind) https://github.com/FasterXML/jackson-d atabind/issues/3344 -- `Set.of() cannot be deserialized with polymorphic handling` (26-Dec-2021)
 * (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/529 -- Update release notes (CREDITS-2.x -> VERSION-2.x -> Release Notes) (26-Dec-2021)
 * (core) https://github.com/FasterXML/jackson-core/pull/732 -- Maven wrapper for `jackson-core` (31-Dec-2021)
+* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/303: Update to SnakeYAML 1.30
 
 ### 2.14
 
