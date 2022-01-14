@@ -54,11 +54,8 @@ But, currently I think that:
 * 2.14: no estimate of completion -- unlikely before 2022/Q1
 * 3.0: limited progress during mid-2021, similarly, unlikely before 2022/Q1
 
-## Security-related:
-
 ## To Evaluate
 
-* (json-schema) https://github.com/FasterXML/jackson-module-jsonSchema/issues/147 -- Manifest version wrt "validation.constraints"?
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
 
 ## Work for 2.14, planned / on-going:
@@ -71,6 +68,8 @@ But, currently I think that:
 
 ## Work for 2.13(.1), on-going/immediate
 
+* (databind) https://github.com/FasterXML/jackson-databind/pull/3293 -- use "getParameterCount()" as minor optimization
+    * Need CLA
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3369 -- Enums?
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
