@@ -14,10 +14,30 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Background
 
-Over time, various `XxxFeature` on/off options have proven useful and popular with developers:
+Over time, various `XxxFeature` on/off options have proven useful and popular with developers: they are easy to set, change and (for the most part), understand.
 
-* `JsonParser.Feature` / `JsonGenerator.Feature` / `JsonFactory.Feature` (and newer `StreamReadFeature` / `StreamWriteFeature` as well as format-specific variants like `JsonReadFeature` / `JsonWriteFeature`) for Streaming API
+Original set of "Features" were configurable at Streaming API and Databind level, including:
+
+* `JsonParser.Feature` / `JsonGenerator.Feature` / `JsonFactory.Feature` for Streaming API
 * `MapperFeature` / `SerializationFeature` / `DeserializationFeature` for databind
 
-They are, however, quite generic
+and for Streaming API, further split of format-specific (often JSON-specific) vs. generic (across all or most formats) features, resulted in:
+
+* `JsonParser.Feature` split into generic `StreamReadFeature` and `XxxReadFeature` (like `JsonReadFeature`)
+* `JsonGenerator.Feature` split into generic `StreamWriteFeature` and `XxxWriteFeature` (like `JsonWriteFeature`).
+
+But while this split allowed better support for Format-specific features (via Streaming API), there is no similar mechanism for more granular configuration for datatype-specific features. This has lead to inclusion of some "too [datatype] specific" features at databind level; for example:
+
+* `DeserializationFeature.READ_ENUMS_USING_TO_STRING`
+* `DeserializationFeature.READ_DATE_TIMESTAMPS_AS_NANOSECONDS`
+* `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS`
+
+Such configuration is against the idea that these Features should be cross-cutting across dataformats AND datatypes.
+But it is worth noting that there is need for such configuration, at some other granularity.
+This lead to the idea of "datatype-specific" features.
+
+## Challenges, choices
+
+
+
 
