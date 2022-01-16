@@ -2,7 +2,10 @@
 
 # New `DataTypeFeature` configuration options (Jackson 2.x)
 
-Related change issues: [JSTEP-3](JSTEP-3) contains/-ed aspects of `JsonNodeFeature`
+Related change issues:
+
+* [JSTEP-3](JSTEP-3) contains/-ed aspects of `JsonNodeFeature`
+* [JSTEP-5](JSTEP-5) discusses Unification of Date/Time handling
 
 ## Author
 
@@ -57,13 +60,67 @@ There are a few things to consider with respect to the general idea. For example
     * Ideally that would be great, but coordination of new types seems difficult (depending on mechanism)
     * Would likely lead to worse issues wrt. cross-version (different minor version between Datatype and Core modules)
     * At least initially the plan is NOT to support anything other than `DataTypeFeature`s defined by Databind module itself
+* Should there be 3-state definition -- `true`, `false`, DEFAULT -- or 2-state `true`, `false`? Former has benefit of allowing distinction between Default value and explicit "true" or "false".
+    * Keeping track of 3 states adds some complexity
+    * Since we need to consider both existing global defaults and possible per-call overrides, it seems necessary that we can differentiate between explicit and default values.
 
 So, to summarize:
 
 1. We would have `DataTypeFeature` general interface for each actual feature (say, `JsonNodeFeature`) to implement: this interface mostly exists to keep Databind API simple and does not affect users directly (no functionality to access through it)
 2. There will be multiple Enum subtypes of `DataTypeFeature`, and more can (and likely will) be added over future Jackson versions
 3. Datatype Modules cannot define additional subtypes: these features will relate to either somewhat abstract/general types (Date/Time), or JDK- (Enum) and Jackson-specific (`JsonNode`) types
+4. We should keep track of difference between explicitly set `true`/`false` vs. default setting
+
+## Proposed concrete Features
+
+Initial set of likely `DataTypeFeature` implementations consists of following features.
+
+### Feature: EnumFeature
+
+This feature seems it could likely to be implemented for Jackson 2.14: however, there is no set of features
+defined yet.
+
+### Feature: JsonNodeFeature
+
+This feature is cleaved off of [JSTEP-3](JSTEP-3) and is the one closest to actual implementation.
+Features proposed include:
+
+* Null skipping:
+    * For `ObjectNode` properties:
+        * READ_NULL_PROPERTIES (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped?
+       * WRITE_NULL_PROPERTIES (default: true) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped?
+    * For `ArrayNode` elements:
+        * READ_NULL_ELEMENTS (default: true) -- are `null` elements in JSON arrays represented as `NullNode`s in resulting `ArrayNode` or skipped?
+        * WRITE_NULL_ELEMENTS (default: true) -- are `null` elements in `ArrayNode` written out as JSON or skipped?
+* Property sorting (Similar to `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY`, but for `ObjectNode`s)
+    * SORT_KEYS_ON_READ (default: false) - use `TreeMap` for `ObjectNode` when reading
+    * SORT_KEYS_ON_WRITE (default: false) - dynamically check for `SortedMap`, construct intermediate `TreeMap`
+    * Could force use of `TreeMap` on reads; on writes probably need dynamically determine
+* CONVERT_POJOS_FULLY (default: ?) -- when converting values (mapper.convertValue(), treeToValue()), are opaque values contained in `POJONode`:
+     1. Serialized explicitly by matching serializer (true) -- which will essentially transform it into non-opaque value (like Map, List etc)
+     2. Written out as "writePOJO", which in case of `TokenBuffer` will retain opaque value exactly as is
+* Coercion/Leniency: while 2.12 added "Coercion Config", it does not work well with `JsonNode`. So how about:
+    * LENIENT_SCALAR_CONVERSION (default: false?): do we allow more speculative coercion, like `boolean` from `int` (zero -> false, otherwise true)
+    * or, maybe better yet: `ALLOW_LENIENT_NUMBERS`, `ALLOW_LENIENT_BOOLEANS` etc? We can afford granularity
+* Numeric, floating-point/decimal
+    * TRIM_DECIMAL_TRAILING_ZEROES (default: true in 2.x; false for 3.x?): do we force dropping of trailing zeroes for `BigDecimal` valued nodes?
+        * Note: hard-coded in `JsonNodeFactory` currently, should not be
+    * Something about forcing use of `BigDecimal`? There is `DeserializationFeature.USE_BIG_DECIMAL_FOR_FLOATS` already, but should we have something separate?
+* Merging: instead of relying on `configOverrides`, allow preventing merging
+    * ALLOW_ARRAY_MERGE (default: true)
+    * ALLOW_OBJECT_MERGE (default: true)
 
 
+### Feature: DateTimeFeature
+
+The last but no least feature would be something to control default settings for Date/Time types of:
+
+1. "Classic"/Legacy JDK types -- `java.util.Date`, `java.util.Calendar`
+2. Java 8 Date/Time API
+3. Joda Date/Time
+
+Note that [JSTEP-5](JSTEP-5) discusses aspects of Date/Time handling unification and may overlap here.
+
+It seems unlikely that this feature will be added in time for 2.14.
 
 
