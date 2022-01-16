@@ -15,6 +15,7 @@ Tatu Saloranta (@cowtowncoder)
 * 2019-09-10: Update wrt work on [databind#2237](https://github.com/FasterXML/jackson-databind/issues/2237)
 * 2021-10-11: Update potential `JsonNodeFeature`s
 * 2022-01-04: Add `ALLOW_ARRAY_MERGE`, `OBJECT_MERGE` `JsonNodeFeature`s.
+* 2022-01-16: Add links to [JSTEP-7](JSTEP-7) (new `JsonNodeFeature` as one of `DataTypeFeature`s)
 
 ## Background
 
@@ -31,6 +32,8 @@ But users do have legitimate need/desire to make SOME changes. It's just that th
 With that, I suggest addition of...
 
 ### `JsonNodeFeature`
+
+NOTE: being moved under [JSTEP-7](JSTEP-7) -- will be removed from here soon (as of 2022-01-16).
 
 This would be enumeration like `DeserializationFeature` with choices like:
 
@@ -63,7 +66,7 @@ One thing to note is that while there could be `NodeReadFeature`/`NodeWriteFeatu
 
 ## Changes: Exception reporting
 
-With 3.0, plan is to change `JsonProcessingException` to be unchecked (see [JSTEP-4](JSTEP-4))
+With 3.0, `JsonProcessingException` becomes unchecked (see [JSTEP-4](JSTEP-4))
 
 This is relevant for `JsonNode`, too, since we can start throwing formal Jackson exceptions, without having to declare them separately for all (or just some) accessors.
 This is relevant for a few entries here:
