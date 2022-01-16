@@ -43,11 +43,12 @@ Question of priority between 3.0 and 2.14 is still open:
 
 * For 3.0, changing Java/Maven packages is probably the next big task, to prepare for "2.x vs 3.x" co-existence.
 * For 2.14 there are a few focus areas:
-    * Rewrite Property introspection (esp. to help with Creator properties) -- did not get into 2.13
     * Specialized Feature sets for to replace use of `DeserializationFeature`/`SerializationFeature` for "too-specific" (not cross-cutting) features
         * `NodeFeature` (`JsonNode` read/write variations)
         * `DateTimeFeature` (or -`Config`) for general Date/Time configuration
         * `EnumFeature`?
+    * Rewrite Property introspection (esp. to help with Creator properties) -- did not get into 2.13
+    * (if time permits) Processing limits for Streaming API
 
 But, currently I think that:
 
