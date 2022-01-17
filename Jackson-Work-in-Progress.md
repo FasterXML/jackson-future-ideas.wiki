@@ -58,6 +58,7 @@ But, currently I think that:
 ## To Evaluate
 
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3368 -- SnakeCaseStrategy, mismatch?
 
 ## Work for 2.14, planned / on-going:
 
