@@ -59,6 +59,7 @@ But, currently I think that:
 
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3368 -- SnakeCaseStrategy, mismatch?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3352 -- Records, "opens" access
 
 ## Work for 2.14, planned / on-going:
 
