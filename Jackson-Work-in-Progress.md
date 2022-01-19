@@ -58,7 +58,6 @@ But, currently I think that:
 ## To Evaluate
 
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3368 -- SnakeCaseStrategy, mismatch?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3352 -- Records, "opens" access
 
 ## Work for 2.14, planned / on-going:
@@ -354,6 +353,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/303: Update to SnakeYAML 1.30 (13-Jan-2022)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3369 -- Enum from Object fail (14-Jan-2022)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/739 -- JsonLocation, equals() (16-Jan-2022)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3368 -- SnakeCaseStrategy, mismatch? (18-Jan-2022)
 
 ### 2.14
 
