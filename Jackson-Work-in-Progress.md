@@ -71,7 +71,7 @@ But, currently I think that:
 ## Work for 2.13(.1), on-going/immediate
 
 * (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
-    * PR: https://github.com/FasterXML/jackson-modules-base/issues/152
+    * PR: https://github.com/FasterXML/jackson-modules-base/pulls/166
     * Need feedback/validation
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3293 -- use "getParameterCount()" as minor optimization
     * Need CLA
