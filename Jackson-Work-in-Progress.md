@@ -188,8 +188,6 @@ But, currently I think that:
 
 ### 2.14 / core
 
-* (core) https://github.com/FasterXML/jackson-core/issues/708 -- Empty array/object filtering (need methods)
-
 ### 2.14 / databind
 
 * PRs:
