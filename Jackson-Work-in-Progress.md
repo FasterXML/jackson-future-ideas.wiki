@@ -73,8 +73,6 @@ But, currently I think that:
 * (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API
     * PR: https://github.com/FasterXML/jackson-modules-base/pull/166
     * Need feedback/validation
-* (databind) https://github.com/FasterXML/jackson-databind/pull/3293 -- use "getParameterCount()" as minor optimization
-    * Need CLA
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
@@ -352,6 +350,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3369 -- Enum from Object fail (14-Jan-2022)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/739 -- JsonLocation, equals() (16-Jan-2022)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3368 -- SnakeCaseStrategy, mismatch? (18-Jan-2022)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/3293 -- use "getParameterCount()" as minor optimization (25-Jan-2022)
 
 ### 2.14
 
