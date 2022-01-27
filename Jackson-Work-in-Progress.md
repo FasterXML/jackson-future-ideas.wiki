@@ -72,6 +72,8 @@ But, currently I think that:
 
 * (base) https://github.com/FasterXML/jackson-bom/issues/46 -- `module-info`, JDK 9 vs 11
     * PR https://github.com/FasterXML/jackson-bom/pull/47
+    * Solves https://github.com/FasterXML/jackson-databind/issues/3380
+    * Solves https://github.com/FasterXML/jackson/issues/96
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
