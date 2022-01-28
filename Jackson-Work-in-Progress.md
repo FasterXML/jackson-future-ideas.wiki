@@ -70,10 +70,6 @@ But, currently I think that:
 
 ## Work for 2.13(.2), on-going/immediate
 
-* (base) https://github.com/FasterXML/jackson-bom/issues/46 -- `module-info`, JDK 9 vs 11
-    * PR https://github.com/FasterXML/jackson-bom/pull/47
-    * Solves https://github.com/FasterXML/jackson-databind/issues/3380
-    * Solves https://github.com/FasterXML/jackson/issues/96
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
@@ -353,6 +349,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3368 -- SnakeCaseStrategy, mismatch? (18-Jan-2022)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3293 -- use "getParameterCount()" as minor optimization (25-Jan-2022)
 * (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API (26-Jan-2022)
+* (base) https://github.com/FasterXML/jackson-bom/issues/46 -- `module-info`, JDK 9 vs 11 (28-Jan-2022)
 
 ### 2.14
 
