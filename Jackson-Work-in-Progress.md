@@ -52,11 +52,13 @@ Question of priority between 3.0 and 2.14 is still open:
 
 But, currently I think that:
 
-* 2.14: no estimate of completion -- unlikely before 2022/Q1
-* 3.0: limited progress during mid-2021, similarly, unlikely before 2022/Q1
+* 2.14: no estimate of completion -- at earliest during 2022/Q2
+* 3.0: limited progress during mid-2021, similarly, unlikely to proceed before 2022/Q2
 
 ## To Evaluate
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3394 -- `JsonNode`, "any setter"?
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/308 -- `CsvSchema`, View
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3352 -- Records, "opens" access
 
@@ -74,14 +76,14 @@ But, currently I think that:
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
     * https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- constructorDetector seems to invalidate defaultSetterInfo for nullability
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
     * Has a failing test case
     * Got CLA, need Code review
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
 * (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
     * Not sure how to proceed -- ideally would handle but... how?
 
-## Work for 2.13(.1), planned
+## Work for 2.13(.2), planned
 
 * (csv)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
