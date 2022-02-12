@@ -57,8 +57,9 @@ But, currently I think that:
 
 ## To Evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3394 -- `JsonNode`, "any setter"?
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/308 -- `CsvSchema`, View
+    * ^^^ PR https://github.com/FasterXML/jackson-dataformats-text/pull/309
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3394 -- `JsonNode`, "any setter"?
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3352 -- Records, "opens" access
 
