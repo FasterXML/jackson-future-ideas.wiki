@@ -55,6 +55,11 @@ But, currently I think that:
 * 2.14: no estimate of completion -- at earliest during 2022/Q2
 * 3.0: limited progress during mid-2021, similarly, unlikely to proceed before 2022/Q2
 
+## Immediate tasks:
+
+* (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
+    * https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
+
 ## To Evaluate
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3394 -- `JsonNode`, "any setter"?
@@ -72,9 +77,6 @@ But, currently I think that:
 ## Work for 2.13(.2), on-going/immediate
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
-* (ion) https://github.com/FasterXML/jackson-dataformats-binary/pull/306 -- Close parser
-* (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
-    * https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
     * Has a failing test case
     * Got CLA, need Code review
