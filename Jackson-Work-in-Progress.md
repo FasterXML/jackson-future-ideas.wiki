@@ -77,15 +77,14 @@ But, currently I think that:
 ## Work for 2.13(.2), on-going/immediate
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
-    * Has a failing test case
-    * Got CLA, need Code review
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
 * (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
     * Not sure how to proceed -- ideally would handle but... how?
 
 ## Work for 2.13(.2), planned
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
+    * Has a failing test case
 * (csv)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false)
