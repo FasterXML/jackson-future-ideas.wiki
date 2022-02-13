@@ -64,6 +64,12 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3367 -- `@JsonIgnoreIf`
     * PR to review
 * [JSTEP-7]: `DataTypeFeature`
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
+    * Has a failing test case
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false)
 
 ## Performance issues, pending
 
@@ -78,8 +84,6 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3394 -- `JsonNode`, "any setter"?
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3352 -- Records, "opens" access
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
 
 ## Work for 2.14, planned / on-going:
 
@@ -90,11 +94,6 @@ But, currently I think that:
 
 ## Work for 2.13(.2), planned
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
-    * Has a failing test case
-* (csv)
-    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false)
 * Ion:
    * https://github.com/FasterXML/jackson-dataformats-binary/issues/303 -- NPE handling
 
