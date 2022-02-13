@@ -57,8 +57,6 @@ But, currently I think that:
 
 ## To Evaluate
 
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/308 -- `CsvSchema`, View
-    * ^^^ PR https://github.com/FasterXML/jackson-dataformats-text/pull/309
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3394 -- `JsonNode`, "any setter"?
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3352 -- Records, "opens" access
@@ -354,6 +352,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 * (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API (26-Jan-2022)
 * (base) https://github.com/FasterXML/jackson-bom/issues/46 -- `module-info`, JDK 9 vs 11 (28-Jan-2022)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/306 -- Names with linefeeds not quoted (31-Jan-2022)
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/308 -- `CsvSchema`, View (12-Feb-2022)
 
 ### 2.14
 
