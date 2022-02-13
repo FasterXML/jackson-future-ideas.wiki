@@ -55,31 +55,35 @@ But, currently I think that:
 * 2.14: no estimate of completion -- at earliest during 2022/Q2
 * 3.0: limited progress during mid-2021, similarly, unlikely to proceed before 2022/Q2
 
-## Immediate tasks:
+## Immediate tasks to be scheduled
 
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
     * https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
+* (databind) https://github.com/FasterXML/jackson-databind/pull/3367 -- `@JsonIgnoreIf`
+    * PR to review
+
+## Performance issues, pending
+
+(possibly security-related as well: most likely targeting 2.14)
+
+* (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
+* (core) https://github.com/FasterXML/jackson-core/issues/637 -- Processing limits for streaming API
+* (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
 
 ## To Evaluate
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3394 -- `JsonNode`, "any setter"?
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3352 -- Records, "opens" access
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
 
 ## Work for 2.14, planned / on-going:
 
-* (databind) https://github.com/FasterXML/jackson-databind/pull/3367 -- `@JsonIgnoreIf`
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
     * Need CLA, rebase, impls for other Hib versions
 * Maybe? https://github.com/FasterXML/jackson-module-scala/issues/549 -- "Master" -> "3.0" branch
     * Send email to mailing lists
-
-## Work for 2.13(.2), on-going/immediate
-
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
-* (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
-    * Not sure how to proceed -- ideally would handle but... how?
 
 ## Work for 2.13(.2), planned
 
@@ -123,7 +127,6 @@ But, currently I think that:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking
     * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * Databind
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2992 -- Record, `PropertyNamingStrategy`
         * probably requires Creator-introspection rewrite? (and/or gets fixed by it)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
