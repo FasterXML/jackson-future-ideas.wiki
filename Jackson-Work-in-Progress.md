@@ -89,7 +89,6 @@ But, currently I think that:
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false)
 * Ion:
-   * https://github.com/FasterXML/jackson-dataformats-binary/issues/302 -- NPE handling
    * https://github.com/FasterXML/jackson-dataformats-binary/issues/303 -- NPE handling
 
 ### Possible work for 2.13.x/2.14, evaluate
