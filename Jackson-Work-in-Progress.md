@@ -57,8 +57,6 @@ But, currently I think that:
 
 ## Immediate tasks to be scheduled
 
-* (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
-    * https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2541 -- Polymorphic deser, merge
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3371
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3367 -- `@JsonIgnoreIf`
@@ -70,6 +68,7 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
     * Has a failing test case
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false)
+* (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
 
 ## Performance issues, pending
 
@@ -357,6 +356,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 * (base) https://github.com/FasterXML/jackson-bom/issues/46 -- `module-info`, JDK 9 vs 11 (28-Jan-2022)
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/306 -- Names with linefeeds not quoted (31-Jan-2022)
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/308 -- `CsvSchema`, View (12-Feb-2022)
+* (smile-format-spec) https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
 
 ### 2.14
 
