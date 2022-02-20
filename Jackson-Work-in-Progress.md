@@ -71,7 +71,9 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3390 - Optional, 2.6 vs 2.10
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
     * Need CLA, rebase, impls for other Hib versions
-* (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
+* (cbor/smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- `null` bytes in names
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3400 -- Default setting for `TRAILING_TOKENS`
+* (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
 
 ## Performance issues, pending
 
