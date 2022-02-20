@@ -68,6 +68,9 @@ But, currently I think that:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
     * Has a failing test case
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3390 - Optional, 2.6 vs 2.10
+* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
+    * Need CLA, rebase, impls for other Hib versions
 * (smile codec) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
 
 ## Performance issues, pending
@@ -86,8 +89,6 @@ But, currently I think that:
 
 ## Work for 2.14, planned / on-going:
 
-* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
-    * Need CLA, rebase, impls for other Hib versions
 * Maybe? https://github.com/FasterXML/jackson-module-scala/issues/549 -- "Master" -> "3.0" branch
     * Send email to mailing lists
 
