@@ -7,6 +7,8 @@ Related change issues:
 * [JSTEP-3](JSTEP-3) contains/-ed aspects of `JsonNodeFeature`
 * [JSTEP-5](JSTEP-5) discusses Unification of Date/Time handling
 
+* [databind#3405](https://github.com/FasterXML/jackson-databind/issues/3405): initial scaffolding
+
 ## Author
 
 Tatu Saloranta (@cowtowncoder)
