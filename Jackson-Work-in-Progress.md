@@ -371,6 +371,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 * (Blackbird) https://github.com/FasterXML/jackson-modules-base/pull/162 -- to fix class access? (09-Jan-2022)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/91 -- Support `@JsonValue` (for enums) (09-Jan-2022)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3373 -- Change TypeSerializerBase to skip generator.writeTypePrefix() for null typeId (16-Jan-2022)
+* (ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/311 -- `IonObjectMapper` does not throw JacksonException for some invalid Ion (04-Mar-2022)
 
 ### 3.0
 
