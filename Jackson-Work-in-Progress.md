@@ -74,6 +74,7 @@ But, currently I think that:
 * (cbor/smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- `null` bytes in names
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3400 -- Default setting for `TRAILING_TOKENS`
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
+* (annotations/databind) https://github.com/FasterXML/jackson-databind/issues/3408 -- Add "@inherited" in annotations
 
 ## Performance issues, pending
 
