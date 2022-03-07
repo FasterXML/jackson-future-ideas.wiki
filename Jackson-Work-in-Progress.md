@@ -76,6 +76,7 @@ But, currently I think that:
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
 * (annotations/databind) https://github.com/FasterXML/jackson-databind/issues/3408 -- Add "@inherited" in annotations
 * (databind/xml) https://github.com/FasterXML/jackson-databind/issues/3387 -- `DOMSerializer` vuln?
+* (jsr-353) https://github.com/FasterXML/jackson-datatypes-misc/pull/20 (PR) -- missing `JsonValue` to `null`
 
 ## Performance issues, pending
 
