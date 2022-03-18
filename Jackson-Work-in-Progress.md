@@ -84,6 +84,7 @@ But, currently I think that:
 * (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
 * (core) https://github.com/FasterXML/jackson-core/issues/637 -- Processing limits for streaming API
 * (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
+    * PR ^^^ https://github.com/FasterXML/jackson-databind/pull/3416
 
 ## To Evaluate
 
