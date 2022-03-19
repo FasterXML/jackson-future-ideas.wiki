@@ -61,7 +61,8 @@ But, currently I think that:
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3371
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3367 -- `@JsonIgnoreIf`
     * PR to review
-* [JSTEP-7](JSTEP-7): `DataTypeFeature`
+* (databind) (databind) https://github.com/FasterXML/jackson-databind/issues/3405:
+    * [JSTEP-7](JSTEP-7): `DataTypeFeature`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
