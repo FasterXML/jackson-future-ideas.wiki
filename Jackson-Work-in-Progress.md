@@ -55,14 +55,17 @@ But, currently I think that:
 * 2.14: no estimate of completion -- at earliest during 2022/Q2
 * 3.0: limited progress during mid-2021, similarly, unlikely to proceed before 2022/Q2
 
+## Bigger 2.14 features
+
+* [JSTEP-7](JSTEP-7): `DataTypeFeature`
+    * Core implemented, add dynamically new features
+
 ## Immediate tasks to be scheduled
 
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2541 -- Polymorphic deser, merge
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3371
+    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3371 -- need CLA
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3367 -- `@JsonIgnoreIf`
     * PR to review
-* (databind) (databind) https://github.com/FasterXML/jackson-databind/issues/3405:
-    * [JSTEP-7](JSTEP-7): `DataTypeFeature`
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
