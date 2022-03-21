@@ -62,8 +62,15 @@ But, currently I think that:
 
 ## Immediate tasks to be scheduled
 
+Waiting:
+
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2541 -- Polymorphic deser, merge
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3371 -- need CLA
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3419 -- UnresolvedForwardReference performance improvement for forward reference resolution
+    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3422 -- need CLA
+
+Ready:
+
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3367 -- `@JsonIgnoreIf`
     * PR to review
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
