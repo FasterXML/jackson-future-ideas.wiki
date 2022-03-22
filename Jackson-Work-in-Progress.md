@@ -66,8 +66,6 @@ Waiting:
 
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2541 -- Polymorphic deser, merge
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3371 -- need CLA
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3419 -- UnresolvedForwardReference performance improvement for forward reference resolution
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3422 -- need CLA
 
 Ready:
 
@@ -385,6 +383,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3373 -- Change TypeSerializerBase to skip generator.writeTypePrefix() for null typeId (16-Jan-2022)
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/311 -- `IonObjectMapper` does not throw JacksonException for some invalid Ion (04-Mar-2022)
 * (jsr-353) https://github.com/FasterXML/jackson-datatypes-misc/pull/20 (PR) -- missing `JsonValue` to `null` (08-Mar-2022)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3419 -- UnresolvedForwardReference performance improvement for forward reference resolution (21-Mar-2022)
 
 ### 3.0
 
