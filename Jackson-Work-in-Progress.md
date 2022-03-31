@@ -85,6 +85,7 @@ Ready:
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
 * (annotations/databind) https://github.com/FasterXML/jackson-databind/issues/3408 -- Add "@inherited" in annotations
 * (databind/xml) https://github.com/FasterXML/jackson-databind/issues/3387 -- `DOMSerializer` vuln?
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3415 -- `Boolean`, "is-getter" vs "getter"
 
 ## Performance issues, pending
 
@@ -92,8 +93,6 @@ Ready:
 
 * (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
 * (core) https://github.com/FasterXML/jackson-core/issues/637 -- Processing limits for streaming API
-* (databind) https://github.com/FasterXML/jackson-databind/issues/2816 -- Deeply nested "untyped" value (`java.lang.Object`) deserialization
-    * PR ^^^ https://github.com/FasterXML/jackson-databind/pull/3416
 
 ## To Evaluate
 
