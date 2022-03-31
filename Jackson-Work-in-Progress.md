@@ -69,7 +69,7 @@ Waiting:
 
 Ready:
 
-* (databind) https://github.com/FasterXML/jackson-databind/pull/3367 -- `@JsonIgnoreIf`
+* (databind) https://github.com/FasterXML/jackson-databind/pull/3375 -- `@JsonIgnoreIf`
     * PR to review
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
