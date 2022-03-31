@@ -80,7 +80,6 @@ Ready:
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3390 - Optional, 2.6 vs 2.10
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
     * Need CLA, rebase, impls for other Hib versions
-* (cbor/smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- `null` bytes in names
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3400 -- Default setting for `TRAILING_TOKENS`
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
 * (annotations/databind) https://github.com/FasterXML/jackson-databind/issues/3408 -- Add "@inherited" in annotations
@@ -380,6 +379,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 * (Blackbird) https://github.com/FasterXML/jackson-modules-base/pull/162 -- to fix class access? (09-Jan-2022)
 * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/91 -- Support `@JsonValue` (for enums) (09-Jan-2022)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3373 -- Change TypeSerializerBase to skip generator.writeTypePrefix() for null typeId (16-Jan-2022)
+* (cbor/smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- `null` bytes in names (26-Feb-2022)
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/311 -- `IonObjectMapper` does not throw JacksonException for some invalid Ion (04-Mar-2022)
 * (jsr-353) https://github.com/FasterXML/jackson-datatypes-misc/pull/20 (PR) -- missing `JsonValue` to `null` (08-Mar-2022)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3419 -- UnresolvedForwardReference performance improvement for forward reference resolution (21-Mar-2022)
