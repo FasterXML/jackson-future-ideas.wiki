@@ -383,6 +383,7 @@ Here are things since 2.13.1 (19-Dec-2021)
 * (ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/311 -- `IonObjectMapper` does not throw JacksonException for some invalid Ion (04-Mar-2022)
 * (jsr-353) https://github.com/FasterXML/jackson-datatypes-misc/pull/20 (PR) -- missing `JsonValue` to `null` (08-Mar-2022)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3419 -- UnresolvedForwardReference performance improvement for forward reference resolution (21-Mar-2022)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/3445 -- Do not strip generic type from `Class<C>` when resolving `JavaType`
 
 ### 3.0
 
