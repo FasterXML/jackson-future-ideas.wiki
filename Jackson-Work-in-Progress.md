@@ -69,6 +69,7 @@ Waiting:
 
 Ready:
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3415 -- `Boolean`, "is-getter" vs "getter"
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3375 -- `@JsonIgnoreIf`
     * PR to review
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
@@ -84,7 +85,6 @@ Ready:
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
 * (annotations/databind) https://github.com/FasterXML/jackson-databind/issues/3408 -- Add "@inherited" in annotations
 * (databind/xml) https://github.com/FasterXML/jackson-databind/issues/3387 -- `DOMSerializer` vuln?
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3415 -- `Boolean`, "is-getter" vs "getter"
 
 ## Performance issues, pending
 
