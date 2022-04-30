@@ -66,10 +66,11 @@ Waiting:
 
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2541 -- Polymorphic deser, merge
     * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3371 -- need CLA
+* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
+    * Need CLA, rebase, impls for other Hib versions
 
 Ready:
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3415 -- `Boolean`, "is-getter" vs "getter"
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3375 -- `@JsonIgnoreIf`
     * PR to review
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
@@ -79,8 +80,6 @@ Ready:
     * Has a failing test case
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3390 - Optional, 2.6 vs 2.10
-* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
-    * Need CLA, rebase, impls for other Hib versions
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3400 -- Default setting for `TRAILING_TOKENS`
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
 * (annotations/databind) https://github.com/FasterXML/jackson-databind/issues/3408 -- Add "@inherited" in annotations
