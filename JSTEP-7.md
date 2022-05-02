@@ -96,7 +96,7 @@ Implement features are:
 
 * Null skipping:
     * For `ObjectNode` properties:
-        * READ_NULL_PROPERTIES (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped?
+        * READ_NULL_PROPERTIES (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped? [DB#3421](https://github.com/FasterXML/jackson-databind/issues/3421)
 
 Features proposed for implementation:
 
