@@ -84,18 +84,25 @@ Initial set of likely `DataTypeFeature` implementations consists of following fe
 
 ### Feature: EnumFeature
 
-This feature seems it could likely to be implemented for Jackson 2.14: however, there is no set of features
-defined yet.
+This feature seems it could likely to be implemented for Jackson 2.14: ideas include:
+
+* [DB#3054](https://github.com/FasterXML/jackson-databind/pull/3054) -- serialize `Enum` values lower-cased (if using `Enum.name()`)
 
 ### Feature: JsonNodeFeature
 
 This feature is cleaved off of [JSTEP-3](JSTEP-3) and is the one closest to actual implementation.
-Features proposed include:
+
+Implement features are:
 
 * Null skipping:
     * For `ObjectNode` properties:
         * READ_NULL_PROPERTIES (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped?
-       * WRITE_NULL_PROPERTIES (default: true) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped?
+
+Features proposed for implementation:
+
+* Null skipping:
+    * For `ObjectNode` properties:
+        * WRITE_NULL_PROPERTIES (default: true) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped?
     * For `ArrayNode` elements:
         * READ_NULL_ELEMENTS (default: true) -- are `null` elements in JSON arrays represented as `NullNode`s in resulting `ArrayNode` or skipped?
         * WRITE_NULL_ELEMENTS (default: true) -- are `null` elements in `ArrayNode` written out as JSON or skipped?
