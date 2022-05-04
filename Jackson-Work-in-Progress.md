@@ -90,7 +90,6 @@ Ready:
 
 * (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
 * (core) https://github.com/FasterXML/jackson-core/issues/637 -- Processing limits for streaming API
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3447 -- optimize `JsonNode.toString()`
 
 ## To Evaluate
 
