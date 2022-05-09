@@ -71,6 +71,7 @@ Waiting:
 
 Ready:
 
+* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/525 -- Ordering of type-id breaking handling
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3375 -- `@JsonIgnoreIf`
     * PR to review
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
