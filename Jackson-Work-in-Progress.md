@@ -71,6 +71,7 @@ Waiting:
 
 Ready:
 
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/324 -- Namespace annotation
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/525 -- Ordering of type-id breaking handling
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3375 -- `@JsonIgnoreIf`
     * PR to review
