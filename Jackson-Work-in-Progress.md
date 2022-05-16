@@ -71,7 +71,6 @@ Waiting:
 
 Ready:
 
-* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/324 -- Namespace annotation
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/525 -- Ordering of type-id breaking handling
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3375 -- `@JsonIgnoreIf`
     * PR to review
@@ -353,37 +352,15 @@ Another dimension of things to work is... documentation.
 
 ## Recently completed
 
-Here are things since 2.13.1 (19-Dec-2021)
+Here are things since 2.13.3 (14-May-2022)
 
-### 2.13
+### 2.13 (2.13.4+)
 
-* (databind) https://github.com/FasterXML/jackson-d atabind/issues/3344 -- `Set.of() cannot be deserialized with polymorphic handling` (26-Dec-2021)
-* (kotlin) https://github.com/FasterXML/jackson-module-kotlin/issues/529 -- Update release notes (CREDITS-2.x -> VERSION-2.x -> Release Notes) (26-Dec-2021)
-* (core) https://github.com/FasterXML/jackson-core/pull/732 -- Maven wrapper for `jackson-core` (31-Dec-2021)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/303: Update to SnakeYAML 1.30 (13-Jan-2022)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3369 -- Enum from Object fail (14-Jan-2022)
-* (streaming) https://github.com/FasterXML/jackson-core/issues/739 -- JsonLocation, equals() (16-Jan-2022)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3368 -- SnakeCaseStrategy, mismatch? (18-Jan-2022)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/3293 -- use "getParameterCount()" as minor optimization (25-Jan-2022)
-* (JAXB / JakartaXmlBind) https://github.com/FasterXML/jackson-modules-base/issues/152 -- bad Dep to Activation API (26-Jan-2022)
-* (base) https://github.com/FasterXML/jackson-bom/issues/46 -- `module-info`, JDK 9 vs 11 (28-Jan-2022)
-* (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/306 -- Names with linefeeds not quoted (31-Jan-2022)
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/308 -- `CsvSchema`, View (12-Feb-2022)
-* (smile-format-spec) https://github.com/FasterXML/smile-format-specification/issues/17 -- Update spec to specify expected behavior
+No new additions
 
 ### 2.14
 
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/pull/297 -- Caching of `CsvSchema` + View (20-Dec-2021)
-* (core) https://github.com/FasterXML/jackson-core/issues/715 -- `TokenFilter`, empty Array / Object PR (02-Jan-2022)
-* (core) https://github.com/FasterXML/jackson-core/pull/733 -- Strict DOUBLE StreamReadFeature (02-Jan-2022)
-* (Blackbird) https://github.com/FasterXML/jackson-modules-base/pull/162 -- to fix class access? (09-Jan-2022)
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/91 -- Support `@JsonValue` (for enums) (09-Jan-2022)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3373 -- Change TypeSerializerBase to skip generator.writeTypePrefix() for null typeId (16-Jan-2022)
-* (cbor/smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- `null` bytes in names (26-Feb-2022)
-* (ion) https://github.com/FasterXML/jackson-dataformats-binary/issues/311 -- `IonObjectMapper` does not throw JacksonException for some invalid Ion (04-Mar-2022)
-* (jsr-353) https://github.com/FasterXML/jackson-datatypes-misc/pull/20 (PR) -- missing `JsonValue` to `null` (08-Mar-2022)
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3419 -- UnresolvedForwardReference performance improvement for forward reference resolution (21-Mar-2022)
-* (databind) https://github.com/FasterXML/jackson-databind/pull/3445 -- Do not strip generic type from `Class<C>` when resolving `JavaType`
+* (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/324 -- Namespace annotation (15-May-2022)
 
 ### 3.0
 
