@@ -71,7 +71,6 @@ Waiting:
 
 Ready for triage:
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3375 -- `@JsonIgnoreIf`
     * PR to review
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
@@ -365,6 +364,7 @@ No new additions
 ### 2.14
 
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/324 -- Namespace annotation (15-May-2022)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty (16-May-2022)
 
 ### 3.0
 
