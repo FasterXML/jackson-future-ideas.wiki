@@ -64,8 +64,6 @@ But, currently I think that:
 
 Waiting:
 
-* (databind) https://github.com/FasterXML/jackson-databind/pull/2541 -- Polymorphic deser, merge
-    * ^^^ PR https://github.com/FasterXML/jackson-databind/pull/3371 -- need CLA
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
     * Need CLA, rebase, impls for other Hib versions
 
@@ -365,6 +363,7 @@ No new additions
 
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/324 -- Namespace annotation (15-May-2022)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty (16-May-2022)
+* (databind) https://github.com/FasterXML/jackson-databind/pull/2541 -- Polymorphic deser, merge (09-Jun-2022)
 
 ### 3.0
 
