@@ -74,7 +74,6 @@ Ready for triage:
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
     * Has a failing test case
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3390 - Optional, 2.6 vs 2.10
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3400 -- Default setting for `TRAILING_TOKENS`
 * (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
@@ -364,6 +363,7 @@ No new additions
 * (avro) https://github.com/FasterXML/jackson-dataformats-binary/pull/324 -- Namespace annotation (15-May-2022)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3357 -- JsonIgnore vs JsonProperty (16-May-2022)
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2541 -- Polymorphic deser, merge (09-Jun-2022)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false) (16-Jun-2022)
 
 ### 3.0
 
