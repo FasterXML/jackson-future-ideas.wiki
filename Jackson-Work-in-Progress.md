@@ -70,14 +70,8 @@ Waiting:
 Ready for triage:
 
 * (databind) https://github.com/FasterXML/jackson-databind/pull/3375 -- `@JsonIgnoreIf`
-    * PR to review
+    * PR to review -- But does it make sense
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3241 -- `constructorDetector` seems to invalidate `defaultSetterInfo` for nullability
-    * Has a failing test case
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3390 - Optional, 2.6 vs 2.10
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3400 -- Default setting for `TRAILING_TOKENS`
-* (smile) https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- float encoding question
-* (annotations/databind) https://github.com/FasterXML/jackson-databind/issues/3408 -- Add "@inherited" in annotations
 
 Triaged, tricky but hoping to resolve
 
