@@ -74,13 +74,13 @@ There are some trade-offs -- essentially, difference in versioning may seem conf
 There is one general naming question to decide first. Should we make:
 
 1. Minimal name change, like "com.fasterxml.jackson" -> "com.fasterxml.jackson3", OR
-2. Bigger name change, like "com.fasterxml.jackson" -> "org.jackson" (or something)
+2. Bigger name change, like "com.fasterxml.jackson" -> "tools.jackson" (or something)
 
 If we wanted to do latter, we'd have to come up with a new reverse domain name (real or virtual), and
-probably the only reason to go with (2) would be to get rid of legacy `fasterxml` part.
-It may be that this would be tied to possible bigger changes like joining one of foundations (such as if Jackson was to join Apache or Eclipse foundation -- purely hypothetical at this point, but nevertheless possibility).
+probably the main reason to go with (2) would be to get rid of legacy `fasterxml` part
+(however: some have expressed that this would be good idea in general to follow 1.x->2.x "org.codehaus" vs "com.fasterxml" difference).
 
-Current assumption is that we go with (1).
+Current (2022-06-29) plan is that we go with (2), and `tools.jackson` domain is registered for use.
 
 ### Maven coordinates
 
@@ -90,7 +90,7 @@ We should keep existing artifact ids, except for selected packages where we feel
 
 List of artifact ids to rename:
 
-    NONE CURRENTLY
+    NONE CURRENTLY or EVERYTHING (if we do `jackson` -> `jackson3` change for artifact ids)
 
 ### Java packages
 
@@ -104,7 +104,7 @@ This because:
 1. Annotations are added as metadata on non-Jackson value types, and these should ideally be compatible across many Jackson versions (historically just across all 1.x or 2.x versions)
 2. Annotation evolution is slower, and so far they have been strictly backwards compatibility across both major versions -- unlike `jackson-core`, or, in particular `jackson-databind`. This means that keeping strict compatibility would likely be possible across (otherwise) major version boundary.
 
-So. I propose we KEEP existing Maven and Java package names for `jackson-annotations`.
+So. I propose we KEEP existing Maven id and Java package names for `jackson-annotations` (NOTE: we must keep both group and artifact ids)
 This would allow use of a single set of annotations during migration from 2.x to 3.x for processing; as well as exposing value libraries (by 3rd parties) that similarly work fine with both Jackson 2.x and Jackson 3.x
 
 There are some challenges/downsides too:
@@ -121,7 +121,3 @@ Another related idea for 3.x annotations is to do something that has been planne
 But with addition of `jackson-bom` with Jackson 2.8, there is now a better mechanism for getting compatible version sets; something where only single version is needed for reference.
 
 So: part of versioning change is to start publishing `jackson-annotations` versions `3.0`, `3.1` and so on; the only exception being if, for some reason, we absolutely have to make a patch release: if so, patch number will be used, but it does NOT have to match patch version of other components.
-
-
-
-
