@@ -20,6 +20,7 @@ The basic proposal is that for Jackson 3, we will change
 * Maven coordinates AND Java package names and SOME (but not all) Java class names
     * exception being `jackson-annotations`, for which none of above would be changed
 * Maven coordinate change (minus annotations) would be changing group id base from `com.fasterxml.jackson` to `tools.jackson` (that is, from `com.fasterxml.jackson.core` to `tools.jackson.core`)
+    * CREDITS: suggestion for `jackson.tools`/`tools.jackson` was by Sergei Egorov
     * OPEN QUESTION: how about Artifact Id? Do we keep `jackson-core` or change to `jackson3-core`?
         * Some expressed desire for unique artifact ids for usage where jar names must be unique to allow Jackson 2.x / 3.x co-existence
         * Note: Jackson 1.x -> 2.x did change names of many artifacts (`jackson-mapper-asl` -> `jackson-databind`), but not all
