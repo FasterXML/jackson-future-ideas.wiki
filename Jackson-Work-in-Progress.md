@@ -69,8 +69,6 @@ Waiting:
 
 Ready for triage:
 
-* (databind) https://github.com/FasterXML/jackson-databind/pull/3375 -- `@JsonIgnoreIf`
-    * PR to review -- But does it make sense
 * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
 
 Triaged, tricky but hoping to resolve
