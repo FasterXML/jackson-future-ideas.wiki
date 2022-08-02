@@ -113,6 +113,7 @@ Triaged, tricky but hoping to resolve
 
 ## On-going 3.0 work
 
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3561 -- Add `DeserializationContext` for `set()` etc methods
 * (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
 * Renaming:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3043 --  `SerializerProvider` -> `SerializationContext`
