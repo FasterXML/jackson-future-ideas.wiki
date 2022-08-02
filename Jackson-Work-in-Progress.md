@@ -86,7 +86,6 @@ Triaged, tricky but hoping to resolve
 
 ## To Evaluate
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3394 -- `JsonNode`, "any setter"?
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3352 -- Records, "opens" access
 
@@ -329,6 +328,7 @@ No new additions
 * (databind) https://github.com/FasterXML/jackson-databind/pull/2541 -- Polymorphic deser, merge (09-Jun-2022)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false) (16-Jun-2022)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking (25-Jul-2022)
+* (databind) https://github.com/FasterXML/jackson-databind/issues/3394 -- `JsonNode`, "any setter"? (02-Aug-2022)
 
 ### 3.0
 
