@@ -69,8 +69,6 @@ Waiting:
 
 Ready for triage:
 
-* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering
-
 Triaged, tricky but hoping to resolve
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/525 -- Ordering of type-id breaking handling
@@ -329,6 +327,7 @@ No new additions
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- readerForUpdating not honouring configOverride setMergeable(false) (16-Jun-2022)
 * (streaming) https://github.com/FasterXML/jackson-core/issues/478 -- `ByteBuffer` for non-blocking (25-Jul-2022)
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3394 -- `JsonNode`, "any setter"? (02-Aug-2022)
+* (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- `FAIL_ON_MISSING_COLUMNS` doesn't work with column reordering (21-Aug-2022)
 
 ### 3.0
 
