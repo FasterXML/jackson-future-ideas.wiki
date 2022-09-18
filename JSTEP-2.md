@@ -50,6 +50,10 @@ Other changes, potential:
 Changes to defaults:
 
 * `FAIL_ON_EMPTY_BEANS`: default to `false`
+* Writing date/time values as ISO-8601 Strings instead of (Java style) timestamps
+    * `WRITE_DATES_AS_TIMESTAMPS`: change default to `false` to serialize as ISO-8601 String
+    * `WRITE_DATE_KEYS_AS_TIMESTAMPS`: RETAIN default of `false` -- no change
+    * `WRITE_DURATIONS_AS_TIMESTAMPS`: change default to `false` to serialize as ISO-8601 String
 
 Other changes, potential:
 
