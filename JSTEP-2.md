@@ -6,6 +6,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2022-09-18: add proposed default change to Date/Times-as-timestamps `DeserializationFeature`s
 * 2019-02-10: create first version from earlier notes
 
 ## Overview
