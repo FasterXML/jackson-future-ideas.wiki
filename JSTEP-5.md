@@ -16,16 +16,12 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-2021-02-01: add example of the kinds of things that need configuring. 
-
-2020-10-13: add idea about JsonFormat pattern. 
-
-2020-09-11: added a note about the possibility of adding serializers/deserializers
-
-2020-06-16: adding a few additional notes from bug reports
-
-2020-03-03: first skeletal revision
-
+* 2022-09-18: minor changes
+* 2021-02-01: add example of the kinds of things that need configuring. 
+* 2020-10-13: add idea about JsonFormat pattern. 
+* 2020-09-11: added a note about the possibility of adding serializers/deserializers
+* 2020-06-16: adding a few additional notes from bug reports
+* 2020-03-03: first skeletal revision
 
 ## Background
 
@@ -70,14 +66,10 @@ Note that, related to this, for a proposed fix for `DurationDeserializer`, the p
 
     @JsonFormat(pattern = "h")
 
-### `DateTimeConfig`
+### `DateTimeFeature`
 
-With 2.10 and later, `ObjectMapper` configuration is vastly improved by "Builder" style construction.
-This would make it easier to add richer configuration options: specifically, while `[De]SerializationFeature` on/off options are simple, their use does not work well with multiple-options/choices case.
-
-So maybe we should consider datatype-specific Config object like `DateTimeConfig`?
-
-The idea is to create subset of Date/Time-specific settings, possibly including simple on/off features (DateTimeConfig.Feature.xxx), but not limited to just on/off settings.
+With 2.14 and later, a new `DatatypeFeature` functionality was introduced (originally with `JsonNodeFeature` and `EnumFeature`).
+This makes it easy to add further feature sets, specifically `DateTimeFeature`, with minimal code changes and convenient if simple global default configurability specific to Date/Time value types.
 
 What we probably should start doing is to collect kinds of things that need configuring. Coercion settings would be one such feature/aspect. 
 
@@ -102,4 +94,7 @@ Of course, the Java 8 Date/Time library was designed to be extended so this solu
 
 This solution should be used with care as right now, the Date/Time module is mostly aligned with the [existing Java classes](https://docs.oracle.com/javase/8/docs/api/java/time/package-summary.html) and this could fall into the trap of a proliferation / explosion of new serializers/deserializers, and further run into the issue of consistency, i.e. do I solve this via an annotation, a `[De]SerializationFeature` on/off switch, or am I using the wrong type completely? 
 
+## Related
 
+[JSTEP-2](JSTEP-2) proposes some changes to `DeserializationFeature`s relevant for Date/Time handling.
+We may consider alternatively moving some of those features under `DateTimeFeature`s.
