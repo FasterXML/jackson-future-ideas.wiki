@@ -28,6 +28,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 (updated on daily basis so only some of major updates mentioned)
 
+* 04-Oct-2022, tatu: Had a quick look after `2.14.0-rc1` release (no changes)
 * 01-Oct-2021, tatu: Clean up after `2.13.0` release
 * 01-Dec-2020, tatu: Clean up after `2.12.0` release
 * 26-Apr-2020, tatu: Clean up after `2.11.0` release
