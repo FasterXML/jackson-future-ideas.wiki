@@ -73,15 +73,13 @@ Ready for triage:
 Triaged, tricky but hoping to resolve
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/525 -- Ordering of type-id breaking handling
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- Map with Array, dups
-    * ^^^ (databind) https://github.com/FasterXML/jackson-databind/issues/3484 -- underlying problem with `MapDeserializer` 
 
 ## Performance issues, pending
 
 (possibly security-related as well: most likely targeting 2.14)
 
-* (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
 * (core) https://github.com/FasterXML/jackson-core/issues/637 -- Processing limits for streaming API
+* (core) https://github.com/FasterXML/jackson-core/issues/736 -- JsonPointer, memory usage
 
 ## To Evaluate
 
@@ -98,7 +96,7 @@ Triaged, tricky but hoping to resolve
 * Ion:
    * https://github.com/FasterXML/jackson-dataformats-binary/issues/303 -- NPE handling
 
-### Possible work for 2.13.x/2.14, evaluate
+### Possible work for 2.14, evaluate
 
 * (Java 8) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
     * Has failing test case
