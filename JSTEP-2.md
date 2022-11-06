@@ -69,6 +69,8 @@ Other changes, potential:
 
 ## Misc other default setting, behavior changes
 
+### `JsonNode` handling
+
 * `DecimalNode` creation via `JsonNodeFactory`: default to NOT truncating trailing zeroes (minimal trimming), because `JsonNode` should by default expose content as close to way it came.
 
 
