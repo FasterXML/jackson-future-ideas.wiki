@@ -28,7 +28,7 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 (updated on daily basis so only some of major updates mentioned)
 
-* 27-Jan-2023, tatu: Minor clean up; haven't been updating recently
+* 13-FEb-2023, tatu: Minor clean up; haven't been updating recently
 * 04-Oct-2022, tatu: Had a quick look after `2.14.0-rc1` release (no changes)
 * 01-Oct-2021, tatu: Clean up after `2.13.0` release
 * 01-Dec-2020, tatu: Clean up after `2.12.0` release
@@ -64,27 +64,10 @@ Waiting:
 * (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
     * Need CLA, rebase, impls for other Hib versions
 
-Ready for triage:
-
-Triaged, tricky but hoping to resolve
-
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/525 -- Ordering of type-id breaking handling
-
-## Performance issues, pending
-
-(possibly security-related as well: most likely targeting 2.14)
-
-* (core) https://github.com/FasterXML/jackson-core/issues/637 -- Processing limits for streaming API
-
 ## To Evaluate
 
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3352 -- Records, "opens" access
-
-## Misc work for 2.15.0, planned
-
-* Ion:
-   * https://github.com/FasterXML/jackson-dataformats-binary/issues/303 -- NPE handling
 
 ### Possible work for 2.15, evaluate
 
