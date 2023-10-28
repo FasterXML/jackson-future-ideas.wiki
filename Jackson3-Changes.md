@@ -23,7 +23,7 @@ NOTE: contents, discussion be moved to https://github.com/FasterXML/jackson3-dev
 
 ## Things to Remove
 
-### Anything deprecated by 2.9
+### Anything deprecated during 2.x
 
 Plan is to immediately remove all things deprecated (but not yet removed) by version 2.9,
 including things that are part of Public API (which have been retained throughout whole 2.x cycle, unlike internal/package APIs).
