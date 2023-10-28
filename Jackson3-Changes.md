@@ -6,7 +6,7 @@ NOTE: contents, discussion be moved to https://github.com/FasterXML/jackson3-dev
 
 ## JVM/JDK Compatibility
 
-* Jackson 3.x will require and be based on Java 8
+* Jackson 3.x will like require and be based on Java 17 (2.16 requires Java 8)
 
 ## Structural
 
@@ -77,6 +77,7 @@ However: some of existing entities with `json` in their name -- say, `JsonProces
 * Rename exceptions, esp. `JsonProcessingException` -> `JacksonException` -- base type not that often used
     * `JsonParseException` -> `StreamReadException`?
     * `JsonGenerationException` -> `StreamWriteException`?
+    * `JsonMappingException` -> `DatabindException`
 
 ## Major API change areas
 
