@@ -38,6 +38,8 @@ Changes to defaults:
 
 * `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`)
 * `FAIL_ON_UNKNOWN_PROPERTIES`: default to `false`? (TOP REQUEST by users)
+* `FAIL_ON_UNEXPECTED_VIEW_PROPERTIES`: default to `true` (as per [databind#437](https://github.com/FasterXML/jackson-databind/issues/437))
+
 
 Other changes, potential:
 
