@@ -20,18 +20,26 @@ This document details proposed/planned changes.
 
 Note that at the time of writing (February 2019), some of the work has already been done. Attempt is made to include such changes in this plan as if work was being planned, even if initial changes have been made.
 
-## Changes to `jackson-core` "Feature" defaults
+## Changes to `jackson-core` defaults
+
+### StreamReadConstraints
+
+* `DEFAULT_MAX_DEPTH` to 500 (from 1,000) (see [core#1233](https://github.com/FasterXML/jackson-core/issues/1233))
+
+### StreamWriteConstraints
+
+* `DEFAULT_MAX_DEPTH` to 500 (from 1,000) (see [core#1233](https://github.com/FasterXML/jackson-core/issues/1233))
 
 ### StreamReadFeature
 
-* `USE_FAST_DOUBLE_PARSER`: enabled by default in 3.0
-* `USE_FAST_BIG_NUMBER_PARSER`: enabled by default in 3.0
+* `USE_FAST_DOUBLE_PARSER`: enabled by default in 3.0 (see [core#1231](https://github.com/FasterXML/jackson-core/issues/1231))
+* `USE_FAST_BIG_NUMBER_PARSER`: enabled by default in 3.0 (see [core#1231](https://github.com/FasterXML/jackson-core/issues/1231))
 
 ### StreamWriteFeature
 
-* `USE_FAST_DOUBLE_WRITER`: enabled by default in 3.0
+* `USE_FAST_DOUBLE_WRITER`: enabled by default in 3.0 (see [core#1231](https://github.com/FasterXML/jackson-core/issues/1231))
 
-## Changes to `jackson-databind` "Feature" defaults
+## Changes to `jackson-databind` defaults
 
 ### `MapperFeature`
 
