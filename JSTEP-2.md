@@ -22,6 +22,12 @@ Note that at the time of writing (February 2019), some of the work has already b
 
 ## Changes to `jackson-core` defaults
 
+### JsonReadFeature
+
+### JsonWriteFeature
+
+* `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` now defaults to `true`
+
 ### StreamReadConstraints
 
 * `DEFAULT_MAX_DEPTH` to 500 (from 1,000) (see [core#1233](https://github.com/FasterXML/jackson-core/issues/1233))
