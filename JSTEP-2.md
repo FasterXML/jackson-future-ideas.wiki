@@ -6,6 +6,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2024-03-01: minor update on default changes
 * 2022-09-18: add proposed default change to Date/Times-as-timestamps `DeserializationFeature`s
 * 2019-02-10: create first version from earlier notes
 
@@ -19,7 +20,18 @@ This document details proposed/planned changes.
 
 Note that at the time of writing (February 2019), some of the work has already been done. Attempt is made to include such changes in this plan as if work was being planned, even if initial changes have been made.
 
-## Changes to "Feature" defaults
+## Changes to `jackson-core` "Feature" defaults
+
+### StreamReadFeature
+
+* `USE_FAST_DOUBLE_PARSER`: enabled by default in 3.0
+* `USE_FAST_BIG_NUMBER_PARSER`: enabled by default in 3.0
+
+### StreamWriteFeature
+
+* `USE_FAST_DOUBLE_WRITER`: enabled by default in 3.0
+
+## Changes to `jackson-databind` "Feature" defaults
 
 ### `MapperFeature`
 
@@ -39,7 +51,6 @@ Changes to defaults:
 * `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`)
 * `FAIL_ON_UNKNOWN_PROPERTIES`: default to `false`? (TOP REQUEST by users)
 * `FAIL_ON_UNEXPECTED_VIEW_PROPERTIES`: default to `true` (as per [databind#437](https://github.com/FasterXML/jackson-databind/issues/437))
-
 
 Other changes, potential:
 
