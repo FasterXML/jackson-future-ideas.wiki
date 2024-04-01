@@ -1,3 +1,7 @@
+2024-03-31: Out-of-Date / Deprecated
+
+-------
+
 # Jackson & Friends W-I-P
 
 This page is a "living document" of on-going work, mostly by `@cowtowncoder` (Tatu), although other committers are welcome to update it as well.
