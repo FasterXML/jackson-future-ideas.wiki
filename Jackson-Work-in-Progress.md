@@ -32,7 +32,8 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 
 (updated on daily basis so only some of major updates mentioned)
 
-* 13-FEb-2023, tatu: Minor clean up; haven't been updating recently
+* 31-Mar-2024, tatu: Another minor clean up
+* 13-Feb-2023, tatu: Minor clean up; haven't been updating recently
 * 04-Oct-2022, tatu: Had a quick look after `2.14.0-rc1` release (no changes)
 * 01-Oct-2021, tatu: Clean up after `2.13.0` release
 * 01-Dec-2020, tatu: Clean up after `2.12.0` release
@@ -40,46 +41,30 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 * 26-Sep-2019, tatu: `2.10.0` (final) released: clear up "recently completed" entries
 * 29-Oct-2018, tatu: Create the initial version
 
-## When will 2.15 and 3.0 be out?
+## When will 2.18 and 3.0 be out?
 
-Jackson 2.14.0 was released in November 2021. After this focus has continued on 2.15 development, to tackle 2 main issues:
+Over time the goal of getting 3.0 out has been moving along with 2.x work. There is but one remaining thing
+that is needed before 3.0 can become reality:
 
-1. Security issues (DoS), adding processing limits
-2. Prepare for (and ideally, do!) the Major Property Introspection rewrite (also important for Record support)
+1. Do the Major Property Introspection rewrite (also important for Record support)
 
-Question of priority between 3.0 and 2.x beyond 2.15 is still open:
+With that, the hope is that:
 
-* For 3.0, Java/Maven package renaming was completed to allow "2.x vs 3.x" co-existence (`com.fasterxml.jackson` -> `tools.jackson`)
-* For 2.x there are a few focus areas:
-    * Specialized Feature sets for to replace use of `DeserializationFeature`/`SerializationFeature` for "too-specific" (not cross-cutting) features
-        * Initially added in 2.14, continuing to make use
-    * Rewrite Property introspection (esp. to help with Creator properties) -- did not get into 2.13
-    * (if time permits) Processing limits for Streaming API
-
-But, currently I think that:
-
-* 2.15: Release candidate (at least) in March 2023
-* 3.0: limited progress during mid-2023, similarly, unlikely to proceed before 2023/Q2
+* 2.18: Release candidate (at least) in June 2024
+* 3.0: limited progress during Q2/2025, but ideally 3.0.0-rc1 out before end of 2024
 
 ## Immediate tasks to be scheduled
-
-Waiting:
-
-* (hibernate) https://github.com/FasterXML/jackson-datatype-hibernate/pull/146 -- Persistent collections
-    * Need CLA, rebase, impls for other Hib versions
 
 ## To Evaluate
 
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3352 -- Records, "opens" access
 
-### Possible work for 2.15, evaluate
+### Possible work for 2.x, evaluate
 
 * (Java 8) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
     * Has failing test case
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3251 -- Generic class with generic field of runtime type Double is deserialized as BigDecimal when used with @JsonTypeInfo and JsonTypeInfo.As.EXISTING_PROPERTY
-* (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/90 -- USE_BIG_DECIMAL_FOR_FLOATS feature not working when using treeFrom
-    * Difficult to address, Tree module has no access to `jackson-core` settings
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3355 -- Deserialization, order of `@JsonIgnoreProperties`
 
 ## On-going 3.0 work
@@ -91,13 +76,13 @@ Waiting:
     * `JsonLocation` -> `TokenStreamLocation` (core)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/123 -- Remove JAXB dependency from all but XML provider
 
-## Possible 2.15.x work still
+## Possible 2.x work still
 
 * (JAXB) https://github.com/FasterXML/jackson-modules-base/issues/144 -- complicated Type ID handling thing
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3079 -- Record types, `ObjectMapper.updateValue()`
     * Requires separate `RecordDeserializer`, subtype of `BeanDeserializerBase` (sibling of `BeanDeserializer`)
 
-## 2.14 that did not make it
+## pre-2.18 that did not make it
 
 * Core:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/355 -- Allow registering "string-converter hook", for low-level coercion or String mutation
@@ -141,9 +126,9 @@ Waiting:
         * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
 * (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
-## 2.15, Misc/non-Jackson
+## 2.x, Misc/non-Jackson
 
-* (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` (NOT joda-money already added) on `jackson-datatypes-misc` for 2.14 or later
+* (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` (NOT joda-money already added) on `jackson-datatypes-misc` for 2.18 or later
     * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
     * Waiting for PR
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
@@ -152,7 +137,7 @@ Waiting:
 
 ## To work on
 
-### 2.15 / databind
+### 2.x / databind
 
 * PRs:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2951 -- Inverse access of `@JsonProperty(access=)` so it can work differently on server side and client side
@@ -166,17 +151,14 @@ Waiting:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2803 -- `@JsonIgnoreProperties`, cyclic types
         * Nasty, but not easy to fix, may have to wait....
 
-#### 2.15, XML
+#### 2.x, XML
 
 Important
 
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/75 -- Support `CharacterEscapes` using Stax (Woodstox/Aalto) functionality
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/244 -- Map names invalid
 
 Other
 
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/324 -- use of `xsi:type` for writing
-* (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- Skip `xsi` values
 * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/356 -- Root name for Collection types 
      * https://github.com/FasterXML/jackson-dataformat-xml/pull/357 (PR)
 
@@ -188,7 +170,6 @@ Other
 
 * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
 * https://github.com/FasterXML/jackson-databind/issues/2550: Rewrite Enum introspection via `AnnotationIntrospector`
-* https://github.com/FasterXML/jackson-databind/issues/2246: "Iterable" `JavaType` for `Stream`, `Iterator` etc
 * https://github.com/FasterXML/jackson-core/issues/485: Add `vanilla` version for generators, to optimize handling
     * f.ex. one with no `PrettyPrinter`, using standard quoting
 * (databind) Introspection callbacks ("json schema"): simplify String-type callbacks etc
