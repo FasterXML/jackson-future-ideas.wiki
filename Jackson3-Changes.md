@@ -6,7 +6,7 @@ NOTE: contents, discussion be moved to https://github.com/FasterXML/jackson3-dev
 
 ## JVM/JDK Compatibility
 
-* Jackson 3.x will like require and be based on Java 17 (2.16 requires Java 8)
+* Jackson 3.x will like require and be based on Java 17 (2.17 requires Java 8)
 
 ## Structural
 
