@@ -55,11 +55,16 @@ First, following deprecated features are to be removed from 3.0:
 * `USE_STD_BEAN_NAMING`: should always be enabled, no need for old slightly differing algorithm
 * `AUTO_DETECT_xxx`: old limited settings superceded by more granular settings -- frees up 5 features
 
-And defaults to following features will be changed:
+And defaults to following features have been changed:
 
-* `SORT_PROPERTIES_ALPHABETICALLY`: default to `true` (`false` really doesn't make much sense since it is unstable, and arbitrary based on JVM/JDK)
 * `ALLOW_FINAL_FIELDS_AS_MUTATORS`: default to `false` -- while enabling may be useful sometimes, it confuses users in general and is unlikely to even work with future JDKs/JVMs
     * [databind#4552](https://github.com/FasterXML/jackson-databind/issues/4552)
+* `USE_GETTERS_AS_SETTERS`: default to `false` -- earlier default was based on JAXB but is quite confusing for users
+    * [databind#1916](https://github.com/FasterXML/jackson-databind/issues/1916)
+
+And defaults to following features are considered for change:
+
+* `SORT_PROPERTIES_ALPHABETICALLY`: default to `true` (`false` really doesn't make much sense since it is unstable, and arbitrary based on JVM/JDK)
 
 ### `DeserializationFeature`
 
