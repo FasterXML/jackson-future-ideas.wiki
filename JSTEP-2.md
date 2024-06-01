@@ -57,6 +57,8 @@ First, following deprecated features are to be removed from 3.0:
 And defaults to following features will be changed:
 
 * `SORT_PROPERTIES_ALPHABETICALLY`: default to `true` (`false` really doesn't make much sense since it is unstable, and arbitrary based on JVM/JDK)
+* `ALLOW_FINAL_FIELDS_AS_MUTATORS`: default to `false` -- while enabling may be useful sometimes, it confuses users in general and is unlikely to even work with future JDKs/JVMs
+    * [databind#4552](https://github.com/FasterXML/jackson-databind/issues/4552)
 
 ### `DeserializationFeature`
 
