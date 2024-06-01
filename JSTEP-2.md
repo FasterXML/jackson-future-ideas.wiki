@@ -6,6 +6,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2024-05-31: `MapperFeature.ALLOW_FINAL_FIELDS_AS_MUTATORS` default changed
 * 2024-03-01: minor update on default changes
 * 2022-09-18: add proposed default change to Date/Times-as-timestamps `DeserializationFeature`s
 * 2019-02-10: create first version from earlier notes
