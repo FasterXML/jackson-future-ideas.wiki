@@ -99,10 +99,11 @@ Implemented features are:
 
 * Null skipping:
     * For `ObjectNode` properties:
-        * `READ_NULL_PROPERTIES` (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped? [databind#3421](https://github.com/FasterXML/jackson-databind/issues/3421) (2.14)
-        * `WRITE_NULL_PROPERTIES` (default: true) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped? [databind#3476](https://github.com/FasterXML/jackson-databind/issues/3476) (2.14)
+        * `READ_NULL_PROPERTIES` (default: {@code true}) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped? [databind#3421](https://github.com/FasterXML/jackson-databind/issues/3421) (2.14)
+        * `WRITE_NULL_PROPERTIES` (default: {@code true}) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped? [databind#3476](https://github.com/FasterXML/jackson-databind/issues/3476) (2.14)
 * Numeric, floating-point/decimal
-    * `STRIP_TRAILING_BIGDECIMAL_ZEROES` (default: true) do we force dropping of trailing zeroes for `BigDecimal` valued nodes? [databind#3651](https://github.com/FasterXML/jackson-databind/issues/3651) (2.15)
+    * `STRIP_TRAILING_BIGDECIMAL_ZEROES` (default: {@code true}) do we force dropping of trailing zeroes for `BigDecimal` valued nodes? [databind#3651](https://github.com/FasterXML/jackson-databind/issues/3651) (2.15)
+    * `FAIL_ON_NAN_TO_BIG_DECIMAL_COERCION` (default: {@code false}) Do we fail on attempts to coerce `BigDecimal` values or silently coerce to `DoubleNode` with `Double.NaN`? [databind#4194](https://github.com/FasterXML/jackson-databind/issues/4194) (2.17)
 * Property sorting (Similar to `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY`, but for `ObjectNode`s)
     * WRITE_PROPERTIES_SORTED (default: false) - [databind#3965](https://github.com/FasterXML/jackson-databind/issues/3965) (2.16)
 
@@ -114,8 +115,6 @@ Features proposed for implementation:
         * WRITE_NULL_ELEMENTS (default: true) -- are `null` elements in `ArrayNode` written out as JSON or skipped?
 * Property sorting (Similar to `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY`, but for `ObjectNode`s)
     * SORT_KEYS_ON_READ (default: false) - use `TreeMap` for `ObjectNode` when reading
-    * SORT_KEYS_ON_WRITE (default: false) - dynamically check for `SortedMap`, construct intermediate `TreeMap`
-    * Could force use of `TreeMap` on reads; on writes probably need dynamically determine
 * CONVERT_POJOS_FULLY (default: ?) -- when converting values (mapper.convertValue(), treeToValue()), are opaque values contained in `POJONode`:
      1. Serialized explicitly by matching serializer (true) -- which will essentially transform it into non-opaque value (like Map, List etc)
      2. Written out as "writePOJO", which in case of `TokenBuffer` will retain opaque value exactly as is
@@ -128,7 +127,7 @@ Features proposed for implementation:
     * ALLOW_ARRAY_MERGE (default: true)
     * ALLOW_OBJECT_MERGE (default: true)
 
-### Feature: DateTimeFeature
+### `DateTimeFeature` (not yet implemented)
 
 The last but no least feature would be something to control default settings for Date/Time types of:
 
@@ -138,6 +137,6 @@ The last but no least feature would be something to control default settings for
 
 Note that [JSTEP-5](JSTEP-5) discusses aspects of Date/Time handling unification and may overlap here.
 
-It seems unlikely that this feature will be added in time for 2.14.
+There are no concrete plans for implementation as of Jackson 2.18 development.
 
 
