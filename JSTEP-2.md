@@ -27,26 +27,28 @@ Note that at the time of writing (February 2019), some of the work has already b
 
 ## Changes to `jackson-core` defaults
 
-### JsonReadFeature
+### `JsonReadFeature`
 
-### JsonWriteFeature
+No changes
+
+### `JsonWriteFeature`
 
 * `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` now defaults to `true`
 
-### StreamReadConstraints
+### `StreamReadConstraints`
 
 * `DEFAULT_MAX_DEPTH` to 500 (from 1,000) (see [core#1233](https://github.com/FasterXML/jackson-core/issues/1233))
 
-### StreamWriteConstraints
+### `StreamWriteConstraints`
 
 * `DEFAULT_MAX_DEPTH` to 500 (from 1,000) (see [core#1233](https://github.com/FasterXML/jackson-core/issues/1233))
 
-### StreamReadFeature
+### `StreamReadFeature`
 
 * `USE_FAST_DOUBLE_PARSER`: enabled by default in 3.0 (see [core#1231](https://github.com/FasterXML/jackson-core/issues/1231))
 * `USE_FAST_BIG_NUMBER_PARSER`: enabled by default in 3.0 (see [core#1231](https://github.com/FasterXML/jackson-core/issues/1231))
 
-### StreamWriteFeature
+### `StreamWriteFeature`
 
 * `USE_FAST_DOUBLE_WRITER`: enabled by default in 3.0 (see [core#1231](https://github.com/FasterXML/jackson-core/issues/1231))
 
