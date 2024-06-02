@@ -85,13 +85,14 @@ So, to summarize:
 
 Initial set of likely `DataTypeFeature` implementations consists of following features.
 
-### Feature: EnumFeature
+### `EnumFeature`
 
-This feature seems it could likely to be implemented for Jackson 2.14: ideas include:
+Added in [Jackson 2.15](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15)
 
-* [DB#3054](https://github.com/FasterXML/jackson-databind/pull/3054) -- serialize `Enum` values lower-cased (if using `Enum.name()`)
+* [DB#2536](https://github.com/FasterXML/jackson-databind/issues/2536): Add `EnumFeature.READ_ENUM_KEYS_USING_INDEX` to work with existing "WRITE_ENUM_KEYS_USING_INDEX"
+* [DB#3053](https://github.com/FasterXML/jackson-databind/issues/3053): Allow serializing enums to lowercase (`EnumFeature.WRITE_ENUMS_TO_LOWERCASE`)
 
-### Feature: JsonNodeFeature
+### `JsonNodeFeature`
 
 This feature is cleaved off of [JSTEP-3](JSTEP-3) and is the one closest to actual implementation.
 
