@@ -12,6 +12,10 @@ Tatu Saloranta (@cowtowncoder)
 * 2022-03-20: First parts implemented for 2.14
 * 2022-01-16: The first draft version
 
+## Status
+
+Partial implementation (2 out of 3 added) as of Jackson 2.18.
+
 ## Related
 
 Related JSTEPs:
