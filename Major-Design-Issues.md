@@ -32,7 +32,6 @@ Active issues:
 * [#385](https://github.com/FasterXML/jackson-databind/issues/385): Renaming
 * [#650](https://github.com/FasterXML/jackson-databind/issues/650): Unknown properties missed with Unwrapped
 * [#917](https://github.com/FasterXML/jackson-databind/issues/917): Unable to have two @JsonUnwrapped annotated object of same type within one constructor
-* [#1046](https://github.com/FasterXML/jackson-databind/issues/1046): `@JsonUnwrapped` and `@JsonView` don't work together
 * [#1176](https://github.com/FasterXML/jackson-databind/issues/1176): Incorrect deserialization of inner object when using `@JsonUnwrapped`, with duplicate property
 
 
