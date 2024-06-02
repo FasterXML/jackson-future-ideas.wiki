@@ -6,10 +6,6 @@
 
 (across) formats, defaults across JDK Classic, Joda and Java 8 date/time)
 
-Related implementation issues:
-
-   - to be added -
-
 ## Author
 
 Tatu Saloranta (@cowtowncoder)
@@ -22,6 +18,10 @@ Tatu Saloranta (@cowtowncoder)
 * 2020-09-11: added a note about the possibility of adding serializers/deserializers
 * 2020-06-16: adding a few additional notes from bug reports
 * 2020-03-03: first skeletal revision
+
+## Status
+
+No progress as of Jackson 2.18; not yet started.
 
 ## Background
 
