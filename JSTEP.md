@@ -48,6 +48,6 @@ Although any improvement idea can become a JSTEP, one good source is [Major Desi
 
 Also, "most-wanted" labeled issues are potential source:
 
-* [Most Wanted streaming issues](https://github.com/FasterXML/jackson-core/issues?q=is%3Aissue+is%3Aopen+label%3Amost wanted+) (`jackson-core`)
-* [Most Wanted databind issues](https://github.com/FasterXML/jackson-databind/issues?q=is%3Aissue+is%3Aopen+label%3Amost-wanted+) (`jackson-databind`)
+* [Most Wanted streaming issues](https://github.com/FasterXML/jackson-core/issues?q=is%3Aissue+is%3Aopen+label%3Amost wanted) (`jackson-core`)
+* [Most Wanted databind issues](https://github.com/FasterXML/jackson-databind/issues?q=is%3Aissue+is%3Aopen+label%3Amost-wanted) (`jackson-databind`)
 
