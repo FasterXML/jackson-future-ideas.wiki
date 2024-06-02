@@ -2,18 +2,6 @@
 
 # Replace checked `JsonProcessingException` with unchecked `JacksonException`
 
-Related implementation issues:
-
-* Streaming:
-    * https://github.com/FasterXML/jackson-core/issues/640 -- Add `JacksonException` type (complete in 2.12) 
-    * https://github.com/FasterXML/jackson-core/issues/661 -- Convert core to not throw `IOException`s
-    * https://github.com/FasterXML/jackson-core/issues/668 -- Add `JacksonException.Reference` (demote from `JsonMappingException`)
-* Databind:
-    * https://github.com/FasterXML/jackson-databind/issues/2177 -- Change parent type of `JsonProcessingException` to be `RuntimeException`
-* Other modules: 
-    * Kotlin: https://github.com/FasterXML/jackson-module-kotlin/issues/410 -- no issues, fine as-is?
-    * Scala: https://github.com/FasterXML/jackson-module-scala/issues/494 -- no issues, fine as-is?
-
 ## Author
 
 Tatu Saloranta (@cowtowncoder)
@@ -75,6 +63,18 @@ Here are currently proposed changes to naming:
 ### Open Issues
 
 Currently (2.x) only databind-level (`JsonMappingException`) exceptions contain logical position within decoded/encoded content. But although streaming exceptions can not create such location in 2.x, with 3.0 we can change this through new context object that parser/generators have... so how should we expose such additional information? Perhaps there could/should be co-variant accessors for location information... ?
+
+### Relevant implementation issues:
+
+* Streaming:
+    * https://github.com/FasterXML/jackson-core/issues/640 -- Add `JacksonException` type (complete in 2.12) 
+    * https://github.com/FasterXML/jackson-core/issues/661 -- Convert core to not throw `IOException`s
+    * https://github.com/FasterXML/jackson-core/issues/668 -- Add `JacksonException.Reference` (demote from `JsonMappingException`)
+* Databind:
+    * https://github.com/FasterXML/jackson-databind/issues/2177 -- Change parent type of `JsonProcessingException` to be `RuntimeException`
+* Other modules: 
+    * Kotlin: https://github.com/FasterXML/jackson-module-kotlin/issues/410 -- no issues, fine as-is?
+    * Scala: https://github.com/FasterXML/jackson-module-scala/issues/494 -- no issues, fine as-is?
 
 
 
