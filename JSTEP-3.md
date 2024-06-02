@@ -2,7 +2,7 @@
 
 -----
 
-# JSTEP-3: `JsonNode` improvements (for Jackson 3, some in 2.x)
+# JSTEP-3: `JsonNode` improvements (some for Jackson 3.0, some in 2.x)
 
 Related change issues: [fill me in]
 
@@ -18,6 +18,7 @@ Tatu Saloranta (@cowtowncoder)
 * 2021-10-11: Update potential `JsonNodeFeature`s
 * 2022-01-04: Add `ALLOW_ARRAY_MERGE`, `OBJECT_MERGE` `JsonNodeFeature`s.
 * 2022-01-16: Add links to [JSTEP-7](JSTEP-7) (new `JsonNodeFeature` as one of `DataTypeFeature`s)
+* 2024-06-02: Remove details of `JsonNodeFeature`
 
 ## Background
 
