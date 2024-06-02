@@ -8,6 +8,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2024-06-02: Update based on state for 2.17
 * 2022-03-20: First parts implemented for 2.14
 * 2022-01-16: The first draft version
 
@@ -17,13 +18,6 @@ Related JSTEPs:
 
 * [JSTEP-3](JSTEP-3) Refers to `JsonNodeFeature` (was originally included there)
 * [JSTEP-5](JSTEP-5) discusses Unification of Date/Time handling
-
-Related Jackson project issues:
-
-* jackson-databind:
-    * Implemented in [Jackson 2.14](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.14)
-        * [databind#3405](https://github.com/FasterXML/jackson-databind/issues/3405): Create `DataTypeFeature` abstraction (for JSTEP-7) with placeholder features
-        * [databind#3421](https://github.com/FasterXML/jackson-databind/issues/3421): add `JsonNodeFeature.READ_NULL_PROPERTIES`
 
 ## Background
 
@@ -81,32 +75,38 @@ So, to summarize:
 3. Datatype Modules cannot define additional subtypes: these features will relate to either somewhat abstract/general types (Date/Time), or JDK- (Enum) and Jackson-specific (`JsonNode`) types
 4. We should keep track of difference between explicitly set `true`/`false` vs. default setting
 
-## Proposed concrete Features
+## Current state (implementation)
 
-Initial set of likely `DataTypeFeature` implementations consists of following features.
+### General support/scaffolding
+
+`DatatypeFeature` was added in [Jackson 2.14](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.14) as the basic scaffolding to help implement generic handling for new features:
+
+* [databind#3405](https://github.com/FasterXML/jackson-databind/issues/3405): Create `DataTypeFeature` abstraction (for JSTEP-7) with placeholder features
 
 ### `EnumFeature`
 
-Added in [Jackson 2.15](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15)
+`EnumFeature` was added in [Jackson 2.15](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15)
 
 * [DB#2536](https://github.com/FasterXML/jackson-databind/issues/2536): Add `EnumFeature.READ_ENUM_KEYS_USING_INDEX` to work with existing "WRITE_ENUM_KEYS_USING_INDEX"
 * [DB#3053](https://github.com/FasterXML/jackson-databind/issues/3053): Allow serializing enums to lowercase (`EnumFeature.WRITE_ENUMS_TO_LOWERCASE`)
 
 ### `JsonNodeFeature`
 
+`JsonNodeFeature` was added in [Jackson 2.14](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.14)
 This feature is cleaved off of [JSTEP-3](JSTEP-3) and is the one closest to actual implementation.
 
-Implement features are:
+Implemented features are:
 
 * Null skipping:
     * For `ObjectNode` properties:
-        * READ_NULL_PROPERTIES (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped? [DB#3421](https://github.com/FasterXML/jackson-databind/issues/3421)
+        * READ_NULL_PROPERTIES (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped? [databind#3421](https://github.com/FasterXML/jackson-databind/issues/3421)
+        * WRITE_NULL_PROPERTIES (default: true) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped? [databind#3476](https://github.com/FasterXML/jackson-databind/issues/3476)
+* Property sorting (Similar to `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY`, but for `ObjectNode`s)
+    * WRITE_PROPERTIES_SORTED (default: false) - [databind#3965](https://github.com/FasterXML/jackson-databind/issues/3965)
 
 Features proposed for implementation:
 
 * Null skipping:
-    * For `ObjectNode` properties:
-        * WRITE_NULL_PROPERTIES (default: true) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped?
     * For `ArrayNode` elements:
         * READ_NULL_ELEMENTS (default: true) -- are `null` elements in JSON arrays represented as `NullNode`s in resulting `ArrayNode` or skipped?
         * WRITE_NULL_ELEMENTS (default: true) -- are `null` elements in `ArrayNode` written out as JSON or skipped?
@@ -127,7 +127,6 @@ Features proposed for implementation:
 * Merging: instead of relying on `configOverrides`, allow preventing merging
     * ALLOW_ARRAY_MERGE (default: true)
     * ALLOW_OBJECT_MERGE (default: true)
-
 
 ### Feature: DateTimeFeature
 
