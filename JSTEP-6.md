@@ -8,7 +8,12 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2024-06-02: updated with the current state
 * 2021-02-05: create first version based on existing changes
+
+## Status
+
+Work-in-progress as of Jackson 2.18 (and will remain until 3.0.0 release)
 
 ## Overview
 
@@ -73,7 +78,7 @@ Renamed Entities (in `com.fasterxml.jackson.core` unless otherwise stated):
 * `JsonFactory` -> `TokenStreamFactory` (base class; there is actual `JsonFactory` but now in `com.fasterxml.jackson.core.json`)
 * `JsonStreamContext` -> `TokenStreamContext` [core#411](../../jackson-core/issues/411)
 
-Renamed Exceptions:
+Renamed Exceptions (see [JSTEP-4](JSTEP-4) for details)
 
 * `JsonProcessingException` -> `JacksonException` (ultimate base exception) [core#640](../../jackson-core/issues/640)
     * `JsonParseException` -> `StreamReadException`
@@ -123,7 +128,7 @@ Renamed Entities (in `com.fasterxml.jackson.databind` unless otherwise stated):
 * `Module` -> `JacksonModule` [#3037](../../jackson-databind/issues/3037)
     * one-off, due to conflict with `java.lang.Module` (added in Java 9)
 
-Renamed Exceptions:
+Renamed Exceptions (see [JSTEP-4](JSTEP-4) for details)
 
 * `JsonMappingException` -> `DatabindException` [#2828](../../jackson-databind/issues/2828)
 
