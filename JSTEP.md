@@ -3,7 +3,7 @@
 With Jackson 3, we want to start experimenting with something like "Jackson Big Ideas", maybe similar to Kafka [KIPs](https://cwiki.apache.org/confluence/display/KAFKA/Kafka+Improvement+Proposals).
 Not unlike IETF RFCs, but bit smaller documents.
 
-Name tentatively chosen is "JSTEP" (Jackson STrategic Enhancement Proposal").
+Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") and seems to work.
 
 ## Implemented JSTEPS
 
