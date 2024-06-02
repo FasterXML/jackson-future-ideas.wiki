@@ -44,4 +44,7 @@ Add proper Tree Model for `jackson-dataformat-xml` (instead, minor improvements 
 
 ## Sources for new JSTEPs
 
-Although any improvement idea can become a JSTEP, one good source is [Major Design Issues](Major-Design-Issues), which lists areas where current design limits implementation improvements.
+Although any improvement idea can become a JSTEP, one good source is [Major Design/Implementation Issues](Major-Design-Issues), which lists areas where current design limits implementation improvements.
+
+
+
