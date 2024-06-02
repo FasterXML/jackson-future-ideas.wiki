@@ -8,19 +8,11 @@ Document last updated: 14-Jan-2017
 
 * [Java 9](Jackson3-Changes---Beyond-Java8)
 
-## Creator Method handling
+## Creator Method handling (solved in 2.18)
 
-One significant issue with creator (`@JsonCreator` annotated constructor or static method) handling is that so-called creator properties (ones passed as argument for Creator) are not discovered at same time as regular properties. This is problematic with respect to merging of all information, and leads to some issues regarding things like property renaming.
+One significant issue with creator (`@JsonCreator` annotated constructor or static method) handling before [Jackson 2.18](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18) was that so-called creator properties (ones passed as argument for Creator) are not discovered at same time as regular properties. This was problematic with respect to merging of all information, and lead to some issues regarding things like property renaming.
 
-What is needed is a complete rewrite of property detection, so that handling of Creator properties is integral part along with detection of field and method-backed properties.
-
-NOTE: this work was planned to be worked on 2.9, but likely to be postponed
-
-Active issues:
-
-* [#754](https://github.com/FasterXML/jackson-databind/issues/754): External type id
-* [#870](https://github.com/FasterXML/jackson-databind/issues/870): Visibility of accessor related to implicitly named creator affects delegating ctor selection
-* [#1118](https://github.com/FasterXML/jackson-databind/issues/1118): Cannot ignore a property that comes in through an `@JsonCreator`
+Initially hoped to get resolved for Jackson 2.9 this issue was FINALLY resolved via [databind#4515](https://github.com/FasterXML/jackson-databind/issues/4515) included in 2.18.0.
 
 ## Unwrapped Properties implementation
 
