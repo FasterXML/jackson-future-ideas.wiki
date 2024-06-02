@@ -99,10 +99,12 @@ Implemented features are:
 
 * Null skipping:
     * For `ObjectNode` properties:
-        * READ_NULL_PROPERTIES (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped? [databind#3421](https://github.com/FasterXML/jackson-databind/issues/3421)
-        * WRITE_NULL_PROPERTIES (default: true) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped? [databind#3476](https://github.com/FasterXML/jackson-databind/issues/3476)
+        * `READ_NULL_PROPERTIES` (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped? [databind#3421](https://github.com/FasterXML/jackson-databind/issues/3421) (2.14)
+        * `WRITE_NULL_PROPERTIES` (default: true) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped? [databind#3476](https://github.com/FasterXML/jackson-databind/issues/3476) (2.14)
+* Numeric, floating-point/decimal
+    * `STRIP_TRAILING_BIGDECIMAL_ZEROES` (default: true) do we force dropping of trailing zeroes for `BigDecimal` valued nodes? [databind#3651](https://github.com/FasterXML/jackson-databind/issues/3651) (2.15)
 * Property sorting (Similar to `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY`, but for `ObjectNode`s)
-    * WRITE_PROPERTIES_SORTED (default: false) - [databind#3965](https://github.com/FasterXML/jackson-databind/issues/3965)
+    * WRITE_PROPERTIES_SORTED (default: false) - [databind#3965](https://github.com/FasterXML/jackson-databind/issues/3965) (2.16)
 
 Features proposed for implementation:
 
@@ -121,8 +123,6 @@ Features proposed for implementation:
     * LENIENT_SCALAR_CONVERSION (default: false?): do we allow more speculative coercion, like `boolean` from `int` (zero -> false, otherwise true)
     * or, maybe better yet: `ALLOW_LENIENT_NUMBERS`, `ALLOW_LENIENT_BOOLEANS` etc? We can afford granularity
 * Numeric, floating-point/decimal
-    * TRIM_DECIMAL_TRAILING_ZEROES (default: true in 2.x; false for 3.x?): do we force dropping of trailing zeroes for `BigDecimal` valued nodes?
-        * Note: hard-coded in `JsonNodeFactory` currently, should not be
     * Something about forcing use of `BigDecimal`? There is `DeserializationFeature.USE_BIG_DECIMAL_FOR_FLOATS` already, but should we have something separate?
 * Merging: instead of relying on `configOverrides`, allow preventing merging
     * ALLOW_ARRAY_MERGE (default: true)
