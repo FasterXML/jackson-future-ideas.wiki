@@ -2,17 +2,6 @@
 
 # New `DataTypeFeature` configuration options (Jackson 2.x)
 
-Related JSTEPs:
-
-* [JSTEP-3](JSTEP-3) contains/-ed aspects of `JsonNodeFeature`
-* [JSTEP-5](JSTEP-5) discusses Unification of Date/Time handling
-
-Related Jackson project issues:
-
-* jackson-databind:
-    * [databind#3405](https://github.com/FasterXML/jackson-databind/issues/3405): initial scaffolding
-    * [databind#3421](https://github.com/FasterXML/jackson-databind/issues/3421): add `JsonNodeFeature.READ_NULL_PROPERTIES`
-
 ## Author
 
 Tatu Saloranta (@cowtowncoder)
@@ -21,6 +10,20 @@ Tatu Saloranta (@cowtowncoder)
 
 * 2022-01-16: The first draft version
 * 2022-03-20: First parts implemented for 2.14
+
+## Related
+
+Related JSTEPs:
+
+* [JSTEP-3](JSTEP-3) Refers to `JsonNodeFeature` (was originally included there)
+* [JSTEP-5](JSTEP-5) discusses Unification of Date/Time handling
+
+Related Jackson project issues:
+
+* jackson-databind:
+    * Implemented in [Jackson 2.14](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.14)
+        * [databind#3405](https://github.com/FasterXML/jackson-databind/issues/3405): initial scaffolding
+        * [databind#3421](https://github.com/FasterXML/jackson-databind/issues/3421): add `JsonNodeFeature.READ_NULL_PROPERTIES`
 
 ## Background
 
