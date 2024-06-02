@@ -15,6 +15,10 @@ Tatu Saloranta (@cowtowncoder)
 * 2022-09-18: add proposed default change to Date/Times-as-timestamps `DeserializationFeature`s
 * 2019-02-10: create first version from earlier notes
 
+## Status
+
+Work-in-progress as of Jackson 2.18 (and will remain until 3.0.0 release)
+
 ## Overview
 
 During Jackson 2.x development, certain default settings have proven either problematic by development team, or non-intuitive/non-optimal by users: latter indicated both by filed issues and comments on mailing list discussions. Since default settings and behavior are important part of the public API, changes have had to wait until major version change in most cases.
