@@ -46,7 +46,8 @@ Add proper Tree Model for `jackson-dataformat-xml` (instead, minor improvements 
 
 Although any improvement idea can become a JSTEP, one good source is [Major Design/Implementation Issues](Major-Design-Issues), which lists areas where current design limits implementation improvements.
 
-Also, "most-wanted" labeled issues are potential source:
+Also, "most-wanted" labeled issues are a potential source:
 
 * "Most Wanted" `jackson-databind` issues: https://github.com/FasterXML/jackson-databind/issues?q=is%3Aissue+is%3Aopen+label%3Amost-wanted
+   * Previously implemented Most-Wanted: https://github.com/FasterXML/jackson-databind/issues?q=is%3Aissue+label%3Amost-wanted+is%3Aclosed
 
