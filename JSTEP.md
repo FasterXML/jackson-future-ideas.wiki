@@ -23,10 +23,11 @@ Name tentatively chosen is "JSTEP" (Jackson STrategic Enhancement Proposal").
      * Main issue for streaming: [jackson-core#637](https://github.com/FasterXML/jackson-core/issues/637)
      * Related issue(s) for databind: [jackson-databind#2816](https://github.com/FasterXML/jackson-databind/issues/2816)
 
-Initially proposed, but discarded:
+Initially proposed, but not yet accepted:
 
 * Add proper Tree Model for `jackson-dataformat-xml` (instead, minor improvements to existing `JsonNode`, like auto-conversion of `ObjectNode` to `ArrayNode`
-    * Made obsolete (or at least less necessary) by 2.12 work to support implicit coercion of sequences into `ArrayNode` ([dataformat-xml#403](https://github.com/FasterXML/jackson-dataformat-xml/issues/403))
+    * Made bit less necessary by 2.12 work to support implicit coercion of sequences into `ArrayNode` ([dataformat-xml#403](https://github.com/FasterXML/jackson-dataformat-xml/issues/403))
+    * Other reasons still exist so this may yet be added
 
 ## Sources for new JSTEPs
 
