@@ -46,7 +46,6 @@ Active issues:
 
 * [#518](https://github.com/FasterXML/jackson-databind/issues/518): Sorting not working for "any properties" (NOTE: Serialization issue)
 * [#562](https://github.com/FasterXML/jackson-databind/issues/562): Any properties not usable via `@JsonCreator`
-* [#1142](https://github.com/FasterXML/jackson-databind/issues/1142): Support `@JsonIgnoreProperties` for "any setter"
 
 ## Other Significant (if not major) Issues
 
