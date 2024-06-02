@@ -20,7 +20,12 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-2019-02-10: first skeletal revision
+* 2024-06-02: update to indicate completion
+* 2019-02-10: first skeletal revision
+
+## Status
+
+Complete as of Jackson 2.18
 
 ## Background
 
@@ -59,12 +64,13 @@ We should probably do something in-between, to try to balance convenience of upg
 Here are currently proposed changes to naming:
 
 * Streaming:
-    * `JsonProcessingException` -> deprecate (or remove?)
+    * `JsonProcessingException` -> replace with `JacksonException`
+         * `JacksonException` backported in 2.12 as the direct parent type of `JsonProcessingException`
     * `JsonParseException` -> `StreamReadException`
     * `JsonGenerationException` -> `StreamWriteException`
 * Databind:
-    * `JsonMappingException` -> deprecate (or remove?)
-    * replace with `DatabindException`
+    * `JsonMappingException` -> replace with `DatabindException`
+        * `DatabindException` backported in 2.12 as the direct parent type of `JsonMappingException`
 
 ### Open Issues
 
