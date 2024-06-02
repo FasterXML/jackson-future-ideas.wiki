@@ -45,7 +45,3 @@ Add proper Tree Model for `jackson-dataformat-xml` (instead, minor improvements 
 ## Sources for new JSTEPs
 
 Although any improvement idea can become a JSTEP, one good source is [Major Design Issues](Major-Design-Issues), which lists areas where current design limits implementation improvements.
-
-## Other
-
-More generic of Jackson 3 changes are improvement ideas are listed on [Jackson3 Changes](Jackson3+Changes) page; this is an older page also including some of changes already made.
