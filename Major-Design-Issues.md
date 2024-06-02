@@ -29,8 +29,6 @@ Specific problems include:
 
 Active issues:
 
-* [#171](https://github.com/FasterXML/jackson-databind/issues/171): Won't work with Maps
-* [#383](https://github.com/FasterXML/jackson-databind/issues/383): Recursive unwrapped
 * [#385](https://github.com/FasterXML/jackson-databind/issues/385): Renaming
 * [#650](https://github.com/FasterXML/jackson-databind/issues/650): Unknown properties missed with Unwrapped
 * [#917](https://github.com/FasterXML/jackson-databind/issues/917): Unable to have two @JsonUnwrapped annotated object of same type within one constructor
