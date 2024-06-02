@@ -2,7 +2,7 @@
 
 ------
 
-# Jackson 3 default setting, behavior changes
+# Jackson 3 default settings, behavior changes
 
 ## Author
 
