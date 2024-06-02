@@ -7,14 +7,13 @@ Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") 
 
 ## Implemented JSTEPS
 
-* Replace checked `JsonProcessingException` with unchecked `JacksonException`: [JSTEP-4](JSTEP-4)
+* [JSTEP-4](JSTEP-4): Replace checked `JsonProcessingException` with unchecked `JacksonException`
 
 ## Proposed JSTEPs
 
 1. Major version upgrade details: [JSTEP-1](JSTEP-1)
 2. Jackson 3 default setting, behavior changes: [JSTEP-2](JSTEP-2)
 3. `JsonNode` improvements [JSTEP-3](JSTEP-3)
-4. Replace checked JsonProcessingException with unchecked JacksonException [JSTEP-4](JSTEP-4) (completed!)
 5. Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time: [JSTEP-5](JSTEP-5)
 6. Jackson 3 Big Renaming of Core Entities: [JSTEP-6](JSTEP-6)
 7. More modular on/off "Feature"s beyond existing mapper/ser/deser: [JSTEP-7](JSTEP-7)
