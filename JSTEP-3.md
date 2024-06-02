@@ -12,13 +12,10 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-* 2019-01-26: first skeletal revision
-* 2019-02-10: copy existing plan over from earlier wiki page, with minimal edits
-* 2019-09-10: Update wrt work on [databind#2237](https://github.com/FasterXML/jackson-databind/issues/2237)
-* 2021-10-11: Update potential `JsonNodeFeature`s
-* 2022-01-04: Add `ALLOW_ARRAY_MERGE`, `OBJECT_MERGE` `JsonNodeFeature`s.
-* 2022-01-16: Add links to [JSTEP-7](JSTEP-7) (new `JsonNodeFeature` as one of `DataTypeFeature`s)
 * 2024-06-02: Remove details of `JsonNodeFeature`
+* 2022-01-16: Add links to [JSTEP-7](JSTEP-7) (new `JsonNodeFeature` as one of `DataTypeFeature`s)
+* 2022-01-04: Add `ALLOW_ARRAY_MERGE`, `OBJECT_MERGE` `JsonNodeFeature`s.
+* 2019-01-26: first skeletal revision
 
 ## Background
 
