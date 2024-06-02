@@ -13,6 +13,10 @@ Tatu Saloranta (@cowtowncoder)
 * 2019-02-09: minor touchup
 * 2019-01-26: first revision
 
+## Status
+
+Mostly complete as of Jackson 2.18
+
 ## TL; DNR;
 
 The basic proposal is that for Jackson 3, we will change
