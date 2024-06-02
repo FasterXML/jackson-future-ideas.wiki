@@ -1,6 +1,8 @@
 (Back to [JSTEP](JSTEP) page)
 
-# `JsonNode` improvements (for Jackson 3, some in 2.x)
+-----
+
+# JSTEP-3: `JsonNode` improvements (for Jackson 3, some in 2.x)
 
 Related change issues: [fill me in]
 
@@ -27,42 +29,8 @@ With 3.0 we have a perfect opportunity to further improve `JsonNode` API, as wel
 
 As of Jackson 2.x, only some of `DeserializationFeature`s (and few if any `SerializationFeature`s) affect handling of `JsonNode`. This is due to most of them being POJO-centric, as `JsonNode` is meant to be faithful representation of JSON that was read, or is to be written out, with few changes.
 
-But users do have legitimate need/desire to make SOME changes. It's just that these changes are not necessarily aligned with changes to POJO handling.
-
-With that, I suggest addition of...
-
-### `JsonNodeFeature`
-
-NOTE: being moved under [JSTEP-7](JSTEP-7) -- will be removed from here soon (as of 2022-01-16).
-
-This would be enumeration like `DeserializationFeature` with choices like:
-
-* Null skipping:
-    * For `ObjectNode` properties:
-        * READ_NULL_PROPERTIES (default: true) -- are `null` valued properties represented as `NullNode`s in resulting `ObjectNode` or skipped?
-       * WRITE_NULL_PROPERTIES (default: true) -- are `null` valued fields in `ObjectNode` written out as JSON or skipped?
-    * For `ArrayNode` elements:
-        * READ_NULL_ELEMENTS (default: true) -- are `null` elements in JSON arrays represented as `NullNode`s in resulting `ArrayNode` or skipped?
-        * WRITE_NULL_ELEMENTS (default: true) -- are `null` elements in `ArrayNode` written out as JSON or skipped?
-* Property sorting (Similar to `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY`, but for `ObjectNode`s)
-    * SORT_KEYS_ON_READ (default: false) - use `TreeMap` for `ObjectNode` when reading
-    * SORT_KEYS_ON_WRITE (default: false) - dynamically check for `SortedMap`, construct intermediate `TreeMap`
-    * Could force use of `TreeMap` on reads; on writes probably need dynamically determine
-* CONVERT_POJOS_FULLY (default: ?) -- when converting values (mapper.convertValue(), treeToValue()), are opaque values contained in `POJONode`:
-     1. Serialized explicitly by matching serializer (true) -- which will essentially transform it into non-opaque value (like Map, List etc)
-     2. Written out as "writePOJO", which in case of `TokenBuffer` will retain opaque value exactly as is
-* Coercion/Leniency: while 2.12 added "Coercion Config", it does not work well with `JsonNode`. So how about:
-    * LENIENT_SCALAR_CONVERSION (default: false?): do we allow more speculative coercion, like `boolean` from `int` (zero -> false, otherwise true)
-    * or, maybe better yet: `ALLOW_LENIENT_NUMBERS`, `ALLOW_LENIENT_BOOLEANS` etc? We can afford granularity
-* Numeric, floating-point/decimal
-    * TRIM_DECIMAL_TRAILING_ZEROES (default: true in 2.x; false for 3.x?): do we force dropping of trailing zeroes for `BigDecimal` valued nodes?
-        * Note: hard-coded in `JsonNodeFactory` currently, should not be
-    * Something about forcing use of `BigDecimal`? There is `DeserializationFeature.USE_BIG_DECIMAL_FOR_FLOATS` already, but should we have something separate?
-* Merging: instead of relying on `configOverrides`, allow preventing merging
-    * ALLOW_ARRAY_MERGE (default: true)
-    * ALLOW_OBJECT_MERGE (default: true)
-
-One thing to note is that while there could be `NodeReadFeature`/`NodeWriteFeature`, I think set of values we need is small enough, and things closely related so that it makes more sense to have just one set. It is also bit easier to implement.
+But users do have legitimate need/desire to make some changes. It's just that these changes are not necessarily aligned with changes to POJO handling. For this reason, [Jackson 2.14](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.14) added `JsonNodeFeature` for configurability.
+More detail found under [JSTEP-7](JSTEP-7).
 
 ## Changes: Exception reporting
 
