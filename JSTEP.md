@@ -19,15 +19,28 @@ Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") 
 6. Jackson 3 Big Renaming of Core Entities: [JSTEP-6](JSTEP-6)
 7. More modular on/off "Feature"s beyond existing mapper/ser/deser: [JSTEP-7](JSTEP-7)
      * Date/Time settings?
-8. Add some kind of processing limits for accepted input (max depth of nesting, number of keys per Object), to protected against DoS attacks. Similar to (for example), Woodstox' limits.
-     * Main issue for streaming: [jackson-core#637](https://github.com/FasterXML/jackson-core/issues/637)
-     * Related issue(s) for databind: [jackson-databind#2816](https://github.com/FasterXML/jackson-databind/issues/2816)
 
-Initially proposed, but not yet accepted:
+## JSTEPs considered
 
-* Add proper Tree Model for `jackson-dataformat-xml` (instead, minor improvements to existing `JsonNode`, like auto-conversion of `ObjectNode` to `ArrayNode`
-    * Made bit less necessary by 2.12 work to support implicit coercion of sequences into `ArrayNode` ([dataformat-xml#403](https://github.com/FasterXML/jackson-dataformat-xml/issues/403))
-    * Other reasons still exist so this may yet be added
+### Processing Limits
+
+Add some kind of processing limits for accepted input (max depth of nesting, number of keys per Object), to protected against DoS attacks. Similar to (for example), Woodstox' limits.
+
+This was actually implemented without writing separate JSTEP entry; initial work for [Jackson 2.15](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15).
+Relevant initial issues include:
+
+* Main issue for streaming: [jackson-core#637](https://github.com/FasterXML/jackson-core/issues/637)
+    * [jackson-core#815](https://github.com/FasterXML/jackson-core/issues/815): Maximum Number Token length for parsing
+    * [jackson-core#863](https://github.com/FasterXML/jackson-core/issues/864): Maximum String Token length for parsing
+    * [jackson-core#943](https://github.com/FasterXML/jackson-core/issues/943): Maximum Input nesting depth
+* Related issue(s) for databind: [jackson-databind#2816](https://github.com/FasterXML/jackson-databind/issues/2816)
+
+### Separate Tree Model for `jackson-dataformat-xml`
+
+Add proper Tree Model for `jackson-dataformat-xml` (instead, minor improvements to existing `JsonNode`, like auto-conversion of `ObjectNode` to `ArrayNode`
+
+* Made bit less necessary by 2.12 work to support implicit coercion of sequences into `ArrayNode` ([dataformat-xml#403](https://github.com/FasterXML/jackson-dataformat-xml/issues/403))
+* Other reasons still exist so this may yet be added
 
 ## Sources for new JSTEPs
 
