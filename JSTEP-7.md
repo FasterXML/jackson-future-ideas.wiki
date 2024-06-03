@@ -89,17 +89,17 @@ So, to summarize:
 
 ### `EnumFeature`
 
-`EnumFeature` was added in [Jackson 2.15](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15)
+`EnumFeature` was added in [Jackson 2.15](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15).
+Features implemented so far are:
 
-* [DB#2536](https://github.com/FasterXML/jackson-databind/issues/2536): Add `EnumFeature.READ_ENUM_KEYS_USING_INDEX` to work with existing "WRITE_ENUM_KEYS_USING_INDEX"
-* [DB#3053](https://github.com/FasterXML/jackson-databind/issues/3053): Allow serializing enums to lowercase (`EnumFeature.WRITE_ENUMS_TO_LOWERCASE`)
+* [DB#2536](https://github.com/FasterXML/jackson-databind/issues/2536): Add `EnumFeature.READ_ENUM_KEYS_USING_INDEX` to work with existing "WRITE_ENUM_KEYS_USING_INDEX" (2.15)
+* [DB#3053](https://github.com/FasterXML/jackson-databind/issues/3053): Allow serializing enums to lowercase (`EnumFeature.WRITE_ENUMS_TO_LOWERCASE`) (2.15)
 
 ### `JsonNodeFeature`
 
 `JsonNodeFeature` was added in [Jackson 2.14](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.14)
 This feature is cleaved off of [JSTEP-3](JSTEP-3) and is the one closest to actual implementation.
-
-Implemented features are:
+Features implemented so far are:
 
 * Null skipping:
     * For `ObjectNode` properties:
