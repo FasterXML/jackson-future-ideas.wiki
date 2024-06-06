@@ -95,6 +95,8 @@ Other changes, potential:
 
 Changes to defaults:
 
+* (Not finalized yet) `WRITE_ENUMS_USING_TO_STRING`: default to `true` (As to keep symmetry between its `DeserializationFeature.READ_ENUMS_USING_TO_STRING` counter part)
+    * To be discussed 
 * `FAIL_ON_EMPTY_BEANS`: default to `false`
 * Writing date/time values as ISO-8601 Strings instead of (Java style) timestamps
     * `WRITE_DATES_AS_TIMESTAMPS`: change default to `false` to serialize as ISO-8601 String
