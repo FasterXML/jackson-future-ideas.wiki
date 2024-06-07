@@ -78,7 +78,10 @@ And defaults to following features are considered for change:
 
 ### `DeserializationFeature`
 
-Changes to defaults:
+Changes to defaults completed:
+
+
+Changes to defaults proposed:
 
 * `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`)
     * [databind#4566](https://github.com/FasterXML/jackson-databind/pull/4566)
@@ -95,7 +98,10 @@ Other changes, potential:
 
 ### `SerializationFeature`
 
-Changes to defaults:
+Changes to defaults completed:
+
+
+Changes to defaults proposed:
 
 * (To-be-discussed) `WRITE_ENUMS_USING_TO_STRING`: default to `true` (As to keep symmetry between its `DeserializationFeature.READ_ENUMS_USING_TO_STRING` counter part)
     * [databind#4567](https://github.com/FasterXML/jackson-databind/pull/4567)
@@ -112,6 +118,12 @@ Other changes, potential:
     * `WRITE_xxx_as_yyy`
 
 ## Changes to Date/Time defaults
+
+Changes to defaults completed:
+
+- none yet
+
+Changes to defaults proposed:
 
 * Disable `lenient` setting (that is: default to "strict")
 * Check defaults of date/time handling
