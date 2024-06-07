@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2024-06-06: `DeserializationFeature.READ_ENUMS_USING_TO_STRING` default changed
 * 2024-05-31: `MapperFeature.ALLOW_FINAL_FIELDS_AS_MUTATORS` default changed
 * 2024-03-01: minor update on default changes
 * 2022-09-18: add proposed default change to Date/Times-as-timestamps `DeserializationFeature`s
@@ -23,11 +24,7 @@ Work-in-progress as of Jackson 2.18 (and will remain until 3.0.0 release)
 
 During Jackson 2.x development, certain default settings have proven either problematic by development team, or non-intuitive/non-optimal by users: latter indicated both by filed issues and comments on mailing list discussions. Since default settings and behavior are important part of the public API, changes have had to wait until major version change in most cases.
 
-This document details proposed/planned changes.
-
-## Prior Work
-
-Note that at the time of writing (February 2019), some of the work has already been done. Attempt is made to include such changes in this plan as if work was being planned, even if initial changes have been made.
+This document details proposed/planned as well as implemented changes.
 
 ## Changes to `jackson-core` defaults
 
@@ -78,13 +75,12 @@ And defaults to following features are considered for change:
 
 ### `DeserializationFeature`
 
-Changes to defaults completed:
+Changes completed:
 
+* `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`) [databind#4566](https://github.com/FasterXML/jackson-databind/pull/4566)
 
-Changes to defaults proposed:
+Changes proposed:
 
-* `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`)
-    * [databind#4566](https://github.com/FasterXML/jackson-databind/pull/4566)
 * `FAIL_ON_UNKNOWN_PROPERTIES`: default to `false`? (TOP REQUEST by users)
     * [See databind discussion](https://github.com/FasterXML/jackson-databind/issues/493)
 * `FAIL_ON_UNEXPECTED_VIEW_PROPERTIES`: default to `true` (as per [databind#437](https://github.com/FasterXML/jackson-databind/issues/437))
