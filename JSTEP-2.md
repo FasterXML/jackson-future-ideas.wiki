@@ -34,7 +34,7 @@ No changes
 
 ### `JsonWriteFeature`
 
-* `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` now defaults to `true`
+* `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` now defaults to `true` (see [core#1200](https://github.com/FasterXML/jackson-core/issues/1200))
 
 ### `StreamReadConstraints`
 
