@@ -68,10 +68,8 @@ And defaults to following features have been changed:
     * [databind#4552](https://github.com/FasterXML/jackson-databind/issues/4552)
 * `USE_GETTERS_AS_SETTERS`: default to `false` -- earlier default was based on JAXB but is quite confusing for users
     * [databind#1916](https://github.com/FasterXML/jackson-databind/issues/1916)
-
-And defaults to following features are considered for change:
-
 * `SORT_PROPERTIES_ALPHABETICALLY`: default to `true` (`false` really doesn't make much sense since it is unstable, and arbitrary based on JVM/JDK)
+    * [databind#4572](https://github.com/FasterXML/jackson-databind/pull/4572)
 
 ### `DeserializationFeature`
 
