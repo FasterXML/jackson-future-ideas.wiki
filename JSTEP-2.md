@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2024-07-20: `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default changed
 * 2024-06-06: `DeserializationFeature.READ_ENUMS_USING_TO_STRING`, `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` defaults changed
 * 2024-05-31: `MapperFeature.ALLOW_FINAL_FIELDS_AS_MUTATORS` default changed
 * 2024-03-01: minor update on default changes
@@ -75,9 +76,9 @@ And defaults to following features have been changed:
 
 Changes completed:
 
-* `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`) [databind#4566](https://github.com/FasterXML/jackson-databind/pull/4566)
-* `FAIL_ON_UNKNOWN_PROPERTIES`: default to `false` (TOP REQUEST by users) [databind#493](https://github.com/FasterXML/jackson-databind/issues/493)
 * `FAIL_ON_UNEXPECTED_VIEW_PROPERTIES`: default to `true` (as per [databind#437](https://github.com/FasterXML/jackson-databind/issues/437))
+* `FAIL_ON_UNKNOWN_PROPERTIES`: default to `false` (TOP REQUEST by users) [databind#493](https://github.com/FasterXML/jackson-databind/issues/493)
+* `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`) [databind#4566](https://github.com/FasterXML/jackson-databind/pull/4566)
 
 Changes proposed:
 
