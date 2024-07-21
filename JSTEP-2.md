@@ -10,7 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-* 2024-07-20: `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default changed
+* 2024-07-21: `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default changed
 * 2024-06-06: `DeserializationFeature.READ_ENUMS_USING_TO_STRING`, `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` defaults changed
 * 2024-05-31: `MapperFeature.ALLOW_FINAL_FIELDS_AS_MUTATORS` default changed
 * 2024-03-01: minor update on default changes
