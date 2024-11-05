@@ -96,6 +96,7 @@ Other changes, potential:
 Changes completed:
 
 * `WRITE_ENUMS_USING_TO_STRING`: default to `true` (to keep symmetry between its `DeserializationFeature.READ_ENUMS_USING_TO_STRING` counterpart) [databind#4567](https://github.com/FasterXML/jackson-databind/pull/4567)
+* `FAIL_ON_ORDER_MAP_BY_INCOMPARABLE_KEY` : was added in 2.19. Changed default in 3.0 via [databind#4781](https://github.com/FasterXML/jackson-databind/pull/4781)
 
 Changes proposed:
 
