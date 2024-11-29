@@ -41,17 +41,14 @@ Note that this page does NOT contain "Big Ideas" for Jackson 3.0: these are cove
 * 26-Sep-2019, tatu: `2.10.0` (final) released: clear up "recently completed" entries
 * 29-Oct-2018, tatu: Create the initial version
 
-## When will 2.18 and 3.0 be out?
+## When will 2.19 and 3.0 be out?
 
-Over time the goal of getting 3.0 out has been moving along with 2.x work. There is but one remaining thing
-that is needed before 3.0 can become reality:
-
-1. Do the Major Property Introspection rewrite (also important for Record support)
+Over time the goal of getting 3.0 out has been moving along with 2.x work.
+Now that Jackson 2.18 is out and FINALLY did teh Major Property Introspection rewrite, we can and need to focus again on making 3.0 a near future thing.
 
 With that, the hope is that:
 
-* 2.18: Release candidate (at least) in June 2024
-* 3.0: limited progress during Q2/2025, but ideally 3.0.0-rc1 out before end of 2024
+* 3.0: limited progress during Q3/2024, so far in Q4/2024, but ideally 3.0.0-rc1 out during Q1 2025. Maybe even by end of January 2025
 
 ## Immediate tasks to be scheduled
 
@@ -69,7 +66,6 @@ With that, the hope is that:
 ## On-going 3.0 work
 
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3561 -- Add `DeserializationContext` for `set()` etc methods
-* (core) https://github.com/FasterXML/jackson-core/issues/668 -- Move `Reference` down to `JacksonException`
 * Renaming:
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3043 --  `SerializerProvider` -> `SerializationContext`
     * `JsonLocation` -> `TokenStreamLocation` (core)
@@ -88,7 +84,6 @@ With that, the hope is that:
     * (streaming) https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing, multiple dots
 * Databind
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
-        * Likely requires JsonCreator introspection rewrite
 * Avro
     * (PR) (avro): https://github.com/FasterXML/jackson-dataformats-binary/pull/133 -- Logical types
     * (avro) https://github.com/FasterXML/jackson-dataformats-binary/issues/164 -- reader/writer schema, union
