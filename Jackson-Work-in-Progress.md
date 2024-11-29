@@ -64,7 +64,6 @@ With that, the hope is that:
 
 * (Java 8) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
     * Has failing test case
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3251 -- Generic class with generic field of runtime type Double is deserialized as BigDecimal when used with @JsonTypeInfo and JsonTypeInfo.As.EXISTING_PROPERTY
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3355 -- Deserialization, order of `@JsonIgnoreProperties`
 
 ## On-going 3.0 work
