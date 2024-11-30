@@ -42,7 +42,7 @@ Here are issues created for work on this JSTEP, by format module:
 * CSV:
 * Ion: [dataformats-binary#526](https://github.com/FasterXML/jackson-dataformats-binary/issues/526)
 * Properties:
-* Protobuf:
+* Protobuf: No features, nothing to do
 * Smile:
 * TOML:
 * XML:
