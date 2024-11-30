@@ -39,10 +39,10 @@ Here are issues created for work on this JSTEP, by format module:
 
 * Avro: [dataformats-binary#522](https://github.com/FasterXML/jackson-dataformats-binary/issues/522)
 * CBOR: [dataformats-binary#524](https://github.com/FasterXML/jackson-dataformats-binary/issues/524)
-* CSV:
+* CSV: [dataformats-text#510](https://github.com/FasterXML/jackson-dataformats-text/issues/510)
 * Ion: [dataformats-binary#526](https://github.com/FasterXML/jackson-dataformats-binary/issues/526)
-* Properties:
-* Protobuf: No features, nothing to do
+* Properties: No read/write features, nothing to do
+* Protobuf: No read/write features, nothing to do
 * Smile: [dataformats-binary#528](https://github.com/FasterXML/jackson-dataformats-binary/issues/528)
 * TOML:
 * XML: [dataformat-xml#687](https://github.com/FasterXML/jackson-dataformat-xml/issues/687)
