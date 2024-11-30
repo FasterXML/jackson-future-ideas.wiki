@@ -24,12 +24,12 @@ Similarly there are things that are referred using different terms in places. Fo
 
 * Name used for key/value pairs of content Object Values (like JSON Objects in JSON input) are variously known as "properties" (mostly in databind) and "fields" (often in streaming core package).
 * Term "Object" may refer to content Object Values (JSON Objects) and its in-memory representations (`ObjectNode` of Tree Model); but also to Java Objects. But Java Objects also also known as "POJOs" and "Beans" in other cases (in databind, mostly).
-* For databind, there is `DeserializationContext` for deserialization (reading Java Values out of token streams): but serialization side has `SerializerProvider` for similar context object
+* For databind, there was `DeserializationContext` for deserialization (reading Java Values out of token streams): but serialization side had `SerializerProvider` for similar context object
 
 Although there has been progress over Jackson 2.x development cycle -- new abstractions, entities, methods, tend to be named with less issues -- backwards-compatibility prevents renaming in most cases.
 
 But now that we are planning a major version, it is possible to make compatibility-breaking changes.
-Benefits of such renaming need to be balanced with the added effort for developers; benefits of more consistent and less-misleading naming over drawbacks for more changes when making necessary changes (code will require some amount of changes for 3.x even without any renamings).
+Benefits of such renaming need to be balanced with the added effort for developers; benefits of more consistent and less-misleading naming over drawbacks for more changes when making necessary changes (code will require some amount of changes for 3.x even without any renaming).
 
 ## General Goals
 
