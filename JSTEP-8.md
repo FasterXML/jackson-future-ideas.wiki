@@ -8,11 +8,11 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-* 2024-11-20: first version
+* 2024-11-20: first and definitive version
 
 ## Status
 
-Work-in-progress as of November 2024 (2.18.2)
+Work completed on 2024-11-20.
 
 ## Overview
 
@@ -46,4 +46,4 @@ Here are issues created for work on this JSTEP, by format module:
 * Smile: [dataformats-binary#528](https://github.com/FasterXML/jackson-dataformats-binary/issues/528)
 * TOML: Already using "new style" read/write features, nothing to do
 * XML: [dataformat-xml#687](https://github.com/FasterXML/jackson-dataformat-xml/issues/687)
-* YAML:
+* YAML: [dataformats-text#512](https://github.com/FasterXML/jackson-dataformats-text/issues/512)
