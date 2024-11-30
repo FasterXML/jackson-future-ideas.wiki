@@ -19,6 +19,7 @@ Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") 
 6. Jackson 3 Big Renaming of Core Entities: [JSTEP-6](JSTEP-6)
 7. More modular on/off "Feature"s beyond existing mapper/ser/deser: [JSTEP-7](JSTEP-7)
      * Date/Time settings?
+8. Jackson 3 renaming of format-specific Read/Write features [JSTEP-8](JSTEP-8)
 
 ## JSTEPs considered
 
