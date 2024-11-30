@@ -132,10 +132,11 @@ Renamed Entities (in `com.fasterxml.jackson.databind` unless otherwise stated):
 Renamed Exceptions (see [JSTEP-4](JSTEP-4) for details)
 
 * `JsonMappingException` -> `DatabindException` [#2828](../../jackson-databind/issues/2828)
+* `SerializerProvider` -> `SerializationContext` [#3043](../../jackson-databind/issues/3043)
 
 Entity renaming work considered:
 
-* `SerializerProvider` -> `SerializationContext` [#3043](../../jackson-databind/issues/3043)
+* none left!
 
 No plans to rename:
 
