@@ -43,7 +43,7 @@ Here are issues created for work on this JSTEP, by format module:
 * Ion: [dataformats-binary#526](https://github.com/FasterXML/jackson-dataformats-binary/issues/526)
 * Properties:
 * Protobuf: No features, nothing to do
-* Smile:
+* Smile: [dataformats-binary#528](https://github.com/FasterXML/jackson-dataformats-binary/issues/528)
 * TOML:
-* XML:
+* XML: [dataformat-xml#687](https://github.com/FasterXML/jackson-dataformat-xml/issues/687)
 * YAML:
