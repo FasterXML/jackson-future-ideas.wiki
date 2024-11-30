@@ -17,7 +17,7 @@ Some of JSTEPs are probably completed, but there is small chance changes or foll
 
 * [JSTEP-2](JSTEP-2): Jackson 3 default setting, behavior changes -- a lot has been done, some work may remain (Jackson 3.0)
 * [JSTEP-6](JSTEP-6): Jackson 3 Big Renaming of Core Entities
-* [JSTEP-7](JSTEP-7)P More modular on/off "Feature"s beyond existing mapper/ser/deser (Jackson 2.x)
+* [JSTEP-7](JSTEP-7): More modular on/off "Feature"s beyond existing mapper/ser/deser (Jackson 2.x)
 
 ## Proposed JSTEPs
 
