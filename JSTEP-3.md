@@ -116,7 +116,8 @@ Is there need for casting with something like
 
 ## Changes: Misc added in 2.10
 
-* `JsonNode.toString()` will guarantee valid JSON output (assuming default vanilla `ObjectMapper` settings) * `JsonNode.isEmpty()` works as alias for idiom `size() == 0`
+* `JsonNode.toString()` will guarantee valid JSON output (assuming default vanilla `ObjectMapper` settings)
+ * `JsonNode.isEmpty()` works as alias for idiom `size() == 0`
 
 ## Changes: "required" methods (added in 2.10)
 
