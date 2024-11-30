@@ -40,7 +40,7 @@ Here are issues created for work on this JSTEP, by format module:
 * Avro: [dataformats-binary#522](https://github.com/FasterXML/jackson-dataformats-binary/issues/522)
 * CBOR: [dataformats-binary#524](https://github.com/FasterXML/jackson-dataformats-binary/issues/524)
 * CSV:
-* Ion:
+* Ion: [dataformats-binary#526](https://github.com/FasterXML/jackson-dataformats-binary/issues/526)
 * Properties:
 * Protobuf:
 * Smile:
