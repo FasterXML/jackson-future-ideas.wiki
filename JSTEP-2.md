@@ -80,10 +80,6 @@ Changes completed:
 * `FAIL_ON_UNKNOWN_PROPERTIES`: default to `false` (TOP REQUEST by users) [databind#493](https://github.com/FasterXML/jackson-databind/issues/493)
 * `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`) [databind#4566](https://github.com/FasterXML/jackson-databind/pull/4566)
 
-Changes proposed:
-
-* <placeholder>
-
 Other changes, potential:
 
 * Although all features still make sense, would make sense to try to combine some, and/or create new type of configuration to use instead of feature -- for example
