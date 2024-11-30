@@ -18,7 +18,7 @@ Work-in-progress as of Jackson 2.18 (and will remain until 3.0.0 release)
 
 ## Overview
 
-Due to historical reasons, naming of entities, methods and fields in Jackson is in places inconsistent and/or misleading. For example: since the original Jackson 1.0 only worked on JSON, term "Json" is included in many entity names, and even if Databind package is completely format-agnostic, naming there would suggest that things are very Json-centric.
+Due to historical reasons, naming of entities, methods and fields in Jackson is in places inconsistent and/or misleading. For example: since the original Jackson 1.0 only worked on JSON, term "Json" is included in many entity names, and even if Databind package is completely format-agnostic, naming there would suggest that things are very JSON-centric.
 
 Similarly there are things that are referred using different terms in places. For example:
 
