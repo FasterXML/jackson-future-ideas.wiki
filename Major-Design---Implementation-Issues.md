@@ -34,13 +34,13 @@ Active issues:
 * [#917](https://github.com/FasterXML/jackson-databind/issues/917): Unable to have two @JsonUnwrapped annotated object of same type within one constructor
 * [#1176](https://github.com/FasterXML/jackson-databind/issues/1176): Incorrect deserialization of inner object when using `@JsonUnwrapped`, with duplicate property
 
-
 ## Any Properties (`@JsonAnyGetter`, `@JsonAnySetter`)
 
 Currently "any properties" do not work nicely with:
 
 * Unwrapped handling (since these overlap in a way)
-* Creator properties: it is not possible to pass any properties via Creators. This should not be fundamentally impossible or difficult, just not implemented
+* (DONE) Creator properties: it is not possible to pass any properties via Creators. This should not be fundamentally impossible or difficult, just not implemented
+    * NOTE: this ^^^ is solved via https://github.com/FasterXML/jackson-databind/issues/1467
 
 Active issues:
 
