@@ -8,6 +8,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2024-11-20: updated with the current state
 * 2024-06-02: updated with the current state
 * 2021-02-05: create first version based on existing changes
 
