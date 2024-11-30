@@ -88,26 +88,28 @@ Renamed Exceptions (see [JSTEP-4](JSTEP-4) for details)
 
 Method/field name changes:
 
-* `JsonParser`
-    * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
-    * replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()` [core#671](../../jackson-core/issues/671)
-    * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../../jackson-core/issues/674)
 * `JsonGenerator`
     * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
     * replace `JsonGenerator.writeObject()` (and related) with `writePOJO()` [core#673](../../jackson-core/issues/673)
     * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../../jackson-core/issues/674)
+* `JsonParser`
+    * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
+    * replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()` [core#671](../../jackson-core/issues/671)
+    * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../../jackson-core/issues/674)
+* `JsonLocation`: renamed as `TokenStreamLocation`[core#1364](../../jackson-core/issues/1364)
 * `JsonToken`: `JsonToken.FIELD_NAME` -> `JsonToken.PROPERTY_NAME` [core#670](../../jackson-core/issues/670)
 
 Entity renaming work considered:
 
 * `JsonEncoding`: May want to change, but there are questions about whether it'd be necessary to extend choice of encodings
-* `JsonLocation`: likely to get rename as `TokenStreamLocation`
-* `JsonParser`: possibly want to rename as `TokenStreamReader` OR `Token[Stream]Parser`
+* `JsonParser`: might want to rename as `TokenStreamReader` OR `Token[Stream]Parser`
     * Related: `JsonParserDelegate`, `FilteringParserDelegate`, `JsonParserSequence` -- get renamed if main class does
-    * Also likely to rename: `ParserBase`, `ParserMinimalBase`
-* `JsonGenerator`: possibly want to rename as `TokenStreamWriter` OR `Token[Stream]Generator`
+    * Might also want to rename: `ParserBase`, `ParserMinimalBase` (if Parser->Reader change made)
+    * Ultimately might be too intrusive, considering NOT renaming
+* `JsonGenerator`: might want to rename as `TokenStreamWriter` OR `Token[Stream]Generator`
     * Related: `JsonGeneratorDelegate`, `FilteringGeneratorDelegate` to be renamed if main class is
-    * Also likely to rename: `GeneratorBase`
+    * Might also want to rename: `GeneratorBase` (if Generator->Writer change made)
+    * Ultimately might be too intrusive, considering NOT renaming
 
 No plans to rename:
 
@@ -133,10 +135,6 @@ Renamed Exceptions (see [JSTEP-4](JSTEP-4) for details)
 
 * `JsonMappingException` -> `DatabindException` [#2828](../../jackson-databind/issues/2828)
 * `SerializerProvider` -> `SerializationContext` [#3043](../../jackson-databind/issues/3043)
-
-Entity renaming work considered:
-
-* none left!
 
 No plans to rename:
 
