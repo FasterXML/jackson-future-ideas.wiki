@@ -43,7 +43,7 @@ NOTE: for practical reasons, we will NOT change names of `jackson-annotations`; 
 ### Reduce use of "get"/"set" for metadata/handler-property access
 
 * Retain "get"/"set" when needed by serialization (by Jackson itself)
-    * For example, location object (currently `JsonLocation`)
+    * For example, location object (`TokenStreamLocation`)
 
 ### Unify, Clarify Terminology
 
