@@ -5,15 +5,22 @@ Not unlike IETF RFCs, but bit smaller documents.
 
 Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") and seems to work.
 
-## Implemented JSTEPS
+## Fully Implemented JSTEPs
 
 * [JSTEP-4](JSTEP-4): Replace checked `JsonProcessingException` with unchecked `JacksonException`
 * [JSTEP-8](JSTEP-8): Jackson 3 renaming of format-specific Read/Write features 
 
+## Mostly Implemented JSTEPs
+
+Some of JSTEPs are probably completed, but there is small chance changes or follow-up work might be needed
+
+* [JSTEP-1](JSTEP-1): Major Version 3.x High-level Upgrade Compatibility -- Maven, Java package renaming decided, implemented
+* [JSTEP-2](JSTEP-2): Jackson 3 default setting, behavior changes -- a lot has been done, some work may remain
+
 ## Proposed JSTEPs
 
-1. Major version upgrade details: [JSTEP-1](JSTEP-1)
-2. Jackson 3 default setting, behavior changes: [JSTEP-2](JSTEP-2)
+1. -- mostly completed --
+2. -- mostly completed --
 3. `JsonNode` improvements [JSTEP-3](JSTEP-3)
 4. -- completed --
 5. Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time: [JSTEP-5](JSTEP-5)
