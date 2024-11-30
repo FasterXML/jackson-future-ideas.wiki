@@ -7,15 +7,17 @@ Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") 
 
 ## Fully Implemented JSTEPs
 
-* [JSTEP-4](JSTEP-4): Replace checked `JsonProcessingException` with unchecked `JacksonException`
-* [JSTEP-8](JSTEP-8): Jackson 3 renaming of format-specific Read/Write features 
+* [JSTEP-4](JSTEP-4): Replace checked `JsonProcessingException` with unchecked `JacksonException` (Jackson 3.0)
+* [JSTEP-8](JSTEP-8): Jackson 3 renaming of format-specific Read/Write features (Jackson 3.0)
 
 ## Mostly Implemented JSTEPs
 
 Some of JSTEPs are probably completed, but there is small chance changes or follow-up work might be needed
 
-* [JSTEP-1](JSTEP-1): Major Version 3.x High-level Upgrade Compatibility -- Maven, Java package renaming decided, implemented
-* [JSTEP-2](JSTEP-2): Jackson 3 default setting, behavior changes -- a lot has been done, some work may remain
+* [JSTEP-1](JSTEP-1): Major Version 3.x High-level Upgrade Compatibility -- Maven, Java package renaming decided, implemented (Jackson 3.0) 
+* [JSTEP-2](JSTEP-2): Jackson 3 default setting, behavior changes -- a lot has been done, some work may remain (Jackson 3.0)
+* [JSTEP-6](JSTEP-6): Jackson 3 Big Renaming of Core Entities
+* [JSTEP-7](JSTEP-7)P More modular on/off "Feature"s beyond existing mapper/ser/deser (Jackson 2.x)
 
 ## Proposed JSTEPs
 
@@ -24,9 +26,8 @@ Some of JSTEPs are probably completed, but there is small chance changes or foll
 3. `JsonNode` improvements [JSTEP-3](JSTEP-3)
 4. -- completed --
 5. Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time: [JSTEP-5](JSTEP-5)
-6. Jackson 3 Big Renaming of Core Entities: [JSTEP-6](JSTEP-6)
-7. More modular on/off "Feature"s beyond existing mapper/ser/deser: [JSTEP-7](JSTEP-7)
-     * Date/Time settings?
+6. -- mostly completed --
+7. -- completed --
 8. -- completed --
 
 ## JSTEPs considered
