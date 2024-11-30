@@ -37,9 +37,10 @@ While there is no confusion on format-specific/general features outside of JSON 
 
 Here are issues created for work on this JSTEP, by format module:
 
-* Avro: [Avro#522](https://github.com/FasterXML/jackson-dataformats-binary/issues/522)
+* Avro: [dataformats-binary#522](https://github.com/FasterXML/jackson-dataformats-binary/issues/522)
 * CBOR:
 * CSV:
+* Ion:
 * Properties:
 * Protobuf:
 * Smile:
