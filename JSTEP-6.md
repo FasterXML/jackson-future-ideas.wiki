@@ -88,7 +88,7 @@ Renamed Exceptions (see [JSTEP-4](JSTEP-4) for details)
         * `JsonEOFException` -> `UnexpectedEndOfInputException` [core#663](../../jackson-core/issues/663)
     * `JsonGenerationException` -> `StreamWriteException`
 
-Entity renaming work considered:
+Entity renaming work still being considered:
 
 * `JsonEncoding`: May want to change, but there are questions about whether it'd be necessary to extend choice of encodings
 * `JsonParser`: might want to rename as `TokenStreamReader` OR `Token[Stream]Parser`
@@ -141,6 +141,10 @@ Renamed Exceptions (see [JSTEP-4](JSTEP-4) for details)
 
 * `JsonMappingException` -> `DatabindException` [#2828](../../jackson-databind/issues/2828)
 * `SerializerProvider` -> `SerializationContext` [#3043](../../jackson-databind/issues/3043)
+
+Entity renaming work still being considered:
+
+* Renaming `BeanPropertyWriter` and/or `SettableBeanProperty`: [future-ideas#70](../issues/70)
 
 No plans to rename:
 
