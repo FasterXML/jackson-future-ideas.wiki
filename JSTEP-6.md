@@ -74,6 +74,8 @@ Note that some changes to naming have been introduced earlier (methods added in 
 
 ### Streaming
 
+#### Entity renaming
+
 Renamed Entities (in `com.fasterxml.jackson.core` unless otherwise stated):
 
 * `JsonFactory` -> `TokenStreamFactory` (base class; there is actual `JsonFactory` but now in `com.fasterxml.jackson.core.json`)
@@ -85,19 +87,6 @@ Renamed Exceptions (see [JSTEP-4](JSTEP-4) for details)
     * `JsonParseException` -> `StreamReadException`
         * `JsonEOFException` -> `UnexpectedEndOfInputException` [core#663](../../jackson-core/issues/663)
     * `JsonGenerationException` -> `StreamWriteException`
-
-Method/field name changes:
-
-* `JsonGenerator`
-    * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
-    * replace `JsonGenerator.writeObject()` (and related) with `writePOJO()` [core#673](../../jackson-core/issues/673)
-    * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../../jackson-core/issues/674)
-* `JsonParser`
-    * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
-    * replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()` [core#671](../../jackson-core/issues/671)
-    * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../../jackson-core/issues/674)
-* `JsonLocation`: renamed as `TokenStreamLocation`[core#1364](../../jackson-core/issues/1364)
-* `JsonToken`: `JsonToken.FIELD_NAME` -> `JsonToken.PROPERTY_NAME` [core#670](../../jackson-core/issues/670)
 
 Entity renaming work considered:
 
@@ -119,7 +108,24 @@ No plans to rename:
 * `JsonpCharacterEscapes`: related to JSONP escaping, format-specific
 * `JsonStringEncoder`: specific to escaping of characters for JSON String values
 
+#### Method/field renaming
+
+Method/field name changes:
+
+* `JsonGenerator`
+    * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
+    * replace `JsonGenerator.writeObject()` (and related) with `writePOJO()` [core#673](../../jackson-core/issues/673)
+    * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../../jackson-core/issues/674)
+* `JsonParser`
+    * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
+    * replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()` [core#671](../../jackson-core/issues/671)
+    * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../../jackson-core/issues/674)
+* `JsonLocation`: renamed as `TokenStreamLocation`[core#1364](../../jackson-core/issues/1364)
+* `JsonToken`: `JsonToken.FIELD_NAME` -> `JsonToken.PROPERTY_NAME` [core#670](../../jackson-core/issues/670)
+
 ### Databind
+
+#### Entity renaming
 
 Renamed Entities (in `com.fasterxml.jackson.databind` unless otherwise stated):
 
@@ -142,3 +148,8 @@ No plans to rename:
 * `JsonNode` (and related): similarly too intrusive
 * `JsonSchema` (and related visitors): specific to JSON Schema so valid -- although these types may get deprecated altogether
 * `BeanDeserializerBuilder`/`BeanSerializerBuilder`: these are specific to Bean/POJO case and not just general value (de)serialization
+
+#### Field/method renaming
+
+* `AnnotationIntrospector`
+    * [databind#4818](../../jackson-databind/issues/4818): Rename `AnnotationIntrospector.findDefaultCreator()` as `findPreferredCreator()`
