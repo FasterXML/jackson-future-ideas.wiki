@@ -19,7 +19,7 @@ Some of JSTEPs are probably completed, but there is small chance changes or foll
 * [JSTEP-6](JSTEP-6): Jackson 3 Big Renaming of Core Entities
 * [JSTEP-7](JSTEP-7): More modular on/off "Feature"s beyond existing mapper/ser/deser (Jackson 2.x)
 
-## Proposed JSTEPs
+## All Proposed JSTEPs
 
 1. -- mostly completed --
 2. -- mostly completed --
@@ -29,6 +29,7 @@ Some of JSTEPs are probably completed, but there is small chance changes or foll
 6. -- mostly completed --
 7. -- completed --
 8. -- completed --
+9. [JSTEP-9](JSTEP-9): 2.x Modules Deprecated, Discontinued from Jackson 3.0
 
 ## JSTEPs considered
 
