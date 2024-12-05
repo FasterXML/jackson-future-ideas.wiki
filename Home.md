@@ -6,7 +6,7 @@ These include:
 
 And Uber-discussions:
 
-* [Path to Jackson 3.0.0-rc1](../discussions/72)
+* [Path to Jackson 3.0.0](../discussions/72)
 
 Out-of-date pages include:
 
