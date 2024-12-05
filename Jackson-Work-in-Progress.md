@@ -55,7 +55,6 @@ With that, the hope is that:
 ## To Evaluate
 
 * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/296 -- YAML anchor?
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3352 -- Records, "opens" access
 
 ### Possible work for 2.x, evaluate
 
@@ -65,10 +64,6 @@ With that, the hope is that:
 
 ## On-going 3.0 work
 
-* (databind) https://github.com/FasterXML/jackson-databind/issues/3561 -- Add `DeserializationContext` for `set()` etc methods
-* Renaming:
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/3043 --  `SerializerProvider` -> `SerializationContext`
-    * `JsonLocation` -> `TokenStreamLocation` (core)
 * (jax-rs) https://github.com/FasterXML/jackson-jaxrs-providers/issues/123 -- Remove JAXB dependency from all but XML provider
 
 ## Possible 2.x work still
@@ -122,9 +117,6 @@ With that, the hope is that:
 
 ## 2.x, Misc/non-Jackson
 
-* (jackson-datatypes-misc) https://github.com/FasterXML/jackson-datatypes-misc/issues/5 -- Consider adding `jackson-datatype-money` (NOT joda-money already added) on `jackson-datatypes-misc` for 2.18 or later
-    * (external) https://github.com/zalando/jackson-datatype-money/issues/224 -- original issue
-    * Waiting for PR
 * (classmate) https://github.com/FasterXML/java-classmate/issues/57 -- return type co-variance
 * (classmate) https://github.com/FasterXML/java-classmate/issues/50 -- Add a convenience method for the full set of types for a type
     * ^^^ PR https://github.com/FasterXML/java-classmate/pull/56
@@ -134,8 +126,6 @@ With that, the hope is that:
 ### 2.x / databind
 
 * PRs:
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/2951 -- Inverse access of `@JsonProperty(access=)` so it can work differently on server side and client side
-        * ^^^ PR: https://github.com/FasterXML/jackson-databind/pull/2966
 * Databind, important, "most wanted":
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2968 -- Deserialization of `@JsonTypeInfo` annotated type fails with missing type id even for explicit concrete subtypes
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2045 -- `@PreSerialize` / `@PostDeserialize` method annotations
@@ -163,7 +153,6 @@ Other
 ### 3.0
 
 * Finish partial rewrite of `JsonFormat.Shape` handling to support ALL changes (POJO to/from non-POJO), for types AND properties
-* https://github.com/FasterXML/jackson-databind/issues/2550: Rewrite Enum introspection via `AnnotationIntrospector`
 * https://github.com/FasterXML/jackson-core/issues/485: Add `vanilla` version for generators, to optimize handling
     * f.ex. one with no `PrettyPrinter`, using standard quoting
 * (databind) Introspection callbacks ("json schema"): simplify String-type callbacks etc
@@ -203,12 +192,6 @@ These entries have been evaluated but not solved (either worked without full sol
 
 ## Big Ideas
 
-Note: many Big Ideas now included on [JSTEP](JSTEP) page.
-
-But a scratchpad for stuff can be retained...
-
-* Add new `JsonToken` type for "Native Object Id Reference", mostly for YAML?
-
 ## Documentation
 
 (NOTE: need to include in some better way, but for now just need a place to add ideas)
@@ -229,9 +212,3 @@ Another dimension of things to work is... documentation.
         * Converting deserializer
 * Note: already blogged about
     * Simple "untyped" serialization with Guava ImmutableMap/ImmutableList: https://cowtowncoder.medium.com/casual-json-generation-with-jackson-191abfa1f7dc
-
------
-
-## Recently completed
-
-Moved to: https://github.com/cowtowncoder/MyOpenSourceDiary/wiki
