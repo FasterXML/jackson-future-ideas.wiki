@@ -58,8 +58,6 @@ With that, the hope is that:
 
 ### Possible work for 2.x, evaluate
 
-* (Java 8) https://github.com/FasterXML/jackson-modules-java8/issues/224 -- `DurationSerializer` & `JsonFormat.shape` handling
-    * Has failing test case
 * (databind) https://github.com/FasterXML/jackson-databind/issues/3355 -- Deserialization, order of `@JsonIgnoreProperties`
 
 ## On-going 3.0 work
