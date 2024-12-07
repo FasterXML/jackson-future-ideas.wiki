@@ -1,4 +1,6 @@
-NOTE: contents, discussion be moved to https://github.com/FasterXML/jackson3-dev -- this page NOT actively updated as of 24-Sep-2017.
+NOTE: contents, discussion be moved to -- https://github.com/FasterXML/jackson-future-ideas/discussions/72.
+
+**This page NOT actively updated as of December 2024**
 
 ------
 
@@ -6,7 +8,7 @@ NOTE: contents, discussion be moved to https://github.com/FasterXML/jackson3-dev
 
 ## JVM/JDK Compatibility
 
-* Jackson 3.x will like require and be based on Java 17 (2.17 requires Java 8)
+* Jackson 3.x will likely require and be based on Java 17 (2.18 requires Java 8)
 
 ## Structural
 
