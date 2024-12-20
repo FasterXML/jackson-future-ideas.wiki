@@ -56,12 +56,20 @@ This exception type should retain and expose information like:
 ### Removal
 
 * For `ContainerNode` (`ObjectNode`, `ArrayNode`):
-    * `removeNullValues()` (or: separate for object ("removeNullProperties()") vs array ("removeNullElements")?)
-    * `clear()` / `removeAll()` (remove all entries)
+    * `removeNulls()` (or longer `removeNullValues()`?)
+    * `removeEmpty()` (or `removeEmptyValues()`?)
+    * `removeIf(Predicate<? super JsonNode>)`
+    * `clear()` (or `removeAll()`?) (remove all entries)
 
 ### Traversal
 
 It should be possible to stream through both values (array elements, values of properties), and in case of `ObjectNode`, entries (name and value). Not sure what is the best Java 8 pattern to follow, perhaps take consumers?
+
+* For `ContainerNode` (`ObjectNode`, `ArrayNode`):
+    * Same as `Collection`:
+         * `stream()`
+         * `parallelStream()`
+         * `spliterator()`
 
 ### Transformation
 
