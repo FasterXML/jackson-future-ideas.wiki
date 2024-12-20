@@ -28,7 +28,7 @@ With 3.0 we have a perfect opportunity to further improve `JsonNode` API, as wel
 As of Jackson 2.x, only some of `DeserializationFeature`s (and few if any `SerializationFeature`s) affect handling of `JsonNode`. This is due to most of them being POJO-centric, as `JsonNode` is meant to be faithful representation of JSON that was read, or is to be written out, with few changes.
 
 But users do have legitimate need/desire to make some changes. It's just that these changes are not necessarily aligned with changes to POJO handling. For this reason, [Jackson 2.14](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.14) added `JsonNodeFeature` for configurability.
-More detail found under [JSTEP-7](JSTEP-7).
+More details in [JSTEP-7](JSTEP-7).
 
 ## Changes: Exception reporting
 
