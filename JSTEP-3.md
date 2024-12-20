@@ -112,8 +112,14 @@ as counterpart to `get()` / `path()`, which would return `Optional<JsonNode>`.
 
 Is there need for casting with something like
 
-* `asObject()`? (requires forward-ref to subtype, not really optimal -- although could maybe use local type bound of `<T extends JsonNode> -- need to test)
+* `asObject()`? (requires forward-ref to subtype, not really optimal -- although could maybe use local type bound of `<T extends JsonNode>` -- need to test)
 * similarly, `asArray()`?
+
+But note we may well also want:
+
+* `asArray()` could, instead mean "if `ArrayNode` return as-is -- if not, wrap as 1-element `ArrayNode`"...
+    * But what would become of `MissingNode`? Empty array?
+    * Would we rather want `getAsArray(String | int)` accessors?
 
 ## Changes: Misc other
 
@@ -126,7 +132,7 @@ Is there need for casting with something like
 ## Changes: Misc added in 2.10
 
 * `JsonNode.toString()` will guarantee valid JSON output (assuming default vanilla `ObjectMapper` settings)
- * `JsonNode.isEmpty()` works as alias for idiom `size() == 0`
+    * `JsonNode.isEmpty()` works as alias for idiom `size() == 0`
 
 ## Changes: "required" methods (added in 2.10)
 
