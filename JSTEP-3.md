@@ -12,6 +12,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2024-12-19: Minor additions
 * 2024-06-02: Remove details of `JsonNodeFeature`
 * 2022-01-16: Add links to [JSTEP-7](JSTEP-7) (new `JsonNodeFeature` as one of `DataTypeFeature`s)
 * 2022-01-04: Add `ALLOW_ARRAY_MERGE`, `OBJECT_MERGE` `JsonNodeFeature`s.
@@ -32,12 +33,12 @@ More details in [JSTEP-7](JSTEP-7).
 
 ## Changes: Exception reporting
 
-With 3.0, `JsonProcessingException` becomes unchecked (see [JSTEP-4](JSTEP-4))
+With 3.0, `JacksonException` becomes unchecked (see [JSTEP-4](JSTEP-4))
 
 This is relevant for `JsonNode`, too, since we can start throwing formal Jackson exceptions, without having to declare them separately for all (or just some) accessors.
 This is relevant for a few entries here:
 
-* `JsonNode.toString()` can pass any exceptions for real serialization as-is, with no additional wrapping
+* `JsonNode.toString()` can pass any exceptions from real serialization as-is, with no additional wrapping
 
 However: I think it also makes sense to introduce at least one new Jackson exception type, like:
 
@@ -67,9 +68,9 @@ It should be possible to stream through both values (array elements, values of p
 
 * For `ContainerNode` (`ObjectNode`, `ArrayNode`):
     * Same as `Collection`:
-         * `stream()`
-         * `parallelStream()`
-         * `spliterator()`
+         * `valueStream()`
+         * `parallelValueStream()`
+         * `valueSpliterator()`
 
 ### Transformation
 
@@ -85,12 +86,12 @@ As of 2.x, there are a few accessors for type like, say, `int`:
 * `asInt()`: same as `asInt(0)`
 * `asInt(int defaultValue`): return `int` value from `JsonToken.VALUE_NUMBER_INT` (if within value range) OR if coercible (from `double` or `String`); otherwise return `defaultValue`
 
-But none actually throws exception: partly due to historical reasons (was not done initially), and also since methods do not expose `JsonProcessingException` (or `IOException`). So, due to backwards compatibility.
+But none actually throws exception: partly due to historical reasons (was not done initially), and also since methods do not expose `JacksonException` (or `IOException`). So, due to backwards compatibility.
 
 So there are couple of things to improve:
 
-1. Should allow throwing of exceptions, for case where no default is specified. We can now do this more easily as we throw unchecked exception -- meaning accessors are still safe with Java 8 streaming
-2. Should allow use of Java 8 `Optional`, as that is useful for `stream()` operations (and now we can use Java 8 features)
+1. Should allow throwing exceptions, for case where no default is specified. We can now do this more easily as we throw unchecked exception -- meaning accessors are still safe with Java 8 streaming
+2. Should allow use of Java 8 `Optional`, as that is useful for `stream()` operations
 
 This would leave to bigger set of methods, once again for `int`:
 
