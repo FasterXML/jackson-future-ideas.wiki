@@ -12,6 +12,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2024-12-21: Further refinement
 * 2024-12-19: Minor additions
 * 2024-06-02: Remove details of `JsonNodeFeature`
 * 2022-01-16: Add links to [JSTEP-7](JSTEP-7) (new `JsonNodeFeature` as one of `DataTypeFeature`s)
@@ -54,23 +55,32 @@ This exception type should retain and expose information like:
 
 ## Changes: Additional traversal, mutation
 
-### Removal
+### Stream access (2.19)
+
+To support Java 8+ `Stream` traversal, we propose additions of following methods in `JsonNode`, with actual implementations in `ArrayNode` and/or `ObjectNode` (and for other placeholder default):
+
+* `Stream<JsonNode> valueStream()` for `ArrayNode` elements and `ObjectNode` values; empty `Stream` for other node types
+* `Stream<Map.Entry<String, JsonNode>>` for `ObjectNode` entries; empty `Stream` for other node types
+* `forEachEntry(BiConsumer<? super String, ? super JsonNode>)` for iterating over `ObjectNode` entries; NOP for other node types
+
+In future we could also consider "parallel" variants for streams, and "spliterator". But probably no immediate need.
+
+These can be added in 2.19, no need to wait for 3.0.
+
+### Removal from Containers (2.19)
 
 * For `ContainerNode` (`ObjectNode`, `ArrayNode`):
-    * `removeNulls()` (or longer `removeNullValues()`?)
-    * `removeEmpty()` (or `removeEmptyValues()`?)
-    * `removeIf(Predicate<? super JsonNode>)`
-    * `clear()` (or `removeAll()`?) (remove all entries)
+    * `removeIf(Predicate<? super JsonNode>)`: general purpose
+    * `removeNulls()` (short-cut for `removeIf(JsonNode::isNullNode)`)
+    * `removeEmpty()` (short-cut for `removeIf(JsonNode::isEmpty)`)
+    * `clear()` (remove all entries): named similar to `Collection` operation
 
-### Traversal
+These can be added in 2.19, no need to wait for 3.0.
 
-It should be possible to stream through both values (array elements, values of properties), and in case of `ObjectNode`, entries (name and value). Not sure what is the best Java 8 pattern to follow, perhaps take consumers?
+We could consider alternative names:
 
-* For `ContainerNode` (`ObjectNode`, `ArrayNode`):
-    * Same as `Collection`:
-         * `valueStream()`
-         * `parallelValueStream()`
-         * `valueSpliterator()`
+* Longer names: `removeNullValues()`, `removeEmptyValues()`?
+* Alternate of `removeAll()` instead of `clear()`? 
 
 ### Transformation
 
