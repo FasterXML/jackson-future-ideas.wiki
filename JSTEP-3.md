@@ -53,7 +53,24 @@ This exception type should retain and expose information like:
 * If available, target Java type (`java.lang.Integer#type` for `int`, for example)
 * We do not necessarily have information on path, but possibly exception catch/rethrow could re-create this
 
-## Changes: Additional traversal, mutation
+## Changes: Renaming (3.0)
+
+### "Text" -> "String"
+
+Rename methods with "text" to use "string", similarly types ("TextNode" -> "StringNode"): deprecate old methods in cases where significant usage exists (`textValue()`, `asText()`)
+
+## Changes: Additional accessors
+
+### Additional optional/default getter(s) (2.19)
+
+* `Optional<JsonNode> getOpt(String)`: for `ObjectNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ObjectNode, or missing entry)
+* `Optional<JsonNode> getOpt(int)`: for `ArryNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ArrayNode, or index out-of-bounds)
+   * Alternative names: `opt()`, `getOptional()` (shorter, longer)?
+* `getOrDefault(String, JsonNode defaultValue): for `ObjectNode`; returns "defaultValue" if no such entry, or non-ObjectNode
+* `getOrDefault(int, JsonNode defaultValue): for `ArrayNode`; returns "defaultValue" if no such element (index-out-of-bounds), or non-ArrayNode
+   * Alternative name: `getOr()` (shorter)
+
+## Changes: Additional traversal
 
 ### Stream access (2.19)
 
@@ -66,6 +83,8 @@ To support Java 8+ `Stream` traversal, we propose additions of following methods
 In future we could also consider "parallel" variants for streams, and "spliterator". But probably no immediate need.
 
 These can be added in 2.19, no need to wait for 3.0.
+
+## Changes: Additional mutation
 
 ### Removal from Containers (2.19)
 
@@ -82,11 +101,13 @@ We could consider alternative names:
 * Longer names: `removeNullValues()`, `removeEmptyValues()`?
 * Alternate of `removeAll()` instead of `clear()`? 
 
-### Transformation
+## Changes: Transformations
 
-Maybe allow a way to "map"? Might become problematic for `ObjectNode`, if and when modifying while traversing: maybe should just create a new `ObjectNode` / `ArrayNode` if and when making any change(s)?
+### Additional `asXxx()` method(s) (2.19)
 
-Will definitely need help defining good Java 8 API additions here
+* `JsonNode.asArray()` to mean "if `ArrayNode` return as-is -- if not, wrap as 1-element `ArrayNode`"...
+    * What would become of `MissingNode`? Empty array?
+* `JsonNode.asOptional()` which would give non-empty `Optional<JsonNode>` for all nodes EXCEPT for `MissingNode` for which `Optional.empty()` would be returned
 
 ## Changes: Extended set of scalar value accessors
 
@@ -112,30 +133,7 @@ This would leave to bigger set of methods, once again for `int`:
 5. `asInt(int defaultValue)` like `asInt()` but instead of exception, return `defaultValue()` for case of no valid value
 6. `asOptInt()` (maybe?): similar to `asInt()` but instead of exception, return "absent" value
 
-Now: set of operations may be smaller for other more esoteric types. We should also have generic
-
-* `opt(String / int)`
-
-as counterpart to `get()` / `path()`, which would return `Optional<JsonNode>`.
-
-## Changes: Misc coercion, checking?
-
-Is there need for casting with something like
-
-* `asObject()`? (requires forward-ref to subtype, not really optimal -- although could maybe use local type bound of `<T extends JsonNode>` -- need to test)
-* similarly, `asArray()`?
-
-But note we may well also want:
-
-* `asArray()` could, instead mean "if `ArrayNode` return as-is -- if not, wrap as 1-element `ArrayNode`"...
-    * But what would become of `MissingNode`? Empty array?
-    * Would we rather want `getAsArray(String | int)` accessors?
-
-## Changes: Misc other
-
-* Rename methods with "text" to use "string", similarly types ("TextNode" -> "StringNode"): deprecate old methods in cases where significant usage exists (`textValue()`, `asText()`)
-* "Bulk" add methods for scalars? ("addAll()", "putAll()") -- and maybe just for simple things like `String`, `int`, `long` values?
-    * Maybe via `JsonNodeFactory`?
+Now: set of operations may be smaller for other more esoteric types.
 
 ------
 
