@@ -74,13 +74,12 @@ Rename methods with "text" to use "string", similarly types ("TextNode" -> "Stri
 
 To support Java 8+ `Stream` traversal, we propose additions of following methods in `JsonNode`, with actual implementations in `ArrayNode` and/or `ObjectNode` (and for other placeholder default):
 
-* `Stream<JsonNode> valueStream()` for `ArrayNode` elements and `ObjectNode` values; empty `Stream` for other node types
-* `Stream<Map.Entry<String, JsonNode>>` for `ObjectNode` entries; empty `Stream` for other node types
-* `forEachEntry(BiConsumer<? super String, ? super JsonNode>)` for iterating over `ObjectNode` entries; NOP for other node types
+* [databind#4863](https://github.com/FasterXML/jackson-databind/issues/4863)
+    * `Stream<JsonNode> valueStream()` for `ArrayNode` elements and `ObjectNode` values; empty `Stream` for other node types
+    * `Stream<Map.Entry<String, JsonNode>>` for `ObjectNode` entries; empty `Stream` for other node types
+    * `forEachEntry(BiConsumer<? super String, ? super JsonNode>)` for iterating over `ObjectNode` entries; NOP for other node types
 
 In future we could also consider "parallel" variants for streams, and "spliterator". But probably no immediate need.
-
-These can be added in 2.19, no need to wait for 3.0.
 
 ## Changes: Additional mutation
 
@@ -91,8 +90,6 @@ These can be added in 2.19, no need to wait for 3.0.
     * `removeNulls()` (short-cut for `removeIf(JsonNode::isNullNode)`)
     * `removeEmpty()` (short-cut for `removeIf(JsonNode::isEmpty)`)
     * `clear()` (remove all entries): named similar to `Collection` operation
-
-These can be added in 2.19, no need to wait for 3.0.
 
 We could consider alternative names:
 
