@@ -61,14 +61,12 @@ Rename methods with "text" to use "string", similarly types ("TextNode" -> "Stri
 
 ## Changes: Additional accessors
 
-### Additional optional/default getter(s) (2.19)
+### Additional `Optional`-producing getter(s) (2.19)
 
-* `Optional<JsonNode> getOpt(String)`: for `ObjectNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ObjectNode, or missing entry)
-* `Optional<JsonNode> getOpt(int)`: for `ArryNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ArrayNode, or index out-of-bounds)
-   * Alternative names: `opt()`, `getOptional()` (shorter, longer)?
-* `getOrDefault(String, JsonNode defaultValue): for `ObjectNode`; returns "defaultValue" if no such entry, or non-ObjectNode
-* `getOrDefault(int, JsonNode defaultValue): for `ArrayNode`; returns "defaultValue" if no such element (index-out-of-bounds), or non-ArrayNode
-   * Alternative name: `getOr()` (shorter)
+* [databind#2145](https://github.com/FasterXML/jackson-databind/issues/2145)
+    * `Optional<JsonNode> optional(String)`: for `ObjectNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ObjectNode, or missing entry)
+    * `Optional<JsonNode> optional(int)`: for `ArryNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ArrayNode, or index out-of-bounds)
+       * Alternative names considered: `opt()`, `getOpt()', `getOptional()` (shorter, longer)?
 
 ## Changes: Additional traversal
 
