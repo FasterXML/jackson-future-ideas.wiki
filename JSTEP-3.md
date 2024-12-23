@@ -68,7 +68,7 @@ Rename methods with "text" to use "string", similarly types ("TextNode" -> "Stri
     * `Optional<JsonNode> optional(int)`: for `ArryNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ArrayNode, or index out-of-bounds)
        * Alternative names considered: `opt()`, `getOpt()', `getOptional()` (shorter, longer)?
 
-## Changes: Additional traversal
+## Changes: Additional traversal (implemented)
 
 ### Stream access (2.19)
 
@@ -90,11 +90,11 @@ In future we could also consider "parallel" variants for streams, and "spliterat
     * `removeNulls()` (short-cut for `removeIf(JsonNode::isNullNode)`)
     * `removeEmpty()` (short-cut for `removeIf(JsonNode::isEmpty)`)
     * `clear()` (remove all entries): named similar to `Collection` operation
+        * NOTE: `removeAll()` already exists, need an alias?
 
 We could consider alternative names:
 
 * Longer names: `removeNullValues()`, `removeEmptyValues()`?
-* Alternate of `removeAll()` instead of `clear()`? 
 
 ## Changes: Transformations
 
