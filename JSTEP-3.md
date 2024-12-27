@@ -67,6 +67,7 @@ Rename methods with "text" to use "string", similarly types ("TextNode" -> "Stri
     * `Optional<JsonNode> optional(String)`: for `ObjectNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ObjectNode, or missing entry)
     * `Optional<JsonNode> optional(int)`: for `ArryNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ArrayNode, or index out-of-bounds)
        * Alternative names considered: `opt()`, `getOpt()', `getOptional()` (shorter, longer)?
+       * `getOpt()` might be best wrt IDE auto-completion, JavaDocs (gets grouped close to `get()` variants)
 
 ## Changes: Additional traversal (implemented)
 
