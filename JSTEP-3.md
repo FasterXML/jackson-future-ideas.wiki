@@ -101,9 +101,10 @@ We could consider alternative names:
 
 ### Additional `asXxx()` method(s) (2.19)
 
-* `JsonNode.asArray()` to mean "if `ArrayNode` return as-is -- if not, wrap as 1-element `ArrayNode`"...
+* `ArrayNode JsonNode.asArray()` to mean "if `ArrayNode` return as-is -- if not, wrap as 1-element `ArrayNode`"...
     * What would become of `MissingNode`? Empty array?
-* `JsonNode.asOptional()` which would give non-empty `Optional<JsonNode>` for all nodes EXCEPT for `MissingNode` for which `Optional.empty()` would be returned
+* [databind#4867](https://github.com/FasterXML/jackson-databind/issues/4867):
+    * `JsonNode.asOptional()` which would give non-empty `Optional<JsonNode>` for all nodes EXCEPT for `MissingNode` for which `Optional.empty()` would be returned
 
 ## Changes: Extended set of scalar value accessors
 
