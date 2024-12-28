@@ -4,6 +4,8 @@
 
 # JSTEP-10: Unifying testing structure/tools
 
+Main discussion : https://github.com/FasterXML/jackson/discussions/249
+
 Related change issues
 - https://github.com/FasterXML/jackson/discussions/249
 - https://github.com/FasterXML/jackson-databind/discussions/4190
