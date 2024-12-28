@@ -29,7 +29,8 @@ Some of JSTEPs are probably completed, but there is small chance changes or foll
 6. -- mostly completed --
 7. -- completed --
 8. -- completed --
-9. [JSTEP-9](JSTEP-9): Jackson 3.0 Removal of Deprecated 2.x Modules 
+9. [JSTEP-9](JSTEP-9): Jackson 3.0 Removal of Deprecated 2.x Modules
+10. [JSTEP](JSEP-10): Unifying testing structure/tools
 
 ## JSTEPs considered
 
