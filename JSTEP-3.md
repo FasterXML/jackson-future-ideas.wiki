@@ -77,10 +77,10 @@ To support Java 8+ `Stream` traversal, we propose additions of following methods
 
 * [databind#4863](https://github.com/FasterXML/jackson-databind/issues/4863)
     * `Stream<JsonNode> valueStream()` for `ArrayNode` elements and `ObjectNode` values; empty `Stream` for other node types
-    * `Stream<Map.Entry<String, JsonNode>>` for `ObjectNode` entries; empty `Stream` for other node types
-    * `forEachEntry(BiConsumer<? super String, ? super JsonNode>)` for iterating over `ObjectNode` entries; NOP for other node types
+    * `Stream<Map.Entry<String, JsonNode>> propertyStream()` for `ObjectNode` entries; empty `Stream` for other node types
+    * `forEachEntry(BiConsumer<? super String, ? super JsonNode>)` for iterating over `ObjectNode` properties; NOP for other node types
 
-In future we could also consider "parallel" variants for streams, and "spliterator". But probably no immediate need.
+In future we could also consider "parallel" variants for streams, and "spliterator".
 
 ## Changes: Additional mutation
 
