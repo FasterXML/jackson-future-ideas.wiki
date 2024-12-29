@@ -48,10 +48,14 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 - jackson-modules-base
 - other dataformats modules to be added
 
-**Complete**
+**Complete/WIP**
 
 - jackson-databind
-   - https://github.com/FasterXML/jackson-databind/pulls?q=is:pr+migrate+junit+ search query), unfortunately didn't make umbrella issue
-   - https://github.com/FasterXML/jackson-databind/pull/4696
-- jackson-annotations
-   - https://github.com/FasterXML/jackson-annotations/issues/247
+   - Change 1 : https://github.com/FasterXML/jackson-databind/pulls?q=is:pr+migrate+junit+ search query), unfortunately didn't make umbrella issue
+   - Change 2 : https://github.com/FasterXML/jackson-databind/pull/4696
+- jackson-annotations 
+   - Change 1 : https://github.com/FasterXML/jackson-annotations/issues/247
+   - Change 2 : There is no failing tests
+- jackson-core
+   - Change 1 : https://github.com/FasterXML/jackson-core/pulls?q=is:pr+migrate+junit+
+   - Change 2 : WIP
