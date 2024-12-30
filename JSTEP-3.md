@@ -63,7 +63,7 @@ Rename methods with "text" to use "string", similarly types ("TextNode" -> "Stri
 
 ### Additional `Optional`-producing getter(s) (2.19)
 
-* [databind#2145](https://github.com/FasterXML/jackson-databind/issues/2145)
+* [databind#2145](https://github.com/FasterXML/jackson-databind/issues/2145) (COMPLETE)
     * `Optional<JsonNode> optional(String)`: for `ObjectNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ObjectNode, or missing entry)
     * `Optional<JsonNode> optional(int)`: for `ArryNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ArrayNode, or index out-of-bounds)
        * Alternative names considered: `opt()`, `getOpt()', `getOptional()` (shorter, longer)?
@@ -71,11 +71,11 @@ Rename methods with "text" to use "string", similarly types ("TextNode" -> "Stri
 
 ## Changes: Additional traversal (implemented)
 
-### Stream access (2.19)
+### Stream access (2.19) (COMPLETE)
 
 To support Java 8+ `Stream` traversal, we propose additions of following methods in `JsonNode`, with actual implementations in `ArrayNode` and/or `ObjectNode` (and for other placeholder default):
 
-* [databind#4863](https://github.com/FasterXML/jackson-databind/issues/4863)
+* [databind#4863](https://github.com/FasterXML/jackson-databind/issues/4863) (COMPLETE)
     * `Stream<JsonNode> valueStream()` for `ArrayNode` elements and `ObjectNode` values; empty `Stream` for other node types
     * `Stream<Map.Entry<String, JsonNode>> propertyStream()` for `ObjectNode` entries; empty `Stream` for other node types
     * `forEachEntry(BiConsumer<? super String, ? super JsonNode>)` for iterating over `ObjectNode` properties; NOP for other node types
@@ -103,7 +103,7 @@ We could consider alternative names:
 
 * [databind#4868](https://github.com/FasterXML/jackson-databind/issues/4868)
     * `ArrayNode JsonNode.asArray()` to mean "if `ArrayNode` return as-is -- if not, wrap as 1-element `ArrayNode`" (or empty `ArrayNode` for `MissingNode)
-* [databind#4867](https://github.com/FasterXML/jackson-databind/issues/4867):
+* [databind#4867](https://github.com/FasterXML/jackson-databind/issues/4867) (Implemented)
     * `JsonNode.asOptional()` which would give non-empty `Optional<JsonNode>` for all nodes EXCEPT for `MissingNode` for which `Optional.empty()` would be returned
 
 ## Changes: Extended set of scalar value accessors (TO BE CLARIFIED)
