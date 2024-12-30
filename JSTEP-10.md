@@ -33,8 +33,8 @@ Currently in Jackson 2, most of modules including core and extensions have test 
 To keep up with Jackson 3 changes such as baseline version of JDK 17, it would be effective for consistency to implement following **in order** ....
 
 - Change 1 : Replace `JUnit 4` with `JUnit 5` usage
-    - also, make use of [DatabindTestUtil](https://github.com/FasterXML/jackson-databind/blob/2.19/src/test/java/com/fasterxml/jackson/databind/testutil/DatabindTestUtil.java) where needed
-- Change 2 : Replace `maven-surefire-plugin` with Jackson's new failing test management
+    - also, make use of something like [DatabindTestUtil](https://github.com/FasterXML/jackson-databind/blob/2.19/src/test/java/com/fasterxml/jackson/databind/testutil/DatabindTestUtil.java) where needed (name to use maybe `JacksonTestUtil` or `ModuleTestUtil`
+- Change 2 : Replace use of `src/test/java/.../failing` package with Jackson's new failing test management and moving tests to new `src/test/java/.../tofix` package
 
 ### Scope : target modules to apply
 
@@ -55,7 +55,7 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
    - Change 2 : https://github.com/FasterXML/jackson-databind/pull/4696
 - jackson-annotations 
    - Change 1 : https://github.com/FasterXML/jackson-annotations/issues/247
-   - Change 2 : There is no failing tests
+   - Change 2 : There are no failing tests
 - jackson-core
    - Change 1 : https://github.com/FasterXML/jackson-core/pulls?q=is:pr+migrate+junit+
    - Change 2 : WIP
