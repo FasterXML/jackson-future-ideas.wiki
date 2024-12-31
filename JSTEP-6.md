@@ -58,6 +58,10 @@ NOTE: for practical reasons, we will NOT change names of `jackson-annotations`; 
 * "Object" has been overloaded: with 3.x refers to values in Token Streams (like "JSON Object Values") and their representations in Tree Model -- but NOT to any Java values (like `java.lang.Object`)
     * Java Values are referred to as POJOs at core (streaming level), and as "Beans" at Databind level
     * NOTE: while we can and should use POJO (or sometimes, Bean) for Java Values, there is one specific set of entities we should NOT touch: `ObjectMapper` / `ObjectReader` / `ObjectWriter` -- see next section
+* When adding Java 8 Stream support methods, _singular_ naming is used. So, `JsonNode` for example has:
+    * `values()` (returning `Collection<JsonNode>`)
+    * `valueStream()` (returning `Stream<JsonNode>`)
+    * `valueSpliterator()`
 
 ### Minimize changes for some common usage patterns
 
