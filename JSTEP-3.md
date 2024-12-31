@@ -58,6 +58,10 @@ This exception type should retain and expose information like:
 
 Rename methods with "text" to use "string", similarly types ("TextNode" -> "StringNode"): deprecate old methods in cases where significant usage exists (`textValue()`, `asText()`)
 
+### Rename `JsonNode.elements()` as `JsonNode.values()` (COMPLETE, 3.0)
+
+* [databind#4869](https://github.com/FasterXML/jackson-databind/issues/4869) 
+
 ## Changes: Additional accessors (COMPLETE, 2.19)
 
 ### Additional `Optional`-producing getter(s) (COMPLETE, 2.19)
