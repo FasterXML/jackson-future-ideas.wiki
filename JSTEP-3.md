@@ -4,14 +4,13 @@
 
 # JSTEP-3: `JsonNode` improvements (some for Jackson 3.0, some in 2.x)
 
-Related change issues: [fill me in]
-
 ## Author
 
 Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2024-12-30: Update status
 * 2024-12-21: Further refinement
 * 2024-12-19: Minor additions
 * 2024-06-02: Remove details of `JsonNodeFeature`
@@ -59,32 +58,32 @@ This exception type should retain and expose information like:
 
 Rename methods with "text" to use "string", similarly types ("TextNode" -> "StringNode"): deprecate old methods in cases where significant usage exists (`textValue()`, `asText()`)
 
-## Changes: Additional accessors
+## Changes: Additional accessors (COMPLETE, 2.19)
 
-### Additional `Optional`-producing getter(s) (2.19)
+### Additional `Optional`-producing getter(s) (COMPLETE, 2.19)
 
-* [databind#2145](https://github.com/FasterXML/jackson-databind/issues/2145) (COMPLETE)
+* [databind#2145](https://github.com/FasterXML/jackson-databind/issues/2145)
     * `Optional<JsonNode> optional(String)`: for `ObjectNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ObjectNode, or missing entry)
     * `Optional<JsonNode> optional(int)`: for `ArryNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ArrayNode, or index out-of-bounds)
        * Alternative names considered: `opt()`, `getOpt()', `getOptional()` (shorter, longer)?
        * `getOpt()` might be best wrt IDE auto-completion, JavaDocs (gets grouped close to `get()` variants)
 
-## Changes: Additional traversal (implemented)
+## Changes: Additional traversal (COMPLETE, 2.19)
 
 ### Stream access (2.19) (COMPLETE)
 
 To support Java 8+ `Stream` traversal, we propose additions of following methods in `JsonNode`, with actual implementations in `ArrayNode` and/or `ObjectNode` (and for other placeholder default):
 
-* [databind#4863](https://github.com/FasterXML/jackson-databind/issues/4863) (COMPLETE)
+* [databind#4863](https://github.com/FasterXML/jackson-databind/issues/4863) (COMPLETE, 2.19)
     * `Stream<JsonNode> valueStream()` for `ArrayNode` elements and `ObjectNode` values; empty `Stream` for other node types
     * `Stream<Map.Entry<String, JsonNode>> propertyStream()` for `ObjectNode` entries; empty `Stream` for other node types
     * `forEachEntry(BiConsumer<? super String, ? super JsonNode>)` for iterating over `ObjectNode` properties; NOP for other node types
 
 In future we could also consider "parallel" variants for streams, and "spliterator".
 
-## Changes: Additional mutation
+## Changes: Additional mutation (IN-PROGRESS)
 
-### Removal from Containers (2.19)
+### Removal from Containers (PLANNED, 2.19)
 
 * For `ContainerNode` (`ObjectNode`, `ArrayNode`):
     * `removeIf(Predicate<? super JsonNode>)`: general purpose
@@ -97,13 +96,13 @@ We could consider alternative names:
 
 * Longer names: `removeNullValues()`, `removeEmptyValues()`?
 
-## Changes: Transformations
+## Changes: Transformations (IN PROGRESS, 2.19)
 
-### Additional `asXxx()` method(s) (2.19)
+### Additional `asXxx()` method(s) (IN PROGRESS, 2.19)
 
 * [databind#4868](https://github.com/FasterXML/jackson-databind/issues/4868)
     * `ArrayNode JsonNode.asArray()` to mean "if `ArrayNode` return as-is -- if not, wrap as 1-element `ArrayNode`" (or empty `ArrayNode` for `MissingNode)
-* [databind#4867](https://github.com/FasterXML/jackson-databind/issues/4867) (Implemented)
+* [databind#4867](https://github.com/FasterXML/jackson-databind/issues/4867) (COMPLETE, 2.19)
     * `JsonNode.asOptional()` which would give non-empty `Optional<JsonNode>` for all nodes EXCEPT for `MissingNode` for which `Optional.empty()` would be returned
 
 ## Changes: Extended set of scalar value accessors (TO BE CLARIFIED)
