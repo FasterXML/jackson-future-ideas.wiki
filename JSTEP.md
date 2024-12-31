@@ -21,13 +21,13 @@ Some of JSTEPs are probably completed, but there is small chance changes or foll
 
 ## All Proposed JSTEPs
 
-1. -- mostly completed --
+1. -- completed --
 2. -- mostly completed --
 3. `JsonNode` improvements [JSTEP-3](JSTEP-3)
 4. -- completed --
 5. Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time: [JSTEP-5](JSTEP-5)
 6. -- mostly completed --
-7. -- completed --
+7. -- mostly completed --
 8. -- completed --
 9. [JSTEP-9](JSTEP-9): Jackson 3.0 Removal of Deprecated 2.x Modules
 10. [JSTEP-10](JSTEP-10): Unifying testing structure/tools
