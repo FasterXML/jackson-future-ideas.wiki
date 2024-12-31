@@ -75,7 +75,7 @@ But one user-visible change we will make is renaming of most exceptions (to remo
 
 ## Changes by component
 
-Note that some changes to naming have been introduced earlier (methods added in 2.10, 2.11, 2.12; older version removed from 3.0 branch as part of general "remove deprecated methods" work).
+Note that some changes to naming have been introduced earlier (methods added in 2.10 .. 2.19; older version removed from 3.0 branch as part of general "remove deprecated methods" work).
 
 ### Streaming
 
@@ -85,6 +85,7 @@ Renamed Entities (in `com.fasterxml.jackson.core` unless otherwise stated):
 
 * `JsonFactory` -> `TokenStreamFactory` (base class; there is actual `JsonFactory` but now in `com.fasterxml.jackson.core.json`)
 * `JsonStreamContext` -> `TokenStreamContext` [core#411](../../jackson-core/issues/411)
+* `JsonLocation` -> `TokenStreamLocation`[core#1364](../../jackson-core/issues/1364)
 
 Renamed Exceptions (see [JSTEP-4](JSTEP-4) for details)
 
@@ -125,7 +126,6 @@ Method/field name changes:
     * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
     * replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()` [core#671](../../jackson-core/issues/671)
     * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../../jackson-core/issues/674)
-* `JsonLocation`: renamed as `TokenStreamLocation`[core#1364](../../jackson-core/issues/1364)
 * `JsonToken`: `JsonToken.FIELD_NAME` -> `JsonToken.PROPERTY_NAME` [core#670](../../jackson-core/issues/670)
 
 ### Databind
@@ -158,3 +158,5 @@ No plans to rename:
 
 * `AnnotationIntrospector`
     * [databind#4818](../../jackson-databind/issues/4818): Rename `AnnotationIntrospector.findDefaultCreator()` as `findPreferredCreator()`
+* `JsonNode`: changes, including renaming, covered in separate [JSTEP-3](JSTEP-3).
+
