@@ -48,6 +48,7 @@ NOTE: for practical reasons, we will NOT change names of `jackson-annotations`; 
 ### Unify, Clarify Terminology
 
 * Object Values in token streams have "properties", not "fields" (not "entries" or "elements" or "values")
+    * Note: term "value" is also used in context of `JsonNode` for Array elements and value part of Object properties.
 * Array Values in token streams have "elements"
 * POJOs (Java Value types), Beans, have "properties" as well
 * Core (streaming) concepts:
