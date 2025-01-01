@@ -10,7 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-* 2024-12-30: Update status
+* 2024-12-31: Update status
 * 2024-12-21: Further refinement
 * 2024-12-19: Minor additions
 * 2024-06-02: Remove details of `JsonNodeFeature`
@@ -52,15 +52,16 @@ This exception type should retain and expose information like:
 * If available, target Java type (`java.lang.Integer#type` for `int`, for example)
 * We do not necessarily have information on path, but possibly exception catch/rethrow could re-create this
 
-## Changes: Renaming (3.0)
+## Changes: Renaming (COMPLETE, 3.0)
 
-### "Text" -> "String" (in-progress, 3.0)
+### "Text" -> "String" (COMPLETE, 3.0)
 
-* [databind#4879](https://github.com/FasterXML/jackson-databind/issues/4879) (in-progress, 3.0)
+* [databind#4879](https://github.com/FasterXML/jackson-databind/issues/4879) (COMPLETE, 3.0)
 
 ### Rename `JsonNode.elements()` as `JsonNode.values()` (COMPLETE, 3.0)
 
-* [databind#4869](https://github.com/FasterXML/jackson-databind/issues/4869) 
+* [databind#4869](https://github.com/FasterXML/jackson-databind/issues/4869)
+    * NOTE: left `elements()` method in `ArrayNode` as alias (since Arrays have elements, unlike Objects)
 
 ## Changes: Additional accessors (COMPLETE, 2.19)
 
