@@ -36,19 +36,13 @@ To keep up with Jackson 3 changes such as baseline version of JDK 17, it would b
     - also, make use of something like [DatabindTestUtil](https://github.com/FasterXML/jackson-databind/blob/2.19/src/test/java/com/fasterxml/jackson/databind/testutil/DatabindTestUtil.java) where needed (name to use maybe `JacksonTestUtil` or `ModuleTestUtil`
 - Change 2 : Replace use of `src/test/java/.../failing` package with Jackson's new failing test management and moving tests to new `src/test/java/.../tofix` package
 
-### Scope : target modules to apply
+### Scope: target modules to apply
 
 Note that modules to remove --or merge to other modules-- starting Jackson 3 will not be included.
 
-**Proposed**
+### Status
 
-- jackson-core
-- jackson-dataformat-xml
-- jackson-datatypes-collections
-- jackson-modules-base
-- other dataformats modules to be added
-
-**Complete/WIP**
+#### Completed
 
 - jackson-databind
    - Change 1 : https://github.com/FasterXML/jackson-databind/pulls?q=is:pr+migrate+junit+ search query), unfortunately didn't make umbrella issue
@@ -56,6 +50,42 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 - jackson-annotations 
    - Change 1 : https://github.com/FasterXML/jackson-annotations/issues/247
    - Change 2 : There are no failing tests
+
+#### Work-in-progress
+
 - jackson-core
    - Change 1 : https://github.com/FasterXML/jackson-core/pulls?q=is:pr+migrate+junit+
    - Change 2 : WIP
+
+#### Planned, not started, data format modules
+
+- jackson-dataformats-binary:
+    - Change 1 : 
+    - Change 2 : 
+- jackson-dataformats-text:
+    - Change 1 : 
+    - Change 2 : 
+- jackson-dataformat-xml:
+    - Change 1 : 
+    - Change 2 : 
+
+#### Planned, not started, data type modules
+
+- jackson-datatypes-collections
+    - Change 1 : 
+    - Change 2 : 
+- jackson-datatypes-misc
+    - Change 1 : 
+    - Change 2 : 
+- jackson-datatype-joda
+    - Change 1 : 
+    - Change 2 : 
+
+#### Planned, not started, other modules
+
+- jackson-modules-base
+    - Change 1 : 
+    - Change 2 : 
+- jackson-modules-java8
+    - Change 1 : 
+    - Change 2 : 
