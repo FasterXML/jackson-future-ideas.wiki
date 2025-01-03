@@ -127,8 +127,8 @@ Method/field name changes:
     * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
     * replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()` [core#671](../../jackson-core/issues/671)
     * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../../jackson-core/issues/674)
-    * replace "xxxTextYyy" methods (like `getTextCharacters()`) with "xxxStringYyy" methods (like `getStringCharacters()`)
-        * NOTE: due to wide-spread usage, some methods (specifically `getText()`) will be left as deprecated, not removed, whereas less-commonly used methods will be just removed.
+    * replace "xxxTextYyy" methods (like `getTextCharacters()`) with "xxxStringYyy" methods (like `getStringCharacters()`) [core#1378](../../jackson-core/issues/1378)
+        * NOTE: due to wide-spread usage, some methods (specifically `getText()`) will be left as deprecated, not removed, whereas less-commonly used methods will be just removed
 * `JsonToken`: `JsonToken.FIELD_NAME` -> `JsonToken.PROPERTY_NAME` [core#670](../../jackson-core/issues/670)
 
 ### Databind
