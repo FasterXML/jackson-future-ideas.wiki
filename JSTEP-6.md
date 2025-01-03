@@ -8,13 +8,14 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-01-02: Updates wrt "Text"->"String" changes
 * 2024-11-20: updated with the current state
 * 2024-06-02: updated with the current state
 * 2021-02-05: create first version based on existing changes
 
 ## Status
 
-Work-in-progress as of Jackson 2.18 (and will remain until 3.0.0 release)
+Mostly complete but will remain until 3.0.0 release for possible additional renaming.
 
 ## Overview
 
