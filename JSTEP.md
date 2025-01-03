@@ -9,15 +9,15 @@ Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") 
 
 * [JSTEP-1](JSTEP-1): Major Version 3.x High-level Upgrade Compatibility -- Maven, Java package renaming decided, implemented (Jackson 3.0) 
 * [JSTEP-4](JSTEP-4): Replace checked `JsonProcessingException` with unchecked `JacksonException` (Jackson 3.0)
+* [JSTEP-7](JSTEP-7): More modular on/off "Feature"s beyond existing mapper/ser/deser (Jackson 2.x)
 * [JSTEP-8](JSTEP-8): Jackson 3 renaming of format-specific Read/Write features (Jackson 3.0)
 
 ## Mostly Implemented JSTEPs
 
-Some of JSTEPs are probably completed, but there is a small chance changes or follow-up work might be needed
+Some of JSTEPs are seemingly completed, but there is a small chance changes or follow-up work might be needed
 
 * [JSTEP-2](JSTEP-2): Jackson 3 default setting, behavior changes -- a lot has been done, some work may remain (Jackson 3.0)
 * [JSTEP-6](JSTEP-6): Jackson 3 Big Renaming of Core Entities -- all planned renaming done, reserve the right to do more :)
-* [JSTEP-7](JSTEP-7): More modular on/off "Feature"s beyond existing mapper/ser/deser (Jackson 2.x)
 
 ## JSTEPs in-progress (being implemented)
 
