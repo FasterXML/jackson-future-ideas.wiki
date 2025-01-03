@@ -51,10 +51,11 @@ NOTE: for practical reasons, we will NOT change names of `jackson-annotations`; 
     * Note: term "value" is also used in context of `JsonNode` for Array elements and value part of Object properties.
 * Array Values in token streams have "elements"
 * POJOs (Java Value types), Beans, have "properties" as well
+* `String` values should be accessed with accessors using term "String", not "Text" (like 2.x API does in places)
 * Core (streaming) concepts:
     * "Token Streams" are used for reading and writing sequences of tokens (`JsonToken`)
-* Databinding concepts:
-    * Value and Type Serializers/Deserializers are handlers read from/write to Token Streams to convert Java Values to/from content like JSON
+* Databind entities
+    * Value and Type Serializers/Deserializers are handlers that read from/write to Token Streams in order to convert Java Values to/from content like JSON
 * "Object" has been overloaded: with 3.x refers to values in Token Streams (like "JSON Object Values") and their representations in Tree Model -- but NOT to any Java values (like `java.lang.Object`)
     * Java Values are referred to as POJOs at core (streaming level), and as "Beans" at Databind level
     * NOTE: while we can and should use POJO (or sometimes, Bean) for Java Values, there is one specific set of entities we should NOT touch: `ObjectMapper` / `ObjectReader` / `ObjectWriter` -- see next section
@@ -126,6 +127,8 @@ Method/field name changes:
     * replace references to "field" with "property" [core#670](../../jackson-core/issues/670)
     * replace `getCurrentLocation()`/`getTokenLocation()` with `currentLocation()`/`currentTokenLocation()` [core#671](../../jackson-core/issues/671)
     * replace `getCurrentValue()`/`setCurrentValue()` with `currentValue()`/`assignCurrentValue()` [core#674](../../jackson-core/issues/674)
+    * replace "xxxTextYyy" methods (like `getTextCharacters()`) with "xxxStringYyy" methods (like `getStringCharacters()`)
+        * NOTE: due to wide-spread usage, some methods (specifically `getText()`) will be left as deprecated, not removed, whereas less-commonly used methods will be just removed.
 * `JsonToken`: `JsonToken.FIELD_NAME` -> `JsonToken.PROPERTY_NAME` [core#670](../../jackson-core/issues/670)
 
 ### Databind
