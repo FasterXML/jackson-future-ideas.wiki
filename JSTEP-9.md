@@ -46,6 +46,8 @@ The current plan for following Modules:
 * `jackson-module-paranamer`
 * `jackson-module-schema` (and variants)
 * `jackson-datatype-hibernate5` (and variants)
+    * [Polls completed](https://github.com/FasterXML/jackson-future-ideas/discussions/76), all voted on `No -- I do not use these modules`
+
 
 is to
 
