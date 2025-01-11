@@ -65,7 +65,7 @@ N/A
 - jackson-dataformats-binary:
     - Change 1 : 
     - Change 2 : 
-- jackson-dataformats-text:
+- [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text/issues/523):
     - Change 1 : 
     - Change 2 : 
 - jackson-dataformat-xml:
