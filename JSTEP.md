@@ -22,7 +22,9 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 ## JSTEPs in-progress (being implemented)
 
 * [JSTEP-3](JSTEP-3): `JsonNode` improvements
+* [JSTEP-9](JSTEP-9): Jackson 3.0 Removal of Deprecated 2.x Modules
 * [JSTEP-10](JSTEP-10): Unifying testing structure/tools
+* [JSTEP-11](JSTEP-11): Native JPMS `module-info.java` use
 
 ## All Proposed JSTEPs
 
@@ -34,8 +36,9 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 6. -- mostly completed --
 7. -- mostly completed --
 8. -- completed --
-9. [JSTEP-9](JSTEP-9): Jackson 3.0 Removal of Deprecated 2.x Modules
+9. -- in-progress --
 10. -- in-progress --
+11. -- in-progress --
 
 ## JSTEPs considered
 
