@@ -34,3 +34,46 @@ And once full build (`./mvnw clean install`) works, initial conversion should be
 Note, tho, that further changes may be needed by "downstream" components once they use full "modularized" build
 
 ## Status
+
+### Completed
+
+#### Completed, core
+
+* jackson-annotations
+    * https://github.com/FasterXML/jackson-annotations/issues/274   
+* jackson-core
+    * https://github.com/FasterXML/jackson-core/issues/1380
+* jackson-databind
+    * https://github.com/FasterXML/jackson-databind/issues/4891
+
+#### Completed, data format modules
+
+* [jackson-dataformat-xml](https://github.com/FasterXML/jackson-dataformat-xml/issues/701)
+
+### Planned
+
+#### Planned, data format modules
+
+* [jackson-dataformats-binary](https://github.com/FasterXML/jackson-dataformas-binary/)
+* [jackson-dataformats-text]((https://github.com/FasterXML/jackson-dataformats-text/)
+
+#### Planned, data type modules
+
+* [jackson-datatypes-collections](https://github.com/FasterXML/jackson-datatypes-collections/)
+* [jackson-datatypes-misc](https://github.com/FasterXML/jackson-datatypes-misc/)
+* [jackson-datatype-joda](https://github.com/FasterXML/jackson-datatype-joda/)
+
+### Planned, other modules
+
+* [jackson-modules-base](https://github.com/FasterXML/jackson-modules-base/)
+* [jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8/)
+
+### Planned, Providers
+
+* [jackson-jaxrs-providers](https://github.com/FasterXML/jackson-jaxrs-providers/)
+* [jackson-jakarta-rs-providers](https://github.com/FasterXML/jackson-jakarta-rs-providers/)
+
+### Planned, other modules
+
+* [jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin/)
+* [jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/)
