@@ -49,7 +49,7 @@ Note, tho, that further changes may be needed by "downstream" components once th
 #### Completed, data format modules
 
 * `jackson-dataformat-xml`
-    * https://github.com/FasterXML/jackson-dataformat-xml/issues/701)
+    * https://github.com/FasterXML/jackson-dataformat-xml/issues/701
 
 ### Planned
 
