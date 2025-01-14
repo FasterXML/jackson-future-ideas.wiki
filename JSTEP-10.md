@@ -56,14 +56,13 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
    - Change 1 : https://github.com/FasterXML/jackson-databind/pulls?q=is:pr+migrate+junit+ search query), unfortunately didn't make umbrella issue
    - Change 2 : https://github.com/FasterXML/jackson-databind/pull/4696
 
+##### Completed, data format modules
+
+- [jackson-dataformats-binary](https://github.com/FasterXML/jackson-dataformats-binary/issues/547)
+- [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text/issues/523)
+
 #### Planned, not started, data format modules
 
-- [jackson-dataformats-binary](https://github.com/FasterXML/jackson-dataformats-binary/issues/547):
-    - Change 1 : 
-    - Change 2 : 
-- [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text/issues/523):
-    - Change 1 : 
-    - Change 2 : 
 - [jackson-dataformat-xml](https://github.com/FasterXML/jackson-dataformat-xml/issues/700):
     - Change 1 : 
     - Change 2 : 
