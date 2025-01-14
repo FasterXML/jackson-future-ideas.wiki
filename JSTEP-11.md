@@ -39,16 +39,17 @@ Note, tho, that further changes may be needed by "downstream" components once th
 
 #### Completed, core
 
-* jackson-annotations
+* `jackson-annotations`
     * https://github.com/FasterXML/jackson-annotations/issues/274   
-* jackson-core
+* `jackson-core`
     * https://github.com/FasterXML/jackson-core/issues/1380
-* jackson-databind
+* `jackson-databind`
     * https://github.com/FasterXML/jackson-databind/issues/4891
 
 #### Completed, data format modules
 
-* [jackson-dataformat-xml](https://github.com/FasterXML/jackson-dataformat-xml/issues/701)
+* `jackson-dataformat-xml`
+    * https://github.com/FasterXML/jackson-dataformat-xml/issues/701)
 
 ### Planned
 
