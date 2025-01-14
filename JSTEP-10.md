@@ -40,11 +40,11 @@ To keep up with Jackson 3 changes such as baseline version of JDK 17, it would b
 
 Note that modules to remove --or merge to other modules-- starting Jackson 3 will not be included.
 
-### Status
+## Status
 
-#### Completed
+### Completed
 
-##### Completed, core
+#### Completed, core
 
 - jackson-annotations 
    - Change 1 : https://github.com/FasterXML/jackson-annotations/issues/247
@@ -56,18 +56,18 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
    - Change 1 : https://github.com/FasterXML/jackson-databind/pulls?q=is:pr+migrate+junit+ search query), unfortunately didn't make umbrella issue
    - Change 2 : https://github.com/FasterXML/jackson-databind/pull/4696
 
-##### Completed, data format modules
+#### Completed, data format modules
 
 - [jackson-dataformats-binary](https://github.com/FasterXML/jackson-dataformats-binary/issues/547)
 - [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text/issues/523)
 
-#### Planned, not started, data format modules
+### Planned, not started, data format modules
 
 - [jackson-dataformat-xml](https://github.com/FasterXML/jackson-dataformat-xml/issues/700):
     - Change 1 : 
     - Change 2 : 
 
-#### Planned, not started, data type modules
+### Planned, not started, data type modules
 
 - [jackson-datatypes-collections](https://github.com/FasterXML/jackson-datatypes-collections/issues/174)
     - Change 1 : 
@@ -79,7 +79,7 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
     - Change 1 : 
     - Change 2 : 
 
-#### Planned, not started, other modules
+### Planned, not started, other modules
 
 - [jackson-modules-base](https://github.com/FasterXML/jackson-modules-base/issues/268)
     - Change 1 : 
