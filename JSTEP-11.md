@@ -60,23 +60,23 @@ Note, tho, that further changes may be needed by "downstream" components once th
 * [jackson-dataformats-binary](https://github.com/FasterXML/jackson-dataformas-binary/)
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/557 (in-progress)
 
+#### Planned, base modules
+
+* [jackson-modules-base](https://github.com/FasterXML/jackson-modules-base/)
+* [jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8/)
+
 #### Planned, data type modules
 
 * [jackson-datatypes-collections](https://github.com/FasterXML/jackson-datatypes-collections/)
 * [jackson-datatypes-misc](https://github.com/FasterXML/jackson-datatypes-misc/)
 * [jackson-datatype-joda](https://github.com/FasterXML/jackson-datatype-joda/)
 
-### Planned, other modules
-
-* [jackson-modules-base](https://github.com/FasterXML/jackson-modules-base/)
-* [jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8/)
-
-### Planned, Providers
+#### Planned, Providers
 
 * [jackson-jaxrs-providers](https://github.com/FasterXML/jackson-jaxrs-providers/)
 * [jackson-jakarta-rs-providers](https://github.com/FasterXML/jackson-jakarta-rs-providers/)
 
-### Planned, other modules
+### Planned, JVM language modules
 
 * [jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin/)
 * [jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/)
