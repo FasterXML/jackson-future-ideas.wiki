@@ -58,6 +58,7 @@ Note, tho, that further changes may be needed by "downstream" components once th
 #### Planned, data format modules
 
 * [jackson-dataformats-binary](https://github.com/FasterXML/jackson-dataformas-binary/)
+    * https://github.com/FasterXML/jackson-dataformats-binary/issues/557 (in-progress)
 
 #### Planned, data type modules
 
