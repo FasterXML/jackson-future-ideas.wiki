@@ -60,6 +60,7 @@ Note, tho, that further changes may be needed by "downstream" components once th
 #### Planned, base modules
 
 * [jackson-modules-base](https://github.com/FasterXML/jackson-modules-base/)
+    * https://github.com/FasterXML/jackson-modules-base/issues/269 (in-progress)
 * [jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8/)
 
 #### Planned, data type modules
