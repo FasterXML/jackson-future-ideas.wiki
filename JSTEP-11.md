@@ -52,13 +52,10 @@ Note, tho, that further changes may be needed by "downstream" components once th
     * https://github.com/FasterXML/jackson-dataformat-xml/issues/701
 * `jackson-dataformats-text`
     * https://github.com/FasterXML/jackson-dataformats-text/issues/531
+* `jackson-dataformats-binary`
+    * https://github.com/FasterXML/jackson-dataformats-binary/issues/557 (in-progress)
 
 ### Planned
-
-#### Planned, data format modules
-
-* [jackson-dataformats-binary](https://github.com/FasterXML/jackson-dataformas-binary/)
-    * https://github.com/FasterXML/jackson-dataformats-binary/issues/557 (in-progress)
 
 #### Planned, base modules
 
