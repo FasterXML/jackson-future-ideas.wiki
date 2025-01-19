@@ -60,13 +60,15 @@ Note, tho, that further changes may be needed by "downstream" components once th
 
 * `jackson-modules-base`
     * https://github.com/FasterXML/jackson-modules-base/issues/269
-
-### Planned
-
-#### Planned, base modules
-
 * `jackson-modules-java8`
     * https://github.com/FasterXML/jackson-modules-java8/issues/340
+
+#### Completed, data type modules
+
+* [jackson-datatype-joda](https://github.com/FasterXML/jackson-datatype-joda/)
+    * https://github.com/FasterXML/jackson-datatype-joda/issues/153
+
+### Planned
 
 #### Planned, data type modules
 
@@ -74,8 +76,6 @@ Note, tho, that further changes may be needed by "downstream" components once th
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/175
 * [jackson-datatypes-misc](https://github.com/FasterXML/jackson-datatypes-misc/)
     * https://github.com/FasterXML/jackson-datatypes-misc/issues/52
-* [jackson-datatype-joda](https://github.com/FasterXML/jackson-datatype-joda/)
-    * https://github.com/FasterXML/jackson-datatype-joda/issues/153
 
 #### Planned, Providers
 
