@@ -125,8 +125,11 @@ Changes to defaults proposed:
 
 ## Changes to [jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin) defaults
 
-* [Enable `SingletonSupport` by default](https://github.com/FasterXML/jackson-module-kotlin/issues/871)
-* [Enable `StrictNullChecks` by default](https://github.com/FasterXML/jackson-module-kotlin/issues/886)
+Kotlin module has a few proposed/accept changes.
+
+* [Discussion of changes to default behavior in `Jackson 3.0`](https://github.com/FasterXML/jackson-module-kotlin/issues/870) (Parent/Overall discussion) -- and specific sub-issues:
+    * [Enable `SingletonSupport` by default](https://github.com/FasterXML/jackson-module-kotlin/issues/871)
+    * [Enable `StrictNullChecks` by default](https://github.com/FasterXML/jackson-module-kotlin/issues/886)
 
 ## Misc other default setting, behavior changes
 
