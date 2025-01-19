@@ -61,13 +61,17 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 - [jackson-dataformats-binary](https://github.com/FasterXML/jackson-dataformats-binary/issues/547)
 - [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text/issues/523)
 
-### Planned, not started
-
-#### Planned, not started, data format modules
+### In-progress
 
 - [jackson-dataformat-xml](https://github.com/FasterXML/jackson-dataformat-xml/issues/700):
-    - Change 1 : 
-    - Change 2 : 
+    - Change 1: COMPLETE 
+    - Change 2: not yet done
+
+- [jackson-modules-base](https://github.com/FasterXML/jackson-modules-base/issues/268)
+    - Change 1 : COMPLETE
+    - Change 2 : not yet done
+
+### Planned, not started
 
 #### Planned, not started, data type modules
 
@@ -83,9 +87,6 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 
 #### Planned, not started, other modules
 
-- [jackson-modules-base](https://github.com/FasterXML/jackson-modules-base/issues/268)
-    - Change 1 : 
-    - Change 2 : 
 - [jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8/issues/339)
     - Change 1 : 
     - Change 2 : 
