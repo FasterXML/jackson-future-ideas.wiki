@@ -28,7 +28,7 @@ During Jackson 2.x development, certain default settings have proven either prob
 
 This document details proposed/planned as well as implemented changes.
 
-## Changes to `jackson-core` defaults
+## Changes to [jackson-core](https://github.com/FasterXML/jackson-core) defaults
 
 ### `JsonReadFeature`
 
@@ -55,7 +55,7 @@ No changes
 
 * `USE_FAST_DOUBLE_WRITER`: enabled by default in 3.0 (see [core#1231](https://github.com/FasterXML/jackson-core/issues/1231))
 
-## Changes to `jackson-databind` defaults
+## Changes to [jackson-databind](https://github.com/FasterXML/jackson-databind) defaults
 
 ### `MapperFeature`
 
@@ -121,6 +121,11 @@ Changes to defaults proposed:
 
 * Disable `lenient` setting (that is: default to "strict")
 * Check defaults of date/time handling
+
+## Changes to [jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin) defaults
+
+* [Enable `SingletonSupport` by default](https://github.com/FasterXML/jackson-module-kotlin/issues/871)
+* [Enable `StrictNullChecks` by default](https://github.com/FasterXML/jackson-module-kotlin/issues/886)
 
 ## Misc other default setting, behavior changes
 
