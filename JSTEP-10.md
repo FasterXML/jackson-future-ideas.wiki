@@ -90,3 +90,10 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 - [jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8/issues/339)
     - Change 1 : 
     - Change 2 : 
+- `jackson-module-kotlin`
+- `jackson-module-scala`
+
+#### Planned, not started, Providers
+
+- `jackson-jaxrs-providers`
+- `jackson-jakarta-rs-providers`
