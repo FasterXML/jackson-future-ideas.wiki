@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version History
 
+* 2025-01-18: Updates
 * 2025-01-14: Initial version
 
 ## Background
@@ -70,8 +71,11 @@ Note, tho, that further changes may be needed by "downstream" components once th
 #### Planned, data type modules
 
 * [jackson-datatypes-collections](https://github.com/FasterXML/jackson-datatypes-collections/)
+    * https://github.com/FasterXML/jackson-datatypes-collections/issues/175
 * [jackson-datatypes-misc](https://github.com/FasterXML/jackson-datatypes-misc/)
+    * https://github.com/FasterXML/jackson-datatypes-misc/issues/52
 * [jackson-datatype-joda](https://github.com/FasterXML/jackson-datatype-joda/)
+    * https://github.com/FasterXML/jackson-datatype-joda/issues/153
 
 #### Planned, Providers
 
