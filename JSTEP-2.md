@@ -10,7 +10,8 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-* 2024-12-09: Update with latest ts
+* 2025-01-19: Add Kotlin module proposed change links
+* 2024-12-09: Update with latest
 * 2024-07-21: `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default changed
 * 2024-06-06: `DeserializationFeature.READ_ENUMS_USING_TO_STRING`, `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` defaults changed
 * 2024-05-31: `MapperFeature.ALLOW_FINAL_FIELDS_AS_MUTATORS` default changed
