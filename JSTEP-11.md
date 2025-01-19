@@ -65,17 +65,14 @@ Note, tho, that further changes may be needed by "downstream" components once th
 
 #### Completed, data type modules
 
-* [jackson-datatype-joda](https://github.com/FasterXML/jackson-datatype-joda/)
+* 'jackson-datatype-joda'
     * https://github.com/FasterXML/jackson-datatype-joda/issues/153
-* [jackson-datatypes-collections](https://github.com/FasterXML/jackson-datatypes-collections/)
+* 'jackson-datatypes-collections'
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/175
+* 'jackson-datatypes-misc'
+    * https://github.com/FasterXML/jackson-datatypes-misc/issues/52
 
 ### Planned
-
-#### Planned, data type modules
-
-* [jackson-datatypes-misc](https://github.com/FasterXML/jackson-datatypes-misc/)
-    * https://github.com/FasterXML/jackson-datatypes-misc/issues/52
 
 #### Planned, Providers
 
