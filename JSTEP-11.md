@@ -55,13 +55,17 @@ Note, tho, that further changes may be needed by "downstream" components once th
 * `jackson-dataformats-binary`
     * https://github.com/FasterXML/jackson-dataformats-binary/issues/557 (in-progress)
 
+#### Completed, base modules
+
+* `jackson-modules-base`
+    * https://github.com/FasterXML/jackson-modules-base/issues/269
+
 ### Planned
 
 #### Planned, base modules
 
-* [jackson-modules-base](https://github.com/FasterXML/jackson-modules-base/)
-    * https://github.com/FasterXML/jackson-modules-base/issues/269 (in-progress)
-* [jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8/)
+* `jackson-modules-java8`
+    * https://github.com/FasterXML/jackson-modules-java8/issues/340
 
 #### Planned, data type modules
 
