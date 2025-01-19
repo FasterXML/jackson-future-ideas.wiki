@@ -2,7 +2,7 @@
 
 -----
 
-# JSTEP-10: Unifying testing structure/tools
+# JSTEP-10: Unify testing structure/tools
 
 Main discussion : https://github.com/FasterXML/jackson/discussions/249
 
