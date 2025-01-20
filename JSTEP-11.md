@@ -77,9 +77,12 @@ Note, tho, that further changes may be needed by "downstream" components once th
 #### Planned, Providers
 
 * [jackson-jaxrs-providers](https://github.com/FasterXML/jackson-jaxrs-providers/)
+    * https://github.com/FasterXML/jackson-jaxrs-providers/issues/206
 * [jackson-jakarta-rs-providers](https://github.com/FasterXML/jackson-jakarta-rs-providers/)
+    * https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/43
 
 ### Planned, JVM language modules
 
 * [jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin/)
+    * https://github.com/FasterXML/jackson-module-kotlin/issues/887
 * [jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/)
