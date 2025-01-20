@@ -72,14 +72,17 @@ Note, tho, that further changes may be needed by "downstream" components once th
 * 'jackson-datatypes-misc'
     * https://github.com/FasterXML/jackson-datatypes-misc/issues/52
 
+#### Completed, Providers
+
+* [jackson-jakarta-rs-providers](https://github.com/FasterXML/jackson-jakarta-rs-providers/)
+    * https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/43
+
 ### Planned
 
 #### Planned, Providers
 
 * [jackson-jaxrs-providers](https://github.com/FasterXML/jackson-jaxrs-providers/)
     * https://github.com/FasterXML/jackson-jaxrs-providers/issues/206
-* [jackson-jakarta-rs-providers](https://github.com/FasterXML/jackson-jakarta-rs-providers/)
-    * https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/43
 
 ### Planned, JVM language modules
 
