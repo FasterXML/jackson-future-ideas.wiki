@@ -77,15 +77,21 @@ Note, tho, that further changes may be needed by "downstream" components once th
 * [jackson-jakarta-rs-providers](https://github.com/FasterXML/jackson-jakarta-rs-providers/)
     * https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/43
 
-### Planned
+### In-progress
 
-#### Planned, Providers
+#### In-progress, Providers
 
 * [jackson-jaxrs-providers](https://github.com/FasterXML/jackson-jaxrs-providers/)
     * https://github.com/FasterXML/jackson-jaxrs-providers/issues/206
 
-### Planned, JVM language modules
+### In-progress, JVM language modules
 
 * [jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin/)
     * https://github.com/FasterXML/jackson-module-kotlin/issues/887
+
+### Planned
+
+### Planned, JVM language modules
+
 * [jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/)
+    * NOTE: Scala module does not currently produce `module-info.class` at all (does it have Automatic-Module-Name)
