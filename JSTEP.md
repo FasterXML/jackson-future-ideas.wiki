@@ -18,13 +18,14 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 
 * [JSTEP-2](JSTEP-2): Jackson 3 default setting, behavior changes -- a lot has been done, some work may remain (Jackson 3.0)
 * [JSTEP-6](JSTEP-6): Jackson 3 Big Renaming of Core Entities -- all planned renaming done, reserve the right to do more :)
+* [JSTEP-11](JSTEP-11): Native JPMS `module-info.java` use
+    * Missing Kotlin & Scala modules, JAX-RS Providers)
 
 ## JSTEPs in-progress (being implemented)
 
 * [JSTEP-3](JSTEP-3): `JsonNode` improvements
 * [JSTEP-9](JSTEP-9): Jackson 3.0 Removal of Deprecated 2.x Modules
 * [JSTEP-10](JSTEP-10): Unifying testing structure/tools
-* [JSTEP-11](JSTEP-11): Native JPMS `module-info.java` use
 
 ## All Proposed JSTEPs
 
