@@ -17,6 +17,7 @@ Joo Hyuk Kim (@joohyukkim)
 
 ## Version History
 
+* 2025-01-22 : (tatu) Update wrt completed `jackson-datatypes-collections` conversion
 * 2024-12-28 : Initial set-up --skeletal, contents, issues etc...
 
 ## Background
