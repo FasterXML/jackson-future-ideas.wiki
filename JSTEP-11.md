@@ -91,4 +91,5 @@ Note, tho, that further changes may be needed by "downstream" components once th
 ### Planned, JVM language modules
 
 * [jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/)
-    * NOTE: Scala module does not currently produce `module-info.class` at all (does it have Automatic-Module-Name)
+    * NOTE: Scala module does not currently produce `module-info.class` at all (does it have Automatic-Module-Name?)
+    * https://github.com/FasterXML/jackson-module-scala/issues/700 for any improvements (even if no `module-info.java`)
