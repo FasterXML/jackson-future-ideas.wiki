@@ -74,15 +74,12 @@ Note, tho, that further changes may be needed by "downstream" components once th
 
 #### Completed, Providers
 
+* [jackson-jaxrs-providers](https://github.com/FasterXML/jackson-jaxrs-providers/)
+    * https://github.com/FasterXML/jackson-jaxrs-providers/issues/206
 * [jackson-jakarta-rs-providers](https://github.com/FasterXML/jackson-jakarta-rs-providers/)
     * https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/43
 
 ### In-progress
-
-#### In-progress, Providers
-
-* [jackson-jaxrs-providers](https://github.com/FasterXML/jackson-jaxrs-providers/)
-    * https://github.com/FasterXML/jackson-jaxrs-providers/issues/206
 
 ### In-progress, JVM language modules
 
