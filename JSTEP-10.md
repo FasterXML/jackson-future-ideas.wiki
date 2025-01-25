@@ -84,13 +84,17 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
     - Change 1 : 
     - Change 2 : 
 
-#### Planned, other modules
+#### Planned, base modules
 
 - [jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8/issues/339)
     - Change 1 : 
     - Change 2 : 
+
+#### Planned, JVM Languages
+
 - `jackson-module-kotlin`
-- `jackson-module-scala`
+
+NOTE: `jackson-module-scala` uses different testing framework, not applicable.
 
 #### Planned, Providers
 
