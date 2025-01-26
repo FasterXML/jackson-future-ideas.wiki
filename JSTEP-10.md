@@ -70,6 +70,7 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 #### Compeleted, data type modules
 
 - [jackson-datatypes-collections](https://github.com/FasterXML/jackson-datatypes-collections/issues/174)
+- [jackson-datatypes-misc](https://github.com/FasterXML/jackson-datatypes-misc/issues/51)
 
 ### In-progress
 
@@ -77,17 +78,11 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 
 #### Planned, data type modules
 
-- [jackson-datatypes-misc](https://github.com/FasterXML/jackson-datatypes-misc/issues/51)
-
 - [jackson-datatype-joda](https://github.com/FasterXML/jackson-datatype-joda/issues/152)
-    - Change 1 : 
-    - Change 2 : 
 
 #### Planned, base modules
 
 - [jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8/issues/339)
-    - Change 1 : 
-    - Change 2 : 
 
 #### Planned, JVM Languages
 
