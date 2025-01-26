@@ -22,7 +22,7 @@ Joo Hyuk Kim (@joohyukkim)
 
 ## Background
 
-Currently in Jackson 2, most of modules including core and extensions have test suite shaped in following way.
+Currently in Jackson 2.x (up to 2.18), most of modules including core and extensions have test suite shaped in following way.
 
 1. Co-existence of `JUnit 4` and `JUnit 5`
 2. Exclude `/failing` tests using `maven-surefire-plugin` except `jackson-databind` module where we have ["New failing test management using Jupiter extension"](https://github.com/FasterXML/jackson-databind/pull/4696) since 2.18 version.
