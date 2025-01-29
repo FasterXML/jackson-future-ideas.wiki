@@ -74,7 +74,10 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 - [jackson-datatypes-misc](https://github.com/FasterXML/jackson-datatypes-misc/issues/51)
 - [jackson-datatype-joda](https://github.com/FasterXML/jackson-datatype-joda/issues/152)
 
-### In-progress
+#### Completed, JVM Languages
+
+- `jackson-module-kotlin`: converted earlier
+- `jackson-module-scala` uses different testing framework, not applicable.
 
 ### Planned
 
@@ -82,9 +85,3 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 
 - `jackson-jaxrs-providers`
 - `jackson-jakarta-rs-providers`
-
-#### Planned, JVM Languages
-
-- `jackson-module-kotlin`
-
-NOTE: `jackson-module-scala` uses different testing framework, not applicable.
