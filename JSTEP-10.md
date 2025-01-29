@@ -66,6 +66,7 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 #### Compeleted, base modules
 
 - [jackson-modules-base](https://github.com/FasterXML/jackson-modules-base/issues/268)
+- [jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8/issues/339)
 
 #### Compeleted, data type modules
 
@@ -77,17 +78,13 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 
 ### Planned
 
-#### Planned, base modules
+#### Planned, Providers
 
-- [jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8/issues/339)
+- `jackson-jaxrs-providers`
+- `jackson-jakarta-rs-providers`
 
 #### Planned, JVM Languages
 
 - `jackson-module-kotlin`
 
 NOTE: `jackson-module-scala` uses different testing framework, not applicable.
-
-#### Planned, Providers
-
-- `jackson-jaxrs-providers`
-- `jackson-jakarta-rs-providers`
