@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2015-01-29: Update wrt `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` default change
 * 2025-01-19: Add Kotlin module proposed change links
 * 2024-12-09: Update with latest
 * 2024-07-21: `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default changed
@@ -83,6 +84,7 @@ Changes completed:
 * `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`) [databind#4566](https://github.com/FasterXML/jackson-databind/pull/4566)
 * `FAIL_ON_NULL_FOR_PRIMITIVES `: default to `true` ([databind#4858](https://github.com/FasterXML/jackson-databind/issues/4858))
     * Setting to `false` would allowing coercion from JSON null into Java int, long and so on. For some users, and especially on "low null" languages like Kotlin, such coercion is rarely expected.
+* `FAIL_ON_TRAILING_TOKENS`: default to `true` ([databind#3406](https://github.com/FasterXML/jackson-databind/issues/3406))
 
 Other changes, potential:
 
