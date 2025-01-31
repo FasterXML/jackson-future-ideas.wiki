@@ -84,5 +84,5 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 
 #### Planned, Providers
 
-- `jackson-jaxrs-providers`
-- `jackson-jakarta-rs-providers`
+- [jackson-jaxrs-providers](https://github.com/FasterXML/jackson-jaxrs-providers/issues/208)
+- [jackson-jakarta-rs-providers](https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/45)
