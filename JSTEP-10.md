@@ -17,6 +17,7 @@ Joo Hyuk Kim (@joohyukkim)
 
 ## Version History
 
+* 2025-01-30 : (tatu) Updates; only 2 providers (JAX-RS, Jakarta-RS) missing!
 * 2025-01-22 : (tatu) Update wrt completed `jackson-datatypes-collections` conversion
 * 2024-12-28 : Initial set-up --skeletal, contents, issues etc...
 
@@ -63,12 +64,12 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 - [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text/issues/523)
 - [jackson-dataformat-xml](https://github.com/FasterXML/jackson-dataformat-xml/issues/700)
 
-#### Compeleted, base modules
+#### Completed, base modules
 
 - [jackson-modules-base](https://github.com/FasterXML/jackson-modules-base/issues/268)
 - [jackson-modules-java8](https://github.com/FasterXML/jackson-modules-java8/issues/339)
 
-#### Compeleted, data type modules
+#### Completed, data type modules
 
 - [jackson-datatypes-collections](https://github.com/FasterXML/jackson-datatypes-collections/issues/174)
 - [jackson-datatypes-misc](https://github.com/FasterXML/jackson-datatypes-misc/issues/51)
