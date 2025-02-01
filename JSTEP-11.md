@@ -88,6 +88,11 @@ Note, tho, that further changes may be needed by "downstream" components once th
 
 ### Planned
 
+### Planned, other
+
+* [jackson-jr])(https://github.com/FasterXML/jackson-jr/)
+    * https://github.com/FasterXML/jackson-jr/issues/185
+
 ### Planned, JVM language modules
 
 * [jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/)
