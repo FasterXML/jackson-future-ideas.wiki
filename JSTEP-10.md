@@ -80,6 +80,12 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 - `jackson-module-kotlin`: converted earlier
 - `jackson-module-scala` uses different testing framework, not applicable.
 
+### In-progress
+
+#### In-progress, misc
+
+- [jackson-jr](https://github.com/FasterXML/jackson-jr/pull/186)
+
 ### Planned
 
 #### Planned, Providers
