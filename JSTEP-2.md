@@ -10,7 +10,8 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-* 2015-01-29: Update wrt `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` default change
+* 2025-01-31: Update wrt `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` default change
+* 2025-01-29: Update wrt `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` default change
 * 2025-01-19: Add Kotlin module proposed change links
 * 2024-12-09: Update with latest
 * 2024-07-21: `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default changed
@@ -100,13 +101,13 @@ Changes completed:
 * `WRITE_ENUMS_USING_TO_STRING`: default to `true` (to keep symmetry between its `DeserializationFeature.READ_ENUMS_USING_TO_STRING` counterpart) [databind#4567](https://github.com/FasterXML/jackson-databind/pull/4567)
 * `FAIL_ON_EMPTY_BEANS`: default to `false` [databind#3070](https://github.com/FasterXML/jackson-databind/issues/3070)
 * `FAIL_ON_ORDER_MAP_BY_INCOMPARABLE_KEY` : was added in 2.19. Changed default in 3.0 via [databind#4781](https://github.com/FasterXML/jackson-databind/pull/4781)
+* `WRITE_DURATIONS_AS_TIMESTAMPS`: change default to `false` to serialize as ISO-8601 String -- [databind#4846](https://github.com/FasterXML/jackson-databind/issues/4846)
 
 Changes proposed:
 
 * Writing date/time values as ISO-8601 Strings instead of (Java style) timestamps
     * `WRITE_DATES_AS_TIMESTAMPS`: change default to `false` to serialize as ISO-8601 String -- [databind#4845](https://github.com/FasterXML/jackson-databind/issues/4845)
     * `WRITE_DATE_KEYS_AS_TIMESTAMPS`: RETAIN default of `false` -- no change
-    * `WRITE_DURATIONS_AS_TIMESTAMPS`: change default to `false` to serialize as ISO-8601 String -- [databind#4846](https://github.com/FasterXML/jackson-databind/issues/4846)
 
 Other changes, potential:
 
