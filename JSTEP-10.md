@@ -48,7 +48,7 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 
 #### Completed, core
 
-- jackson-annotations 
+- [jackson-annotations](../../jackson-annotations)
    - Change 1 : https://github.com/FasterXML/jackson-annotations/issues/247
    - Change 2 : There are no failing tests
 - jackson-core
