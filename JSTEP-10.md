@@ -60,24 +60,24 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 
 #### Completed, data format modules
 
-- [jackson-dataformats-binary](../../jackson-dataformats-binary): https://github.com/FasterXML/jackson-dataformats-binary/issues/547
-- [jackson-dataformats-text](../../jackson-dataformats-text): https://github.com/FasterXML/jackson-dataformats-text/issues/523
-- [jackson-dataformat-xml](../../jackson-dataformat-xml): https://github.com/FasterXML/jackson-dataformat-xml/issues/700
+- `jackson-dataformats-binary`: https://github.com/FasterXML/jackson-dataformats-binary/issues/547
+- `jackson-dataformats-text`: https://github.com/FasterXML/jackson-dataformats-text/issues/523
+- `jackson-dataformat-xml`: https://github.com/FasterXML/jackson-dataformat-xml/issues/700
 
 #### Completed, base modules
 
-- [jackson-modules-base](../../jackson-modules-base): https://github.com/FasterXML/jackson-modules-base/issues/268
-- [jackson-modules-java8](../../jackson-modules-java8): https://github.com/FasterXML/jackson-modules-java8/issues/339
+- `jackson-modules-base`: https://github.com/FasterXML/jackson-modules-base/issues/268
+- `jackson-modules-java8`: https://github.com/FasterXML/jackson-modules-java8/issues/339
 
 #### Completed, data type modules
 
-- [jackson-datatypes-collections](../../jackson-datatypes-collections): https://github.com/FasterXML/jackson-datatypes-collections/issues/174
-- [jackson-datatypes-misc](../../jackson-datatypes-misc): https://github.com/FasterXML/jackson-datatypes-misc/issues/51
-- [jackson-datatype-joda](../../jackson-datatype-joda): https://github.com/FasterXML/jackson-datatype-joda/issues/152
+- `jackson-datatypes-collections`: https://github.com/FasterXML/jackson-datatypes-collections/issues/174
+- `jackson-datatypes-misc`: https://github.com/FasterXML/jackson-datatypes-misc/issues/51
+- `jackson-datatype-joda`: https://github.com/FasterXML/jackson-datatype-joda/issues/152
 
 #### Completed, Providers
 
-- [jackson-jaxrs-providers](https://github.com/FasterXML/jackson-jaxrs-providers/issues/208)
+- `jackson-jaxrs-providers`: https://github.com/FasterXML/jackson-jaxrs-providers/issues/208
 
 #### Completed, JVM Languages
 
@@ -86,9 +86,10 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 
 #### Completed, misc
 
-- [jackson-jr](https://github.com/FasterXML/jackson-jr/pull/186)
+- `jackson-jr`: https://github.com/FasterXML/jackson-jr/pull/186
 
 ### In-progress
 
 #### In-progress, Providers
-- [jackson-jakarta-rs-providers](https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/45)
+
+- `jackson-jakarta-rs-providers`: https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/45
