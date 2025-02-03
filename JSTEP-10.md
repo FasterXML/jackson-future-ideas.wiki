@@ -78,6 +78,7 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 #### Completed, Providers
 
 - `jackson-jaxrs-providers`: https://github.com/FasterXML/jackson-jaxrs-providers/issues/208
+- `jackson-jakarta-rs-providers`: https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/45
 
 #### Completed, JVM Languages
 
@@ -87,9 +88,3 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 #### Completed, misc
 
 - `jackson-jr`: https://github.com/FasterXML/jackson-jr/pull/186
-
-### In-progress
-
-#### In-progress, Providers
-
-- `jackson-jakarta-rs-providers`: https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/45
