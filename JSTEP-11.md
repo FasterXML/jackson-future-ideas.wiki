@@ -79,19 +79,17 @@ Note, tho, that further changes may be needed by "downstream" components once th
 * [jackson-jakarta-rs-providers](https://github.com/FasterXML/jackson-jakarta-rs-providers/)
     * https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/43
 
-### In-progress
-
-### In-progress, JVM language modules
-
-* [jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin/)
-    * https://github.com/FasterXML/jackson-module-kotlin/issues/887
-
-### Planned
-
-### Planned, other
+#### Completed, other
 
 * [jackson-jr])(https://github.com/FasterXML/jackson-jr/)
     * https://github.com/FasterXML/jackson-jr/issues/185
+
+### In-progress
+
+#### In-progress, JVM language modules
+
+* [jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin/)
+    * https://github.com/FasterXML/jackson-module-kotlin/issues/887
 
 ### Planned, JVM language modules
 
