@@ -81,7 +81,7 @@ Note, tho, that further changes may be needed by "downstream" components once th
 
 #### Completed, other
 
-* [jackson-jr])(https://github.com/FasterXML/jackson-jr/)
+* [jackson-jr](https://github.com/FasterXML/jackson-jr/)
     * https://github.com/FasterXML/jackson-jr/issues/185
 
 ### In-progress
@@ -96,3 +96,7 @@ Note, tho, that further changes may be needed by "downstream" components once th
 * [jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/)
     * NOTE: Scala module does not currently produce `module-info.class` at all (does it have Automatic-Module-Name?)
     * https://github.com/FasterXML/jackson-module-scala/issues/700 for any improvements (even if no `module-info.java`)
+
+#### In-progress, misc others:
+
+* [jackson-integration-tests](https://github.com/FasterXML/jackson-integration-tests) -- almost complete
