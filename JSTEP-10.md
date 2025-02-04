@@ -85,6 +85,8 @@ Note that modules to remove --or merge to other modules-- starting Jackson 3 wil
 - `jackson-module-kotlin`: converted earlier
 - `jackson-module-scala` uses different testing framework, not applicable.
 
-#### Completed, misc
+#### Completed, misc other
 
 - `jackson-jr`: https://github.com/FasterXML/jackson-jr/pull/186
+- `jackson-integration-tests`: https://github.com/FasterXML/jackson-integration-tests/pull/22
+
