@@ -102,9 +102,6 @@ Changes completed:
 * `FAIL_ON_EMPTY_BEANS`: default to `false` [databind#3070](https://github.com/FasterXML/jackson-databind/issues/3070)
 * `FAIL_ON_ORDER_MAP_BY_INCOMPARABLE_KEY` : was added in 2.19. Changed default in 3.0 via [databind#4781](https://github.com/FasterXML/jackson-databind/pull/4781)
 * `WRITE_DURATIONS_AS_TIMESTAMPS`: change default to `false` to serialize as ISO-8601 String -- [databind#4846](https://github.com/FasterXML/jackson-databind/issues/4846)
-
-Changes proposed:
-
 * Writing date/time values as ISO-8601 Strings instead of (Java style) timestamps
     * `WRITE_DATES_AS_TIMESTAMPS`: change default to `false` to serialize as ISO-8601 String -- [databind#4845](https://github.com/FasterXML/jackson-databind/issues/4845)
     * `WRITE_DATE_KEYS_AS_TIMESTAMPS`: RETAIN default of `false` -- no change
