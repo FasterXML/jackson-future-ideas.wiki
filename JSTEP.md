@@ -5,6 +5,10 @@ Not unlike IETF RFCs, but bit smaller documents.
 
 Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") and seems to work.
 
+## Last update:
+
+* 2025-02-05: Note that [JSTEP-2] is mostly complete
+
 ## Completed JSTEPs
 
 * [JSTEP-1](JSTEP-1): Major Version 3.x High-level Upgrade Compatibility -- Maven, Java package renaming decided, implemented (Jackson 3.0) 
