@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-02-05: Update wrt `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` default change
 * 2025-01-31: Update wrt `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` default change
 * 2025-01-29: Update wrt `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` default change
 * 2025-01-19: Add Kotlin module proposed change links
