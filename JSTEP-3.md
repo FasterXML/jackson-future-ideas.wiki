@@ -119,6 +119,7 @@ But none actually throws exception: partly due to historical reasons (was not do
 So there are couple of things to improve:
 
 1. Should allow throwing exceptions, for case where no default is specified. We can now do this more easily as we throw unchecked exception -- meaning accessors are still safe with Java 8 streaming
+    * Jackson 3.0 now has `JsonNodeException` to use
 2. Should allow use of Java 8 `Optional`, as that is useful for `stream()` operations
 
 This would leave to bigger set of methods, once again for `int`:
@@ -129,12 +130,14 @@ This would leave to bigger set of methods, once again for `int`:
 4. `asInt()` (or `asIntValue()`?) similar to `intValue()` but allows coercion from `double` and `String`, as well as `null`. But if not, throw exception
 5. (PROBABLY NOT) `asInt(int defaultValue)` like `asInt()` but instead of exception, return `defaultValue()` for case of no valid value
 
-We will add similar methods for:
+We will add/change similar methods for:
 
-1. "long": `longValue()`, `longValue(long defaultValue)`, `longValueOpt()`, `asLong()`
-2. "double": `doubleValue()`, `doubleValue(double defaultValue)`, `doubleValueOpt()`, `asDouble()`
+1. "long": `longValue()`, `longValue(long defaultValue)`, `OptionalLong longValueOpt()`, `asLong()`
+2. "double": `doubleValue()`, `doubleValue(double defaultValue)`, `OptionalDouble doubleValueOpt()`, `asDouble()`
+3. "boolean": `booleanValue()`, `booleanValue(boolean defaultValue)`, `Optional<Boolean> booleanValueOpt()`, `asBoolean()`
+4. "String": `stringValue
 
-Now: set of operations may be smaller for other more esoteric types.
+And we can consider additional
 
 ------
 
