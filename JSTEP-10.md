@@ -11,6 +11,10 @@ Related change issues
 - https://github.com/FasterXML/jackson-databind/discussions/4190
 - https://github.com/FasterXML/jackson-databind/pulls?q=is:pr+migrate+junit+
 
+## Status
+
+This JSTEP is complete as of February 6, 2025.
+
 ## Author
 
 Joo Hyuk Kim (@joohyukkim)
@@ -30,7 +34,7 @@ Currently in Jackson 2.x (up to 2.18), most of modules including core and extens
 
 ## Scope
 
-### Scope : changes to make
+### Scope: changes to make
 
 To keep up with Jackson 3 changes such as baseline version of JDK 17, it would be effective for consistency to implement following **in order** ....
 
@@ -42,9 +46,9 @@ To keep up with Jackson 3 changes such as baseline version of JDK 17, it would b
 
 Note that modules to remove --or merge to other modules-- starting Jackson 3 will not be included.
 
-## Status
+## Work status
 
-### Completed
+### Completed modules
 
 #### Completed, core
 
