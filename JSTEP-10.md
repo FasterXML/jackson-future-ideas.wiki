@@ -6,15 +6,6 @@
 
 Main discussion : https://github.com/FasterXML/jackson/discussions/249
 
-Related change issues
-- https://github.com/FasterXML/jackson/discussions/249
-- https://github.com/FasterXML/jackson-databind/discussions/4190
-- https://github.com/FasterXML/jackson-databind/pulls?q=is:pr+migrate+junit+
-
-## Status
-
-This JSTEP is complete as of February 6, 2025.
-
 ## Author
 
 Joo Hyuk Kim (@joohyukkim)
@@ -24,6 +15,10 @@ Joo Hyuk Kim (@joohyukkim)
 * 2025-01-30 : (tatu) Updates; only 2 providers (JAX-RS, Jakarta-RS) missing!
 * 2025-01-22 : (tatu) Update wrt completed `jackson-datatypes-collections` conversion
 * 2024-12-28 : Initial set-up --skeletal, contents, issues etc...
+
+## Status
+
+This JSTEP is complete as of February 6, 2025.
 
 ## Background
 
