@@ -114,15 +114,15 @@ As of 2.x, there are a few accessors for type like, say, `int`:
 * `asInt()`: same as `asInt(0)`
 * `asInt(int defaultValue`): return `int` value from `JsonToken.VALUE_NUMBER_INT` (if within value range) OR if coercible (from `double` or `String`); otherwise return `defaultValue`
 
-But none actually throws exception: partly due to historical reasons (was not done initially), and also since methods do not expose `JacksonException` (or `IOException`). So, due to backwards compatibility.
+But none actually throws exception: partly due to historical reasons (was not done initially), and also since methods do not expose `JacksonException` (or `IOException`). So this limitation is due to backwards compatibility (for 2.x)
 
-So there are couple of things to improve:
+So there are couple of things to improve for 3.0:
 
 1. Should allow throwing exceptions, for case where no default is specified. We can now do this more easily as we throw unchecked exception -- meaning accessors are still safe with Java 8 streaming
     * Jackson 3.0 now has `JsonNodeException` to use
 2. Should allow use of Java 8 `Optional`, as that is useful for `stream()` operations
 
-This would leave to bigger set of methods, once again for `int`:
+This would lead to bigger set of methods, once again for `int`:
 
 1. `intValue()` as before, return value if `JsonToken.VALUE_NUMBER_INT`, within Java `int` range -- but if not, throw exception
 2. `intValue(int defaultValue)` as `intValue()` except returns `defaultValue` instead of exception
@@ -135,7 +135,9 @@ We will add/change similar methods for:
 1. "long": `longValue()`, `longValue(long defaultValue)`, `OptionalLong longValueOpt()`, `asLong()`
 2. "double": `doubleValue()`, `doubleValue(double defaultValue)`, `OptionalDouble doubleValueOpt()`, `asDouble()`
 3. "boolean": `booleanValue()`, `booleanValue(boolean defaultValue)`, `Optional<Boolean> booleanValueOpt()`, `asBoolean()`
-4. "String": `stringValue
+    * Conversions allowed just from `StringNode` (if matching name), `NullNode`, `MissingNode` 
+4. "String": `stringValue(), `stringValue(String defaultValue)`, `Optional<String> stringValueOpt()`, `asString()`
+    * Conversions allowed from all Scalar nodes but NOT from `ContainerNode` (Array, Object) or from true `BinaryNode`
 
 And we can consider additional
 
