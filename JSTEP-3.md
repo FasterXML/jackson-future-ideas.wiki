@@ -92,16 +92,10 @@ In future we could also consider "parallel" variants for streams, and "spliterat
 
 ### Removal from Containers (PLANNED, 2.19)
 
-* For `ContainerNode` (`ObjectNode`, `ArrayNode`):
+* [databind#4955](https://github.com/FasterXML/jackson-databind/issues/4955): add to `ContainerNode` (`ObjectNode`, `ArrayNode`):
     * `removeIf(Predicate<? super JsonNode>)`: general purpose
     * `removeNulls()` (short-cut for `removeIf(JsonNode::isNullNode)`)
     * `removeEmpty()` (short-cut for `removeIf(JsonNode::isEmpty)`)
-    * `clear()` (remove all entries): named similar to `Collection` operation
-        * NOTE: `removeAll()` already exists, need an alias?
-
-We could consider alternative names:
-
-* Longer names: `removeNullValues()`, `removeEmptyValues()`?
 
 ## Changes: Transformations (IN PROGRESS, 2.19)
 
