@@ -11,12 +11,14 @@ Tatu Saloranta (@cowtowncoder)
 ## Version history
 
 * 2024-12-31: Update status
-* 2024-12-21: Further refinement
-* 2024-12-19: Minor additions
 * 2024-06-02: Remove details of `JsonNodeFeature`
 * 2022-01-16: Add links to [JSTEP-7](JSTEP-7) (new `JsonNodeFeature` as one of `DataTypeFeature`s)
 * 2022-01-04: Add `ALLOW_ARRAY_MERGE`, `OBJECT_MERGE` `JsonNodeFeature`s.
 * 2019-01-26: first skeletal revision
+
+## Status
+
+In-Progress, as of 06-Feb-2025
 
 ## Background
 
