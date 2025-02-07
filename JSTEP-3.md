@@ -125,10 +125,14 @@ This would leave to bigger set of methods, once again for `int`:
 
 1. `intValue()` as before, return value if `JsonToken.VALUE_NUMBER_INT`, within Java `int` range -- but if not, throw exception
 2. `intValue(int defaultValue)` as `intValue()` except returns `defaultValue` instead of exception
-3. `optIntValue()` similar to `intValue()` but returns `OptionalInt`, either present (as per `intValue()`) or absent (instead of exception)
-4. `asInt()` (or `asIntValue()`?) similar to `intValue()` but allows coercion from `double` and `String` (and possible with config, from `true`/`false`). But if not, throw exception
-5. `asInt(int defaultValue)` like `asInt()` but instead of exception, return `defaultValue()` for case of no valid value
-6. `asOptInt()` (maybe?): similar to `asInt()` but instead of exception, return "absent" value
+3. `intValueOpt()` similar to `intValue()` but returns `OptionalInt`, either present (as per `intValue()`) or absent (instead of exception)
+4. `asInt()` (or `asIntValue()`?) similar to `intValue()` but allows coercion from `double` and `String`, as well as `null`. But if not, throw exception
+5. (PROBABLY NOT) `asInt(int defaultValue)` like `asInt()` but instead of exception, return `defaultValue()` for case of no valid value
+
+We will add similar methods for:
+
+1. "long": `longValue()`, `longValue(long defaultValue)`, `longValueOpt()`, `asLong()`
+2. "double": `doubleValue()`, `doubleValue(double defaultValue)`, `doubleValueOpt()`, `asDouble()`
 
 Now: set of operations may be smaller for other more esoteric types.
 
