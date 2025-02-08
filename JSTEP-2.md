@@ -77,6 +77,13 @@ And defaults to following features have been changed:
 * `SORT_PROPERTIES_ALPHABETICALLY`: default to `true` (`false` really doesn't make much sense since it is unstable, and arbitrary based on JVM/JDK)
     * [databind#4572](https://github.com/FasterXML/jackson-databind/pull/4572)
 
+Changes, potential:
+
+* `DEFAULT_VIEW_INCLUSION`: default to `false`: has been requested by users and change initially apporoved
+    * [databind#1484](https://github.com/FasterXML/jackson-databind/issues/1484)
+    * PR exists but concerns about performance impact may prevent change
+        * [databind-pr#4885](https://github.com/FasterXML/jackson-databind/pull/4885)
+
 ### `DeserializationFeature`
 
 Changes completed:
