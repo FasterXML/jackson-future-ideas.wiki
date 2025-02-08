@@ -63,7 +63,7 @@ No changes
 
 ### `MapperFeature`
 
-First, following deprecated features are to be removed from 3.0:
+First, following deprecated features have been removed from 3.0:
 
 * `USE_STD_BEAN_NAMING`: should always be enabled, no need for old slightly differing algorithm
 * `AUTO_DETECT_xxx`: old limited settings superceded by more granular settings -- frees up 5 features
