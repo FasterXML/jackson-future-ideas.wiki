@@ -136,10 +136,10 @@ We will add/change similar methods for:
 2. "double": `doubleValue()`, `doubleValue(double defaultValue)`, `OptionalDouble doubleValueOpt()`, `asDouble()`
 3. "boolean": `booleanValue()`, `booleanValue(boolean defaultValue)`, `Optional<Boolean> booleanValueOpt()`, `asBoolean()`
     * Conversions allowed just from `StringNode` (if matching name), `NullNode`, `MissingNode` 
-4. "String": `stringValue(), `stringValue(String defaultValue)`, `Optional<String> stringValueOpt()`, `asString()`
+4. "String": `stringValue()`, `stringValue(String defaultValue)`, `Optional<String> stringValueOpt()`, `asString()`
     * Conversions allowed from all Scalar nodes but NOT from `ContainerNode` (Array, Object) or from true `BinaryNode`
 
-And we can consider additional
+And we can consider additional accessors as wel.
 
 ------
 
