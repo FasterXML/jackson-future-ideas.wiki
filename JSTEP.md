@@ -18,7 +18,7 @@ Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") 
 * [JSTEP-10](JSTEP-10): Unifying testing structure/tools (JUnit 5)
     * All Jackson 3.x modules converted
 
-## Mostly Implemented JSTEPs
+## Mostly Completed JSTEPs
 
 Some of JSTEPs are seemingly completed, but there is a small chance changes or follow-up work might be needed
 
@@ -27,7 +27,6 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 * [JSTEP-9](JSTEP-9): Jackson 3.0 Removal of Deprecated 2.x Modules
 * [JSTEP-11](JSTEP-11): Native JPMS `module-info.java` use
     * Missing Kotlin & Scala modules (Scala probably will not be converted)
-    * Missing jackson-jr (to be completed)
 
 ## JSTEPs in-progress (being implemented)
 
@@ -41,11 +40,11 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 4. -- completed --
 5. Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time: [JSTEP-5](JSTEP-5)
 6. -- mostly completed --
-7. -- mostly completed --
+7. -- completed --
 8. -- completed --
-9. -- in-progress --
-10. -- in-progress --
-11. -- in-progress --
+9. -- mostly completed --
+10. -- completed --
+11. -- mostly completed --
 
 ## JSTEPs considered
 
