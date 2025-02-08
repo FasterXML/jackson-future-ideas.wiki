@@ -18,7 +18,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Status
 
-In-Progress, as of 06-Feb-2025
+In-Progress (but mostly complete), as of 07-Feb-2025
 
 ## Background
 
@@ -77,7 +77,7 @@ This exception type should retain and expose information like:
 
 ## Changes: Additional traversal (COMPLETE, 2.19)
 
-### Stream access (2.19) (COMPLETE)
+### Stream access (COMPLETE, 2.19)
 
 To support Java 8+ `Stream` traversal, we propose additions of following methods in `JsonNode`, with actual implementations in `ArrayNode` and/or `ObjectNode` (and for other placeholder default):
 
@@ -97,14 +97,15 @@ In future we could also consider "parallel" variants for streams, and "spliterat
     * `removeNulls()` (short-cut for `removeIf(JsonNode::isNullNode)`)
     * `removeEmpty()` (short-cut for `removeIf(JsonNode::isEmpty)`)
 
-## Changes: Transformations (IN PROGRESS, 2.19)
+## Changes: Transformations (COMPLETE, 2.19)
 
-### Additional `asXxx()` method(s) (IN PROGRESS, 2.19)
+### Additional `asXxx()` method(s) (COMPLETE, 2.19)
 
-* [databind#4868](https://github.com/FasterXML/jackson-databind/issues/4868)
-    * `ArrayNode JsonNode.asArray()` to mean "if `ArrayNode` return as-is -- if not, wrap as 1-element `ArrayNode`" (or empty `ArrayNode` for `MissingNode)
 * [databind#4867](https://github.com/FasterXML/jackson-databind/issues/4867) (COMPLETE, 2.19)
     * `JsonNode.asOptional()` which would give non-empty `Optional<JsonNode>` for all nodes EXCEPT for `MissingNode` for which `Optional.empty()` would be returned
+* [databind#4868](https://github.com/FasterXML/jackson-databind/issues/4868)
+    * `ArrayNode JsonNode.asArray()` to mean "if `ArrayNode` return as-is -- if not, wrap as 1-element `ArrayNode`" (or empty `ArrayNode` for `MissingNode)
+    * Decided against implementation (due to no access to `JsonNodeFactory`).
 
 ## Changes: Extended set of scalar value accessors (IN PROGRESS, 3.0)
 
