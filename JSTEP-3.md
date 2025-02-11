@@ -95,7 +95,6 @@ In future we could also consider "parallel" variants for streams, and "spliterat
 * [databind#4955](https://github.com/FasterXML/jackson-databind/issues/4955): add to `ContainerNode` (`ObjectNode`, `ArrayNode`):
     * `removeIf(Predicate<? super JsonNode>)`: general purpose
     * `removeNulls()` (short-cut for `removeIf(JsonNode::isNullNode)`)
-    * `removeEmpty()` (short-cut for `removeIf(JsonNode::isEmpty)`)
 
 ## Changes: Transformations (COMPLETE, 2.19)
 
