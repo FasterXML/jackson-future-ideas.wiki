@@ -56,18 +56,18 @@ This exception type should retain and expose information like:
 
 ## Changes: Renaming (COMPLETE, 3.0)
 
-### "Text" -> "String" (COMPLETE, 3.0)
+### "Text" -> "String"
 
-* [databind#4879](https://github.com/FasterXML/jackson-databind/issues/4879) (COMPLETE, 3.0)
+* [databind#4879](https://github.com/FasterXML/jackson-databind/issues/4879)
 
-### Rename `JsonNode.elements()` as `JsonNode.values()` (COMPLETE, 3.0)
+### Rename `JsonNode.elements()` as `JsonNode.values()`
 
 * [databind#4869](https://github.com/FasterXML/jackson-databind/issues/4869)
     * NOTE: left `elements()` method in `ArrayNode` as alias (since Arrays have elements, unlike Objects)
 
 ## Changes: Additional accessors (COMPLETE, 2.19)
 
-### Additional `Optional`-producing getter(s) (COMPLETE, 2.19)
+### Additional `Optional`-producing getter(s)
 
 * [databind#2145](https://github.com/FasterXML/jackson-databind/issues/2145)
     * `Optional<JsonNode> optional(String)`: for `ObjectNode`, counterpart to `get()` / `path()` (`Optional.empty()` by non-ObjectNode, or missing entry)
@@ -77,7 +77,7 @@ This exception type should retain and expose information like:
 
 ## Changes: Additional traversal (COMPLETE, 2.19)
 
-### Stream access (COMPLETE, 2.19)
+### Stream access
 
 To support Java 8+ `Stream` traversal, we propose additions of following methods in `JsonNode`, with actual implementations in `ArrayNode` and/or `ObjectNode` (and for other placeholder default):
 
@@ -90,7 +90,7 @@ In future we could also consider "parallel" variants for streams, and "spliterat
 
 ## Changes: Additional mutation (COMPLETE, 2.19)
 
-### Removal from Containers (COMPLETE, 2.19)
+### Removal from Containers
 
 * [databind#4955](https://github.com/FasterXML/jackson-databind/issues/4955): add to `ContainerNode` (`ObjectNode`, `ArrayNode`):
     * `removeIf(Predicate<? super JsonNode>)`: general purpose
@@ -98,7 +98,7 @@ In future we could also consider "parallel" variants for streams, and "spliterat
 
 ## Changes: Transformations (COMPLETE, 2.19)
 
-### Additional `asXxx()` method(s) (COMPLETE, 2.19)
+### Additional `asXxx()` method(s)
 
 * [databind#4867](https://github.com/FasterXML/jackson-databind/issues/4867) (COMPLETE, 2.19)
     * `JsonNode.asOptional()` which would give non-empty `Optional<JsonNode>` for all nodes EXCEPT for `MissingNode` for which `Optional.empty()` would be returned
@@ -113,12 +113,12 @@ In future we could also consider "parallel" variants for streams, and "spliterat
 
 ------
 
-## Changes: Misc added in 2.10
+## Changes: Misc added in 2.10 (COMPLETE)
 
 * `JsonNode.toString()` will guarantee valid JSON output (assuming default vanilla `ObjectMapper` settings)
     * `JsonNode.isEmpty()` works as alias for idiom `size() == 0`
 
-## Changes: "required" methods (added in 2.10)
+## Changes: "required" methods (COMPLETE in 2.10)
 
 (note: these were added via [databind#2237](https://github.com/FasterXML/jackson-databind/issues/2237))
 
