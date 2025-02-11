@@ -88,9 +88,9 @@ To support Java 8+ `Stream` traversal, we propose additions of following methods
 
 In future we could also consider "parallel" variants for streams, and "spliterator".
 
-## Changes: Additional mutation (IN-PROGRESS)
+## Changes: Additional mutation (COMPLETE, 2.19)
 
-### Removal from Containers (PLANNED, 2.19)
+### Removal from Containers (COMPLETE, 2.19)
 
 * [databind#4955](https://github.com/FasterXML/jackson-databind/issues/4955): add to `ContainerNode` (`ObjectNode`, `ArrayNode`):
     * `removeIf(Predicate<? super JsonNode>)`: general purpose
