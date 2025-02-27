@@ -109,7 +109,9 @@ In future we could also consider "parallel" variants for streams, and "spliterat
 ## Changes: Extended set of scalar value accessors (IN PROGRESS, 3.0)
 
 * [databind#4958](https://github.com/FasterXML/jackson-databind/issues/4958)
-    * Improved behavior of things like `JsonNode.asInt()`; extended/consistent set
+    * Improved behavior of numeric accessors like `JsonNode.asInt()`; extended/consistent set
+* [databind#4991](https://github.com/FasterXML/jackson-databind/issues/4991)
+    * Improved behavior of non-numeric accessors like `JsonNode.asBoolean()`; extended/consistent set
 
 ------
 
