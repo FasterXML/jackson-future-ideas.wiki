@@ -10,7 +10,8 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-* 2025-02-05: Update wrt `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` default change
+* 2025-02-05: Updates wrt `XmlWriteFeature` default changes
+* 2025-02-01: Update wrt `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` default change
 * 2025-01-31: Update wrt `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` default change
 * 2025-01-29: Update wrt `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` default change
 * 2025-01-19: Add Kotlin module proposed change links
@@ -24,7 +25,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Status
 
-Work-in-progress as of Jackson 2.18 (and will remain until 3.0.0 release)
+Mostly complete for 3.0.0-rc1 (2025-02-05) but will remain technically open until 3.0.0 release
 
 ## Overview
 
@@ -119,6 +120,16 @@ Other changes, potential:
 * Most if not all features seem to make sense, but there are groups that could use unification of some kind
     * `FAIL_ON_xxx`
     * `WRITE_xxx_as_yyy`
+
+## Changes to other format backends
+
+### Changes to [XML](https://github.com/FasterXML/jackson-dataformat-xml) defaults
+
+* `XmlWriteFeature`
+   * `XmlWriteFeature.UNWRAP_ROOT_OBJECT_NODE`: Change default to `true` [XML#725](https://github.com/FasterXML/jackson-dataformat-xml/issues/725)
+   * `XmlWriteFeature.WRITE_NULLS_AS_XSI_NIL`: Change default to `true` [XML#727](https://github.com/FasterXML/jackson-dataformat-xml/issues/727)
+   * `XmlWriteFeature.AUTO_DETECT_XSI_TYPE`: Change default to `true` [XML#728](https://github.com/FasterXML/jackson-dataformat-xml/issues/728)
+   * `XmlWriteFeature.WRITE_XML_SCHEMA_CONFORMING_FLOATS`: Change default to `true` [XML#729](https://github.com/FasterXML/jackson-dataformat-xml/issues/729)
 
 ## Changes to Date/Time defaults
 
