@@ -141,11 +141,11 @@ Renamed Entities (in `com.fasterxml.jackson.databind` unless otherwise stated):
 * `Bean[De]SerializerModifier`/`Value[De]SerializerModifier` [#3047](../../jackson-databind/issues/3047)
     * Although parts are Bean-specific, also handles non-Bean serializers/deserializers
 * `JsonSerializer`/`JsonDeserializer` -> `ValueSerializer`/`ValueDeserializer` [#3044](../../jackson-databind/issues/3044)
-* `JsonSerializable` -> `JacksonSerializable`? [#3046](../../jackson-databind/issues/3046)
+* `JsonSerializable` -> `JacksonSerializable` [#3046](../../jackson-databind/issues/3046)
     * not JSON-specific; also seems good for just this case to outline it's Jackson-specific, due to typical usage
 * `Module` -> `JacksonModule` [#3037](../../jackson-databind/issues/3037)
     * one-off, due to conflict with `java.lang.Module` (added in Java 9)
-* `TextNode` (in ``com.fasterxml.jackson.databind.node`) -> `StringNode` [databind#4879](../../jackson-databind/issues/4879) (part of [JSTEP-3](JSTEP-3)
+* `TextNode` (in `com.fasterxml.jackson.databind.node`) -> `StringNode` [databind#4879](../../jackson-databind/issues/4879) (part of [JSTEP-3](JSTEP-3)
 
 Renamed Exceptions (see [JSTEP-4](JSTEP-4) for details)
 
