@@ -31,19 +31,14 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
     * Missing Kotlin & Scala modules (Scala probably will not be converted)
     * 2 new modules added for 2.19 in `jackson-datatypes-misc` ("javax.money" and "moneta") are not yet converted -- hoping to convert, still
 
-## All Proposed JSTEPs
+## JSTEPs started
 
-1. -- completed --
-2. -- mostly completed --
-3. -- completed --
-4. -- completed --
-5. Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time: [JSTEP-5](JSTEP-5)
-6. -- mostly completed --
-7. -- completed --
-8. -- completed --
-9. -- mostly completed --
-10. -- completed --
-11. -- mostly completed --
+* [JSTEP-5](JSTEP-5): Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time
+    * Preliminary discussion on scope
+
+## JSTEPs not yet worked on
+
+None!
 
 ## JSTEPs considered
 
