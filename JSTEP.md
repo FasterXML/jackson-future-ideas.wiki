@@ -29,6 +29,7 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 * [JSTEP-9](JSTEP-9): Jackson 3.0 Removal of Deprecated 2.x Modules
 * [JSTEP-11](JSTEP-11): Native JPMS `module-info.java` use
     * Missing Kotlin & Scala modules (Scala probably will not be converted)
+    * 2 new modules added for 2.19 in `jackson-datatypes-misc` ("javax.money" and "moneta") are not yet converted -- hoping to convert, still
 
 ## All Proposed JSTEPs
 
