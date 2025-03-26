@@ -69,7 +69,7 @@ Note, tho, that further changes may be needed by "downstream" components once th
     * https://github.com/FasterXML/jackson-datatype-joda/issues/153
 * 'jackson-datatypes-collections'
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/175
-* 'jackson-datatypes-misc'
+* (ALMOST) 'jackson-datatypes-misc' -- all but "javax.money" and "moneta"
     * https://github.com/FasterXML/jackson-datatypes-misc/issues/52
 
 #### Completed, Providers
@@ -83,6 +83,7 @@ Note, tho, that further changes may be needed by "downstream" components once th
 
 * [jackson-jr](https://github.com/FasterXML/jackson-jr/)
     * https://github.com/FasterXML/jackson-jr/issues/185
+* [jackson-integration-tests](https://github.com/FasterXML/jackson-integration-tests)
 
 ### In-progress
 
@@ -99,4 +100,5 @@ Note, tho, that further changes may be needed by "downstream" components once th
 
 #### In-progress, misc others:
 
-* [jackson-integration-tests](https://github.com/FasterXML/jackson-integration-tests) -- almost complete
+* 'jackson-datatypes-misc': "javax.money" and "moneta" modules not converted, yet
+    * https://github.com/FasterXML/jackson-datatypes-misc/pull/57 (WORK-IN-PROGRESS)
