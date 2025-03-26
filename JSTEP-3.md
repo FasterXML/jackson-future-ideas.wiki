@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-03-25: Completed!
 * 2025-02-07: Create last issues for work covered here
 * 2024-06-02: Remove details of `JsonNodeFeature`
 * 2022-01-16: Add links to [JSTEP-7](JSTEP-7) (new `JsonNodeFeature` as one of `DataTypeFeature`s)
@@ -18,7 +19,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Status
 
-Almost (but not quite) Complete, as of 10-Feb-2025
+Completed, as of 25-Mar-2025
 
 ## Background
 
@@ -106,7 +107,7 @@ In future we could also consider "parallel" variants for streams, and "spliterat
     * `ArrayNode JsonNode.asArray()` to mean "if `ArrayNode` return as-is -- if not, wrap as 1-element `ArrayNode`" (or empty `ArrayNode` for `MissingNode)
     * Decided against implementation (due to no access to `JsonNodeFactory`).
 
-## Changes: Extended set of scalar value accessors (IN PROGRESS, 3.0)
+## Changes: Extended set of scalar value accessors (COMPLETE, 3.0.0-rc2)
 
 * [databind#4958](https://github.com/FasterXML/jackson-databind/issues/4958)
     * Improved behavior of numeric accessors like `JsonNode.intValue()`; extended/consistent set
