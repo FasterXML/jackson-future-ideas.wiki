@@ -12,6 +12,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-03-25: Discussions on how to tackle this JSTEP...
 * 2022-09-18: minor changes
 * 2021-02-01: add example of the kinds of things that need configuring. 
 * 2020-10-13: add idea about JsonFormat pattern. 
@@ -21,13 +22,13 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Status
 
-No progress as of Jackson 2.18; not yet started.
+Limited progress as of Jackson 3.0.0-rc1; discussions started, no work.
 
 ## Background
 
 Both implementation and configuration aspects of 3 main date/time libraries/implementations:
 
-* "Classic" JDKL `java.util.Date`, `java.util.Calendar` (and formatting helpers)
+* "Classic" JDK `java.util.Date`, `java.util.Calendar` (and formatting helpers)
 * Joda date/time
 * Java 8 date/time (`java.time`) types
 
