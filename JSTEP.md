@@ -12,6 +12,7 @@ Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") 
 ## Completed JSTEPs
 
 * [JSTEP-1](JSTEP-1): Major Version 3.x High-level Upgrade Compatibility -- Maven, Java package renaming decided, implemented (Jackson 3.0) 
+* [JSTEP-3](JSTEP-3): `JsonNode` improvements (for `3.0.0-rc2`)
 * [JSTEP-4](JSTEP-4): Replace checked `JsonProcessingException` with unchecked `JacksonException` (Jackson 3.0)
 * [JSTEP-6](JSTEP-6): Jackson 3 Big Renaming of Core Entities -- all planned renaming done
 * [JSTEP-7](JSTEP-7): More modular on/off "Feature"s beyond existing mapper/ser/deser (Jackson 2.x)
@@ -28,15 +29,11 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 * [JSTEP-11](JSTEP-11): Native JPMS `module-info.java` use
     * Missing Kotlin & Scala modules (Scala probably will not be converted)
 
-## JSTEPs in-progress (being implemented)
-
-* [JSTEP-3](JSTEP-3): `JsonNode` improvements
-
 ## All Proposed JSTEPs
 
 1. -- completed --
 2. -- mostly completed --
-3. -- in-progress --
+3. -- completed --
 4. -- completed --
 5. Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time: [JSTEP-5](JSTEP-5)
 6. -- mostly completed --
