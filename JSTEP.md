@@ -5,8 +5,9 @@ Not unlike IETF RFCs, but bit smaller documents.
 
 Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") and seems to work.
 
-## Last update:
+## Last update(s):
 
+* 2025-02-25: Note that [JSTEP-3] fully complete
 * 2025-02-05: Note that [JSTEP-2] is mostly complete
 
 ## Completed JSTEPs
