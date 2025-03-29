@@ -22,7 +22,9 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Status
 
-Limited progress as of Jackson 3.0.0-rc1; discussions started, no work.
+Limited progress as of Jackson 3.0.0-rc2; discussions started, no concrete work.
+
+Likely to be affected by `jackson-datatype-jsr310` into `jackson-databind` (https://github.com/FasterXML/jackson-databind/pull/5032)
 
 ## Background
 
