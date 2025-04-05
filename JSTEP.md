@@ -38,7 +38,7 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 
 ## JSTEPs not yet worked on
 
-None!
+* [JSTEP-12](JSTEP-12): Head branch renaming: 2.19->2.x, master->3.x
 
 ## JSTEPs considered
 
