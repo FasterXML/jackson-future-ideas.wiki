@@ -12,9 +12,9 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Status
 
-Being considered.
+Started work on 2025-04-05.
 
-## Current situation
+## Branches before changes proposed
 
 Currently we have 2 head branches:
 
@@ -65,3 +65,42 @@ Additional work beyond branch creation/re-naming consists of:
 * We will rename `master` as `3.x` immediately, modify Github workflows appropriately
 * We will wait until 2.19.0 release before creating new `2.x` branch, modify GH workflows at that point.
 
+## Current Status (2025-04-06)
+
+### "2.19" -> "2.x" renaming/creation
+
+Not started: won't started before 2.19.0 release (or at least release candidates)
+
+### "master" -> "3.x" renaming
+
+##### "master"->"3.x": core
+
+* `jackson-annotations`: not converted
+* `jackson-core`: not converted
+* `jackson-databind`: not converted
+
+##### "master"->"3.x": data formats
+
+* `jackson-dataformats-binary`: not converted
+* `jackson-dataformats-text`: not converted
+* `jackson-dataformat-xml`: not converted
+
+##### "master"->"3.x": data types
+
+* `jackson-datatypes-collections`: not converted
+* `jackson-datatypes-misc`: not converted
+* `jackson-datatype-hibernate`: not converted
+* `jackson-datatype-joda`: CONVERTED
+
+##### "master"->"3.x": modules
+
+* `jackson-modules-base`: not converted
+* `jackson-modules-java8`: not converted
+* `jackson-module-jsonSchema`: not converted
+
+##### "master"->"3.x": misc other (DONE)
+
+* `jackson-jakarta-rs-providers`: CONVERTED
+* `jackson-jaxrs-providers`: CONVERTED
+* `jackson-benchmarks`: CONVERTED
+* `jackson-integration-tests`: CONVERTED
