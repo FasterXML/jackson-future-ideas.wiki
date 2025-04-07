@@ -80,6 +80,8 @@ And defaults to following features have been changed:
 
 Changes, potential:
 
+* `OVERRIDE_PUBLIC_ACCESS_MODIFIERS`: default to `false` since benefits of enabling seem small if not non-existent with 3.0
+    * [databind#5074](https://github.com/FasterXML/jackson-databind/issues/5074)
 * `DEFAULT_VIEW_INCLUSION`: default to `false`: has been requested by users and change initially apporoved
     * [databind#1484](https://github.com/FasterXML/jackson-databind/issues/1484)
     * PR exists but concerns about performance impact may prevent change
