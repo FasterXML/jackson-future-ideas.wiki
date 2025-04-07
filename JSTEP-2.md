@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-04-06: Added `MapperFeature.OVERRIDE_PUBLIC_ACCESS_MODIFIERS`
 * 2025-02-05: Updates wrt `XmlWriteFeature` default changes
 * 2025-02-01: Update wrt `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` default change
 * 2025-01-31: Update wrt `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` default change
