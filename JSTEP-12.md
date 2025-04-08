@@ -65,7 +65,7 @@ Additional work beyond branch creation/re-naming consists of:
 * We will rename `master` as `3.x` immediately, modify Github workflows appropriately
 * We will wait until 2.19.0 release before creating new `2.x` branch, modify GH workflows at that point.
 
-## Current Status (2025-04-06)
+## Current Status (2025-04-08)
 
 ### "2.19" -> "2.x" renaming/creation
 
@@ -73,30 +73,30 @@ Not started: won't started before 2.19.0 release (or at least release candidates
 
 ### "master" -> "3.x" renaming
 
-##### "master"->"3.x": core
+##### "master"->"3.x": core (DONE)
 
-* `jackson-annotations`: not converted
-* `jackson-core`: not converted
-* `jackson-databind`: not converted
+* `jackson-annotations`: CONVERTED
+* `jackson-core`: CONVERTED
+* `jackson-databind`: CONVERTED
 
-##### "master"->"3.x": data formats
+##### "master"->"3.x": data formats (DONE)
 
-* `jackson-dataformats-binary`: not converted
-* `jackson-dataformats-text`: not converted
-* `jackson-dataformat-xml`: not converted
+* `jackson-dataformats-binary`: CONVERTED
+* `jackson-dataformats-text`: CONVERTED
+* `jackson-dataformat-xml`: CONVERTED
 
-##### "master"->"3.x": data types
+##### "master"->"3.x": data types (DONE)
 
-* `jackson-datatypes-collections`: not converted
-* `jackson-datatypes-misc`: not converted
-* `jackson-datatype-hibernate`: not converted
+* `jackson-datatypes-collections`: CONVERTED
+* `jackson-datatypes-misc`: CONVERTED
+* `jackson-datatype-hibernate`: CONVERTED
 * `jackson-datatype-joda`: CONVERTED
 
-##### "master"->"3.x": modules
+##### "master"->"3.x": modules (DONE)
 
-* `jackson-modules-base`: not converted
-* `jackson-modules-java8`: not converted
-* `jackson-module-jsonSchema`: not converted
+* `jackson-modules-base`: CONVERTED
+* `jackson-modules-java8`: CONVERTED
+* `jackson-module-jsonSchema`: CONVERTED
 
 ##### "master"->"3.x": misc other (DONE)
 
