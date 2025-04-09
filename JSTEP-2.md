@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-04-08: Added `DateTimeFeature.ONE_BASED_MONTHS`
 * 2025-04-06: Added `MapperFeature.OVERRIDE_PUBLIC_ACCESS_MODIFIERS`
 * 2025-02-05: Updates wrt `XmlWriteFeature` default changes
 * 2025-02-01: Update wrt `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` default change
@@ -124,6 +125,13 @@ Other changes, potential:
     * `FAIL_ON_xxx`
     * `WRITE_xxx_as_yyy`
 
+### `DateTimeFeature`
+
+Changes completed:
+
+* `ONE_BASED_MONTHS`: default to `true` (3.0.0-rc3)
+   * https://github.com/FasterXML/jackson-databind/issues/5065
+
 ## Changes to other format backends
 
 ### Changes to [XML](https://github.com/FasterXML/jackson-dataformat-xml) defaults
@@ -136,9 +144,7 @@ Other changes, potential:
 
 ## Changes to Date/Time defaults
 
-Changes to defaults completed:
-
-- none yet
+NOTE: see above for databind `DateTimeFeature` changes.
 
 Changes to defaults proposed:
 
