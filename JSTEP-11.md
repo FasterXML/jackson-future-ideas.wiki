@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version History
 
+* 2025-04-10: Update wrt `javax.money` datatype module completion
 * 2025-01-18: Updates
 * 2025-01-14: Initial version
 
@@ -35,6 +36,8 @@ And once full build (`./mvnw clean install`) works, initial conversion should be
 Note, tho, that further changes may be needed by "downstream" components once they use full "modularized" build
 
 ## Status
+
+Overall: completed as of 2025-04-10 as far as possible -- 2 remaining modules (Kotlin, Scala) unlikely to get completed by Jackson 3.0.0.
 
 ### Completed
 
