@@ -69,8 +69,9 @@ Note, tho, that further changes may be needed by "downstream" components once th
     * https://github.com/FasterXML/jackson-datatype-joda/issues/153
 * 'jackson-datatypes-collections'
     * https://github.com/FasterXML/jackson-datatypes-collections/issues/175
-* (ALMOST) 'jackson-datatypes-misc' -- all but "javax.money" and "moneta"
+* jackson-datatypes-misc'
     * https://github.com/FasterXML/jackson-datatypes-misc/issues/52
+    * https://github.com/FasterXML/jackson-datatypes-misc/issues/56
 
 #### Completed, Providers
 
@@ -91,14 +92,10 @@ Note, tho, that further changes may be needed by "downstream" components once th
 
 * [jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin/)
     * https://github.com/FasterXML/jackson-module-kotlin/issues/887
+    * Currently blocked: probably will not be done by Jackson 3.0.0
 
 ### Planned, JVM language modules
 
 * [jackson-module-scala](https://github.com/FasterXML/jackson-module-scala/)
     * NOTE: Scala module does not currently produce `module-info.class` at all (does it have Automatic-Module-Name?)
     * https://github.com/FasterXML/jackson-module-scala/issues/700 for any improvements (even if no `module-info.java`)
-
-#### In-progress, misc others:
-
-* 'jackson-datatypes-misc': "javax.money" and "moneta" modules not converted, yet
-    * https://github.com/FasterXML/jackson-datatypes-misc/pull/57 (WORK-IN-PROGRESS)
