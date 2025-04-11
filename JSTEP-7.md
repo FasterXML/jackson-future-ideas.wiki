@@ -8,13 +8,14 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-04-10: Update wrt `DateTimeFeature`
 * 2024-06-02: Update based on state for 2.17
 * 2022-03-20: First parts implemented for 2.14
 * 2022-01-16: The first draft version
 
 ## Status
 
-Partial implementation (2 out of 3 added) as of Jackson 2.18.
+Full implementation (all 3 added) as Jackson 3.0.0-rc3 (April 2025)
 
 ## Related
 
@@ -87,6 +88,11 @@ So, to summarize:
 
 * [databind#3405](https://github.com/FasterXML/jackson-databind/issues/3405): Create `DataTypeFeature` abstraction (for JSTEP-7) with placeholder features
 
+### `DateTimeFeature`
+
+`DateTimeFeature` will be added in [Jackson 3.0](https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0),
+related to merging of Java Time (aka Java 8 Date/Time) module (`jackson-datatype-jsr310` for Jackson 2.x) into `jackson-databind`.
+
 ### `EnumFeature`
 
 `EnumFeature` was added in [Jackson 2.15](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15).
@@ -130,17 +136,5 @@ Features proposed for implementation:
 * Merging: instead of relying on `configOverrides`, allow preventing merging
     * ALLOW_ARRAY_MERGE (default: true)
     * ALLOW_OBJECT_MERGE (default: true)
-
-### `DateTimeFeature` (not yet implemented)
-
-The last but no least feature would be something to control default settings for Date/Time types of:
-
-1. "Classic"/Legacy JDK types -- `java.util.Date`, `java.util.Calendar`
-2. Java 8 Date/Time API
-3. Joda Date/Time
-
-Note that [JSTEP-5](JSTEP-5) discusses aspects of Date/Time handling unification and may overlap here.
-
-There are no concrete plans for implementation as of Jackson 2.18 development.
 
 
