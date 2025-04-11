@@ -8,6 +8,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-04-11: Update wrt `EnumFeature`, `[De]SerializationFeature` re-factoring
 * 2025-04-10: Update wrt `DateTimeFeature`, `[De]SerializationFeature` re-factoring
 * 2024-06-02: Update based on state for 2.17
 * 2022-03-20: First parts implemented for 2.14
