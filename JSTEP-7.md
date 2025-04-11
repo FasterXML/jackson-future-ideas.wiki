@@ -93,6 +93,26 @@ So, to summarize:
 `DateTimeFeature` will be added in [Jackson 3.0](https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0),
 related to merging of Java Time (aka Java 8 Date/Time) module (`jackson-datatype-jsr310` for Jackson 2.x) into `jackson-databind`.
 
+Existing date/time - related `DeserializationFeature`s and `SerializationFeature`s have been moved into `DateTimeFeature`:
+
+#### `DeserializationFeature`s to `DateTimeFeature`
+
+* `ADJUST_DATES_TO_CONTEXT_TIME_ZONE`
+* `READ_DATE_TIMESTAMPS_AS_NANOSECONDS`
+
+(see [databind#5067](https://github.com/FasterXML/jackson-databind/issues/5067) for details)
+
+#### `SerializationFeature`s to `DateTimeFeature`
+
+* `WRITE_DATES_AS_TIMESTAMPS`
+* `WRITE_DATE_KEYS_AS_TIMESTAMPS`
+* `WRITE_DATE_TIMESTAMPS_AS_NANOSECONDS`
+* `WRITE_DATES_WITH_ZONE_ID`
+* `WRITE_DATES_WITH_CONTEXT_TIME_ZONE`
+* `WRITE_DURATIONS_AS_TIMESTAMPS`
+
+(see [databind#5066](https://github.com/FasterXML/jackson-databind/issues/5066) for details)
+
 ### `EnumFeature`
 
 `EnumFeature` was added in [Jackson 2.15](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15).
@@ -100,6 +120,25 @@ Features implemented so far are:
 
 * [DB#2536](https://github.com/FasterXML/jackson-databind/issues/2536): Add `EnumFeature.READ_ENUM_KEYS_USING_INDEX` to work with existing "WRITE_ENUM_KEYS_USING_INDEX" (2.15)
 * [DB#3053](https://github.com/FasterXML/jackson-databind/issues/3053): Allow serializing enums to lowercase (`EnumFeature.WRITE_ENUMS_TO_LOWERCASE`) (2.15)
+
+For Jackson 3.0, existing Enum - related `DeserializationFeature`s and `SerializationFeature`s have been moved into `EnumFeature`:
+
+#### `DeserializationFeature`s to `EnumFeature`
+
+* `FAIL_ON_NUMBERS_FOR_ENUMS`
+* `READ_ENUMS_USING_TO_STRING`
+* `READ_UNKNOWN_ENUM_VALUES_AS_NULL`
+* `READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE`
+
+(see [databind#5079](https://github.com/FasterXML/jackson-databind/issues/5079) for details)
+
+#### `SerializationFeature`s to `EnumFeature`
+
+* `WRITE_ENUMS_USING_TO_STRING`
+* `WRITE_ENUMS_USING_INDEX`
+* `WRITE_ENUM_KEYS_USING_INDEX`
+
+(see [databind#5080](https://github.com/FasterXML/jackson-databind/issues/5080) for details)
 
 ### `JsonNodeFeature`
 
