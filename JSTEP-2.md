@@ -96,6 +96,7 @@ Changes completed:
 * `FAIL_ON_UNEXPECTED_VIEW_PROPERTIES`: default to `true` (as per [databind#437](https://github.com/FasterXML/jackson-databind/issues/437))
 * `FAIL_ON_UNKNOWN_PROPERTIES`: default to `false` (TOP REQUEST by users) [databind#493](https://github.com/FasterXML/jackson-databind/issues/493)
 * `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`) [databind#4566](https://github.com/FasterXML/jackson-databind/pull/4566)
+    * NOTE: this was further renamed/moved as `EnumFeature.READ_ENUMS_USING_TO_STRING` (via [databind#5079](https://github.com/FasterXML/jackson-databind/issues/5079))
 * `FAIL_ON_NULL_FOR_PRIMITIVES`: default to `true` ([databind#4858](https://github.com/FasterXML/jackson-databind/issues/4858))
     * Setting to `false` would allowing coercion from JSON null into Java int, long and so on. For some users, and especially on "low null" languages like Kotlin, such coercion is rarely expected.
 * `FAIL_ON_TRAILING_TOKENS`: default to `true` ([databind#3406](https://github.com/FasterXML/jackson-databind/issues/3406))
@@ -112,12 +113,16 @@ Other changes, potential:
 Changes completed:
 
 * `WRITE_ENUMS_USING_TO_STRING`: default to `true` (to keep symmetry between its `DeserializationFeature.READ_ENUMS_USING_TO_STRING` counterpart) [databind#4567](https://github.com/FasterXML/jackson-databind/pull/4567)
+    * NOTE: this was further renamed/moved as `EnumFeature.WRITE_ENUMS_USING_TO_STRING` (via [databind#5080](https://github.com/FasterXML/jackson-databind/issues/5080))
 * `FAIL_ON_EMPTY_BEANS`: default to `false` [databind#3070](https://github.com/FasterXML/jackson-databind/issues/3070)
 * `FAIL_ON_ORDER_MAP_BY_INCOMPARABLE_KEY` : was added in 2.19. Changed default in 3.0 via [databind#4781](https://github.com/FasterXML/jackson-databind/pull/4781)
 * `WRITE_DURATIONS_AS_TIMESTAMPS`: change default to `false` to serialize as ISO-8601 String -- [databind#4846](https://github.com/FasterXML/jackson-databind/issues/4846)
+    * Note: renamed/moved as `DateTimeFeature.WRITE_DURATIONS_AS_TIMESTAMPS`
 * Writing date/time values as ISO-8601 Strings instead of (Java style) timestamps
     * `WRITE_DATES_AS_TIMESTAMPS`: change default to `false` to serialize as ISO-8601 String -- [databind#4845](https://github.com/FasterXML/jackson-databind/issues/4845)
+        * Note: renamed/moved as `DateTimeFeature.WRITE_DATES_AS_TIMESTAMPS`
     * `WRITE_DATE_KEYS_AS_TIMESTAMPS`: RETAIN default of `false` -- no change
+        * Note: renamed/moved as `DateTimeFeature.WRITE_DATE_KEYS_AS_TIMESTAMPS`
 
 Other changes, potential:
 
@@ -131,6 +136,10 @@ Changes completed:
 
 * `ONE_BASED_MONTHS`: default to `true` (3.0.0-rc3)
    * https://github.com/FasterXML/jackson-databind/issues/5065
+* Moved entries from `DeserializationFeature`: `ADJUST_DATES_TO_CONTEXT_TIME_ZONE`, `READ_DATE_TIMESTAMPS_AS_NANOSECONDS`
+   * [databind#5067](https://github.com/FasterXML/jackson-databind/issues/5067)
+* Moved entries from `SerializationFeature` (`WRITE_DATE_xxx` and similar)
+   * [databind#5066](https://github.com/FasterXML/jackson-databind/issues/5066)
 
 ## Changes to other format backends
 
