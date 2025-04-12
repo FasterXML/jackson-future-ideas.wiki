@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version History
 
+* 2025-04-11: Update wrt `jackson-module-kotlin`
 * 2025-04-10: Update wrt `javax.money` datatype module completion
 * 2025-01-18: Updates
 * 2025-01-14: Initial version
@@ -37,7 +38,7 @@ Note, tho, that further changes may be needed by "downstream" components once th
 
 ## Status
 
-Overall: completed as of 2025-04-10 as far as possible -- 2 remaining modules (Kotlin, Scala) unlikely to get completed by Jackson 3.0.0.
+Overall: completed as of 2025-04-11 as far as feasible -- 1 and only remaining module (`jackson-module-scala`) unlikely to get completed by Jackson 3.0.0.
 
 ### Completed
 
@@ -83,6 +84,11 @@ Overall: completed as of 2025-04-10 as far as possible -- 2 remaining modules (K
 * [jackson-jakarta-rs-providers](https://github.com/FasterXML/jackson-jakarta-rs-providers/)
     * https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/43
 
+#### Completed, JVM language modules
+
+* [jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin/)
+    * https://github.com/FasterXML/jackson-module-kotlin/issues/887
+
 #### Completed, other
 
 * [jackson-jr](https://github.com/FasterXML/jackson-jr/)
@@ -90,12 +96,6 @@ Overall: completed as of 2025-04-10 as far as possible -- 2 remaining modules (K
 * [jackson-integration-tests](https://github.com/FasterXML/jackson-integration-tests)
 
 ### In-progress
-
-#### In-progress, JVM language modules
-
-* [jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin/)
-    * https://github.com/FasterXML/jackson-module-kotlin/issues/887
-    * Currently blocked: probably will not be done by Jackson 3.0.0
 
 ### Planned, JVM language modules
 
