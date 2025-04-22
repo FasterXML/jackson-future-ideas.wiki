@@ -35,10 +35,11 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 
 * [JSTEP-5](JSTEP-5): Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time
     * Preliminary discussion on scope
+* [JSTEP-12](JSTEP-12): Head branch renaming: 2.19->2.x, master->3.x
+    * `master`->`3.x` completed as of April 2025
 
 ## JSTEPs not yet worked on
 
-* [JSTEP-12](JSTEP-12): Head branch renaming: 2.19->2.x, master->3.x
 
 ## JSTEPs considered
 
