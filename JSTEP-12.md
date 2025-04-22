@@ -47,7 +47,7 @@ this system will not work once the head of 3.x does not have static name -- we w
 To resolve above-mentioned issues, here is a simple proposal:
 
 1. Create new `2.x` branch as the head branch for 2.x development
-2. Rename `master` as `3.x` to be the head branch for 2.x development
+2. Rename `master` as `3.x` to be the head branch for 3.x development
 3. We can decide which of above should be the "default branch": possibly 2.x on very short term, then switch to 3.x (maybe as soon as when 3.0.0 is released)
 
 Of these, we could rename `master` as 3.x at any time we want to.
