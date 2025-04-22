@@ -9,6 +9,7 @@ Tatu Saloranta (@cowtowncoder)
 ## Version history
 
 * 2025-04-04: Create first proposal
+* 2025-04-08: Update (master -> 3.x conversion completed)
 
 ## Status
 
@@ -97,6 +98,12 @@ Not started: won't started before 2.19.0 release (or at least release candidates
 * `jackson-modules-base`: CONVERTED
 * `jackson-modules-java8`: CONVERTED
 * `jackson-module-jsonSchema`: CONVERTED
+
+##### "master"->"3.x": JVM languages (DONE)
+
+* `jackson-module-kotlin`: CONVERTED
+* `jackson-module-scala`: CONVERTED
+
 
 ##### "master"->"3.x": misc other (DONE)
 
