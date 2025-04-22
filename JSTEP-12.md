@@ -1,6 +1,6 @@
 (Back to [JSTEP](JSTEP) page)
 
-# Head branch renaming: 2.19->2.x, master->3.x
+# Head branch renaming: 2.20->2.x, master->3.x
 
 ## Author
 
