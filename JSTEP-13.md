@@ -8,7 +8,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-* 2025-04-22: Create first proposal
+* 2025-04-22: Created first proposal
 
 ## Status
 
@@ -16,7 +16,8 @@ Initial discussions.
 
 ## Current Approach (Jackson 2.x)
 
-When releasing official "dot-oh" minor version like `2.18.0`, we create a new branch for the next minor version development: `2.19`. Older branches are supported in "train" style: last N minor versions are kept officially open.
+When releasing official "dot-oh" minor version like `2.18.0`, we create a new branch for the next minor version development: `2.19`. Older branches are supported in "train" style: last N minor versions are kept officially open with no "gaps" (meaning: if `2.16` and `2.18` are open, `2.17` must be open too).
+
 "Open" means that:
 
 1. Some bug fixes are back-ported into older Open versions: which ones get merged and where is on case-by-case basis.
@@ -29,10 +30,51 @@ List of open branches can be found here: https://github.com/FasterXML/jackson/wi
 
 ## Challenges for users
 
+While relatively simple scheme ("last N minor version branches open, releases made from; oldest one typically closed when new '.0' release occurs'), there are some problems for users.
 
+### Support time for given minor version unpredictable ("how long is 2.17 supported?")
 
-## Proposed change
+When users decide to upgrade to a minor version, or contemplate doing so, it would be good to know how long given minor version will be supported ("open"). But which our current scheme the decision to close is indirect and mostly relies on speed at which newer minor versions are released. Decision on closing is also optimized for maintainers preferences -- there are benefits from not having to make releases from old branches (each full release taking 3-4 hours of time).
 
+### Maximum support time more limited with "last N" approach
+
+If set of supported branches was allowed to be non-contiguous -- say, 3 open versions were not 2.16, 2.17 and 2.18 but, say, 2.10, 2.15, 2.18 -- then the support time for the oldest version (2.10) would be much longer.
+This would not necessarily increase number of releases that need to be made since there are still only 3 open branches in both cases. It might increase effort needed to backport fixes to some degree, but overall should not lead to significant maintenance effort increase.
+
+## Proposed change: add Long-Term Support designation, with closing rules, possible EOL dates
+
+So, the first thing is that each new minor version can be designed as a Long-Term Support(ed) version: typically at .0 release, but potentially later on -- however, only when it is the last minor version release.
+Once a branch/version is designated as LTS, it would remain so.
+Typically we would designate every 3rd minor version as an LTS.
+
+LTS branches would be closed similar to the current scheme, in FIFO fashion. We may choose to commit to (earliest) EOL dates -- meaning that an LTS branch is guaranteed to remain open until specified date (but may remain open longer).
+
+Only LTS branches and the latest branch with release are open: if the latest released branch -- currently 2.18 -- is not designated as LTS, and a new .0 version -- 2.19.0 as of now -- is released, the formerly latest branch (2.18) will be always closed (although possibly after making one more release).
+
+## Jackson 2.x vs 3.x: separate LTS designations
+
+Once Jackson 3.0.0 is released, we will have 2 parallel version streams: 2.x and 3.x.
+They would both have their own set of LTS and non-LTS branches. We will still merge fixes up from 2.x to 3.x, deciding on forward-merging wrt open 3.x branches on case-by-case basis.
+
+## Proposed initial LTS designations
+
+### Jackson 2.x: 2.18 (or 2.15?)
+
+Although the oldest open branch is 2.16, the best candidate for LTS version is probably the current head, 2.18: this is the version in which Bean Property Introspection was included, so it should work as the stable base.
+JDK baseline was last increased in 2.14 and supporting 2.13 would be difficult due to it being closed for 2 years.
+One concern would closing of 2.16 and 2.17 branches, causing initial bump into oldest supported version.
+
+The main alternative would be to designate 2.15 AND 2.18 as LTS versions (requiring re-opening of 2.15).
+This would significantly increase theoretical length of support period for oldest Jackson version.
+
+Secondary question is whether there should be EOL date for 2.18 (and/or 2.15 if also designated).
+
+* 2.18.0 released in September 2024: EOL at... end of 2026? (for 2.5 years lifetime)
+* 2.15.0 released in April 2023: EOL of April 2026 would give total span of 3 years.
+
+### Jackson 3.x: 3.0
+
+Since no release yet made, it seems reasonably to start with 3.0 as an LTS version.
 
 
 
