@@ -41,6 +41,7 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 ## JSTEPs not yet worked on
 
 * [JSTEP-13](JSTEP-13): Long-Term Support (LTS) branches, versions
+* [JSTEP-14](JSTEP-14): Generate, publish SBOMs for Jackson components
 
 ## JSTEPs considered
 
