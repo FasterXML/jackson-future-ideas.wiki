@@ -60,7 +60,15 @@ will generate `target/bom.json` and `target/bom.xml` artifacts.
 
 ### Proof-of-Concept: publishing SBOMs
 
-The easiest way to publish SBOMs would be to attach artifacts during "package" phase:
+Looks like the plug-in will by default "attach" sbom artifacts in a way to be publishable.
+
+One open question is the "classifier" to use for SBOM artifacts. The default of "cyclonedx" produces:
+
+    jackson-core-2.19.0-SNAPSHOT-cyclonedx.json
+
+but some frameworks use different classifier: Quarkus seems to default to "dependency-cyclonedx" instead, for example.
+
+If attach did not happen, we could manually attach by:
 
 ```
 <plugin>
