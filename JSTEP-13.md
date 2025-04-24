@@ -41,15 +41,20 @@ When users decide to upgrade to a minor version, or contemplate doing so, it wou
 If set of supported branches was allowed to be non-contiguous -- say, 3 open versions were not 2.16, 2.17 and 2.18 but, say, 2.10, 2.15, 2.18 -- then the support time for the oldest version (2.10) would be much longer.
 This would not necessarily increase number of releases that need to be made since there are still only 3 open branches in both cases. It might increase effort needed to backport fixes to some degree, but overall should not lead to significant maintenance effort increase.
 
-## Proposed change: add Long-Term Support designation, with closing rules, possible EOL dates
+## Proposed change: add Long-Term Support designation, with closing rules, possible EOS dates
 
 So, the first thing is that each new minor version can be designed as a Long-Term Support(ed) version: typically at .0 release, but potentially later on -- however, only when it is the last minor version release.
 Once a branch/version is designated as LTS, it would remain so.
 Typically we would designate every 3rd minor version as an LTS.
 
-LTS branches would be closed similar to the current scheme, in FIFO fashion. We may choose to commit to (earliest) EOL dates -- meaning that an LTS branch is guaranteed to remain open until specified date (but may remain open longer).
+LTS branches would be closed similar to the current scheme, in FIFO fashion. We may choose to commit to (earliest) EOS (End-of-Support) dates -- meaning that an LTS branch is guaranteed to remain open until specified date (but may remain open longer).
 
 Only LTS branches and the latest branch with release are open: if the latest released branch -- currently 2.18 -- is not designated as LTS, and a new .0 version -- 2.19.0 as of now -- is released, the formerly latest branch (2.18) will be always closed (although possibly after making one more release).
+
+### Proposed EOS timeline: 2 year default/minimum
+
+Suggested default End-of-Support timeline is 2 years since the initial .0 release.
+For practical purposes it should be rounded up to end of that calendar quarter: for example, if 2.19.0 was released on April 24, 2025, suggested End-of-Support date would be June 30, 2027.
 
 ## Jackson 2.x vs 3.x: separate LTS designations
 
