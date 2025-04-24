@@ -12,7 +12,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Status
 
-Initial discussions.
+Initial discussions, see #84.
 
 ## Current Approach (Jackson 2.x)
 
