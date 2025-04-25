@@ -10,12 +10,13 @@ Tatu Saloranta (@cowtowncoder)
 
 * 2025-04-04: Create first proposal
 * 2025-04-08: Update (master -> 3.x conversion completed)
+* 2025-04-24: Update (2.20 -> 2.x conversion mostly completed)
 
 ## Status
 
-Started work on 2025-04-05.
+Almost complete as 2025-04-24, with `2.x` branch creation after 2.19.0 release.
 
-## Branches before changes proposed
+## Branches before proposed changes
 
 Currently we have 2 head branches:
 
@@ -66,48 +67,12 @@ Additional work beyond branch creation/re-naming consists of:
 * We will rename `master` as `3.x` immediately, modify Github workflows appropriately
 * We will wait until 2.19.0 release before creating new `2.x` branch, modify GH workflows at that point.
 
-## Current Status (2025-04-08)
+## Current Status: completed
 
 ### "2.19" -> "2.x" renaming/creation
 
-Not started: won't started before 2.19.0 release (or at least release candidates)
+Was completed on 2025-04-24.
 
 ### "master" -> "3.x" renaming
 
-##### "master"->"3.x": core (DONE)
-
-* `jackson-annotations`: CONVERTED
-* `jackson-core`: CONVERTED
-* `jackson-databind`: CONVERTED
-
-##### "master"->"3.x": data formats (DONE)
-
-* `jackson-dataformats-binary`: CONVERTED
-* `jackson-dataformats-text`: CONVERTED
-* `jackson-dataformat-xml`: CONVERTED
-
-##### "master"->"3.x": data types (DONE)
-
-* `jackson-datatypes-collections`: CONVERTED
-* `jackson-datatypes-misc`: CONVERTED
-* `jackson-datatype-hibernate`: CONVERTED
-* `jackson-datatype-joda`: CONVERTED
-
-##### "master"->"3.x": modules (DONE)
-
-* `jackson-modules-base`: CONVERTED
-* `jackson-modules-java8`: CONVERTED
-* `jackson-module-jsonSchema`: CONVERTED
-
-##### "master"->"3.x": JVM languages (DONE)
-
-* `jackson-module-kotlin`: CONVERTED
-* `jackson-module-scala`: CONVERTED
-
-
-##### "master"->"3.x": misc other (DONE)
-
-* `jackson-jakarta-rs-providers`: CONVERTED
-* `jackson-jaxrs-providers`: CONVERTED
-* `jackson-benchmarks`: CONVERTED
-* `jackson-integration-tests`: CONVERTED
+Was completed on 2025-04-08.
