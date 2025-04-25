@@ -20,6 +20,9 @@ Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") 
 * [JSTEP-8](JSTEP-8): Jackson 3 renaming of format-specific Read/Write features (Jackson 3.0)
 * [JSTEP-10](JSTEP-10): Unifying testing structure/tools (JUnit 5)
     * All Jackson 3.x modules converted
+* [JSTEP-11](JSTEP-11): Native JPMS `module-info.java` use
+    * Missing Scala module: no current plans to complete (JPMS not supported by Scala community)
+* [JSTEP-12](JSTEP-12): Head branch renaming: 2.19->2.x, master->3.x
 
 ## Mostly Completed JSTEPs
 
@@ -27,16 +30,11 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 
 * [JSTEP-2](JSTEP-2): Jackson 3 default setting, behavior changes -- a lot has been done, some work may remain (Jackson 3.0)
 * [JSTEP-9](JSTEP-9): Jackson 3.0 Removal of Deprecated 2.x Modules
-* [JSTEP-11](JSTEP-11): Native JPMS `module-info.java` use
-    * Missing Kotlin & Scala modules (Scala probably will not be converted)
-    * 2 new modules added for 2.19 in `jackson-datatypes-misc` ("javax.money" and "moneta") are not yet converted -- hoping to convert, still
 
 ## JSTEPs started
 
 * [JSTEP-5](JSTEP-5): Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time
     * Preliminary discussion on scope
-* [JSTEP-12](JSTEP-12): Head branch renaming: 2.19->2.x, master->3.x
-    * `master`->`3.x` completed as of April 2025
 
 ## JSTEPs not yet worked on
 
