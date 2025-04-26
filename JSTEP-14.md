@@ -14,6 +14,10 @@ Tatu Saloranta (@cowtowncoder)
 
 Initial discussions, planning
 
+## Related
+
+* Discussion: https://github.com/FasterXML/jackson-future-ideas/discussions/85
+
 ## Overview
 
 Use of SBOMs (Software Bill Of Material) is starting to increase. For an overview of SBOMs see:
