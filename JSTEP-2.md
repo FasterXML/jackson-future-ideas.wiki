@@ -75,6 +75,8 @@ And defaults to following features have been changed:
 
 * `ALLOW_FINAL_FIELDS_AS_MUTATORS`: default to `false` -- while enabling may be useful sometimes, it confuses users in general and is unlikely to even work with future JDKs/JVMs
     * [databind#4552](https://github.com/FasterXML/jackson-databind/issues/4552)
+* `DEFAULT_VIEW_INCLUSION`: default to `false`: has been requested by users and change initially approved
+    * [databind#1484](https://github.com/FasterXML/jackson-databind/issues/1484)
 * `USE_GETTERS_AS_SETTERS`: default to `false` -- earlier default was based on JAXB but is quite confusing for users
     * [databind#1916](https://github.com/FasterXML/jackson-databind/issues/1916)
 * `SORT_PROPERTIES_ALPHABETICALLY`: default to `true` (`false` really doesn't make much sense since it is unstable, and arbitrary based on JVM/JDK)
@@ -84,10 +86,6 @@ Changes, potential:
 
 * `OVERRIDE_PUBLIC_ACCESS_MODIFIERS`: default to `false` since benefits of enabling seem small if not non-existent with 3.0
     * [databind#5074](https://github.com/FasterXML/jackson-databind/issues/5074)
-* `DEFAULT_VIEW_INCLUSION`: default to `false`: has been requested by users and change initially apporoved
-    * [databind#1484](https://github.com/FasterXML/jackson-databind/issues/1484)
-    * PR exists but concerns about performance impact may prevent change
-        * [databind-pr#4885](https://github.com/FasterXML/jackson-databind/pull/4885)
 
 ### `DeserializationFeature`
 
