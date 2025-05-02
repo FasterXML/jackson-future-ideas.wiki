@@ -8,11 +8,13 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-05-02: Completed
 * 2025-04-23: Created first proposal
 
 ## Status
 
-Initial discussions, planning
+Completed initial version; all repos publishing SBOMs (including Scala).
+Classifier used: `sbom-cyclonedx`
 
 ## Related
 
@@ -29,10 +31,7 @@ It would make sense to produce SBOM Artifacts for Jackson components as part of 
 
 ## Timing
 
-Due to proximity to 2.19.0 release, we will probably want to wait for 2.20 until publishing SBOMs for all artifacts.
-We could start with a limited set, only publishing them for 3 core components, but it seems risky to avoid publishing a RC with these artifacts: and after 2.19.0-rc2 there's no appetite for another RC just for SBOMs.
-
-So let's go with 2.20.0 (and one of `3.0.0-rc`s which is likely earlier).
+Due to proximity to 2.19.0 release, we waited for creation of branch for 2.20 until publishing SBOMs for all artifacts.
 
 ## Technical details
 
@@ -68,7 +67,7 @@ Looks like the plug-in will by default "attach" sbom artifacts in a way to be pu
 
 One open question is the "classifier" to use for SBOM artifacts. The default of "cyclonedx" produces:
 
-    jackson-core-2.19.0-SNAPSHOT-cyclonedx.json
+    jackson-core-2.20.0-SNAPSHOT-cyclonedx.json
 
 but some frameworks use different classifier: Quarkus seems to default to "dependency-cyclonedx" instead, for example.
 
@@ -101,4 +100,8 @@ If attach did not happen, we could manually attach by:
     </executions>
 </plugin>
 ```
+
+### Classifier used
+
+For the first version, we went with `sbom-cyclonedx` (02-May-2025). May re-visit before 2.20.0 / 3.0.0 release.
 
