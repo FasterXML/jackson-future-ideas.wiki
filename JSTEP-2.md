@@ -99,13 +99,6 @@ Changes completed:
     * Setting to `false` would allowing coercion from JSON null into Java int, long and so on. For some users, and especially on "low null" languages like Kotlin, such coercion is rarely expected.
 * `FAIL_ON_TRAILING_TOKENS`: default to `true` ([databind#3406](https://github.com/FasterXML/jackson-databind/issues/3406))
 
-Other changes, potential:
-
-* Although all features still make sense, would make sense to try to combine some, and/or create new type of configuration to use instead of feature -- for example
-    * `FAIL_xxx` are all kind of similar. `DeserializationFail`, or "check" or... ?
-    * `READ_xxx_as_yyy`, similarly
-    * `ACCEPT_xxx_as_yyy`, similarly
-
 ### `SerializationFeature`
 
 Changes completed:
@@ -121,12 +114,6 @@ Changes completed:
         * Note: renamed/moved as `DateTimeFeature.WRITE_DATES_AS_TIMESTAMPS`
     * `WRITE_DATE_KEYS_AS_TIMESTAMPS`: RETAIN default of `false` -- no change
         * Note: renamed/moved as `DateTimeFeature.WRITE_DATE_KEYS_AS_TIMESTAMPS`
-
-Other changes, potential:
-
-* Most if not all features seem to make sense, but there are groups that could use unification of some kind
-    * `FAIL_ON_xxx`
-    * `WRITE_xxx_as_yyy`
 
 ### `DateTimeFeature`
 
