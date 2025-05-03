@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-05-03: Update wrt `MonthSerializer` and `MonthDeserializer` behavior change - @JooHyukKim
 * 2025-04-08: Added `DateTimeFeature.ONE_BASED_MONTHS`
 * 2025-04-06: Added `MapperFeature.OVERRIDE_PUBLIC_ACCESS_MODIFIERS`
 * 2025-02-05: Updates wrt `XmlWriteFeature` default changes
@@ -160,4 +161,7 @@ Kotlin module has a few proposed/accept changes.
 
 * `DecimalNode` creation via `JsonNodeFactory`: default to NOT truncating trailing zeroes (minimal trimming), because `JsonNode` should by default expose content as close to way it came.
 
+### `MonthSerializer` and `MonthDeserializer` behavior change ([databind#5127](https://github.com/FasterXML/jackson-databind/issues/5127))
 
+* In 2.x, `java.time.Month` was handled as plain `Enum` and was applied with `Enum`-related handling such as `EnumFeature.WRITE_ENUMS_USING_INDEX` or `EnumFeature.WRITE_ENUMS_USING_TO_STRING`.
+* Starting 3.x, along with `java-time` merging to `databind` module, it's now handled like regular date/time classes, defaulting to number as value. 
