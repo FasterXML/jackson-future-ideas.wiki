@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-05-05: Update wrt `DeserializationFeature.FAIL_ON_UNEXPECTED_VIEW_PROPERTIES` revert
 * 2025-05-03: Update wrt `MonthSerializer` and `MonthDeserializer` behavior change - @JooHyukKim
 * 2025-04-08: Added `DateTimeFeature.ONE_BASED_MONTHS`
 * 2025-04-06: Added `MapperFeature.OVERRIDE_PUBLIC_ACCESS_MODIFIERS`
@@ -92,14 +93,17 @@ Changes, potential:
 
 Changes completed:
 
-* `FAIL_ON_UNEXPECTED_VIEW_PROPERTIES`: default to `true`
-    * Feature added for [databind#437](https://github.com/FasterXML/jackson-databind/issues/437), via [databind#4275](https://github.com/FasterXML/jackson-databind/issues/4275)
 * `FAIL_ON_UNKNOWN_PROPERTIES`: default to `false` (TOP REQUEST by users) [databind#493](https://github.com/FasterXML/jackson-databind/issues/493)
 * `READ_ENUMS_USING_TO_STRING`: default to `true` (instead of `false` that relies on `name()`) [databind#4566](https://github.com/FasterXML/jackson-databind/pull/4566)
     * NOTE: this was further renamed/moved as `EnumFeature.READ_ENUMS_USING_TO_STRING` (via [databind#5079](https://github.com/FasterXML/jackson-databind/issues/5079))
 * `FAIL_ON_NULL_FOR_PRIMITIVES`: default to `true` ([databind#4858](https://github.com/FasterXML/jackson-databind/issues/4858))
     * Setting to `false` would allowing coercion from JSON null into Java int, long and so on. For some users, and especially on "low null" languages like Kotlin, such coercion is rarely expected.
 * `FAIL_ON_TRAILING_TOKENS`: default to `true` ([databind#3406](https://github.com/FasterXML/jackson-databind/issues/3406))
+
+Changes planned but not made (or were reverted):
+
+* `FAIL_ON_UNEXPECTED_VIEW_PROPERTIES`: default remains `false` for 3.0
+    * Feature added for [databind#437](https://github.com/FasterXML/jackson-databind/issues/437), via [databind#4275](https://github.com/FasterXML/jackson-databind/pull/4275)
 
 ### `SerializationFeature`
 
