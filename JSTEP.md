@@ -35,11 +35,12 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 
 * [JSTEP-5](JSTEP-5): Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time
     * Preliminary discussion on scope
+* [JSTEP-14](JSTEP-14): Generate, publish SBOMs for Jackson components
+    * Added to generate for 2.20, 3.0.0
 
 ## JSTEPs not yet worked on
 
 * [JSTEP-13](JSTEP-13): Long-Term Support (LTS) branches, versions
-* [JSTEP-14](JSTEP-14): Generate, publish SBOMs for Jackson components
 
 ## JSTEPs considered
 
