@@ -10,27 +10,24 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
-* 2025-05-12: Update wrt CBOR read/write feature defaults
-* 2025-05-05: Update wrt `DeserializationFeature.FAIL_ON_UNEXPECTED_VIEW_PROPERTIES` revert
+* 2025-05-12: Update wrt CBOR read/write feature defaults - @cowtowncoder
+* 2025-05-05: Update wrt `DeserializationFeature.FAIL_ON_UNEXPECTED_VIEW_PROPERTIES` revert - @cowtowncoder
 * 2025-05-03: Update wrt `MonthSerializer` and `MonthDeserializer` behavior change - @JooHyukKim
-* 2025-04-08: Added `DateTimeFeature.ONE_BASED_MONTHS`
-* 2025-04-06: Added `MapperFeature.OVERRIDE_PUBLIC_ACCESS_MODIFIERS`
-* 2025-02-05: Updates wrt `XmlWriteFeature` default changes
-* 2025-02-01: Update wrt `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` default change
-* 2025-01-31: Update wrt `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` default change
-* 2025-01-29: Update wrt `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` default change
-* 2025-01-19: Add Kotlin module proposed change links
-* 2024-12-09: Update with latest
-* 2024-07-21: `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default changed
-* 2024-06-06: `DeserializationFeature.READ_ENUMS_USING_TO_STRING`, `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` defaults changed
-* 2024-05-31: `MapperFeature.ALLOW_FINAL_FIELDS_AS_MUTATORS` default changed
-* 2024-03-01: minor update on default changes
-* 2022-09-18: add proposed default change to Date/Times-as-timestamps `DeserializationFeature`s
-* 2019-02-10: create first version from earlier notes
+* 2025-04-08: Added `DateTimeFeature.ONE_BASED_MONTHS` - @cowtowncoder
+* 2025-04-06: Added `MapperFeature.OVERRIDE_PUBLIC_ACCESS_MODIFIERS` - @cowtowncoder
+* 2025-02-05: Updates wrt `XmlWriteFeature` default changes - @cowtowncoder
+* 2025-02-01: Update wrt `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` default change - @cowtowncoder
+* 2025-01-31: Update wrt `SerializationFeature.WRITE_DURATIONS_AS_TIMESTAMPS` default change - @cowtowncoder
+* 2025-01-29: Update wrt `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` default change - @cowtowncoder
+* 2025-01-19: Add Kotlin module proposed change links - @cowtowncoder
+* 2024-07-21: `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default changed - @cowtowncoder
+* 2024-06-06: `DeserializationFeature.READ_ENUMS_USING_TO_STRING`, `SerializationFeature.WRITE_ENUMS_USING_TO_STRING` defaults changed - @cowtowncoder
+* 2024-05-31: `MapperFeature.ALLOW_FINAL_FIELDS_AS_MUTATORS` default changed - @cowtowncoder
+* 2019-02-10: create first version from earlier notes - @cowtowncoder
 
 ## Status
 
-Mostly complete for 3.0.0-rc1 (2025-02-05) but will remain technically open until 3.0.0 release
+Mostly complete for 3.0.0-rc4 (2025-05-10) but will remain technically open until 3.0.0 release
 
 ## Overview
 
