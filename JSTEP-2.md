@@ -132,7 +132,16 @@ Changes completed:
 * Moved entries from `SerializationFeature` (`WRITE_DATE_xxx` and similar)
    * [databind#5066](https://github.com/FasterXML/jackson-databind/issues/5066)
 
-## Changes to other format backends
+## Changes to other format backend defaults
+
+### Changes to [CBOR](https://github.com/FasterXML/jackson-dataformats-binary/tree/3.x/cbor) defaults
+
+* `CBORReadFeature`:
+    * `CBORReadFeature.DECODE_USING_STANDARD_NEGATIVE_BIGINT_ENCODING`: change default to `true` [CBOR#582](https://github.com/FasterXML/jackson-dataformats-binary/issues/582)
+    * `CBORReadFeature.READ_UNDEFINED_AS_EMBEDDED_OBJECT`: change default to `true` [CBOR#591](https://github.com/FasterXML/jackson-dataformats-binary/pull/591)
+    * `CBORReadFeature.READ_SIMPLE_VALUE_AS_EMBEDDED_OBJECT`: change default to `true` [CBOR#591](https://github.com/FasterXML/jackson-dataformats-binary/pull/591)
+* `CBORWriteFeature`:
+    * `CBORWriteFeature.ENCODE_USING_STANDARD_NEGATIVE_BIGINT_ENCODING`: change default to `true` [CBOR#582](https://github.com/FasterXML/jackson-dataformats-binary/issues/582)
 
 ### Changes to [XML](https://github.com/FasterXML/jackson-dataformat-xml) defaults
 
