@@ -8,6 +8,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-06-04: Suggest choosing 2.18 as the first 2.x LTS (not 2.15)
 * 2025-04-22: Created first proposal
 
 ## Status
