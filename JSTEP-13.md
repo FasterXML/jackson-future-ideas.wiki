@@ -77,6 +77,10 @@ Secondary question is whether there should be EOL date for 2.18 (and/or 2.15 if 
 * 2.18.0 released in September 2024: EOL at... end of 2026? (for 2.5 years lifetime)
 * 2.15.0 released in April 2023: EOL of April 2026 would give total span of 3 years.
 
+#### Proposal: 2.18
+
+Due to change in publishing (Sonatype deprecating and soon closing down their OSSRH Nexus), 2.18 is the oldest branch that can be successfully published. Although it would be possible to make similar changes to 2.15, it seems better to select 2.18 as "modern" first LTS version.
+
 ### Jackson 3.x: 3.0
 
 Since no release yet made, it seems reasonably to start with 3.0 as an LTS version.
