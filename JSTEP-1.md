@@ -8,6 +8,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-07-10: Major update for `jackson-annotations`, based on [#90](https://github.com/FasterXML/jackson-future-ideas/discussions/90)
 * 2024-04-29: Update based on current status, thinking
 * 2022-06-29: major change to Coordinates (com.fasterxml -> tools.jackson!)
 * 2021-01-29: small clarifications
@@ -16,7 +17,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Status
 
-Mostly complete as of Jackson 2.18: implemented as proposed.
+Mostly complete as of Jackson 2.19: implemented as proposed.
 
 ## TL; DNR;
 
@@ -31,8 +32,8 @@ The basic proposal now is that for Jackson 3, we will change
         * Note: Jackson 1.x -> 2.x did change names of many artifacts (`jackson-mapper-asl` -> `jackson-databind`), but not all
         * Current plan is NOT to change artifact id.
 * Java package name change, similarly, would be `com.fasterxml.jackson` to `tools.jackson`
-* `jackson-annotations` would be a special case in that it would CONTINUE USING jackson 2.x Maven artifact and Java package names
-    * this implies that Jackson 2.x could use Jackson 3.x annotation package, and vice versa: this is indeed the intent -- no need for duplication of annotations unlike with Jackson 1.x -> 2.x upgrade
+* `jackson-annotations` is a special case in that there will not be separate 3.x version: instead, other Jackson 3.x components will continue using jackson 2.x versions of `jackson-annotations`
+    * this means that Jackson 2.x and 3.x usage can be more easily mixed as value types can use just one set of annotations could -- no need for duplication of annotations unlike with Jackson 1.x -> 2.x upgrade
 
 For full details and discussion on why proposal is like this, continue reading.
 
@@ -74,8 +75,10 @@ But it seems that it might have been possible to handle annotation package compa
 We should follow footsteps of Jackson-1-to-Jackson-2 upgrade in most parts, renaming Maven group-id (but none of artifact ids) as well as Java packages, but to keep many of existing high-level API type names unchanged (in cases where there is no important reasons for actually changing names -- for example, for reducing references to "json" for format-agnostic abstractions).
 
 But one exception is that we should consider keeping `jackson-annotations` compatible across major versions.
-This would require keeping same Maven group and artifact ids, as well as Java package name.
-There are some trade-offs -- essentially, difference in versioning may seem confusing to users -- but there is some value in ability to use only a single set of annotations on (non-Jackson) POJOs, regardless of whether Jackson 2.x or 3.x is actually used for processing.
+This means keeping same Maven group and artifact ids, as well as Java package name.
+Even more: we do not need to (and should not, after discussion [#90](https://github.com/FasterXML/jackson-future-ideas/discussions/90)) publish separate 3.x version of `jackson-annotations`. Instead, 3.x Jackson components will use latest 2.x version of `jackson-annotations` -- while potentially confusing, this can hidden by use of `jackson-bom` for dependency management.
+
+There are some trade-offs -- essentially, difference in versioning may seem confusing to users -- but there is value in ability to use only a single set of annotations on (non-Jackson) POJOs, regardless of whether Jackson 2.x or 3.x is actually used for processing.
 
 ## Proposal details
 
@@ -107,8 +110,8 @@ This because:
 1. Annotations are added as metadata on non-Jackson value types, and these should ideally be compatible across many Jackson versions (historically just across all 1.x or 2.x versions)
 2. Annotation evolution is slower, and so far they have been strictly backwards compatibility across both major versions -- unlike `jackson-core`, or, in particular `jackson-databind`. This means that keeping strict compatibility would likely be possible across (otherwise) major version boundary.
 
-So. I propose we keep existing Maven id and Java package names for `jackson-annotations` (NOTE: we must keep both group and artifact ids)
-This would allow use of a single set of annotations during migration from 2.x to 3.x for processing; as well as exposing value libraries (by 3rd parties) that similarly work fine with both Jackson 2.x and Jackson 3.x
+So. I propose we keep existing Maven id and Java package names for `jackson-annotations` (NOTE: we must keep both group and artifact ids) and -- important! -- only publishing 2.x versions of the package.
+This allows use of a single set of annotations during migration from 2.x to 3.x for processing; as well as exposing value libraries (by 3rd parties) that similarly work fine with both Jackson 2.x and Jackson 3.x
 
 There are some challenges/downsides too:
 
