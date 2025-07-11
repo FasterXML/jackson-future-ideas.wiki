@@ -34,6 +34,7 @@ The basic proposal now is that for Jackson 3, we will change
 * Java package name change, similarly, would be `com.fasterxml.jackson` to `tools.jackson`
 * `jackson-annotations` is a special case in that there will not be separate 3.x version: instead, other Jackson 3.x components will continue using jackson 2.x versions of `jackson-annotations`
     * this means that Jackson 2.x and 3.x usage can be more easily mixed as value types can use just one set of annotations could -- no need for duplication of annotations unlike with Jackson 1.x -> 2.x upgrade
+    * NOTE! Up until `3.0.0-rc5` we did publish 3.x versions (like `3.0-rc5`) of `jackson-annotations` (group id `tools.jackson`); change occurred with `3.0.0-rc6`. With rc6 and later, latest 2.x `jackson-annotations` is depended on instead.
 
 For full details and discussion on why proposal is like this, continue reading.
 
@@ -115,15 +116,15 @@ This allows use of a single set of annotations during migration from 2.x to 3.x 
 
 There are some challenges/downsides too:
 
-* Difference in Maven group id between annotations and other components can be confusing to users.
-* If we are to publish more 2.x versions, concurrently with 3.0 (a possibility but not certainty), we will probably need to be bit more careful in ensuring version compatibility (probably need to limit or even prevent changes in 2.x series after 2.19, to make 3.x annotations a strict superset of all 2.x annotations)
+* Difference in version number between annotations and other components can be confusing to users ("why does 3.0.0 'jackson-databind' depend on 2.20 of 'jackson-annotations'?")
+* Since Jackson 2.x will remain on Java 8 for foreseeable future, there may be some metadata limitations for `jackson-annotations` package,
 
 These do not seem too significant downsides to prevent taking this approach, but are worth considering.
 
 #### Annotations versioning: drop patch version
 
-Another related idea for 3.x annotations is to do something that has been planned for a while -- stop releasing patch versions. With Jackson 2.x, all patch versions are identical, and for example 2.9.0 and 2.9.5 have no differences. The reason we publish separate versions is simply because some users felt that doing this is simpler, and works better with existing tooling (such as Maven or Gradle plugins that verify consistent set of versions).
+Another related idea for 3.x, annotations is to do something that has been planned for a while -- stop releasing patch versions. With Jackson 2.x, all patch versions are identical, and for example 2.9.0 and 2.9.5 have no differences. The reason we publish separate versions is simply because some users felt that doing this is simpler, and works better with existing tooling (such as Maven or Gradle plugins that verify consistent set of versions).
 
 But with addition of `jackson-bom` with Jackson 2.8, there is now a better mechanism for getting compatible version sets; something where only single version is needed for reference.
 
-So: part of versioning change is to start publishing `jackson-annotations` versions `3.0`, `3.1` and so on; the only exception being if, for some reason, we absolutely have to make a patch release: if so, patch number will be used, but it does NOT have to match patch version of other components.
+So: part of versioning change is to start publishing `jackson-annotations` versions `2.20`, `2.21` and so on; the only exception being if, for some reason, we absolutely have to make a patch release: if so, patch number will be used, but it does NOT have to match patch version of other components.
