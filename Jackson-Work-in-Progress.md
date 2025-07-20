@@ -88,7 +88,6 @@ With that, the hope is that:
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- missing `null` values
     * (csv / PR) https://github.com/FasterXML/jackson-dataformats-text/pull/97 -- nested values (old PR)
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/176 -- Allow skipping first line of input file
-    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- Numbers as (quoted) Strings always
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/207 -- `CsvSchema` introspection not working with Builder
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/210 -- Quote surrounding space?
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/264 -- Records, alphabetic ordering
@@ -105,13 +104,10 @@ With that, the hope is that:
 * YAML
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- emit comments
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/215 -- Doc start marker being written via `ObjectWriter` (done in constructor)
-    * (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/242 -- Add `FlowStyleResolver` to enable custom YAML node style resolution
-        * Waits for CLA, some questions on interface definition
     * (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/252 -- Redesign `StringQuotingChecker`
 * Jackson-jr
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/78 -- Nulls for wrappers
         * alas, rather tricky to do since current serialize does not have primitive/wrapper distinction
-* (external) https://github.com/infobip/infobip-jackson-extension -- multi-level type resolution
 
 ## 2.x, Misc/non-Jackson
 
@@ -173,7 +169,6 @@ These entries have been evaluated but not solved (either worked without full sol
 * Databind
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2624 -- Config override for "with"-prefix (builders).
     * (databind) https://github.com/FasterXML/jackson-databind/issues/2686 -- `@JsonBackReference`, Builder
-    * https://github.com/FasterXML/jackson-databind/issues/1986: `Throwable`, self-reference (NOTE: probably not really simple to solve, but need to evaluate)
 * JSON Schema: https://github.com/FasterXML/jackson-module-jsonSchema/issues/136 -- `ClassDescription` not used?
 
 ## Big Ideas
