@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-07-24: Update wrt revert of default change for `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` default
 * 2025-05-12: Update wrt CBOR read/write feature defaults - @cowtowncoder
 * 2025-05-05: Update wrt `DeserializationFeature.FAIL_ON_UNEXPECTED_VIEW_PROPERTIES` revert - @cowtowncoder
 * 2025-05-03: Update wrt `MonthSerializer` and `MonthDeserializer` behavior change - @JooHyukKim
@@ -27,7 +28,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Status
 
-Mostly complete for 3.0.0-rc4 (2025-05-10) but will remain technically open until 3.0.0 release
+Mostly complete for 3.0.0-rc6 (2025-07-18) but will remain technically open until 3.0.0 release
 
 ## Overview
 
@@ -43,7 +44,9 @@ No changes
 
 ### `JsonWriteFeature`
 
-* `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` now defaults to `true` (see [core#1200](https://github.com/FasterXML/jackson-core/issues/1200))
+No changes
+
+* NOTE: initially planned change to `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` defaults were rolled back in `3.0.0-rc7`
 
 ### `StreamReadConstraints`
 
