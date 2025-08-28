@@ -99,10 +99,5 @@ This solution should be used with care as right now, the Date/Time module is mos
 
 ## Related
 
-[JSTEP-2](JSTEP-2) proposed some changes to `DeserializationFeature`s relevant for Date/Time handling.
-We may consider alternatively moving some of those features under `DateTimeFeature`s.
-
-One specific change has been made so far:
-
-* `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` defaults to `false` for 3.0.
-
+[JSTEP-2](JSTEP-2) proposed some changes to `DeserializationFeature`s relevant for Date/Time handling; in particular moving Date/Time related settings to new `DateTimeFeature`.
+Default settings have also been changed.
