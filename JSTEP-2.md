@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-08-27: Some notes on Date/Time handling changes.
 * 2025-07-24: Update wrt revert of default change for `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` default
 * 2025-05-12: Update wrt CBOR read/write feature defaults - @cowtowncoder
 * 2025-05-05: Update wrt `DeserializationFeature.FAIL_ON_UNEXPECTED_VIEW_PROPERTIES` revert - @cowtowncoder
@@ -154,12 +155,15 @@ Changes completed:
 
 ## Changes to Date/Time defaults
 
-NOTE: see above for databind `DateTimeFeature` changes.
+NOTE: see above for databind `DateTimeFeature` changes (including replacing some `SerializationFeature`/`DeserializationFeature`s, as well as default setting changes:
 
-Changes to defaults proposed:
+Changes to defaults, handling:
+
+* The default rendering for UTC in 3.0 is now a trailing `Z`, not a `+00` as in 2.x.
+
+Proposed (but not completed) changes:
 
 * Disable `lenient` setting (that is: default to "strict")
-* Check defaults of date/time handling
 
 ## Changes to [jackson-module-kotlin](https://github.com/FasterXML/jackson-module-kotlin) defaults
 
