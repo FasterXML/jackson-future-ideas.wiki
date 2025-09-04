@@ -37,10 +37,9 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 
 * [JSTEP-5](JSTEP-5): Unify Date/Time handling, formats, defaults across JDK Classic, Joda and Java 8 date/time
     * Preliminary discussion on scope
+* [JSTEP-13](JSTEP-13): Long-Term Support (LTS) branches, versions
 
 ## JSTEPs not yet worked on
-
-* [JSTEP-13](JSTEP-13): Long-Term Support (LTS) branches, versions
 
 ## JSTEPs considered
 
