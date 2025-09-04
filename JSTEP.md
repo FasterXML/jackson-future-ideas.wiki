@@ -43,6 +43,9 @@ Some of JSTEPs are seemingly completed, but there is a small chance changes or f
 
 ## JSTEPs considered
 
+* [JSTEP-15](JSTEP-15): Add JSpecify nullability annotations to Jackson 3
+    * Postponed after 3.0, may be considered for 3.1 or later
+
 ### Processing Limits
 
 Add some kind of processing limits for accepted input (max depth of nesting, number of keys per Object), to protected against DoS attacks. Similar to (for example), Woodstox' limits.
