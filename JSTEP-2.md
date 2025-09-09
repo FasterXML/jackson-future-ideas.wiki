@@ -186,12 +186,12 @@ Kotlin module has a few proposed/accept changes.
 
 ## Using Jackson 2.x defaults in Jackson 3
 
-For projects that still rely on Jackson 2.x behavior, Jackson 3 provides a builder method that configures an `ObjectMapper` with the older defaults.
+For projects that still rely on Jackson 2.x behavior, Jackson 3 provides a builder method that configures an `ObjectMapper` with the older defaults where possible.
 
 To create an `ObjectMapper` using Jackson 2.x defaults:
 
 ```java
-JsonMapper mapper = JsonMapper.builderWithJackson2Defaults().build();
+ObjectMapper mapper = JsonMapper.builderWithJackson2Defaults().build();
 ```
 
-Note: This method may not fully replicate every Jackson 2.x default. Verify behavior in your application before relying on it.
+Note: This method does not (and cannot) fully replicate every Jackson 2.x default. Verify behavior in your application before relying on it.
