@@ -183,3 +183,15 @@ Kotlin module has a few proposed/accept changes.
 
 * In 2.x, `java.time.Month` was handled as plain `Enum` and was applied with `Enum`-related handling such as `EnumFeature.WRITE_ENUMS_USING_INDEX` or `EnumFeature.WRITE_ENUMS_USING_TO_STRING`.
 * Starting 3.x, along with `java-time` merging to `databind` module, it's now handled like regular date/time classes, defaulting to number as value. 
+
+## Using Jackson 2.x defaults in Jackson 3
+
+For projects that still rely on Jackson 2.x behavior, Jackson 3 provides a builder method that configures an `ObjectMapper` with the older defaults.
+
+To create an `ObjectMapper` using Jackson 2.x defaults:
+
+```java
+JsonMapper mapper = JsonMapper.builderWithJackson2Defaults().build();
+```
+
+Note: This method may not fully replicate every Jackson 2.x default. Verify behavior in your application before relying on it.
