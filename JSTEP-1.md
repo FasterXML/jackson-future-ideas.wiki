@@ -8,6 +8,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-10-01: Accuracy review, some minor updates, rewording
 * 2025-07-10: Major update for `jackson-annotations`, based on [#90](https://github.com/FasterXML/jackson-future-ideas/discussions/90)
 * 2024-04-29: Update based on current status, thinking
 * 2022-06-29: major change to Coordinates (com.fasterxml -> tools.jackson!)
@@ -25,18 +26,18 @@ The basic proposal now is that for Jackson 3, we will change
 
 * Maven coordinates AND Java package names and SOME (but not all) Java class names
     * exception being `jackson-annotations`, for which none of above would be changed
-* Maven coordinate change (minus annotations) would be changing group id base from `com.fasterxml.jackson` to `tools.jackson` (that is, from `com.fasterxml.jackson.core` to `tools.jackson.core`)
+         * NOTE: `jackson-databind` (and some other components like `jackson-dataformat-xml`) contained annotation types will follow renaming as part of containing component
+* Maven coordinate change (minus annotations) will be changing group id base from `com.fasterxml.jackson` to `tools.jackson` (that is, from `com.fasterxml.jackson.core` to `tools.jackson.core`)
     * CREDITS: suggestion for `tools.jackson` was by Sergei Egorov
     * Potentially open question: how about Artifact Id? Do we keep `jackson-core` or change to `jackson3-core`?
         * Some expressed desire for unique artifact ids for usage where jar names must be unique to allow Jackson 2.x / 3.x co-existence
         * Note: Jackson 1.x -> 2.x did change names of many artifacts (`jackson-mapper-asl` -> `jackson-databind`), but not all
-        * Current plan is NOT to change artifact id.
-* Java package name change, similarly, would be `com.fasterxml.jackson` to `tools.jackson`
+        * Decision: we will NOT change artifact ids.
+* Java package name change, similarly, will be `com.fasterxml.jackson` to `tools.jackson`
 * `jackson-annotations` is a special case in that there will not be separate 3.x version: instead, other Jackson 3.x components will continue using jackson 2.x versions of `jackson-annotations`
     * this means that Jackson 2.x and 3.x usage can be more easily mixed as value types can use just one set of annotations could -- no need for duplication of annotations unlike with Jackson 1.x -> 2.x upgrade
     * NOTE! Up until `3.0.0-rc5` we did publish 3.x versions (like `3.0-rc5`) of `jackson-annotations` (group id `tools.jackson`); change occurred with `3.0.0-rc6`. With rc6 and later, latest 2.x `jackson-annotations` is depended on instead.
-
-For full details and discussion on why proposal is like this, continue reading.
+    * As mentioned earlier on, annotation types included in other components WILL be moved along with other classes (specifically `jackson-databind` annotations like `@JsonSerialize`).
 
 ## Background
 
@@ -65,7 +66,7 @@ One thing that was done to simplify upgrade was to keep most public API type nam
 
 With 3.0 we are planning to do somewhat more aggressive class renaming, but keep some of most exposed names as-is (most specific example being `JsonFactory` / `JsonParser` / `JsonGenerator` set).
 
-### Potential avoidable problems
+### Potentially avoidable problems
 
 Although upgrade from Jackson 1 to Jackson 2 seemed to go largely well for most users (when they chose to do that), one somewhat painful and potentially unnecessary part was handling of annotations.
 Since annotations are type of metadata, and since changes between 1.9 and 2.0 were minimal, it was possible to create value classes (POJOs with no Jackson dependency exception for annotations) that worked with both Jackson 1.x and 2.x -- but if any annotations were required, both 1.x and 2.x annotations were needed as neither could read "other" annotations (note: it is actually possible to implement Jackson `AnnotationIntrospector` that DOES understand both -- and such implementations were written by 3rd party developers).
