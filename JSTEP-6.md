@@ -145,12 +145,12 @@ Renamed Entities (in `com.fasterxml.jackson.databind` unless otherwise stated):
     * not JSON-specific; also seems good for just this case to outline it's Jackson-specific, due to typical usage
 * `Module` -> `JacksonModule` [#3037](../../jackson-databind/issues/3037)
     * one-off, due to conflict with `java.lang.Module` (added in Java 9)
+* `SerializerProvider` -> `SerializationContext` [#3043](../../jackson-databind/issues/3043)
 * `TextNode` (in `com.fasterxml.jackson.databind.node`) -> `StringNode` [databind#4879](../../jackson-databind/issues/4879) (part of [JSTEP-3](JSTEP-3)
 
 Renamed Exceptions (see [JSTEP-4](JSTEP-4) for details)
 
 * `JsonMappingException` -> `DatabindException` [#2828](../../jackson-databind/issues/2828)
-* `SerializerProvider` -> `SerializationContext` [#3043](../../jackson-databind/issues/3043)
 
 No plans to rename:
 
