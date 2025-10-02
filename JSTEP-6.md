@@ -96,7 +96,7 @@ Renamed Exceptions (see [JSTEP-4](JSTEP-4) for details)
         * `JsonEOFException` -> `UnexpectedEndOfInputException` [core#663](../../jackson-core/issues/663)
     * `JsonGenerationException` -> `StreamWriteException`
 
-Entity renaming work still being considered:
+Entity renaming work that was also considered:
 
 * `JsonEncoding`: May want to change, but there are questions about whether it'd be necessary to extend choice of encodings
 * `JsonParser`: might want to rename as `TokenStreamReader` OR `Token[Stream]Parser`
