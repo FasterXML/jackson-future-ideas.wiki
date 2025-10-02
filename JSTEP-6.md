@@ -85,7 +85,7 @@ Note that some changes to naming have been introduced earlier (methods added in 
 
 Renamed Entities (in `com.fasterxml.jackson.core` unless otherwise stated):
 
-* `JsonFactory` -> `TokenStreamFactory` (base class; there is actual `JsonFactory` but now in `com.fasterxml.jackson.core.json`)
+* `JsonFactory` -> `TokenStreamFactory` (base class; there is actual `JsonFactory` but now in `tools.jackson.core.json`)
 * `JsonStreamContext` -> `TokenStreamContext` [core#411](../../jackson-core/issues/411)
 * `JsonLocation` -> `TokenStreamLocation`[core#1364](../../jackson-core/issues/1364)
 
