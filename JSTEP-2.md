@@ -74,6 +74,11 @@ First, following deprecated features have been removed from 3.0:
 
 * `USE_STD_BEAN_NAMING`: should always be enabled, no need for old slightly differing algorithm
 * `AUTO_DETECT_xxx`: old limited settings superceded by more granular settings -- frees up 5 features
+    * `AUTO_DETECT_CREATORS`
+    * `AUTO_DETECT_FIELDS`
+    * `AUTO_DETECT_GETTERS`
+    * `AUTO_DETECT_IS_GETTERS`
+    * `AUTO_DETECT_SETTERS`
 
 And defaults to following features have been changed:
 
