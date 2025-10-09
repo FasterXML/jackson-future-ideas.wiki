@@ -24,7 +24,7 @@ Mostly complete as of Jackson 2.19: implemented as proposed.
 
 The basic proposal now is that for Jackson 3, we will change
 
-* Maven coordinates AND Java package names and SOME (but not all) Java class names
+* Maven coordinates AND Java package names (and by extension JPMS module ids)
     * exception being `jackson-annotations`, for which none of above would be changed
          * NOTE: `jackson-databind` (and some other components like `jackson-dataformat-xml`) contained annotation types will follow renaming as part of containing component
 * Maven coordinate change (minus annotations) will be changing group id base from `com.fasterxml.jackson` to `tools.jackson` (that is, from `com.fasterxml.jackson.core` to `tools.jackson.core`)
