@@ -10,6 +10,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-10-11: Add `TokenStreamFactory.Feature.INTERN_PROPERTY_NAMES`
 * 2025-08-27: Some notes on Date/Time handling changes.
 * 2025-07-24: Update wrt revert of default change for `JsonWriteFeature.ESCAPE_FORWARD_SLASHES` default
 * 2025-05-12: Update wrt CBOR read/write feature defaults - @cowtowncoder
@@ -65,6 +66,10 @@ No changes
 ### `StreamWriteFeature`
 
 * `USE_FAST_DOUBLE_WRITER`: enabled by default in 3.0 (see [core#1231](https://github.com/FasterXML/jackson-core/issues/1231))
+
+### `TokenStreamFactory.Feature`
+
+* `INTERN_PROPERTY_NAMES`: disabled by default in 3.0 (see [core#378](https://github.com/FasterXML/jackson-core/issues/378)
 
 ## Changes to [jackson-databind](https://github.com/FasterXML/jackson-databind) defaults
 
