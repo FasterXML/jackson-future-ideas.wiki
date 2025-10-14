@@ -12,7 +12,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Status
 
-Being discussed; some implementation
+Completed wrt 3.0.0 GA.
 
 ## Overview
 
@@ -35,7 +35,7 @@ Other modules have become unsupported/unmaintained:
     * Has no active maintainer, no one volunteered
     * Has received some contributions
 
-In these cases, no work has been done to prepare for Jackson 3.0.0 version of the components, and `README.md`s have been update to indicate a note of Deprecation.
+In these cases, no work has been done to prepare for Jackson 3.0.0 version of the components, and `README.md`s have been updated to indicate a note of Deprecation.
 
 ## Proposal
 
