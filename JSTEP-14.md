@@ -8,6 +8,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2025-11-16: Note on being fixed for 2.21, 3.1
 * 2025-05-02: Completed
 * 2025-04-23: Created first proposal
 
@@ -15,6 +16,8 @@ Tatu Saloranta (@cowtowncoder)
 
 Completed initial version; all repos publishing SBOMs (including Scala).
 Classifier used: `sbom-cyclonedx`
+
+NOTE: although initially planned for 2.20 / 3.0, publishing was not working due to issues with Sonatype Central publishing: working versions are 2.21 and 3.1 (and beyond).
 
 ## Related
 
@@ -103,5 +106,5 @@ If attach did not happen, we could manually attach by:
 
 ### Classifier used
 
-For the first version, we went with `sbom-cyclonedx` (02-May-2025). May re-visit before 2.20.0 / 3.0.0 release.
+For the first version, we went with `sbom-cyclonedx` (02-May-2025). May be revisited in future.
 
