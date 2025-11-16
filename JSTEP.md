@@ -26,7 +26,7 @@ Name chosen (back in 2017) is "JSTEP" (Jackson STrategic Enhancement Proposal") 
     * Missing Scala module: no current plans to complete (JPMS not supported by Scala community)
 * [JSTEP-12](JSTEP-12): Head branch renaming: 2.19->2.x, master->3.x
 * [JSTEP-14](JSTEP-14): Generate, publish SBOMs for Jackson components
-    * Added to generate for 2.20, 3.0.0
+    * Added to generate for 2.20, 3.0.0, but actually only works in 2.21+, 3.1+
 
 ## Mostly Completed JSTEPs
 
