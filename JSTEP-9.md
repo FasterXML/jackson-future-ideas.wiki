@@ -9,11 +9,11 @@ Tatu Saloranta (@cowtowncoder)
 ## Version history
 
 * 2024-12-01: Created first version
-* 2026-02-12: Updates
+* 2026-02-12: Updates wrt Hibernate (now supported), JSON Schema (re-consider)
 
 ## Status
 
-Completed wrt 3.0.0 GA.
+Completed wrt 3.0.0 GA but re-evaluating at 3.0.3
 
 ## Overview
 
