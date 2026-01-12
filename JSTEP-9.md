@@ -34,6 +34,7 @@ Other modules have become unsupported/unmaintained over time:
     * Has no active maintainer, no one volunteered
     * Only supports older JSON Schema v3 (which is incompatible with newer schema versions, v4 and above)
     * Has become obsolete due to existence of other maintained, external JSON Schema generators (like https://github.com/mbknor/mbknor-jackson-jsonSchema)
+    * Poll for re-checking sentiment: https://github.com/FasterXML/jackson-future-ideas/discussions/97 (2026-01-12)
 * [jackson-datatype-hibernate](../../jackson-datatype-hibernate)
     * Has no active maintainer, no one volunteered
     * Has received some contributions
