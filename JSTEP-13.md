@@ -8,6 +8,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2026-01-23: Updates wrt 3.0/3.1
 * 2025-06-04: Suggest choosing 2.18 as the first 2.x LTS (not 2.15)
 * 2025-04-22: Created first proposal
 
@@ -64,7 +65,7 @@ They would both have their own set of LTS and non-LTS branches. We will still me
 
 ## Proposed initial LTS designations
 
-### Jackson 2.x: 2.18 (or 2.15?)
+### Jackson 2.x: 2.18
 
 Although the oldest open branch is 2.16, the best candidate for LTS version is probably the current head, 2.18: this is the version in which Bean Property Introspection was included, so it should work as the stable base.
 JDK baseline was last increased in 2.14 and supporting 2.13 would be difficult due to it being closed for 2 years.
@@ -82,9 +83,10 @@ Secondary question is whether there should be EOL date for 2.18 (and/or 2.15 if 
 
 Due to change in publishing (Sonatype deprecating and soon closing down their OSSRH Nexus), 2.18 is the oldest branch that can be successfully published. Although it would be possible to make similar changes to 2.15, it seems better to select 2.18 as "modern" first LTS version.
 
-### Jackson 3.x: 3.0
+### Jackson 3.x: 3.1
 
-Since no release yet made, it seems reasonably to start with 3.0 as an LTS version.
+Since 3.0 was not designated as LTS, we will want to designate 3.1 as an LTS version.
+This also works wrt baseline setting: 3.1 makes some last backwards-incompatible changes over 3.0 (based on issues uncovered in 3.0) to try to allow proper SemVer for 3.x beyond 3.1. That is: we need to change some configuration, default settings from 3.0 to 3.1, in order to avoid having to make such changes later on (frontloading).
 
 
 
