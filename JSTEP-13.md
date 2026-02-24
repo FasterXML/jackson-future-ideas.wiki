@@ -8,6 +8,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2026-02-23: Update wrt 2.21/3.1 LTS decisions
 * 2026-01-23: Updates wrt 3.0/3.1
 * 2025-06-04: Suggest choosing 2.18 as the first 2.x LTS (not 2.15)
 * 2025-04-22: Created first proposal
@@ -79,14 +80,17 @@ Secondary question is whether there should be EOL date for 2.18 (and/or 2.15 if 
 * 2.18.0 released in September 2024: EOL at... end of 2026? (for 2.5 years lifetime)
 * 2.15.0 released in April 2023: EOL of April 2026 would give total span of 3 years.
 
-#### Proposal: 2.18
+#### Decision: 2.18, 2.21
 
-Due to change in publishing (Sonatype deprecating and soon closing down their OSSRH Nexus), 2.18 is the oldest branch that can be successfully published. Although it would be possible to make similar changes to 2.15, it seems better to select 2.18 as "modern" first LTS version.
+Due to change in publishing (Sonatype deprecating and soon closing down their OSSRH Nexus), 2.18 is the oldest branch that can be successfully published. Although it would be possible to make similar changes to 2.15, it seemed better to select 2.18 as "modern" first LTS version.
+
+And due to release scheduling, 2.20 was released bit early (to have `jackson-annotations` 2.20 for `jackson-databind` 3.0.0 to use), 2.21 was chosen as more mature, natural next LTS choice.
 
 ### Jackson 3.x: 3.1
 
-Since 3.0 was not designated as LTS, we will want to designate 3.1 as an LTS version.
-This also works wrt baseline setting: 3.1 makes some last backwards-incompatible changes over 3.0 (based on issues uncovered in 3.0) to try to allow proper SemVer for 3.x beyond 3.1. That is: we need to change some configuration, default settings from 3.0 to 3.1, in order to avoid having to make such changes later on (frontloading).
+Since 3.0 was not designated as LTS, we designated 3.1 as an LTS version.
+This also works wrt baseline setting: 3.1 makes some last backwards-incompatible changes over 3.0 (based on issues uncovered in 3.0) to try to allow more SemVer-alignment  for 3.x beyond 3.1.
+That is: we needed to change some configuration, default settings from 3.0 to 3.1, in order to avoid having to make such changes later on (front loading).
 
 
 
