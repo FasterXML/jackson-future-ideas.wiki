@@ -8,6 +8,7 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Version history
 
+* 2026-03-06: Update wrt final definition
 * 2026-02-23: Update wrt 2.21/3.1 LTS decisions
 * 2026-01-23: Updates wrt 3.0/3.1
 * 2025-06-04: Suggest choosing 2.18 as the first 2.x LTS (not 2.15)
@@ -15,9 +16,9 @@ Tatu Saloranta (@cowtowncoder)
 
 ## Status
 
-Initial discussions, see [#84](../discussions/84).
+Discussions under [#84](../discussions/84) complete; finalizing definition.
 
-## Current Approach (Jackson 2.x)
+## Former Approach (Jackson 2.x, pre-2.18)
 
 When releasing official "dot-oh" minor version like `2.18.0`, we create a new branch for the next minor version development: `2.19`. Older branches are supported in "train" style: last N minor versions are kept officially open with no "gaps" (meaning: if `2.16` and `2.18` are open, `2.17` must be open too).
 
@@ -44,11 +45,11 @@ When users decide to upgrade to a minor version, or contemplate doing so, it wou
 If set of supported branches was allowed to be non-contiguous -- say, 3 open versions were not 2.16, 2.17 and 2.18 but, say, 2.10, 2.15, 2.18 -- then the support time for the oldest version (2.10) would be much longer.
 This would not necessarily increase number of releases that need to be made since there are still only 3 open branches in both cases. It might increase effort needed to backport fixes to some degree, but overall should not lead to significant maintenance effort increase.
 
-## Proposed change: add Long-Term Support designation, with closing rules, possible EOS dates
+## Proposed change: add Long-Term Support designation, with closing rules, earliest guaranteed EOS dates
 
-So, the first thing is that each new minor version can be designed as a Long-Term Support(ed) version: typically at .0 release, but potentially later on -- however, only when it is the last minor version release.
+So, the first thing is that each new minor version can be designed as a Long-Term Support(ed) version: at time of .0 release.
 Once a branch/version is designated as LTS, it would remain so.
-Typically we would designate every 3rd minor version as an LTS.
+Typically we will designate every 3rd minor version as an LTS but this can very (but never consecutive, rarely more than 3 intervening non-LTS versions).
 
 LTS branches would be closed similar to the current scheme, in FIFO fashion. We may choose to commit to (earliest) EOS (End-of-Support) dates -- meaning that an LTS branch is guaranteed to remain open until specified date (but may remain open longer).
 
