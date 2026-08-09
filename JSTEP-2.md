@@ -31,7 +31,7 @@ Tatu Saloranta (@cowtowncoder), Joo Hyuk Kim (@JooHyukKim)
 
 ## Status
 
-Mostly complete for 3.0.0-rc6 (2025-07-18) but will remain technically open until 3.0.0 release
+Complete as of 3.0.0 release.
 
 ## Overview
 
